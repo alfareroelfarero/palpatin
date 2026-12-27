@@ -1,0 +1,908 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ewtar:epistemic:0.1",
+  "title": "EWTAR public epistemic records and append-only reviews",
+  "$defs": {
+    "epistemic_kind": {
+      "enum": [
+        "FACT",
+        "INDIRECT_TRACE",
+        "RECONSTRUCTION",
+        "HYPOTHESIS",
+        "UNKNOWN"
+      ]
+    },
+    "origin": {
+      "enum": [
+        "VENDOR_PUBLIC",
+        "PUBLIC_SOURCE",
+        "RESEARCH_SYNTHESIS",
+        "OWN_DESIGN",
+        "MODEL_RESULT",
+        "ILLUSTRATIVE"
+      ]
+    },
+    "verification_status": {
+      "enum": [
+        "UNKNOWN",
+        "HYPOTHESIS",
+        "INFERRED",
+        "CORROBORATED",
+        "CONFIRMED",
+        "CONTESTED",
+        "REFUTED"
+      ]
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "enum": [
+            "PUBLIC_ARTIFACT",
+            "PUBLIC_CONTRACT",
+            "DEPLOYMENT",
+            "REFERENCE_DESIGN",
+            "MODEL_RESULT",
+            "UNKNOWN"
+          ]
+        },
+        "modality": {
+          "enum": [
+            "ACTUAL",
+            "FEASIBILITY",
+            "DISCLOSURE",
+            "NORMATIVE",
+            "MODEL_CONDITIONAL",
+            "UNKNOWN"
+          ]
+        },
+        "quantifier": {
+          "enum": [
+            "ARTIFACT_SPECIFIC",
+            "EXISTENTIAL",
+            "UNIVERSAL",
+            "SCOPED_SUBSET",
+            "UNKNOWN"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "product": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "environment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "as_of": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "time_basis": {
+          "enum": [
+            "HISTORICAL_CUTOFF",
+            "LIVE_RETRIEVAL",
+            "HISTORICAL_PIN",
+            "SYNTHETIC",
+            "UNKNOWN"
+          ]
+        },
+        "valid_from": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "valid_to": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      },
+      "required": [
+        "level",
+        "modality",
+        "quantifier",
+        "description",
+        "product",
+        "version",
+        "environment",
+        "as_of",
+        "time_basis",
+        "valid_from",
+        "valid_to"
+      ],
+      "additionalProperties": false
+    },
+    "temporal": {
+      "type": "object",
+      "properties": {
+        "published_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "retrieved_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "retrieved_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "published_or_version": {},
+        "historical_relation": {
+          "enum": [
+            "PRE_CUTOFF_PUBLICATION_OR_GIT_REVISION",
+            "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+            "UNKNOWN"
+          ]
+        },
+        "valid_from": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "valid_to": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      },
+      "required": [
+        "published_date",
+        "retrieved_date",
+        "retrieved_at",
+        "published_or_version",
+        "historical_relation",
+        "valid_from",
+        "valid_to"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^S-[0-9]{3,}$"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "access_status": {
+          "enum": [
+            "READ_RELEVANT",
+            "READ_NOT_RELEVANT",
+            "REDIRECT_VERIFIED",
+            "UNAVAILABLE",
+            "ACCESS_RESTRICTED",
+            "SUPERSEDED",
+            "DUPLICATE"
+          ]
+        },
+        "access_depth": {
+          "enum": [
+            "SOURCE_READ",
+            "PUBLIC_CONNECTOR",
+            "SOURCE_READ_RENDERED",
+            "INDEXED_EXCERPT",
+            "RESTRICTED",
+            "UNAVAILABLE",
+            "UNKNOWN"
+          ]
+        },
+        "publication_scope": {
+          "enum": [
+            "PUBLIC_METADATA_AND_PARAPHRASE",
+            "EXCLUDE_SUBSTANTIVE_CONTENT"
+          ]
+        },
+        "legacy_verification": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "root_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "artifact_root_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publisher": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "body_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "temporal": {
+          "$ref": "#/$defs/temporal"
+        },
+        "legacy_record": {
+          "type": "object"
+        },
+        "legacy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "id",
+        "url",
+        "access_status",
+        "access_depth",
+        "publication_scope",
+        "legacy_verification",
+        "locator",
+        "root_id",
+        "artifact_root_id",
+        "publisher",
+        "body_sha256",
+        "scope",
+        "temporal",
+        "legacy_record",
+        "legacy_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "observation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^O-[0-9]{3,}$"
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^S-[0-9]{3,}$"
+        },
+        "epistemic_kind": {
+          "$ref": "#/$defs/epistemic_kind"
+        },
+        "origin": {
+          "$ref": "#/$defs/origin"
+        },
+        "review_state": {
+          "enum": [
+            "PUBLISHED_CONTRACT_OBSERVED",
+            "PROPOSED_SOURCE_OBSERVATION"
+          ]
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "temporal": {
+          "$ref": "#/$defs/temporal"
+        },
+        "root_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publication_scope": {
+          "enum": [
+            "PUBLIC_METADATA_AND_PARAPHRASE"
+          ]
+        },
+        "legacy_record": {
+          "type": "object"
+        },
+        "legacy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "id",
+        "source_id",
+        "epistemic_kind",
+        "origin",
+        "review_state",
+        "statement",
+        "locator",
+        "limit",
+        "scope",
+        "temporal",
+        "root_id",
+        "publication_scope",
+        "legacy_record",
+        "legacy_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^C-[0-9]{3,}$"
+        },
+        "epistemic_kind": {
+          "$ref": "#/$defs/epistemic_kind"
+        },
+        "origin": {
+          "$ref": "#/$defs/origin"
+        },
+        "verification_status": {
+          "$ref": "#/$defs/verification_status"
+        },
+        "review_state": {
+          "const": "NOT_REVIEWED"
+        },
+        "supersedes_claim_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^C-[0-9]{3,}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revision_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "prediction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "falsifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "next_evidence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "related_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^O-[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "proposed_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^O-[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "public_source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^S-[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "claim_status_effect": {
+          "const": "NONE_AUTOMATIC"
+        },
+        "legacy_record": {
+          "type": "object"
+        },
+        "legacy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "id",
+        "epistemic_kind",
+        "origin",
+        "verification_status",
+        "review_state",
+        "supersedes_claim_id",
+        "revision_reason",
+        "statement",
+        "scope",
+        "alternatives",
+        "prediction",
+        "falsifier",
+        "next_evidence",
+        "related_observation_ids",
+        "proposed_observation_ids",
+        "public_source_ids",
+        "claim_status_effect",
+        "legacy_record",
+        "legacy_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "edge": {
+      "type": "object",
+      "properties": {
+        "observation_id": {
+          "type": "string",
+          "pattern": "^O-[0-9]{3,}$"
+        },
+        "relation": {
+          "enum": [
+            "SUPPORT",
+            "CONTRADICT",
+            "CONTEXT_ONLY",
+            "PUBLIC_LEAD",
+            "DERIVED_FROM",
+            "REQUIRES",
+            "SUPERSEDES",
+            "REPORTED_CONFLICT"
+          ]
+        },
+        "entailment": {
+          "enum": [
+            "EXACT",
+            "DISCRIMINATING",
+            "COMPATIBLE",
+            "CONTEXT_ONLY"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "depends_on_claim_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^C-[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "observation_id",
+        "relation",
+        "entailment",
+        "rationale",
+        "assumptions",
+        "depends_on_claim_ids"
+      ],
+      "additionalProperties": false
+    },
+    "independence_pair": {
+      "type": "object",
+      "properties": {
+        "roots": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dependency_checked": {
+          "const": true
+        }
+      },
+      "required": [
+        "roots",
+        "rationale",
+        "dependency_checked"
+      ],
+      "additionalProperties": false
+    },
+    "claim_review_event": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^R-[0-9]{3,}$"
+        },
+        "claim_id": {
+          "type": "string",
+          "pattern": "^C-[0-9]{3,}$"
+        },
+        "previous_event_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^R-[0-9]{3,}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "from_status": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/verification_status"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "to_status": {
+          "$ref": "#/$defs/verification_status"
+        },
+        "from_kind": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/epistemic_kind"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "to_kind": {
+          "$ref": "#/$defs/epistemic_kind"
+        },
+        "event_type": {
+          "enum": [
+            "INITIAL_REVIEW",
+            "HYPOTHESIS_REGISTERED",
+            "EVIDENCE_ADMITTED",
+            "EVIDENCE_WITHDRAWN",
+            "EVIDENCE_CORRECTED",
+            "SCOPE_REASSESSED",
+            "CONFLICT_REASSESSED",
+            "ASSUMPTION_REVISED",
+            "REOPENED",
+            "REVIEW_CORRECTION",
+            "NO_CHANGE_REVIEW"
+          ]
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "evidence_edges": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/edge"
+          }
+        },
+        "independence_witnesses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/independence_pair"
+          }
+        },
+        "witnesses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "surviving_alternatives": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "prior_conflict_disposition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "previous_event_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "event_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "event_id",
+        "claim_id",
+        "previous_event_id",
+        "from_status",
+        "to_status",
+        "from_kind",
+        "to_kind",
+        "event_type",
+        "recorded_at",
+        "reviewer",
+        "reason",
+        "scope",
+        "evidence_edges",
+        "independence_witnesses",
+        "witnesses",
+        "surviving_alternatives",
+        "prior_conflict_disposition",
+        "previous_event_sha256",
+        "event_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "observation_review_event": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^V-[0-9]{3,}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^O-[0-9]{3,}$"
+        },
+        "previous_event_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^V-[0-9]{3,}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "action": {
+          "enum": [
+            "ADMIT",
+            "WITHDRAW",
+            "REOPEN"
+          ]
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^S-[0-9]{3,}$"
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "event_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "event_id",
+        "observation_id",
+        "previous_event_id",
+        "action",
+        "recorded_at",
+        "reviewer",
+        "reason",
+        "source_id",
+        "scope",
+        "locator",
+        "event_sha256"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "EWTAR-0.1"
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "historical_cutoff": {
+          "type": "string",
+          "format": "date"
+        },
+        "legacy_files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            },
+            "required": [
+              "path",
+              "sha256"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 4,
+          "uniqueItems": true
+        },
+        "obligation_anchor_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "commit",
+        "historical_cutoff",
+        "legacy_files",
+        "obligation_anchor_count"
+      ],
+      "additionalProperties": false
+    },
+    "publication_scope": {
+      "const": "PUBLIC_RESEARCH_ONLY"
+    },
+    "private_corpus_included": {
+      "const": false
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/observation"
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claim"
+      }
+    },
+    "observation_reviews": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/observation_review_event"
+      }
+    },
+    "claim_reviews": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claim_review_event"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "baseline",
+    "publication_scope",
+    "private_corpus_included",
+    "sources",
+    "observations",
+    "claims",
+    "observation_reviews",
+    "claim_reviews"
+  ],
+  "additionalProperties": false
+}

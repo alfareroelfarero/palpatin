@@ -36,6 +36,9 @@ def main():
         require(s["status"] in {"READ_RELEVANT","READ_NOT_RELEVANT","REDIRECT_VERIFIED","UNAVAILABLE","ACCESS_RESTRICTED","SUPERSEDED","DUPLICATE"}, "invalid access status")
         require(all(s.get(k) for k in ("access_depth","locator","retrieved_at","limitations")), "missing trace metadata")
         require(s.get("independence_root_id") and s.get("artifact_root_id"), "missing provenance root")
+        require(s.get("root_id")==s["independence_root_id"], "source root alias mismatch")
+        if s["status"]=="ACCESS_RESTRICTED":
+            require(s.get("summary") is None and s.get("body_sha256") is None,"restricted source content admitted")
         if s["access_depth"] in {"INDEXED_EXCERPT","RESTRICTED"}:
             require(s["verification"] == "NOT_REVERIFIED", "excerpt/limited source incorrectly promoted")
         sources[s["id"]] = s
@@ -54,6 +57,9 @@ def main():
         if o["status"] == "PROPOSED_SOURCE_OBSERVATION":
             require(o.get("epistemic_kind") in {"FACT","INDIRECT_TRACE"} and o.get("scope") and o.get("historical_relation") and o.get("retrieved_date"), "candidate observation scope")
             require(o.get("claim_status_effect") == "NONE_AUTOMATIC", "candidate claim promotion")
+            source=sources[o["source_id"]]
+            for k,sk in (("root_id","independence_root_id"),("artifact_root_id","artifact_root_id"),("historical_relation","historical_relation"),("body_sha256","body_sha256"),("access_depth","access_depth"),("date_publication","date_publication"),("valid_from","valid_from"),("valid_to","valid_to"),("url","url")):
+                require(o.get(k)==source.get(sk),"observation source metadata mismatch: "+k)
 
         obs[o["id"]] = o
     require(len(obs) == m["observations_count"], "observation count")

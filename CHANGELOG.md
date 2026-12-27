@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4 — 2026-12-27 — Formal EWTAR
+
+- Formalized epistemic kind, origin, verification status, witnessed transitions and bitemporal evidence scope.
+- Added source admission, preregistered search/abduction, stopping and reopening protocol, schema and conservative sidecar migration/validator.
+- Strengthened independent source-root and historical-scope metadata checks without changing the existing research records.
+- Added adversarial synthetic tests and preserved all 17 mathematical model sources/results. No external deployment or empirical method performance certified.
+
 ## 1.3 — 2026-12-27 — Evidence provenance
 
 - Classified all 126 original pointers, retaining access limits and the original source index identifiers; added three bounded new primary-source records.

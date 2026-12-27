@@ -37,6 +37,9 @@ def main():
         ("restricted source used for proposed observation","evidence/observations.json",lambda d:next(x for x in d["observations"] if x["status"]=="PROPOSED_SOURCE_OBSERVATION").update(source_id="S-001"),"unretrieved observation"),
         ("claim context linkage removed","reconstruction/CLAIMS.json",lambda d:next(x for x in d["claims"] if x["id"]=="C-012").update(contextual_source_ids=[]),"typed context relationship mismatch"),
         ("unsupported claim elevation","reconstruction/CLAIMS.json",lambda d:d["claims"][0].update(status="CONFIRMED"),"unsupported claim promotion"),
+        ("source root alias changed","evidence/source-index.json",lambda d:next(x for x in d["sources"] if x["id"]=="S-036").update(root_id="ROOT-SYNTHETIC"),"source root alias mismatch"),
+        ("observation root detached","evidence/observations.json",lambda d:next(x for x in d["observations"] if x["id"]=="O-026").update(root_id="ROOT-SYNTHETIC"),"observation source metadata mismatch: root_id"),
+        ("live observation falsely backdated","evidence/observations.json",lambda d:next(x for x in d["observations"] if x["id"]=="O-112").update(historical_relation="PRE_CUTOFF_PUBLICATION_OR_GIT_REVISION"),"observation source metadata mismatch: historical_relation"),
         ("wrong public obligation line","research/unified-core-obligations-009.json",lambda d:d["obligations"][0]["source"].update(line=0),"obligation line/text")
     ]
     baseline=subprocess.run([sys.executable,str(ROOT/"scripts/validate-investigation.py")],capture_output=True,text=True,timeout=60,check=True)

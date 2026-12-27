@@ -38,7 +38,7 @@ This fictional example separates the operational loop from the software delivery
   <img src="docs/atlas/11-worked-hypothesis.svg" width="100%" alt="Three candidate cutovers and the public evidence needed to distinguish them.">
 </picture>
 
-[Inspect C-009](docs/EVIDENCE_MAP.md#c-009) to see the prediction, competing explanations and evidence that would rule the hypothesis out. The [EWTAR method](methodology/README.md) uses this sequence throughout the investigation. It records source dates and shared origins so that multiple retellings of one observation count only once.
+[Inspect C-009](docs/EVIDENCE_MAP.md#c-009) to see the prediction, competing explanations and evidence that would rule the hypothesis out. The [EWTAR method](methodology/README.md) ([formal specification](methodology/EWTAR_SPEC.md)) uses this sequence throughout the investigation. It records source dates and shared origins so that multiple retellings of one observation count only once.
 
 ## Experiment
 

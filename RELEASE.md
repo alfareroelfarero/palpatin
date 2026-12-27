@@ -1,4 +1,4 @@
-# PALPATINE — Public Research Edition 1.3 / Evidence provenance
+# PALPATINE — Public Research Edition 1.4 / Formal EWTAR
 
 **Release 2026-12-27.** Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
 
@@ -11,6 +11,13 @@ The [evidence map](docs/EVIDENCE_MAP.md) links five reviewed and 107 proposed so
 - Public evidence and reconstruction are clearly separated from our independent mathematical reference design.
 - 129 public source pointers (126 original classified, three new); five reviewed and 107 proposed scoped observations; 24 registered hypotheses/unknowns; 12 open architectural questions.
 - 17 bounded models, original model sources and replay retained.
+
+## Formal EWTAR
+
+- [Operational specification](methodology/EWTAR_SPEC.md), [source admission](methodology/source_admission.md), [machine-readable schema](methodology/epistemic_schema.json) and [guarded transitions](methodology/claim_transition_rules.json).
+- Five epistemic kinds, seven assessment statuses and separate origins; 49 conditional status pairs, not 49 unconditional promotions. Explicit modality, quantifier, scope, temporal witness and append-only review history.
+- [Schema migration and validator instructions](methodology/validator_tests/README.md): the public 1.3 source/observation/claim records are mapped losslessly without a new real review event. Synthetic positive and negative controls test the represented guard semantics only.
+- Existing provenance guards now reject inconsistent root aliases/observation roots and historical backdating. No claim has been promoted. A future blinded method benchmark is still required.
 
 ## Audit results
 

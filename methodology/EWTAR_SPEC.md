@@ -1,0 +1,79 @@
+# EWTAR — Evidence-Weighted Temporal Architectural Reconstruction
+## Operational specification, revision 1.0-candidate
+
+**Status:** independent research-method specification; not evidence about the implementation of Palantir or a claim of method superiority.  
+**Public baseline:** PALPATINE 1.3, `b1a6873e8f99e73916cf997640d08af81594586d`. Historical hypothesis cutoff 2026-08-23; live documentation review dated 2026-12-27. The existing expansion is retained from [methodology/README.md](https://github.com/alfareroelfarero/palpatin/blob/b1a6873e8f99e73916cf997640d08af81594586d/methodology/README.md).  
+**Domain:** passive, lawful reproducible reconstruction of externally observable civilian software contracts. No access to closed implementation, private materials, sensitive data or operational military applications. Inferences describe only the defined system/scope.
+
+## 1. Objects and axes
+
+Let $C$ be immutable versioned propositions, $S$ source records, $O$ observed content, $R$ review events, $K$ a typed context (product, version, deployment/profile, actor or boundary, interval, and assertion target). The following axes are **not a single scalar ladder**.
+
+| epistemic_kind | Object assessed | Admission constraint |
+|---|---|---|
+| FACT | Narrow statement directly established by a read and admitted primary artifact | Exact assertion, locator and compatible scope/time; no hidden-mechanism extrapolation |
+| INDIRECT_TRACE | A directly observed artifact with only a possible relationship to mechanism | Report the observable trace and uncertainty, not inferred mechanism as fact |
+| RECONSTRUCTION | One explanatory synthesis of evidence under stated assumptions | Alternatives, discriminating prediction, scope, falsifier and unresolved dimensions |
+| HYPOTHESIS | Registered candidate mechanism/proposition | Predicted observable consequence and scope-matched falsifier; not evidence itself |
+| UNKNOWN | Explicit epistemic gap, not an assertion that a mechanism is absent | Specify missing discriminator or scope; do not infer negation |
+
+`origin` is separate. Vendor public documentation, vendor-authored public code, third-party/public artifact, illustrative synthetic examples, OWN_DESIGN and MODEL_RESULT have distinct provenance. OWN_DESIGN and MODEL_RESULT never directly prove vendor deployment. A FACT about a finite model result only concerns its input, assumptions and implementation, not a real vendor.
+
+Source access (READ_RELEVANT, etc.), observation admission/review (reviewed, proposed, withdrawn), and verification of a proposition (the seven statuses below) are independent axes. A source may be relevant while its observation remains proposed. A published patent discloses a design; an exact public statement about the patent is not proof of implementation. The word “FACT” on a proposed record is only a proposed epistemic classification until review; its admission does not silently convert a related hypothesis to CONFIRMED.
+
+## 2. Scope and bitemporality
+
+A proposition is a tuple `(versioned_id, assertion, kind, origin, K)`; the review of that proposition has a separate time. The typed scope also separates assertion target (public artifact, contract, deployment, reference design or model), modality (actual, feasibility, disclosure, normative, model-conditional, unknown), and quantifier (artifact-specific, existential, universal, scoped subset or unknown). Unknown values cannot certify exact entailment. Do not mix `date_publication`, immutable code revision date, retrieval time, valid_from/to (domain validity), transaction/review time, and historical cutoff. A missing bound is unknown, not infinite evidence. Historical support requires a dated immutable version/publication and a supported applicable interval or exact dated event in scope; an old patent publication is evidence of disclosure at that date, not historical deployment. A live document without known publication date can establish what is stated at retrieval; it cannot establish the date behavior first appeared. Later evidence may trigger a new review, not overwrite the old historical state.
+
+Scope comparison is an explicit witness, not string similarity. A broad claim cannot inherit exact entailment from a narrower example, different version/customer/profile or modal possibility. If a hypothesis says a mechanism *can* exist, demonstrating feasibility under conditions is not equivalent to proving it is deployed. Negative result only excludes a bounded hypothesis when its necessary predicted observable would have been seen under proven conditions; otherwise it is inconclusive.
+
+## 3. Admissibility and provenance
+
+For a review at `t` and context `K`, eligible evidence requires lawful public/released access, actual primary-content reading, a precise locator, traceable origin, declared review status, scope witness and temporal witness. Restricted, unpublished private, excerpt-only and unreviewed/proposed content cannot witness a promotion; they remain leads. Hashes identify bytes, not truth. Byte hashes, normalized connector-text digests and Git object IDs are different kinds. A known independently generated public artifact can serve as one eligible root. Unknown shared origin is not evidence of independence.
+
+Separate artifact IDs and independence roots. Copies, derivatives, reports of the same upstream record and patent family publications do not add independent corroboration. Different domains, authors or organizations alone do not prove independence. A CORROBORATED transition requires at least two eligible supports with distinct root provenance and an explicit, independently reviewed independence witness that neither is derivative of the other nor of the same upstream generating observation. More roots never automatically mean higher epistemic status.
+
+For support graph (G_K(t)), use typed relations `supports`, `contradicts`, `context_only`, `derived_from`, `requires`, `supersedes`. Context and candidate hypotheses cannot seed support. Distinguish derived inferences from directly admitted grounded observations; each active support path must terminate at an eligible ground, under the declared assumptions. Cycles without active grounds yield no support. Recompute from current eligible seeds after withdrawal, conflict or scope change; never reuse old derived conclusions as seeds. For simple positive rules $X^* = \operatorname{lfp}_{\emptyset}(F_{G,E})$. For general rules with conjunction, negation, time or authority, require a declared semantics and a separate proof/test; the existing four-literal model does not establish those. Track positive and negative supports separately: both can coexist without explosion or arbitrary inference. Neither support count nor status is a probability.
+
+## 4. Verification status (review state of one proposition)
+
+| State | Required witness | Reassessment |
+|---|---|---|
+| UNKNOWN | No eligible discriminator of the stated question; specify what is missing | New admissible or revised search plan |
+| HYPOTHESIS | Registered candidate, competing approaches, prediction, falsifier and assumptions | Test or revise, preserving previous record |
+| INFERRED | Eligible discriminating support plus explicit inference, active assumptions and alternatives | Withdraw or contest if support or assumptions fail |
+| CORROBORATED | Scope-compatible independent eligible supporting roots with independence witness; none materially contradicts | Recompute if root merged, withdrawn or contradicted |
+| CONFIRMED | Direct entailment of **exact** bounded assertion from admitted scoped evidence; no unresolved material conflict | Reassess upon correction, conflict, temporal or scope revision |
+| CONTESTED | Material, appropriately scoped counterevidence/conflict or admitted report of a material conflict unresolved; a report is not direct refutation | Resolve by independent re-evaluation; preserve disagreement |
+| REFUTED | Evidence necessarily inconsistent with candidate's pre-registered prediction under required assumptions and scope; no unresolved material conflict | Reopen upon legitimate corrected evidence/assumptions, never erase older result |
+
+These statuses are not ordinal. The machine-readable transition specification defines allowed events and required witnesses. Same-status review is allowed with explicit reason. A candidate may move directly from HYPOTHESIS to CONFIRMED only if direct exact entailing evidence truly appears, never merely by root count. Material unresolved conflict takes precedence over confirmation. Withdrawal, retraction, failed independence, revised scope or correction triggers fresh computation. Changing the actual proposition or its scope requires a new revision linked to the prior immutable one, not an in-place mutation. An issue report can justify CONTESTED only if the occurrence and materiality of the report itself are admitted and scoped, not if the only record is a restricted/unread lead. Absence of a search hit cannot justify REFUTED.
+
+Each review event records id, claim version, prior and proposed status, kind/origin as separately typed, event, reason, reviewer identifier, timestamp, eligible witness IDs, dependency roots, scope/time compatibility, explicit conflict/counterexample, predecessor/hash or stable immutable anchor. Review history is append-only; corrections append a new event. Preserve originals C-001..024, O-001..112 and S-001..129. A synthetic test does not become an observation about Palantir.
+
+## 5. Abductive search, H0–Hn, and test registration
+
+1. **Freeze question and K.** Specify whether target is public disclosure, observable behavior, necessity, feasibility, or actual implementation. Define granularity and historical cutoff.
+2. **Register hypotheses before searching.** H0: simplest baseline/no required extra mechanism; H1: candidate; H2: plausible competing mechanism; plus unknown/other if necessary. Alternatives need not be mutually exclusive; explicitly record overlap and scope. Record joint assumptions, preconditions, predicted observables and what **would** discriminate. Freeze a dated revision and search budget; changes create a new revision, preventing post-hoc retrofitting.
+3. **Run lawful search and record all results.** Exact queries, source systems/categories, date range, tool/version, budgets, exclusions, read status, locator, retrieval time, scope and roots. Record positive, negative, contradictory and inconclusive results. Source not found/access denied is not a negative observation of the mechanism.
+4. **Compute eligible support.** For each H, assess each tested prediction subject to K and prerequisites. Record SUPPORT, CONTRADICT, CONTEXT, or INCONCLUSIVE. Only necessary predictions that conflict with an admissible observation can rule out the corresponding version of H conditional on assumptions. If assumptions uncertain, do not refute. Separate actual primary observation of a contract from indirect evidence of implementation.
+5. **Maintain a set of explanations.** $H_{adm}(K,t)=\{h\in H : \nexists e\in E_{eligible}\ \text{with a valid scoped necessary-prediction contradiction under }A_h\}\$. This necessary exclusion criterion does not prove surviving hypotheses. Report explicit contradictions and unresolved scope. Rank descriptively by predictive discrimination, explanation coverage, stated assumptions, provenance quality, and parsimony; incomparability/ties are retained, not collapsed to numeric weights. Neither minimality nor model fit alone establishes uniqueness.
+6. **Independent challenge.** Review at least three highest-risk inferences via direct sources or independent local tests. Maintain alternative explanations until discriminating evidence.
+7. **Stop/reopen.** Stop once preregistered search budgets exhausted, no material new discriminators from declared source coverage, legal access ends, or the predeclared criterion met. Report STOPPED_BUDGET, STOPPED_SCOPE, STOPPED_NO_NEW_DISCRIMINATOR or STOPPED_CRITERION (not “all knowledge found”). Reopen for new admitted evidence, stale/changed relevant version, corrected root, corrected scope/assumption, conflict or meaningful new test; create linked event and freeze next budget.
+
+## 6. Qualitative uncertainty and empirical calibration
+
+Use a partial order, not a probability: compare exactness/coverage, primary provenance, temporal agreement, independent generation, discriminating value and assumptions. Dominance only if no dimension worsens and one improves, with explicit unresolved conflicts; otherwise retain incomparable hypotheses. Shared provenance means dependence, not sample size. No weighted sum or percentage “accuracy” without a measured target and calibration data. For empirical validation use known-reference systems, frozen train/development/test split by *system and provenance root*, independent blinded reviewers and prespecified metric; report sample sizes, accuracy for precisely scoped outputs, error types, abstentions, denominators, uncertainty intervals, and calibration if predicted probabilities were actually emitted. This stage does not contain such benchmark outcomes; the blinded method evaluation is a later stage.
+
+## 7. Worked cases, no vendor experiments
+
+- C-009 / O-002 / S-103: public indexing description supports the interface boundary only. An illustrative H0 can be one visible index with maintenance window; H1 can be scoped version swap; H2 can be phased dual representation. These may coexist across profiles. Necessary differentiator: a public version-specific contract explicitly describing simultaneous readable versions or a maintenance restriction. The current source does not establish any exact hidden cutover. The modal C-009 remains HYPOTHESIS.
+- C-011 / S-036 / O-026: patent disclosure describes a sample-based candidate design, and the same publisher's documents cannot establish deployment. Treat the patent as a scoped indirect trace for a production-mechanism hypothesis; do not upgrade C-011.
+- C-014 / S-127/S-128 / O-110/O-111: two pinned public library contracts but common publisher root. Evidence can establish what those repositories document, not production adoption or independence. C-014 status unchanged.
+- C-016 / S-129 / O-112: live published session/context description is not generic long-term memory or historical occurrence. Current unknown remains epistemic, not claim of absence.
+
+## 8. Validation, non-goals and reproducibility
+
+JSON Schema checks representation and typed shapes. A separate semantic validator checks allowed transitions, source/review eligibility, scope/time witness, provenance grounding and append-only consistency for represented fixtures. Its conservative profile rejects claim-derived primary-support edges rather than implement general grounded inference closure; the independent bounded reference model tests simple graph closure. The initial typed migration carries the 1.3 records unchanged and no live review events; synthetic fixtures use separate IDs and are never published as Palantir observations. It cannot itself certify genuine independence, legality, truthful reviewer attestations, real-world entailment, or inaccessible implementation. Record those as review obligations. Baseline migration preserves exact original records and statuses; new metadata is a projection, not erasure. The 17 existing model experiments are independent reference models; the 4-literal epistemic model verifies a finite positive-rule profile only.
+
+Artifacts: `epistemic_schema.json`, `claim_transition_rules.json`, `source_admission.md`, `validator_tests/`, individual reports and test receipts. Reproduce in a read-only public snapshot with the indicated validator dependencies; never require credentials or production access. Stage04 can extend exact provenance and timeline without treating any proposed claim as established fact.

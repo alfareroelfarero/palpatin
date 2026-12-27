@@ -11,3 +11,8 @@
 `reconstruction/UNKNOWNS.md`: competing mechanisms, discriminators and related public source pointers. Ordering is a research priority, not a measured risk score.
 
 Future evidence records should add immutable ID, kind, URL or lawful artifact, owner/author (public professional attribution only), publication/retrieval times, version and deployment context, locator, digest, parent/source-root IDs, access status, observed statement, related claim IDs and relation, reviewer, supersession chain. A new review changes claim status, not the original observation.
+
+
+## Formal sidecar schema
+
+[epistemic_schema.json](epistemic_schema.json) specifies a typed projection of the original public records and append-only reviews; [claim_transition_rules.json](claim_transition_rules.json) specifies conditional transitions. Existing record IDs, original review states and old source metadata survive migration as exact legacy records with digests. The semantic validator checks represented invariants and rejects promotion from an excerpt, a proposed observation, a falsely counted dependent root, a scope/time mismatch or an ungrounded support cycle. Reviewer-attested entailment and independent generation still need empirical/source verification. See [EWTAR specification](EWTAR_SPEC.md) and [validator instructions](validator_tests/README.md).

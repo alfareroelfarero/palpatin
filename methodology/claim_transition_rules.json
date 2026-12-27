@@ -1,0 +1,1310 @@
+{
+  "schema_version": "EWTAR-1.0-proposed",
+  "baseline": "b1a6873e8f99e73916cf997640d08af81594586d",
+  "scope": "Method proposal: only public or intentionally own-model evidence; no claim promoted and no new private source access.",
+  "status_order_for_decision": [
+    "CONTESTED",
+    "REFUTED",
+    "CONFIRMED",
+    "CORROBORATED",
+    "INFERRED",
+    "HYPOTHESIS",
+    "UNKNOWN"
+  ],
+  "status_order_is_ordinal": false,
+  "decision_semantics": "Evaluate target guards on current admitted evidence for the same proposition, exact context and cutoff after recomputing graph from eligible roots. Select first status whose semantic prerequisites are met; admitted conflict has precedence. HYPOTHESIS/UNKNOWN are fallbacks, not certainty scores. Report mismatch and require review if records are internally inconsistent.",
+  "statuses": {
+    "UNKNOWN": {
+      "meaning": "No discriminating, admissible basis for the bounded proposition; not a negative claim.",
+      "required_witnesses": [
+        "no_eligible_discriminator"
+      ],
+      "forbidden_witnesses": []
+    },
+    "HYPOTHESIS": {
+      "meaning": "Registered candidate mechanism or explanation with testable predictions and live alternatives; may have contextual evidence but no eligible discrimination.",
+      "required_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered"
+      ],
+      "forbidden_witnesses": []
+    },
+    "INFERRED": {
+      "meaning": "A bounded explanation constrained by an admitted scope-matched discriminating observation and explicit joint assumptions, with live alternatives.",
+      "required_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered",
+        "discriminating_support",
+        "joint_assumptions_recorded"
+      ],
+      "forbidden_witnesses": [
+        "material_conflict",
+        "exact_counterexample"
+      ]
+    },
+    "CORROBORATED": {
+      "meaning": "A bounded statement supported by multiple genuinely independently generated, reviewed sources; does not establish a unique hidden mechanism.",
+      "required_witnesses": [
+        "discriminating_support",
+        "independence_witness",
+        "joint_assumptions_recorded",
+        "support_scope_matched"
+      ],
+      "forbidden_witnesses": [
+        "material_conflict",
+        "exact_counterexample"
+      ]
+    },
+    "CONFIRMED": {
+      "meaning": "Direct source evidence establishes the exact bounded proposition in its stated scope; no extrapolation to adoption or broader deployment.",
+      "required_witnesses": [
+        "direct_entailment",
+        "support_scope_matched",
+        "joint_assumptions_recorded"
+      ],
+      "forbidden_witnesses": [
+        "material_conflict",
+        "exact_counterexample"
+      ]
+    },
+    "CONTESTED": {
+      "meaning": "Unresolved material conflict between scope-compatible credible observations, or a separately identified scope-compatible material report contesting admissible support; a report is not direct refutation.",
+      "required_witnesses": [
+        "material_conflict",
+        "conflict_scope_matched",
+        "positive_and_negative_or_credible_report_identified"
+      ],
+      "forbidden_witnesses": []
+    },
+    "REFUTED": {
+      "meaning": "A scope-matched admissible contradiction or counterexample to a necessary prediction under satisfied/checked auxiliary assumptions; not a broader negation.",
+      "required_witnesses": [
+        "exact_counterexample",
+        "counterexample_scope_matched",
+        "necessary_assumptions_checked"
+      ],
+      "forbidden_witnesses": [
+        "material_conflict"
+      ]
+    }
+  },
+  "events": [
+    "INITIAL_REVIEW",
+    "HYPOTHESIS_REGISTERED",
+    "EVIDENCE_ADMITTED",
+    "EVIDENCE_WITHDRAWN",
+    "EVIDENCE_CORRECTED",
+    "SCOPE_REASSESSED",
+    "CONFLICT_REASSESSED",
+    "ASSUMPTION_REVISED",
+    "REOPENED",
+    "REVIEW_CORRECTION",
+    "NO_CHANGE_REVIEW"
+  ],
+  "initial_review": {
+    "from": null,
+    "event": "INITIAL_REVIEW",
+    "requires": "explicit historical snapshot or new revision, re-evaluated target guards; if migrated, preserve prior status and provenance separately and label NOT_REVIEWED when unchanged without fresh witness"
+  },
+  "allowed_transitions": [
+    {
+      "from": "UNKNOWN",
+      "to": "UNKNOWN",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION",
+        "NO_CHANGE_REVIEW"
+      ],
+      "required_target_witnesses": [
+        "no_eligible_discriminator"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "UNKNOWN",
+      "to": "HYPOTHESIS",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION",
+        "HYPOTHESIS_REGISTERED"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "UNKNOWN",
+      "to": "INFERRED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered",
+        "discriminating_support",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "UNKNOWN",
+      "to": "CORROBORATED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "discriminating_support",
+        "independence_witness",
+        "joint_assumptions_recorded",
+        "support_scope_matched"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "UNKNOWN",
+      "to": "CONFIRMED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "direct_entailment",
+        "support_scope_matched",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "UNKNOWN",
+      "to": "CONTESTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "material_conflict",
+        "conflict_scope_matched",
+        "positive_and_negative_or_credible_report_identified"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "UNKNOWN",
+      "to": "REFUTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "exact_counterexample",
+        "counterexample_scope_matched",
+        "necessary_assumptions_checked"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "HYPOTHESIS",
+      "to": "UNKNOWN",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "no_eligible_discriminator"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "HYPOTHESIS",
+      "to": "HYPOTHESIS",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION",
+        "NO_CHANGE_REVIEW"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "HYPOTHESIS",
+      "to": "INFERRED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered",
+        "discriminating_support",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "HYPOTHESIS",
+      "to": "CORROBORATED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "discriminating_support",
+        "independence_witness",
+        "joint_assumptions_recorded",
+        "support_scope_matched"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "HYPOTHESIS",
+      "to": "CONFIRMED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "direct_entailment",
+        "support_scope_matched",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "HYPOTHESIS",
+      "to": "CONTESTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "material_conflict",
+        "conflict_scope_matched",
+        "positive_and_negative_or_credible_report_identified"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "HYPOTHESIS",
+      "to": "REFUTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "exact_counterexample",
+        "counterexample_scope_matched",
+        "necessary_assumptions_checked"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "INFERRED",
+      "to": "UNKNOWN",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "no_eligible_discriminator"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "INFERRED",
+      "to": "HYPOTHESIS",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "INFERRED",
+      "to": "INFERRED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION",
+        "NO_CHANGE_REVIEW"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered",
+        "discriminating_support",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "INFERRED",
+      "to": "CORROBORATED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "discriminating_support",
+        "independence_witness",
+        "joint_assumptions_recorded",
+        "support_scope_matched"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "INFERRED",
+      "to": "CONFIRMED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "direct_entailment",
+        "support_scope_matched",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "INFERRED",
+      "to": "CONTESTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "material_conflict",
+        "conflict_scope_matched",
+        "positive_and_negative_or_credible_report_identified"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "INFERRED",
+      "to": "REFUTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "exact_counterexample",
+        "counterexample_scope_matched",
+        "necessary_assumptions_checked"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CORROBORATED",
+      "to": "UNKNOWN",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "no_eligible_discriminator"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CORROBORATED",
+      "to": "HYPOTHESIS",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CORROBORATED",
+      "to": "INFERRED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered",
+        "discriminating_support",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CORROBORATED",
+      "to": "CORROBORATED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION",
+        "NO_CHANGE_REVIEW"
+      ],
+      "required_target_witnesses": [
+        "discriminating_support",
+        "independence_witness",
+        "joint_assumptions_recorded",
+        "support_scope_matched"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CORROBORATED",
+      "to": "CONFIRMED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "direct_entailment",
+        "support_scope_matched",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CORROBORATED",
+      "to": "CONTESTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "material_conflict",
+        "conflict_scope_matched",
+        "positive_and_negative_or_credible_report_identified"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CORROBORATED",
+      "to": "REFUTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "exact_counterexample",
+        "counterexample_scope_matched",
+        "necessary_assumptions_checked"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CONFIRMED",
+      "to": "UNKNOWN",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "no_eligible_discriminator"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CONFIRMED",
+      "to": "HYPOTHESIS",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CONFIRMED",
+      "to": "INFERRED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered",
+        "discriminating_support",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CONFIRMED",
+      "to": "CORROBORATED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "discriminating_support",
+        "independence_witness",
+        "joint_assumptions_recorded",
+        "support_scope_matched"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CONFIRMED",
+      "to": "CONFIRMED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION",
+        "NO_CHANGE_REVIEW"
+      ],
+      "required_target_witnesses": [
+        "direct_entailment",
+        "support_scope_matched",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CONFIRMED",
+      "to": "CONTESTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "material_conflict",
+        "conflict_scope_matched",
+        "positive_and_negative_or_credible_report_identified"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CONFIRMED",
+      "to": "REFUTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "exact_counterexample",
+        "counterexample_scope_matched",
+        "necessary_assumptions_checked"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CONTESTED",
+      "to": "UNKNOWN",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "CONFLICT_REASSESSED",
+        "SCOPE_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "no_eligible_discriminator"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": [
+        "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS"
+      ]
+    },
+    {
+      "from": "CONTESTED",
+      "to": "HYPOTHESIS",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "CONFLICT_REASSESSED",
+        "SCOPE_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": [
+        "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS"
+      ]
+    },
+    {
+      "from": "CONTESTED",
+      "to": "INFERRED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "CONFLICT_REASSESSED",
+        "SCOPE_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered",
+        "discriminating_support",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": [
+        "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS"
+      ]
+    },
+    {
+      "from": "CONTESTED",
+      "to": "CORROBORATED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "CONFLICT_REASSESSED",
+        "SCOPE_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "discriminating_support",
+        "independence_witness",
+        "joint_assumptions_recorded",
+        "support_scope_matched"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": [
+        "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS"
+      ]
+    },
+    {
+      "from": "CONTESTED",
+      "to": "CONFIRMED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "CONFLICT_REASSESSED",
+        "SCOPE_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "direct_entailment",
+        "support_scope_matched",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": [
+        "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS"
+      ]
+    },
+    {
+      "from": "CONTESTED",
+      "to": "CONTESTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION",
+        "NO_CHANGE_REVIEW"
+      ],
+      "required_target_witnesses": [
+        "material_conflict",
+        "conflict_scope_matched",
+        "positive_and_negative_or_credible_report_identified"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    },
+    {
+      "from": "CONTESTED",
+      "to": "REFUTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "exact_counterexample",
+        "counterexample_scope_matched",
+        "necessary_assumptions_checked"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": [
+        "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS"
+      ]
+    },
+    {
+      "from": "REFUTED",
+      "to": "UNKNOWN",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "CONFLICT_REASSESSED",
+        "SCOPE_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "no_eligible_discriminator"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": [
+        "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS"
+      ]
+    },
+    {
+      "from": "REFUTED",
+      "to": "HYPOTHESIS",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "CONFLICT_REASSESSED",
+        "SCOPE_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": [
+        "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS"
+      ]
+    },
+    {
+      "from": "REFUTED",
+      "to": "INFERRED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "CONFLICT_REASSESSED",
+        "SCOPE_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "registered_prediction",
+        "registered_falsifier",
+        "alternatives_registered",
+        "discriminating_support",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": [
+        "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS"
+      ]
+    },
+    {
+      "from": "REFUTED",
+      "to": "CORROBORATED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "CONFLICT_REASSESSED",
+        "SCOPE_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "discriminating_support",
+        "independence_witness",
+        "joint_assumptions_recorded",
+        "support_scope_matched"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": [
+        "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS"
+      ]
+    },
+    {
+      "from": "REFUTED",
+      "to": "CONFIRMED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "CONFLICT_REASSESSED",
+        "SCOPE_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "direct_entailment",
+        "support_scope_matched",
+        "joint_assumptions_recorded"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": [
+        "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS"
+      ]
+    },
+    {
+      "from": "REFUTED",
+      "to": "CONTESTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION"
+      ],
+      "required_target_witnesses": [
+        "material_conflict",
+        "conflict_scope_matched",
+        "positive_and_negative_or_credible_report_identified"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": [
+        "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS"
+      ]
+    },
+    {
+      "from": "REFUTED",
+      "to": "REFUTED",
+      "allowed_events": [
+        "EVIDENCE_ADMITTED",
+        "EVIDENCE_WITHDRAWN",
+        "EVIDENCE_CORRECTED",
+        "SCOPE_REASSESSED",
+        "CONFLICT_REASSESSED",
+        "ASSUMPTION_REVISED",
+        "REOPENED",
+        "REVIEW_CORRECTION",
+        "NO_CHANGE_REVIEW"
+      ],
+      "required_target_witnesses": [
+        "exact_counterexample",
+        "counterexample_scope_matched",
+        "necessary_assumptions_checked"
+      ],
+      "required_review_reason": true,
+      "reassessment_gate": "RECOMPUTE_CURRENT_ADMISSIBLE_GRAPH",
+      "additional_guards": []
+    }
+  ],
+  "global_guards": {
+    "APPEND_ONLY_REVIEW": "Review event appends immutable prior review/status, current status, UTC decision time, reviewer id, cause, reason, active evidence links, check results, and surviving alternatives.",
+    "SAME_PROPOSITION_SCOPE": "A material change of proposition/product/version/context/time_scope creates a linked new revision; a newer retrieval alone cannot mutate historical status or original evidence.",
+    "ADMISSION_REQUIRED": "Eligibility demands lawful access, material content directly read or precisely located public artifact, reviewed admission, exact locator, source and observation IDs, origin/relation/applicability and explicit effect. Proposed observations, pointers, restricted/excerpt-only material and retrieval metadata alone cannot support, contradict or promote a claim.",
+    "DIRECTNESS_REQUIRED": "Direct support must entail the exact proposition at its recorded scope. A public document establishes what it documents; a patent establishes disclosure, not deployment; public OSS establishes artifact behavior/version, not proprietary implementation.",
+    "HISTORICAL_COMPATIBILITY": "Time of publication, revision validity and retrieval separate. An undated or post-cutoff artifact cannot support historical implementation without an explicit historical applicability witness. Unknown validity cannot be silently inferred from retrieval date.",
+    "ROOT_GROUNDING": "Only independent admitted observations or tests within their own origin are seed nodes; claims, diagrams, descriptions of hypotheses, citations of our own conclusions, and model outputs used as vendor proof are not seeds. Recompute least fixed point from empty support; support path must terminate at eligible roots; additions and withdrawal affect descendants. Contradictions tracked separately; no inference by explosion or negation-as-failure.",
+    "INDEPENDENCE_REQUIRED": "At least two known, independently generated roots plus explicit lineage/common-cause assessment and active support for bounded proposition; count of URLs, hosts, patent-family members, or unverified roots alone is insufficient. Root grouping conservative until reviewed; root counts are not confidence probabilities.",
+    "REVIEWED_TEST_CONSTRAINT": "For hypothesis inference, record prespecified alternatives, test predicates, contextual limits, assumptions, observed support or failure, and surviving alternatives. Mere compatibility, failed search, or absence of record is inconclusive.",
+    "MATERIAL_CONFLICT_FIRST": "Record positive/negative evidence separately; genuine scope-compatible material disagreement prevents confirmation/refutation until reconciled. A verified report of a material conflict may flag CONTESTED without becoming negative proof. Time/scope mismatch is not a contradiction.",
+    "REFUTATION_SCOPE": "A direct counterexample must contradict a necessary prediction conditional on checked auxiliary assumptions and exact scope. A negative search, lack of direct source, missing citation, or failed model outside the stated profile is not a counterexample.",
+    "RESOLVE_PRIOR_CONFLICT_OR_REFUTATION_WITNESS": "Explain disposition of active conflict/counterexample, its withdrawal, scope error, assumption change, new evidence, or explicit review correction; no unchanged witness may be ignored simply to promote.",
+    "NO_NUMERIC_CONFIDENCE": "No probabilities from qualitative labels or root counts. If numerical calibration is introduced later, require explicit target, sampling design, dependence model, proper scoring rule, holdout and uncertainty estimates.",
+    "HUMAN_SEMANTIC_REVIEW": "Structural schema/validator can validate fields, references, scope tags and logical rules only; cannot verify semantic entailment, actual independence or lawful access from labels alone. Explicit reviewer witness and source locator are required."
+  },
+  "kind_origin_rules": {
+    "axes": {
+      "epistemic_kind": [
+        "FACT",
+        "INDIRECT_TRACE",
+        "RECONSTRUCTION",
+        "HYPOTHESIS",
+        "UNKNOWN"
+      ],
+      "origin": [
+        "PUBLIC_SOURCE",
+        "VENDOR_PUBLIC",
+        "OWN_DESIGN",
+        "MODEL_RESULT",
+        "RESEARCH_SYNTHESIS",
+        "ILLUSTRATIVE"
+      ],
+      "verification_status": [
+        "UNKNOWN",
+        "HYPOTHESIS",
+        "INFERRED",
+        "CORROBORATED",
+        "CONFIRMED",
+        "CONTESTED",
+        "REFUTED"
+      ]
+    },
+    "FACT": "Directly established exact statement; only CONFIRMED when used as reviewed claim assessment. For existing candidate observations the kind identifies type of proposed statement about a public artifact and is not claim verification; no status conversion. If contested or withdrawn, append review with revised kind; keep original.",
+    "INDIRECT_TRACE": "An observed sign constrains explanations; may itself be fact about a public artifact, but inference to a different proposition has independent kind and status.",
+    "RECONSTRUCTION": "An explicit bounded explanation that survives discriminating tests and has declared assumptions/alternatives; no self-origin evidence.",
+    "HYPOTHESIS": "Candidate mechanism with falsifiable predictions; can be INFERRED, CORROBORATED, CONTESTED or REFUTED after review without necessarily becoming FACT. If exact statement later directly established, append reclassification.",
+    "UNKNOWN": "Unresolved gap or unspecified mechanism; not false, not absent. A newly specified hypothesis is a linked new proposition if its text/scope differs.",
+    "OWN_DESIGN": "Own normative or constructive mechanism, not vendor evidence. Model checking may establish a scoped assertion about own mechanism only.",
+    "MODEL_RESULT": "Model-scope statement with assumptions, finite domain and reproducible procedure. Cannot confirm a hidden vendor mechanism.",
+    "migration": "24 original claims (22 HYPOTHESIS, 2 UNKNOWN), 5 reviewed observations and 107 proposed observations retain their original status/provenance unchanged; a separate typed view and append-only reviews must not silently classify proposed FACT as a confirmed claim.",
+    "RESEARCH_SYNTHESIS": "Historical inference or summary; not an independent primary-evidence seed. The source archive may be withheld; do not infer missing content.",
+    "ILLUSTRATIVE": "Synthetic explanatory or test fixture; no real-world claim status effect and no vendor seed."
+  },
+  "evidence_relation_classes": {
+    "SUPPORT": "Reviewed direct scoped support; not automatically entailment",
+    "CONTRADICT": "Reviewed scoped contradiction of necessary statement",
+    "CONTEXT_ONLY": "No promotion",
+    "PUBLIC_LEAD": "No promotion",
+    "DERIVED_FROM": "Trace dependencies; derived claim is not root",
+    "REQUIRES": "Explicit joint assumptions; not evidence alone",
+    "SUPERSEDES": "Trace revisions; no evidence transfer by default",
+    "REPORTED_CONFLICT": "Scope-matched report of material conflict may flag contested but not negative proof"
+  },
+  "witness_semantics": {
+    "no_eligible_discriminator": "No admissible scope-matched discriminating observation yet; search and limitations recorded.",
+    "registered_prediction": "Predictions registered before targeted search or marked retrospective.",
+    "registered_falsifier": "Necessary observable condition that would refute bounded proposition; scope and auxiliary assumptions recorded.",
+    "alternatives_registered": "At least candidate H1, null/alternative H0 and competing H2; alternatives conditional and not asserted exhaustive.",
+    "discriminating_support": "Admitted scope-matched observation distinguishes stated alternative compared with prediction; not mere compatibility.",
+    "joint_assumptions_recorded": "All necessary premises recorded and their scope/validity reviewed; unresolved assumptions remain explicit.",
+    "independence_witness": "Two or more known generative roots, with dependence review and citations; a config label is insufficient.",
+    "support_scope_matched": "Evidence applies to full stated proposition, product, version, context and claim interval; directness reviewed.",
+    "direct_entailment": "Admitted exact scoped source establishes proposition or valid deduction under directly established premises; deduction must not broaden source statement.",
+    "material_conflict": "Active support and opposition cannot both hold under same stated scope, or verified existence of a credible conflict report is identified separately; conflict remains unresolved.",
+    "conflict_scope_matched": "Positive and negative observations/reports use the same material proposition and temporal/product scope; segregate different product/version/time contexts.",
+    "positive_and_negative_or_credible_report_identified": "Reference exact sources for either admitted contradictory pair or admitted support and credible explicit unresolved report; verify report existence and mark nonproof.",
+    "exact_counterexample": "An admitted observation incompatible with a required prediction under stated assumptions; not mere non-discovery.",
+    "counterexample_scope_matched": "Exact scope and necessary prediction apply in observed interval.",
+    "necessary_assumptions_checked": "Auxiliary assumptions satisfied or separately verified; if unresolved, reserve refutation."
+  }
+}
