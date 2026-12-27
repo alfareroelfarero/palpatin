@@ -1,0 +1,702 @@
+{
+  "schema_version": "PALPATINE-HISTORICAL-TIMELINE-0.1",
+  "baseline_sha": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+  "historical_cutoff": "2026-08-23",
+  "live_check_date": "2026-12-27",
+  "scope": "Public civil software history; timeline of announcements and retrospective disclosures not hidden implementation, no claim status change",
+  "new_sources": [
+    {
+      "id": "T-S-001",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312520239121/d904406ds1a.htm",
+      "title": "Palantir Form S-1/A, Amendment 1",
+      "publisher": "Palantir Technologies Inc.",
+      "root_id": "ROOT-PALANTIR",
+      "artifact_root_id": "T-S-001",
+      "independence_root_id": "ROOT-PALANTIR",
+      "status": "READ_RELEVANT",
+      "access_depth": "SOURCE_READ_RENDERED",
+      "review_state": "PROPOSED_HISTORICAL_SOURCE",
+      "publication_date": "2020-09-03",
+      "date_precision": "day",
+      "date_note": null,
+      "retrieved_date": "2026-12-27",
+      "locator": "Cover rendered L3; MD&A Overview L2818–2821; Our Software at Work L5021–5023; Business L5094",
+      "summary": "Filing reports Foundry released in 2016, reports an earlier customer using Foundry since 2013, and describes a 2017 commercial aviation partnership. The 2013/2016 difference is a public chronology ambiguity; SEC is the archive host, not independent technical authorship.",
+      "valid_from": null,
+      "valid_to": null,
+      "limitation": "Public statement/document only. Does not establish internal implementation, adoption across all deployments, or a full historical architecture. No immutable copy or byte digest available."
+    },
+    {
+      "id": "T-S-002",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2017-06-40-billion-of-new-commercial-aircraft-orders-at-paris-air-show-2017",
+      "title": "Airbus Paris Air Show press release, Skywise paragraph",
+      "publisher": "Airbus",
+      "root_id": "ROOT-AIRBUS",
+      "artifact_root_id": "T-S-002",
+      "independence_root_id": "ROOT-AIRBUS",
+      "status": "READ_RELEVANT",
+      "access_depth": "SOURCE_READ_RENDERED",
+      "review_state": "PROPOSED_HISTORICAL_SOURCE",
+      "publication_date": "2017-06",
+      "date_precision": "month",
+      "date_note": "Month in source URL and article heading; exact day unverified; later retrieval of header failed. Partner in same commercial announcement, not necessarily independently generated evidence.",
+      "retrieved_date": "2026-12-27",
+      "locator": "Rendered L266, paragraph announcing Skywise",
+      "summary": "Airbus describes launching its civil aviation data platform at the show with Palantir analytic software; partner-hosted statement establishes an event announcement, not internal architecture.",
+      "valid_from": null,
+      "valid_to": null,
+      "limitation": "Public statement/document only. Does not establish internal implementation, adoption across all deployments, or a full historical architecture. No immutable copy or byte digest available."
+    },
+    {
+      "id": "T-S-003",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312521060650/d65934d10k.htm",
+      "title": "Palantir Form 10-K, fiscal 2020",
+      "publisher": "Palantir Technologies Inc.",
+      "root_id": "ROOT-PALANTIR",
+      "artifact_root_id": "T-S-003",
+      "independence_root_id": "ROOT-PALANTIR",
+      "status": "READ_RELEVANT",
+      "access_depth": "SOURCE_READ_RENDERED",
+      "review_state": "PROPOSED_HISTORICAL_SOURCE",
+      "publication_date": "2021-02-26",
+      "date_precision": "day",
+      "date_note": "Report signature date verified, FY ended 2020-12-31; formal EDGAR filing acceptance time not separately checked.",
+      "retrieved_date": "2026-12-27",
+      "locator": "Item 1 Business Overview rendered L254–255; signature L5444–5448",
+      "summary": "Annual report names Apollo as software delivery and infrastructure platform already serving customer software updates. The signature date is not a first release date.",
+      "valid_from": null,
+      "valid_to": null,
+      "limitation": "Public statement/document only. Does not establish internal implementation, adoption across all deployments, or a full historical architecture. No immutable copy or byte digest available."
+    },
+    {
+      "id": "T-S-004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165522000006/pltr-20220331.htm",
+      "title": "Palantir quarterly report Form 10-Q, Q1 2022",
+      "publisher": "Palantir Technologies Inc.",
+      "root_id": "ROOT-PALANTIR",
+      "artifact_root_id": "T-S-004",
+      "independence_root_id": "ROOT-PALANTIR",
+      "status": "READ_RELEVANT",
+      "access_depth": "SOURCE_READ_RENDERED",
+      "review_state": "PROPOSED_HISTORICAL_SOURCE",
+      "publication_date": "2022-05-09",
+      "date_precision": "day",
+      "date_note": "Report signature date verified, period ended 2022-03-31; exact commercialization date unknown.",
+      "retrieved_date": "2026-12-27",
+      "locator": "MD&A Overview rendered L793–795; signatures L2625–2630",
+      "summary": "Report states Apollo began being offered commercially in 2021 and describes its high-level continuous delivery role.",
+      "valid_from": null,
+      "valid_to": null,
+      "limitation": "Public statement/document only. Does not establish internal implementation, adoption across all deployments, or a full historical architecture. No immutable copy or byte digest available."
+    },
+    {
+      "id": "T-S-005",
+      "url": "https://www.palantir.com/docs/foundry/announcements/2023-06",
+      "title": "Foundry June 2023 announcements",
+      "publisher": "Palantir Technologies Inc.",
+      "root_id": "ROOT-PALANTIR",
+      "artifact_root_id": "T-S-005",
+      "independence_root_id": "ROOT-PALANTIR",
+      "status": "READ_RELEVANT",
+      "access_depth": "SOURCE_READ_RENDERED",
+      "review_state": "PROPOSED_HISTORICAL_SOURCE",
+      "publication_date": "2023-06",
+      "date_precision": "month",
+      "date_note": null,
+      "retrieved_date": "2026-12-27",
+      "locator": "Announcing AIP L236–245 (2023-06-01); Introducing Ontology SDK Beta L110–145 (2023-06-22)",
+      "summary": "Release notes describe AIP activation availability in some enrollments and an early Ontology SDK TypeScript beta; later roadmap not adopted as realized facts.",
+      "valid_from": null,
+      "valid_to": null,
+      "limitation": "Public statement/document only. Does not establish internal implementation, adoption across all deployments, or a full historical architecture. No immutable copy or byte digest available."
+    },
+    {
+      "id": "T-S-006",
+      "url": "https://www.palantir.com/docs/foundry/announcements/2023-09",
+      "title": "Foundry September 2023 announcements",
+      "publisher": "Palantir Technologies Inc.",
+      "root_id": "ROOT-PALANTIR",
+      "artifact_root_id": "T-S-006",
+      "independence_root_id": "ROOT-PALANTIR",
+      "status": "READ_RELEVANT",
+      "access_depth": "SOURCE_READ_RENDERED",
+      "review_state": "PROPOSED_HISTORICAL_SOURCE",
+      "publication_date": "2023-09",
+      "date_precision": "month",
+      "date_note": null,
+      "retrieved_date": "2026-12-27",
+      "locator": "Ontology SDK TypeScript and Developer Console GA/Python beta L122–131 (2023-09-19); semantic search beta L235–239 (2023-09-11)",
+      "summary": "Dated notices distinguish SDK GA vs beta. September semantic-search announcement currently points to later GA announcement; no frozen beta behavior recovered.",
+      "valid_from": null,
+      "valid_to": null,
+      "limitation": "Public statement/document only. Does not establish internal implementation, adoption across all deployments, or a full historical architecture. No immutable copy or byte digest available."
+    },
+    {
+      "id": "T-S-007",
+      "url": "https://www.palantir.com/docs/foundry/announcements/2023-11/index.html",
+      "title": "Foundry November 2023 announcements",
+      "publisher": "Palantir Technologies Inc.",
+      "root_id": "ROOT-PALANTIR",
+      "artifact_root_id": "T-S-007",
+      "independence_root_id": "ROOT-PALANTIR",
+      "status": "READ_RELEVANT",
+      "access_depth": "SOURCE_READ_RENDERED",
+      "review_state": "PROPOSED_HISTORICAL_SOURCE",
+      "publication_date": "2023-11",
+      "date_precision": "month",
+      "date_note": null,
+      "retrieved_date": "2026-12-27",
+      "locator": "Python SDK GA L380–386 (2023-11-02); semantic search GA L273–287 (2023-11-13)",
+      "summary": "Dated notices describe Python SDK general availability and general availability of vector-property based semantic search in Ontology.",
+      "valid_from": null,
+      "valid_to": null,
+      "limitation": "Public statement/document only. Does not establish internal implementation, adoption across all deployments, or a full historical architecture. No immutable copy or byte digest available."
+    },
+    {
+      "id": "T-S-008",
+      "url": "https://www.palantir.com/docs/foundry/announcements/2024-12",
+      "title": "Foundry December 2024 announcements",
+      "publisher": "Palantir Technologies Inc.",
+      "root_id": "ROOT-PALANTIR",
+      "artifact_root_id": "T-S-008",
+      "independence_root_id": "ROOT-PALANTIR",
+      "status": "READ_RELEVANT",
+      "access_depth": "SOURCE_READ_RENDERED",
+      "review_state": "PROPOSED_HISTORICAL_SOURCE",
+      "publication_date": "2024-12",
+      "date_precision": "month",
+      "date_note": null,
+      "retrieved_date": "2026-12-27",
+      "locator": "Leverage LLM-powered assistants in custom applications L106–126 (2024-12-19), later rename note L110",
+      "summary": "December 2024 notice describes third-party agent session APIs and SDK beta integration. An explicitly dated later editorial note reports a 2026 product rename; it is not part of the 2024 event.",
+      "valid_from": null,
+      "valid_to": null,
+      "limitation": "Public statement/document only. Does not establish internal implementation, adoption across all deployments, or a full historical architecture. No immutable copy or byte digest available."
+    }
+  ],
+  "events": [
+    {
+      "id": "HT-001",
+      "product": "Foundry",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-001"
+      ],
+      "source_id": "T-S-001",
+      "event_date": "2013",
+      "event_date_precision": "year",
+      "event_type": "RETROSPECTIVE_REPORT",
+      "publication_date": "2020-09-03",
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Our Software at Work L5023",
+      "summary": "Company retrospectively attributes earlier customer use to Foundry.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Conflict/ambiguity with reported 2016 release. Could concern an early version, predecessor, or retrospective label; none established.",
+      "contextual_claim_ids": [],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-002",
+      "product": "Foundry",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-001"
+      ],
+      "source_id": "T-S-001",
+      "event_date": "2016",
+      "event_date_precision": "year",
+      "event_type": "RETROSPECTIVE_REPORT",
+      "publication_date": "2020-09-03",
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "MD&A Overview L2818",
+      "summary": "Company retrospectively reports a Foundry platform release in 2016.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Not first code, internal activation, or every deployment; compare HT-001.",
+      "contextual_claim_ids": [],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-003",
+      "product": "Foundry / commercial partner",
+      "epistemic_kind": "FACT",
+      "origin": "PUBLIC_SOURCE",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-002"
+      ],
+      "source_id": "T-S-002",
+      "event_date": "2017-06",
+      "event_date_precision": "month",
+      "event_type": "PARTNER_ANNOUNCEMENT",
+      "publication_date": "2017-06",
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Skywise paragraph L266",
+      "summary": "Airbus reports launching a civilian aviation data platform combining Airbus and Palantir offerings.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Different corporate root, same partnership event; not an independent experiment or exact Foundry internals.",
+      "contextual_claim_ids": [],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-004",
+      "product": "Apollo",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-003"
+      ],
+      "source_id": "T-S-003",
+      "event_date": null,
+      "event_date_precision": "unknown",
+      "event_type": "PUBLIC_DISCLOSURE",
+      "publication_date": "2021-02-26",
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Item 1 Overview L254–255",
+      "summary": "FY2020 annual report describes Apollo as existing internal/product delivery infrastructure.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Evidence of named public description by report date, not precise beginning of internal use. Context only.",
+      "contextual_claim_ids": [
+        "C-019"
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-005",
+      "product": "Apollo",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-004"
+      ],
+      "source_id": "T-S-004",
+      "event_date": "2021",
+      "event_date_precision": "year",
+      "event_type": "RETROSPECTIVE_REPORT",
+      "publication_date": "2022-05-09",
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "MD&A Overview L793–795",
+      "summary": "Company reports commercial offering of Apollo began in 2021.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Commercial milestone does not date internal inception, control topology or exact release semantics.",
+      "contextual_claim_ids": [
+        "C-019"
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-006",
+      "product": "AIP",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-005"
+      ],
+      "source_id": "T-S-005",
+      "event_date": "2023-06-01",
+      "event_date_precision": "day",
+      "event_type": "DOCUMENTED_ELIGIBILITY",
+      "publication_date": "2023-06-01",
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Announcing AIP L236–245",
+      "summary": "Dated notice reports selected Foundry enrollments can activate AIP; initial support-assistant experience.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Selected enrollments, not blanket GA or first underlying implementation; earlier use said to have started previous week but precise date not assigned.",
+      "contextual_claim_ids": [],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-007",
+      "product": "Foundry / Ontology SDK",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-005"
+      ],
+      "source_id": "T-S-005",
+      "event_date": "2023-06-22",
+      "event_date_precision": "day",
+      "event_type": "DOCUMENTED_BETA",
+      "publication_date": "2023-06-22",
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Introducing Ontology SDK Beta L110–145",
+      "summary": "TypeScript SDK beta and developer console described.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Beta availability, not general release; roadmap distinct.",
+      "contextual_claim_ids": [],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-008",
+      "product": "Foundry semantic search",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-006"
+      ],
+      "source_id": "T-S-006",
+      "event_date": "2023-09-11",
+      "event_date_precision": "day",
+      "event_type": "MUTABLE_DOCUMENT_NOTICE",
+      "publication_date": "2023-09-11",
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Semantic search beta heading L235–239",
+      "summary": "A dated beta announcement heading survives but content currently points to later GA notice.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Beta behavior cannot be reconstructed from current edited page.",
+      "contextual_claim_ids": [],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-009",
+      "product": "Foundry / Ontology SDK",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-006"
+      ],
+      "source_id": "T-S-006",
+      "event_date": "2023-09-19",
+      "event_date_precision": "day",
+      "event_type": "DOCUMENTED_GA_AND_BETA",
+      "publication_date": "2023-09-19",
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Ontology SDK TypeScript GA/Python beta L122–131",
+      "summary": "Vendor reports TypeScript and Developer Console GA; Python SDK beta.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Not hidden RPC implementation or unrestricted customer permission.",
+      "contextual_claim_ids": [],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-010",
+      "product": "Foundry / Ontology SDK",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-007"
+      ],
+      "source_id": "T-S-007",
+      "event_date": "2023-11-02",
+      "event_date_precision": "day",
+      "event_type": "DOCUMENTED_GA",
+      "publication_date": "2023-11-02",
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Python SDK GA L380–386",
+      "summary": "Vendor announces Python SDK general availability.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "September forecast end-October is an expectation, not actual date; November publication records GA notice.",
+      "contextual_claim_ids": [],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-011",
+      "product": "Foundry semantic search",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-007"
+      ],
+      "source_id": "T-S-007",
+      "event_date": "2023-11-13",
+      "event_date_precision": "day",
+      "event_type": "DOCUMENTED_GA",
+      "publication_date": "2023-11-13",
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Semantic search GA L273–287",
+      "summary": "Vendor announces general availability of Ontology semantic search with vector properties and KNN function support.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Does not identify storage/index algorithm, global consistency, or exact rollout.",
+      "contextual_claim_ids": [],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-012",
+      "product": "AIP agent integration",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-008"
+      ],
+      "source_id": "T-S-008",
+      "event_date": "2024-12-19",
+      "event_date_precision": "day",
+      "event_type": "DOCUMENTED_CONTRACT",
+      "publication_date": "2024-12-19",
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Custom apps L106–126",
+      "summary": "Vendor announces agent-session management through app APIs, and SDK integration marked beta.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Session creation/listing/update is not universal long-term memory or concrete persistence topology.",
+      "contextual_claim_ids": [
+        "C-016"
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-013",
+      "product": "AIP chatbot studio",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "T-S-008"
+      ],
+      "source_id": "T-S-008",
+      "event_date": "2026-04-27",
+      "event_date_precision": "week_start",
+      "event_type": "RETROSPECTIVE_RENAME_NOTE",
+      "publication_date": null,
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Later editorial note L110",
+      "summary": "Current page says that the studio naming changed during the week starting 27 April 2026.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Note publication date unknown; week denotes reported rename, not first publication nor 2024 functionality.",
+      "contextual_claim_ids": [],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-014",
+      "product": "Apollo",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "S-052"
+      ],
+      "source_id": "S-052",
+      "event_date": null,
+      "event_date_precision": "unknown",
+      "event_type": "LIVE_SOURCE_OBSERVATION",
+      "publication_date": null,
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Technical overview; Hubs; Spokes",
+      "summary": "Apollo's published design reports hub/spoke control: hubs consume observed state and release/environment constraints to issue deployment plans; spoke controllers execute plans and send observations.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Observed published description at retrieval; no historical validity or hidden implementation inferred.",
+      "contextual_claim_ids": [
+        "C-019"
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-015",
+      "product": "Foundry",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "S-061"
+      ],
+      "source_id": "S-061",
+      "event_date": null,
+      "event_date_precision": "unknown",
+      "event_type": "LIVE_SOURCE_OBSERVATION",
+      "publication_date": null,
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "How the Ontology models decisions; The Ontology Language, Ontology Engine, and Ontology Toolchain",
+      "summary": "The Ontology concept connects enterprise objects and links to logic, actions and security; the architecture distinguishes language, runtime and tooling.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Observed published description at retrieval; no historical validity or hidden implementation inferred.",
+      "contextual_claim_ids": [
+        "C-001"
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-016",
+      "product": "Foundry",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "S-103"
+      ],
+      "source_id": "S-103",
+      "event_date": null,
+      "event_date_precision": "unknown",
+      "event_type": "LIVE_SOURCE_OBSERVATION",
+      "publication_date": null,
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Indexing",
+      "summary": "The vendor describes indexing as making Foundry datasource data available for faster retrieval through specialized databases, identifying Object Data Funnel as the orchestration service for batch and streaming pipelines, and direct datasources as an option for low-latency writes. Prior observation O-002 is reproduced in current documentation, not private internal implementation.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Observed published description at retrieval; no historical validity or hidden implementation inferred.",
+      "contextual_claim_ids": [
+        "C-009"
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "HT-017",
+      "product": "AIP",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "assertion_target": "PUBLIC_DOCUMENT_OR_REPORTED_EVENT",
+      "verification_status": "SOURCE_PASSAGE_READ_PROPOSED",
+      "source_ids": [
+        "S-129"
+      ],
+      "source_id": "S-129",
+      "event_date": null,
+      "event_date_precision": "unknown",
+      "event_type": "LIVE_SOURCE_OBSERVATION",
+      "publication_date": null,
+      "date_retrieved": "2026-12-27",
+      "valid_from": null,
+      "valid_to": null,
+      "locator": "Core concepts → Sessions, Context items, Events and state transitions (rendered L182–204)",
+      "summary": "Official Agent Stack documentation describes persisting task context and progress in sessions, typed context items, and events driving state transitions.",
+      "scope": "Civilian public software research only; document states this event or availability; no inferred implementation",
+      "limitations": "Observed published description at retrieval; no historical validity or hidden implementation inferred.",
+      "contextual_claim_ids": [
+        "C-016"
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
+    }
+  ],
+  "uncertainties": [
+    {
+      "id": "HT-U-001",
+      "theme": "Foundry 2013 vs 2016",
+      "source_ids": [
+        "T-S-001"
+      ],
+      "event_ids": [
+        "HT-001",
+        "HT-002"
+      ],
+      "status": "UNRESOLVED_TEMPORAL_SCOPE",
+      "alternatives": [
+        "Early customer activity before named public release",
+        "A predecessor or retrospective labeling",
+        "Imprecise wording in filing"
+      ],
+      "discriminator": "Contemporaneous dated release record or partner documentation that precisely distinguishes product label and early use."
+    },
+    {
+      "id": "HT-U-002",
+      "theme": "Apollo internal vs commercial",
+      "source_ids": [
+        "T-S-003",
+        "T-S-004",
+        "S-052"
+      ],
+      "event_ids": [
+        "HT-004",
+        "HT-005",
+        "HT-014"
+      ],
+      "status": "SEPARATE_SCOPE_NOT_CONTRADICTION",
+      "alternatives": [
+        "Earlier internal delivery infrastructure evolved into standalone commercial offering",
+        "Commercial product involved changed technical design; scope unknown"
+      ],
+      "discriminator": "Contemporaneous immutable public version/architecture contract with operating mode and time."
+    },
+    {
+      "id": "HT-U-003",
+      "theme": "AIP early rollout vs generalized product today",
+      "source_ids": [
+        "T-S-005",
+        "T-S-008",
+        "S-129"
+      ],
+      "event_ids": [
+        "HT-006",
+        "HT-012",
+        "HT-017"
+      ],
+      "status": "UNRESOLVED_APPLICABILITY",
+      "alternatives": [
+        "Gradual capability rollout by enrollment",
+        "Distinct service/profile modes over time"
+      ],
+      "discriminator": "Dated version-specific public capability and availability records; no current doc backdating."
+    },
+    {
+      "id": "HT-U-004",
+      "theme": "Mutable old announcement",
+      "source_ids": [
+        "T-S-006",
+        "T-S-008"
+      ],
+      "event_ids": [
+        "HT-008",
+        "HT-013"
+      ],
+      "status": "DOCUMENT_REVISION_UNDATED",
+      "alternatives": [
+        "Old page edited in place later",
+        "Historic notice and new note coexist"
+      ],
+      "discriminator": "Immutable archived copy or explicit revision log; current page cannot establish earlier exact wording."
+    }
+  ],
+  "limitations": [
+    "8 new distinct directly rendered primary sources included, 7 issuer authored and one partner-authored. Separate roots on one partnership event do not certify independent generation.",
+    "Two alternative Airbus page opens not accessible; retained only successfully read Airbus publication, with month precision. Official IR search leads not reproduced from indexed snippets after direct open yielded shell only.",
+    "No rollout continuity or exact deployment architecture verified; date of publication, event, retrieval and applicability remain separate.",
+    "No new S-ID assigned and no original research records changed."
+  ]
+}

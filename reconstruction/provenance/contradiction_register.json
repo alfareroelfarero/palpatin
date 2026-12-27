@@ -1,0 +1,1229 @@
+{
+  "schema_version": "PALPATINE-04-provenance-1",
+  "baseline_sha": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+  "historical_cutoff": "2026-08-23",
+  "review_date": "2026-12-27",
+  "review_scope": "Structural and scoped semantic review of complete retained public registers, not newly retrieved external evidence; no vendor deployment tested.",
+  "input_hashes": {
+    "evidence/source-index.json": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+    "evidence/observations.json": "51e5c6fedb2f4c13a16b4a5438ccc7e2e4a41ddbf42dde663366221e5cc423d2",
+    "reconstruction/CLAIMS.json": "927ae19026f0aba5475b17e679b741b8c30b6410321311e08ed7c4cb97427d69"
+  },
+  "counts": {
+    "sources": 129,
+    "observations": 112,
+    "claims": 24,
+    "source_status": {
+      "ACCESS_RESTRICTED": 4,
+      "READ_RELEVANT": 121,
+      "READ_NOT_RELEVANT": 4
+    },
+    "observation_status": {
+      "PUBLISHED_CONTRACT_OBSERVED": 5,
+      "PROPOSED_SOURCE_OBSERVATION": 107
+    },
+    "claim_status": {
+      "HYPOTHESIS": 22,
+      "UNKNOWN": 2
+    },
+    "claim_source_links": 101,
+    "reviewed_observation_links": 23,
+    "unique_reviewed_observations_linked": 5,
+    "proposed_observation_links": 8,
+    "unique_proposed_observations_linked": 7,
+    "claims_no_reviewed_or_proposed_observation": [
+      "C-010",
+      "C-018",
+      "C-021",
+      "C-022",
+      "C-024"
+    ],
+    "claims_no_reviewed_observation": [
+      "C-010",
+      "C-011",
+      "C-014",
+      "C-016",
+      "C-018",
+      "C-021",
+      "C-022",
+      "C-024"
+    ],
+    "claim_relation_types": {
+      "PUBLIC_LEAD": 54,
+      "CONTEXT_ONLY": 29,
+      "DIRECT_DISCLOSURE_NOT_DEPLOYMENT": 1,
+      "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011": 12,
+      "DIRECT_PUBLIC_INTERFACE_CONTRACT_NOT_TOPOLOGY": 3,
+      "DIRECT_PUBLIC_LIBRARY_CONTRACT_NOT_DEPLOYMENT": 2
+    },
+    "contradiction_admitted": 0,
+    "supersedes_admitted": 0,
+    "scope_cases": 11
+  },
+  "independence_roots": {
+    "ROOT-COMMUNITY-AUTHOR-UNRESOLVED": {
+      "source_ids": [
+        "S-007",
+        "S-008",
+        "S-009",
+        "S-010"
+      ],
+      "count": 4,
+      "observation_ids": [
+        "O-006"
+      ],
+      "independent_corroboration_established": false
+    },
+    "ROOT-CVE-AUTHOR-UNRESOLVED": {
+      "source_ids": [
+        "S-033",
+        "S-034"
+      ],
+      "count": 2,
+      "observation_ids": [],
+      "independent_corroboration_established": false
+    },
+    "ROOT-NHS-PROVENANCE-PROVISIONAL": {
+      "source_ids": [
+        "S-011",
+        "S-051"
+      ],
+      "count": 2,
+      "observation_ids": [],
+      "independent_corroboration_established": false
+    },
+    "ROOT-PALANTIR": {
+      "source_ids": [
+        "S-002",
+        "S-003",
+        "S-004",
+        "S-005",
+        "S-006",
+        "S-012",
+        "S-013",
+        "S-014",
+        "S-015",
+        "S-016",
+        "S-017",
+        "S-018",
+        "S-019",
+        "S-020",
+        "S-021",
+        "S-022",
+        "S-023",
+        "S-024",
+        "S-025",
+        "S-026",
+        "S-027",
+        "S-028",
+        "S-029",
+        "S-030",
+        "S-031",
+        "S-032",
+        "S-035",
+        "S-036",
+        "S-037",
+        "S-038",
+        "S-039",
+        "S-040",
+        "S-041",
+        "S-042",
+        "S-043",
+        "S-044",
+        "S-045",
+        "S-046",
+        "S-047",
+        "S-048",
+        "S-049",
+        "S-050",
+        "S-052",
+        "S-053",
+        "S-054",
+        "S-055",
+        "S-056",
+        "S-057",
+        "S-058",
+        "S-059",
+        "S-060",
+        "S-061",
+        "S-062",
+        "S-063",
+        "S-064",
+        "S-065",
+        "S-066",
+        "S-067",
+        "S-068",
+        "S-069",
+        "S-070",
+        "S-071",
+        "S-072",
+        "S-073",
+        "S-074",
+        "S-075",
+        "S-076",
+        "S-077",
+        "S-078",
+        "S-079",
+        "S-080",
+        "S-081",
+        "S-082",
+        "S-083",
+        "S-084",
+        "S-085",
+        "S-086",
+        "S-087",
+        "S-088",
+        "S-089",
+        "S-090",
+        "S-091",
+        "S-092",
+        "S-093",
+        "S-094",
+        "S-095",
+        "S-096",
+        "S-097",
+        "S-098",
+        "S-099",
+        "S-100",
+        "S-101",
+        "S-102",
+        "S-103",
+        "S-104",
+        "S-105",
+        "S-106",
+        "S-107",
+        "S-108",
+        "S-109",
+        "S-110",
+        "S-111",
+        "S-112",
+        "S-113",
+        "S-114",
+        "S-115",
+        "S-116",
+        "S-117",
+        "S-118",
+        "S-119",
+        "S-120",
+        "S-121",
+        "S-122",
+        "S-123",
+        "S-124",
+        "S-125",
+        "S-126",
+        "S-127",
+        "S-128",
+        "S-129"
+      ],
+      "count": 120,
+      "observation_ids": [
+        "O-001",
+        "O-002",
+        "O-003",
+        "O-004",
+        "O-005",
+        "O-007",
+        "O-008",
+        "O-009",
+        "O-010",
+        "O-011",
+        "O-012",
+        "O-013",
+        "O-014",
+        "O-015",
+        "O-016",
+        "O-017",
+        "O-018",
+        "O-019",
+        "O-020",
+        "O-021",
+        "O-022",
+        "O-023",
+        "O-024",
+        "O-025",
+        "O-026",
+        "O-027",
+        "O-028",
+        "O-029",
+        "O-030",
+        "O-031",
+        "O-032",
+        "O-033",
+        "O-034",
+        "O-035",
+        "O-036",
+        "O-037",
+        "O-038",
+        "O-039",
+        "O-040",
+        "O-041",
+        "O-042",
+        "O-043",
+        "O-044",
+        "O-045",
+        "O-046",
+        "O-047",
+        "O-048",
+        "O-049",
+        "O-050",
+        "O-051",
+        "O-052",
+        "O-053",
+        "O-054",
+        "O-055",
+        "O-056",
+        "O-057",
+        "O-058",
+        "O-059",
+        "O-060",
+        "O-061",
+        "O-062",
+        "O-063",
+        "O-064",
+        "O-065",
+        "O-066",
+        "O-067",
+        "O-068",
+        "O-069",
+        "O-070",
+        "O-071",
+        "O-072",
+        "O-073",
+        "O-074",
+        "O-075",
+        "O-076",
+        "O-077",
+        "O-078",
+        "O-079",
+        "O-080",
+        "O-081",
+        "O-082",
+        "O-083",
+        "O-084",
+        "O-085",
+        "O-086",
+        "O-087",
+        "O-088",
+        "O-089",
+        "O-090",
+        "O-091",
+        "O-092",
+        "O-093",
+        "O-094",
+        "O-095",
+        "O-096",
+        "O-097",
+        "O-098",
+        "O-099",
+        "O-100",
+        "O-101",
+        "O-102",
+        "O-103",
+        "O-104",
+        "O-105",
+        "O-106",
+        "O-107",
+        "O-108",
+        "O-109",
+        "O-110",
+        "O-111",
+        "O-112"
+      ],
+      "independent_corroboration_established": false
+    },
+    "ROOT-PROVENANCE-UNRESOLVED-PROCUREMENT": {
+      "source_ids": [
+        "S-001"
+      ],
+      "count": 1,
+      "observation_ids": [],
+      "independent_corroboration_established": false
+    }
+  },
+  "artifact_root_groups": {
+    "COMMUNITY-4178": [
+      "S-009"
+    ],
+    "COMMUNITY-4674": [
+      "S-008"
+    ],
+    "COMMUNITY-5514": [
+      "S-007"
+    ],
+    "COMMUNITY-6023": [
+      "S-010"
+    ],
+    "NHS-DIDS-2025": [
+      "S-011"
+    ],
+    "NHS-FDP-PROSPECTUS-2023": [
+      "S-051"
+    ],
+    "NVD-CVE-2022-27888": [
+      "S-033"
+    ],
+    "NVD-CVE-2023-22833": [
+      "S-034"
+    ],
+    "PALANTIR-APOLLO-DEMO-2022": [
+      "S-030"
+    ],
+    "PALANTIR-BLOG-EDGE-2026": [
+      "S-004"
+    ],
+    "PALANTIR-BLOG-IN-TOTO-2025": [
+      "S-002"
+    ],
+    "PALANTIR-BLOG-ONTOLOGY-2024": [
+      "S-005"
+    ],
+    "PALANTIR-BLOG-REINDEX-2026": [
+      "S-003"
+    ],
+    "PALANTIR-BLOG-STEMMA-2016": [
+      "S-006"
+    ],
+    "PALANTIR-BUSINESS-Q1-2022": [
+      "S-031"
+    ],
+    "PALANTIR-CORP-GOV": [
+      "S-029",
+      "S-032"
+    ],
+    "PALANTIR-OFFICIAL-DOCS": [
+      "S-080",
+      "S-081",
+      "S-082",
+      "S-083",
+      "S-084",
+      "S-085",
+      "S-086",
+      "S-087",
+      "S-088",
+      "S-089",
+      "S-090",
+      "S-091",
+      "S-092",
+      "S-093",
+      "S-094",
+      "S-095",
+      "S-096",
+      "S-097",
+      "S-098",
+      "S-099",
+      "S-100",
+      "S-101",
+      "S-102",
+      "S-103",
+      "S-104",
+      "S-105",
+      "S-106",
+      "S-107",
+      "S-115",
+      "S-116",
+      "S-117",
+      "S-118",
+      "S-119",
+      "S-120",
+      "S-121",
+      "S-122",
+      "S-123",
+      "S-124"
+    ],
+    "PALANTIR-SEC-FILINGS": [
+      "S-125",
+      "S-126"
+    ],
+    "ROOT-PALANTIR": [
+      "S-127",
+      "S-128",
+      "S-129"
+    ],
+    "ROOT-PALANTIR-OFFICIAL-DOCS": [
+      "S-052",
+      "S-053",
+      "S-054",
+      "S-055",
+      "S-056",
+      "S-057",
+      "S-058",
+      "S-059",
+      "S-060",
+      "S-061",
+      "S-062",
+      "S-063",
+      "S-064",
+      "S-065",
+      "S-066",
+      "S-067",
+      "S-068",
+      "S-069",
+      "S-070",
+      "S-071",
+      "S-072",
+      "S-073",
+      "S-074",
+      "S-075",
+      "S-076",
+      "S-077",
+      "S-078",
+      "S-079",
+      "S-108",
+      "S-109",
+      "S-110",
+      "S-111",
+      "S-112",
+      "S-113",
+      "S-114"
+    ],
+    "UK-GCLOUD-2022": [
+      "S-001"
+    ],
+    "github:palantir/fedstart-helm-charts": [
+      "S-012",
+      "S-013"
+    ],
+    "github:palantir/osdk-ts": [
+      "S-014",
+      "S-015",
+      "S-016",
+      "S-017",
+      "S-018",
+      "S-019",
+      "S-020",
+      "S-021",
+      "S-022",
+      "S-023",
+      "S-024"
+    ],
+    "github:palantir/pack": [
+      "S-025",
+      "S-026",
+      "S-027",
+      "S-028"
+    ],
+    "patent-family-87517308": [
+      "S-043"
+    ],
+    "patent-family-90826238": [
+      "S-038",
+      "S-039",
+      "S-040"
+    ],
+    "patent-family-91375181": [
+      "S-042"
+    ],
+    "patent-family-92300858": [
+      "S-047"
+    ],
+    "patent-family-92424410": [
+      "S-045"
+    ],
+    "patent-family-92538564": [
+      "S-044"
+    ],
+    "patent-family-93647863": [
+      "S-046"
+    ],
+    "patent-family-93653546": [
+      "S-041"
+    ],
+    "patent-family-94386527": [
+      "S-049"
+    ],
+    "patent-family-95337735": [
+      "S-035"
+    ],
+    "patent-family-95337770": [
+      "S-048"
+    ],
+    "patent-family-95653523": [
+      "S-037"
+    ],
+    "patent-family-95784378": [
+      "S-036"
+    ],
+    "patent-family-96093149": [
+      "S-050"
+    ]
+  },
+  "patent_family_groups": {
+    "87517308": [
+      "S-043"
+    ],
+    "90826238": [
+      "S-038",
+      "S-039",
+      "S-040"
+    ],
+    "91375181": [
+      "S-042"
+    ],
+    "92300858": [
+      "S-047"
+    ],
+    "92424410": [
+      "S-045"
+    ],
+    "92538564": [
+      "S-044"
+    ],
+    "93647863": [
+      "S-046"
+    ],
+    "93653546": [
+      "S-041"
+    ],
+    "94386527": [
+      "S-049"
+    ],
+    "95337735": [
+      "S-035"
+    ],
+    "95337770": [
+      "S-048"
+    ],
+    "95653523": [
+      "S-037"
+    ],
+    "95784378": [
+      "S-036"
+    ],
+    "96093149": [
+      "S-050"
+    ]
+  },
+  "duplicate_non_null_body_sha_groups": [],
+  "claim_root_groups": {
+    "C-001": [
+      "ROOT-PALANTIR"
+    ],
+    "C-002": [
+      "ROOT-PALANTIR"
+    ],
+    "C-003": [
+      "ROOT-PALANTIR"
+    ],
+    "C-004": [
+      "ROOT-PALANTIR"
+    ],
+    "C-005": [
+      "ROOT-PALANTIR"
+    ],
+    "C-006": [
+      "ROOT-PALANTIR"
+    ],
+    "C-007": [
+      "ROOT-PALANTIR"
+    ],
+    "C-008": [
+      "ROOT-PALANTIR"
+    ],
+    "C-009": [
+      "ROOT-PALANTIR"
+    ],
+    "C-010": [
+      "ROOT-PALANTIR"
+    ],
+    "C-011": [
+      "ROOT-PALANTIR"
+    ],
+    "C-012": [
+      "ROOT-PALANTIR"
+    ],
+    "C-013": [
+      "ROOT-PALANTIR"
+    ],
+    "C-014": [
+      "ROOT-PALANTIR"
+    ],
+    "C-015": [
+      "ROOT-PALANTIR"
+    ],
+    "C-016": [
+      "ROOT-PALANTIR"
+    ],
+    "C-017": [
+      "ROOT-PALANTIR"
+    ],
+    "C-018": [
+      "ROOT-PALANTIR"
+    ],
+    "C-019": [
+      "ROOT-PALANTIR"
+    ],
+    "C-020": [
+      "ROOT-PALANTIR"
+    ],
+    "C-021": [
+      "ROOT-PALANTIR"
+    ],
+    "C-022": [
+      "ROOT-PALANTIR"
+    ],
+    "C-023": [
+      "ROOT-PALANTIR"
+    ],
+    "C-024": [
+      "ROOT-PALANTIR"
+    ]
+  },
+  "cases": [
+    {
+      "id": "CR-001",
+      "classification": "DOCUMENTED_VERSION_DIFFERENCE_NOT_CONTRADICTION",
+      "claim_ids": [
+        "C-007",
+        "C-023"
+      ],
+      "source_ids": [
+        "S-098",
+        "S-102"
+      ],
+      "source_records": [
+        {
+          "id": "S-098",
+          "url": "https://www.palantir.com/docs/foundry/object-backend/object-storage-v2-breaking-changes",
+          "locator": "Permanent breaking changes; Actions and edits; Changelog and incremental updates",
+          "observation_ids": [
+            "O-084"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-102",
+          "url": "https://www.palantir.com/docs/foundry/object-indexing/funnel-streaming-pipelines",
+          "locator": "Current product limitations of streaming object types; Debugging streaming pipelines",
+          "observation_ids": [
+            "O-088"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ],
+      "scope": "OSv1/OSv2 change paths vs streaming update semantics",
+      "assessment": "Public migration document distinguishes the legacy latest-timestamp model; streaming doc states arrival ordering. Different versions and modes; not two same-scope incompatible propositions.",
+      "required_discriminator": "Pinned matching versions, stream/batch mode and direct same-scope contract evidence.",
+      "disposition": "NO_STATUS_PROMOTION",
+      "contradiction_admitted": false,
+      "supersedes_admitted": false
+    },
+    {
+      "id": "CR-002",
+      "classification": "APPARENT_SEMANTIC_MISMATCH",
+      "claim_ids": [
+        "C-012",
+        "C-013",
+        "C-023"
+      ],
+      "source_ids": [
+        "S-070",
+        "S-102",
+        "S-110"
+      ],
+      "source_records": [
+        {
+          "id": "S-070",
+          "url": "https://www.palantir.com/docs/foundry/building-pipelines/streaming-keys",
+          "locator": "Partition keys; Primary keys: Change data capture (CDC) mode",
+          "observation_ids": [
+            "O-056"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-102",
+          "url": "https://www.palantir.com/docs/foundry/object-indexing/funnel-streaming-pipelines",
+          "locator": "Current product limitations of streaming object types; Debugging streaming pipelines",
+          "observation_ids": [
+            "O-088"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-110",
+          "url": "https://www.palantir.com/docs/foundry/ontology-sdk/websocket-subscriptions",
+          "locator": "Endpoint; Message format; Managing subscriptions; Object set updates",
+          "observation_ids": [
+            "O-095"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ],
+      "scope": "per-key raw stream order, primary-key deduplication, record updates and SDK subscriptions",
+      "assessment": "Partition ordering, current-view deduplication, arrival-order updates and subscriptions describe separate boundaries; none implies global ordering or ACID.",
+      "required_discriminator": "One precise boundary, same version, delivery conditions and interaction-specific guarantees.",
+      "disposition": "NO_STATUS_PROMOTION",
+      "contradiction_admitted": false,
+      "supersedes_admitted": false
+    },
+    {
+      "id": "CR-003",
+      "classification": "ALTERNATIVES_UNDERDETERMINED",
+      "claim_ids": [
+        "C-006",
+        "C-009"
+      ],
+      "source_ids": [
+        "S-101",
+        "S-103"
+      ],
+      "source_records": [
+        {
+          "id": "S-101",
+          "url": "https://www.palantir.com/docs/foundry/object-indexing/funnel-batch-pipelines",
+          "locator": "Components of a Funnel batch pipeline; Changelog; Merge changes; Indexing; Hydration; Live and replacement Funnel pipelines",
+          "observation_ids": [
+            "O-087"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-103",
+          "url": "https://www.palantir.com/docs/foundry/object-indexing/overview",
+          "locator": "Indexing",
+          "observation_ids": [
+            "O-002"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ],
+      "scope": "Funnel batch and streaming orchestration; possible replacement pipelines",
+      "assessment": "Replacement pipelines do not resolve atomic pointer swap versus scoped dual-read/phased routing; both remain plausible.",
+      "required_discriminator": "Versioned reader visibility and cutover/persistence behavior for matching mode.",
+      "disposition": "NO_STATUS_PROMOTION",
+      "contradiction_admitted": false,
+      "supersedes_admitted": false
+    },
+    {
+      "id": "CR-004",
+      "classification": "TEMPORAL_GAP_NOT_SUPERSESSION",
+      "claim_ids": [
+        "C-007"
+      ],
+      "source_ids": [
+        "S-098",
+        "S-099"
+      ],
+      "source_records": [
+        {
+          "id": "S-098",
+          "url": "https://www.palantir.com/docs/foundry/object-backend/object-storage-v2-breaking-changes",
+          "locator": "Permanent breaking changes; Actions and edits; Changelog and incremental updates",
+          "observation_ids": [
+            "O-084"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-099",
+          "url": "https://www.palantir.com/docs/foundry/object-backend/overview",
+          "locator": "Functional components and architecture; Ontology Metadata Service (OMS); Object Set Service (OSS); Actions; Object Data Funnel; Evolution of the Ontology backend",
+          "observation_ids": [
+            "O-085"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ],
+      "scope": "OSv1/OSv2 evolution and documentation of planned June 30 2026 deprecation",
+      "assessment": "Plan and described migration changes do not demonstrate actual retirement in every deployment; no exact dated successor/predecessor edge established.",
+      "required_discriminator": "Direct official event confirmation, affected version, migration completion scope and applicability.",
+      "disposition": "NO_STATUS_PROMOTION",
+      "contradiction_admitted": false,
+      "supersedes_admitted": false
+    },
+    {
+      "id": "CR-005",
+      "classification": "DEPENDENT_ARTIFACTS_NOT_CONTRADICTION",
+      "claim_ids": [
+        "C-014"
+      ],
+      "source_ids": [
+        "S-127",
+        "S-128"
+      ],
+      "source_records": [
+        {
+          "id": "S-127",
+          "url": "https://github.com/palantir/conjure/blob/88dfeb4d7246b1b496c2bf6cffe579e4767a4e2e/readme.md",
+          "locator": "readme.md L11–17, L22–35",
+          "observation_ids": [
+            "O-110"
+          ],
+          "access_depth": "PUBLIC_CONNECTOR",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "PRE_CUTOFF_PUBLICATION_OR_GIT_REVISION",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-128",
+          "url": "https://github.com/palantir/dialogue/blob/4fcdcf4cefa289f3456b42d557cd1cc992926136/README.md",
+          "locator": "README.md L7–17, L25–30",
+          "observation_ids": [
+            "O-111"
+          ],
+          "access_depth": "PUBLIC_CONNECTOR",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "PRE_CUTOFF_PUBLICATION_OR_GIT_REVISION",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ],
+      "scope": "public Conjure toolchain and Dialogue client README revisions",
+      "assessment": "Complementary generic library descriptions share vendor root. They neither demonstrate deployed private-service usage nor constitute independent confirmation.",
+      "required_discriminator": "Independently generated deployment-scope witness with pinned code/version or public contract.",
+      "disposition": "NO_STATUS_PROMOTION",
+      "contradiction_admitted": false,
+      "supersedes_admitted": false
+    },
+    {
+      "id": "CR-006",
+      "classification": "DISCLOSURE_DEPLOYMENT_GAP",
+      "claim_ids": [
+        "C-011"
+      ],
+      "source_ids": [
+        "S-036",
+        "S-107"
+      ],
+      "source_records": [
+        {
+          "id": "S-036",
+          "url": "https://patents.google.com/patent/US12572545B2/en",
+          "locator": "Abstract; claims 1, 7, 11 (#CLM-00001, #CLM-00007, #CLM-00011)",
+          "observation_ids": [
+            "O-026"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "PRE_CUTOFF_PUBLICATION_OR_GIT_REVISION",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-107",
+          "url": "https://www.palantir.com/docs/foundry/ontologies/query-compute-usage",
+          "locator": "Ontology Query Compute (2026); Factor 1: Number of users and agents; Factor 2: Query type",
+          "observation_ids": [
+            "O-092"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ],
+      "scope": "patent sample-based planning disclosure versus current query compute accounting",
+      "assessment": "Patent candidate and compute accounting documentation address different questions. Neither establishes that the patented planner is used in production.",
+      "required_discriminator": "Primary deployment-specific technical evidence of sample estimates changing plans.",
+      "disposition": "NO_STATUS_PROMOTION",
+      "contradiction_admitted": false,
+      "supersedes_admitted": false
+    },
+    {
+      "id": "CR-007",
+      "classification": "DEPENDENT_PATENT_FAMILY_OTHER_TOPIC",
+      "claim_ids": [
+        "C-011"
+      ],
+      "source_ids": [
+        "S-038",
+        "S-039",
+        "S-040"
+      ],
+      "source_records": [
+        {
+          "id": "S-038",
+          "url": "https://patents.google.com/patent/US20240354295A1/en",
+          "locator": "Abstract",
+          "observation_ids": [
+            "O-028"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "PRE_CUTOFF_PUBLICATION_OR_GIT_REVISION",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-039",
+          "url": "https://patents.google.com/patent/US20240354325A1/en",
+          "locator": "Abstract",
+          "observation_ids": [
+            "O-029"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "PRE_CUTOFF_PUBLICATION_OR_GIT_REVISION",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-040",
+          "url": "https://patents.google.com/patent/US20240354326A1/en",
+          "locator": "Abstract",
+          "observation_ids": [
+            "O-030"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "PRE_CUTOFF_PUBLICATION_OR_GIT_REVISION",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ],
+      "scope": "three public disclosures, one recorded patent-family group, unrelated C-011 optimizer proof",
+      "assessment": "The three distinct disclosures concern other topics; no independent optimizer support. Family grouping is metadata, not current legal status or explicit supersession.",
+      "required_discriminator": "Official family/legal status if needed; deployment-specific evidence separate.",
+      "disposition": "NO_STATUS_PROMOTION",
+      "contradiction_admitted": false,
+      "supersedes_admitted": false
+    },
+    {
+      "id": "CR-008",
+      "classification": "UNKNOWN_NOT_NEGATION",
+      "claim_ids": [
+        "C-015",
+        "C-016"
+      ],
+      "source_ids": [
+        "S-075",
+        "S-076",
+        "S-112",
+        "S-129"
+      ],
+      "source_records": [
+        {
+          "id": "S-075",
+          "url": "https://www.palantir.com/docs/foundry/chatbot-studio/retrieval-context",
+          "locator": "Retrieval context; Ontology context; Document context; Function-backed context",
+          "observation_ids": [
+            "O-061"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-076",
+          "url": "https://www.palantir.com/docs/foundry/chatbot-studio/session-logging",
+          "locator": "Understanding chatbot execution logs; Common log fields",
+          "observation_ids": [
+            "O-062"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-112",
+          "url": "https://www.palantir.com/docs/foundry/ontology/overview-semantic-search",
+          "locator": "Semantic search",
+          "observation_ids": [
+            "O-097"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-129",
+          "url": "https://www.palantir.com/docs/foundry/aip/agent-stack",
+          "locator": "Core concepts → Sessions, Context items, Events and state transitions (rendered L182–204)",
+          "observation_ids": [
+            "O-112"
+          ],
+          "access_depth": "SOURCE_READ_RENDERED",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ],
+      "scope": "retrieval, logs, embeddings and current public session/context contract",
+      "assessment": "These scoped functionality descriptions are compatible with multiple memory arrangements. They do not contradict UNKNOWN (not a claim of no memory), nor establish generic production memory or the August cutoff.",
+      "required_discriminator": "Versioned write/retrieve/lifecycle/reset and backend observables tying a specific mechanism to deployment.",
+      "disposition": "NO_STATUS_PROMOTION",
+      "contradiction_admitted": false,
+      "supersedes_admitted": false
+    },
+    {
+      "id": "CR-009",
+      "classification": "APPARENT_SCOPE_MISMATCH",
+      "claim_ids": [
+        "C-023"
+      ],
+      "source_ids": [
+        "S-066",
+        "S-068",
+        "S-069"
+      ],
+      "source_records": [
+        {
+          "id": "S-066",
+          "url": "https://www.palantir.com/docs/foundry/automate/condition-settings",
+          "locator": "Queue effect executions",
+          "observation_ids": [
+            "O-052"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-068",
+          "url": "https://www.palantir.com/docs/foundry/automate/limits",
+          "locator": "Automation runtime limits; Automation scale limits",
+          "observation_ids": [
+            "O-054"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-069",
+          "url": "https://www.palantir.com/docs/foundry/automate/retries",
+          "locator": "Configure per-effect automatic retries; Event retries",
+          "observation_ids": [
+            "O-055"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ],
+      "scope": "event/effect execution order, timeout effects, retry scope",
+      "assessment": "Sequential event ordering, retention of already-completed effects, and retries do not prove global rollback or exactly-once semantics. Distinct scopes are not contradictory.",
+      "required_discriminator": "Same-version event/effect transaction contract and retry/rollback observables.",
+      "disposition": "NO_STATUS_PROMOTION",
+      "contradiction_admitted": false,
+      "supersedes_admitted": false
+    },
+    {
+      "id": "CR-010",
+      "classification": "REPORTED_EXCERPT_NOT_ADMITTED",
+      "claim_ids": [],
+      "source_ids": [
+        "S-007",
+        "S-110"
+      ],
+      "source_records": [
+        {
+          "id": "S-007",
+          "url": "https://community.palantir.com/t/aip-agent-streaming-api-not-sending-progressive-chunks-in-react-native/5514",
+          "locator": "Post #1, Environment; Actual Behavior",
+          "observation_ids": [],
+          "access_depth": "INDEXED_EXCERPT",
+          "root": "ROOT-COMMUNITY-AUTHOR-UNRESOLVED",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "id": "S-110",
+          "url": "https://www.palantir.com/docs/foundry/ontology-sdk/websocket-subscriptions",
+          "locator": "Endpoint; Message format; Managing subscriptions; Object set updates",
+          "observation_ids": [
+            "O-095"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ],
+      "scope": "community report on agent response versus Ontology object subscriptions",
+      "assessment": "Different APIs; excerpt-only user report is not an admitted observation. It is not a same-scope contrary witness to the SDK contract.",
+      "required_discriminator": "Lawful full primary reading and matching API/preview version, execution conditions and response semantics.",
+      "disposition": "NO_STATUS_PROMOTION",
+      "contradiction_admitted": false,
+      "supersedes_admitted": false
+    },
+    {
+      "id": "CR-011",
+      "classification": "TEMPORAL_GAP_NOT_SUPERSESSION",
+      "claim_ids": [],
+      "source_ids": [
+        "S-107"
+      ],
+      "source_records": [
+        {
+          "id": "S-107",
+          "url": "https://www.palantir.com/docs/foundry/ontologies/query-compute-usage",
+          "locator": "Ontology Query Compute (2026); Factor 1: Number of users and agents; Factor 2: Query type",
+          "observation_ids": [
+            "O-092"
+          ],
+          "access_depth": "SOURCE_READ",
+          "root": "ROOT-PALANTIR",
+          "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ],
+      "scope": "current query compute accounting and explicitly legacy section",
+      "assessment": "Effective-date description gives a documented policy date; not proof of rollout to all customers, historical document publication, or an exact source supersession edge.",
+      "required_discriminator": "Pinned prior/current policy documents and scope of effective-date application.",
+      "disposition": "NO_STATUS_PROMOTION",
+      "contradiction_admitted": false,
+      "supersedes_admitted": false
+    }
+  ],
+  "absence_assessment": {
+    "actual_contradictions": "None admitted in available structured records or selected high-risk scope comparisons; not a universal proof of consistency.",
+    "supersedes": "No exact source-to-source successor/predecessor witness admitted. Version differences, deprecated labels, effective dates do not justify inventing edges.",
+    "unresolved": "129 source records include inaccessible or excerpt-only records, 107/112 observations remain proposed, validity intervals not established. No new empirical contradictory or supportive claims.",
+    "independence": "Grouping identifies conservative common provenance, not proof that all sources share one generating observation. Unknown/provisional root labels are not positive independent witnesses. Distinct hashes, URLs, repositories and patent families do not imply independence."
+  }
+}

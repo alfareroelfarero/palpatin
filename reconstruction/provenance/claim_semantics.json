@@ -1,0 +1,499 @@
+{
+  "baseline_sha": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+  "scope": "Analyst annotations on public claims, not changes to legacy propositions, status or proof. Alternatives are not assumed exhaustive or exclusive; assumptions remain null.",
+  "claims": [
+    {
+      "claim_id": "C-001",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "conceptual decomposition",
+      "source_relation_instances": 3,
+      "reviewed_observation_ids": [
+        "O-001"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/0"
+    },
+    {
+      "claim_id": "C-002",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "conceptual decomposition",
+      "source_relation_instances": 4,
+      "reviewed_observation_ids": [
+        "O-001"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/1"
+    },
+    {
+      "claim_id": "C-003",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "explanatory synthesis",
+      "source_relation_instances": 4,
+      "reviewed_observation_ids": [
+        "O-001",
+        "O-004",
+        "O-005"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/2"
+    },
+    {
+      "claim_id": "C-004",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "normative modeling choice",
+      "source_relation_instances": 3,
+      "reviewed_observation_ids": [
+        "O-001",
+        "O-002"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/3"
+    },
+    {
+      "claim_id": "C-005",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "reported mechanism (not established implementation)",
+      "source_relation_instances": 2,
+      "reviewed_observation_ids": [
+        "O-001"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/4"
+    },
+    {
+      "claim_id": "C-006",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "candidate mechanism",
+      "source_relation_instances": 4,
+      "reviewed_observation_ids": [
+        "O-002"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/5"
+    },
+    {
+      "claim_id": "C-007",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "published description vs internal generation",
+      "source_relation_instances": 3,
+      "reviewed_observation_ids": [
+        "O-002"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/6"
+    },
+    {
+      "claim_id": "C-008",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "mixed reported identity and explicit unknown",
+      "source_relation_instances": 3,
+      "reviewed_observation_ids": [
+        "O-002"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/7"
+    },
+    {
+      "claim_id": "C-009",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "modal feasibility",
+      "source_relation_instances": 5,
+      "reviewed_observation_ids": [
+        "O-002"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/8"
+    },
+    {
+      "claim_id": "C-010",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "analytical responsibility division",
+      "source_relation_instances": 3,
+      "reviewed_observation_ids": [],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/9"
+    },
+    {
+      "claim_id": "C-011",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "candidate disclosed mechanism",
+      "source_relation_instances": 17,
+      "reviewed_observation_ids": [],
+      "proposed_observation_ids": [
+        "O-026"
+      ],
+      "direct_source_ids": [
+        "S-036"
+      ],
+      "historically_pinned_source_occurrences": 16,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/10"
+    },
+    {
+      "claim_id": "C-012",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "plausible reconstruction",
+      "source_relation_instances": 5,
+      "reviewed_observation_ids": [
+        "O-002",
+        "O-005"
+      ],
+      "proposed_observation_ids": [
+        "O-056",
+        "O-088",
+        "O-095"
+      ],
+      "direct_source_ids": [
+        "S-070",
+        "S-102",
+        "S-110"
+      ],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/11"
+    },
+    {
+      "claim_id": "C-013",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "reported interface mechanism",
+      "source_relation_instances": 3,
+      "reviewed_observation_ids": [
+        "O-002"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/12"
+    },
+    {
+      "claim_id": "C-014",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "reported public library role vs deployment",
+      "source_relation_instances": 2,
+      "reviewed_observation_ids": [],
+      "proposed_observation_ids": [
+        "O-110",
+        "O-111"
+      ],
+      "direct_source_ids": [
+        "S-127",
+        "S-128"
+      ],
+      "historically_pinned_source_occurrences": 2,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/13"
+    },
+    {
+      "claim_id": "C-015",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "modal representation",
+      "source_relation_instances": 5,
+      "reviewed_observation_ids": [
+        "O-003"
+      ],
+      "proposed_observation_ids": [
+        "O-112"
+      ],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/14"
+    },
+    {
+      "claim_id": "C-016",
+      "status": "UNKNOWN",
+      "assertion_modality_interpretation": "epistemic gap",
+      "source_relation_instances": 4,
+      "reviewed_observation_ids": [],
+      "proposed_observation_ids": [
+        "O-112"
+      ],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 4,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/15"
+    },
+    {
+      "claim_id": "C-017",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "candidate architecture semantics",
+      "source_relation_instances": 5,
+      "reviewed_observation_ids": [
+        "O-001",
+        "O-003"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/16"
+    },
+    {
+      "claim_id": "C-018",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "model abstraction",
+      "source_relation_instances": 4,
+      "reviewed_observation_ids": [],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/17"
+    },
+    {
+      "claim_id": "C-019",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "candidate model",
+      "source_relation_instances": 4,
+      "reviewed_observation_ids": [
+        "O-004"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 2,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/18"
+    },
+    {
+      "claim_id": "C-020",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "working model",
+      "source_relation_instances": 4,
+      "reviewed_observation_ids": [
+        "O-005"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 3,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/19"
+    },
+    {
+      "claim_id": "C-021",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "candidate lifecycle abstraction",
+      "source_relation_instances": 3,
+      "reviewed_observation_ids": [],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/20"
+    },
+    {
+      "claim_id": "C-022",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "possible causal relation",
+      "source_relation_instances": 2,
+      "reviewed_observation_ids": [],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/21"
+    },
+    {
+      "claim_id": "C-023",
+      "status": "HYPOTHESIS",
+      "assertion_modality_interpretation": "modal architectural reconstruction",
+      "source_relation_instances": 6,
+      "reviewed_observation_ids": [
+        "O-001",
+        "O-002",
+        "O-005"
+      ],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 2,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/22"
+    },
+    {
+      "claim_id": "C-024",
+      "status": "UNKNOWN",
+      "assertion_modality_interpretation": "epistemic gap",
+      "source_relation_instances": 3,
+      "reviewed_observation_ids": [],
+      "proposed_observation_ids": [],
+      "direct_source_ids": [],
+      "historically_pinned_source_occurrences": 0,
+      "historical_deployment_verified": false,
+      "alternative_count": 3,
+      "alternative_set_exhaustive": false,
+      "alternative_set_exclusive_established": false,
+      "assumptions": null,
+      "assumption_status": "NOT_EXPLICITLY_REGISTERED",
+      "evidence_boundary": "NO_REVIEWED_DEPLOYMENT_ENTAILMENT",
+      "locator": "reconstruction/CLAIMS.json#/claims/23"
+    }
+  ]
+}

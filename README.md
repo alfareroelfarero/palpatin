@@ -11,6 +11,8 @@
 
 [**13 diagrams**](docs/ATLAS.md) · [**5 reviewed + 107 proposed observations**](docs/EVIDENCE_MAP.md#public-observations) · [**22 hypotheses**](docs/EVIDENCE_MAP.md#hypotheses) · [**12 open questions**](reconstruction/UNKNOWNS.md)
 
+[**Provenance graph and timeline**](reconstruction/provenance/README.md)
+
 ## Architecture
 
 A pump starts running hot. Which sensor reported the change? Which pump does it belong to? Who can open a work order? Each question calls for a different view of the same event.

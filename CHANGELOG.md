@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.5 — 2026-12-27 — Provenance and timeline
+
+- Added typed provenance graph and claim lineage with explicit missing assumptions, retained leads and no hidden-mechanism proof claims.
+- Added independent public chronology, source/version time projection, competing timelines and a scoped contradiction register.
+- Preserved public claim Git history, all original source/observation IDs and statuses, independent design and model results.
+- Added deterministic graph construction and negative validation guards.
+
 ## 1.4 — 2026-12-27 — Formal EWTAR
 
 - Formalized epistemic kind, origin, verification status, witnessed transitions and bitemporal evidence scope.

@@ -1,0 +1,1802 @@
+{
+  "schema_version": "1",
+  "baseline_sha": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+  "scope": "Public main Git snapshots only; commit timestamp not vendor event; no inference of review or historical deployment.",
+  "initial_snapshot_unavailable": "134c2fc8a8be169bd081b6d267f2db38249c1966",
+  "commits": [
+    {
+      "sha": "134c2fc8a8be169bd081b6d267f2db38249c1966",
+      "date": "2026-12-27T12:50:49Z",
+      "message": "Initialize public PALPATINE research release",
+      "parents": [],
+      "registry_state": "NOT_AVAILABLE"
+    },
+    {
+      "sha": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+      "date": "2026-12-27T12:52:12Z",
+      "message": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+      "parents": [
+        "134c2fc8a8be169bd081b6d267f2db38249c1966"
+      ],
+      "registry_state": "RETRIEVED"
+    },
+    {
+      "sha": "317673e3af3cd43330d31d05033674b1531890df",
+      "date": "2026-12-27T13:14:12Z",
+      "message": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+      "parents": [
+        "54a67965134dd0b0400a10bfd69a66dc5b19c85d"
+      ],
+      "registry_state": "RETRIEVED"
+    },
+    {
+      "sha": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+      "date": "2026-12-27T13:26:51Z",
+      "message": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+      "parents": [
+        "317673e3af3cd43330d31d05033674b1531890df"
+      ],
+      "registry_state": "RETRIEVED"
+    },
+    {
+      "sha": "b1a6873e8f99e73916cf997640d08af81594586d",
+      "date": "2026-12-27T14:27:20Z",
+      "message": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+      "parents": [
+        "776933a9095f6566a7933fd1081b0a0c3d41d9de"
+      ],
+      "registry_state": "RETRIEVED"
+    },
+    {
+      "sha": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+      "date": "2026-12-27T15:20:37Z",
+      "message": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+      "parents": [
+        "b1a6873e8f99e73916cf997640d08af81594586d"
+      ],
+      "registry_state": "RETRIEVED"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C-001",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-058",
+              "S-061",
+              "S-117"
+            ],
+            "related_observation_ids": [
+              "O-001"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "A governed operational cycle is a parsimonious representation of the platform."
+    },
+    {
+      "id": "C-002",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-061",
+              "S-086",
+              "S-091",
+              "S-124"
+            ],
+            "related_observation_ids": [
+              "O-001"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Four coupled graphs are a conceptual decomposition, not four physical stores."
+    },
+    {
+      "id": "C-003",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-052",
+              "S-061",
+              "S-085",
+              "S-113"
+            ],
+            "related_observation_ids": [
+              "O-001",
+              "O-004",
+              "O-005"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Five coupled control loops explain the reported system behavior."
+    },
+    {
+      "id": "C-004",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-061",
+              "S-099",
+              "S-103"
+            ],
+            "related_observation_ids": [
+              "O-001",
+              "O-002"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Logical semantics and physical object representations should be modeled separately."
+    },
+    {
+      "id": "C-005",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-061",
+              "S-084"
+            ],
+            "related_observation_ids": [
+              "O-001"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Semantic mapping and identity resolution are reported parts of onboarding operational entities."
+    },
+    {
+      "id": "C-006",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-100",
+              "S-101",
+              "S-102",
+              "S-103"
+            ],
+            "related_observation_ids": [
+              "O-002"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Funnel is hypothesized as a semantic-to-physical materialization coordinator."
+    },
+    {
+      "id": "C-007",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-098",
+              "S-099",
+              "S-103"
+            ],
+            "related_observation_ids": [
+              "O-002"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "OSv2 is described as an object-backend generation with separate indexing/query concerns."
+    },
+    {
+      "id": "C-008",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-098",
+              "S-099",
+              "S-103"
+            ],
+            "related_observation_ids": [
+              "O-002"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Highbury is reported as a physical backend identity; its storage engine is unknown."
+    },
+    {
+      "id": "C-009",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-098",
+              "S-100",
+              "S-101",
+              "S-102",
+              "S-103"
+            ],
+            "related_observation_ids": [
+              "O-002"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Index replacement can use independently versioned active/replacement representations."
+    },
+    {
+      "id": "C-010",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-106",
+              "S-107",
+              "S-119"
+            ],
+            "related_observation_ids": [],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Capability routing and resource scheduling are distinct analytical responsibilities."
+    },
+    {
+      "id": "C-011",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-035",
+              "S-036",
+              "S-037",
+              "S-038",
+              "S-039",
+              "S-040",
+              "S-041",
+              "S-042",
+              "S-043",
+              "S-044",
+              "S-045",
+              "S-046",
+              "S-047",
+              "S-048",
+              "S-049",
+              "S-050",
+              "S-107"
+            ],
+            "related_observation_ids": [],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [
+            "proposed_observation_ids"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {
+            "proposed_observation_ids": [
+              "O-026"
+            ]
+          }
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "A sample-based cost model is a candidate optimizer mechanism, not demonstrated production behavior."
+    },
+    {
+      "id": "C-012",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-070",
+              "S-102",
+              "S-110"
+            ],
+            "related_observation_ids": [
+              "O-002",
+              "O-005"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [
+            "public_source_ids",
+            "proposed_observation_ids"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {
+            "public_source_ids": [
+              "S-070",
+              "S-102",
+              "S-110",
+              "S-103",
+              "S-113"
+            ],
+            "proposed_observation_ids": [
+              "O-056",
+              "O-088",
+              "O-095"
+            ]
+          }
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Specialized transports with distinct consistency domains are a plausible reconstruction."
+    },
+    {
+      "id": "C-013",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-070",
+              "S-102",
+              "S-103"
+            ],
+            "related_observation_ids": [
+              "O-002"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Partitioned streams and checkpointed processing are reported as observable mechanisms."
+    },
+    {
+      "id": "C-014",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [],
+            "related_observation_ids": [],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [
+            "source_verification",
+            "public_source_ids",
+            "proposed_observation_ids"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {
+            "source_verification": "PUBLIC_POINTERS_ONLY",
+            "public_source_ids": [
+              "S-127",
+              "S-128"
+            ],
+            "proposed_observation_ids": [
+              "O-110",
+              "O-111"
+            ]
+          }
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Conjure/Dialogue are reported as typed RPC mechanisms."
+    },
+    {
+      "id": "C-015",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-054",
+              "S-077",
+              "S-108",
+              "S-109"
+            ],
+            "related_observation_ids": [
+              "O-003"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [
+            "public_source_ids",
+            "proposed_observation_ids"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {
+            "public_source_ids": [
+              "S-054",
+              "S-077",
+              "S-108",
+              "S-109",
+              "S-129"
+            ],
+            "proposed_observation_ids": [
+              "O-112"
+            ]
+          }
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "An agent can be represented as versioned permissioned actor using operational tools."
+    },
+    {
+      "id": "C-016",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "UNKNOWN",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-075",
+              "S-076",
+              "S-112"
+            ],
+            "related_observation_ids": [],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "UNKNOWN",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "UNKNOWN",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [
+            "public_source_ids",
+            "proposed_observation_ids"
+          ],
+          "review_event": false,
+          "status": "UNKNOWN",
+          "changes": {
+            "public_source_ids": [
+              "S-075",
+              "S-076",
+              "S-112",
+              "S-129"
+            ],
+            "proposed_observation_ids": [
+              "O-112"
+            ]
+          }
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "UNKNOWN",
+          "changes": {}
+        }
+      ],
+      "statement": "No single generic long-term agent memory mechanism is established."
+    },
+    {
+      "id": "C-017",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-054",
+              "S-061",
+              "S-065",
+              "S-122",
+              "S-123"
+            ],
+            "related_observation_ids": [
+              "O-001",
+              "O-003"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Identity and authorization enter query and allowed-action semantics."
+    },
+    {
+      "id": "C-018",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-088",
+              "S-092",
+              "S-098",
+              "S-099"
+            ],
+            "related_observation_ids": [],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "A version lattice is an abstraction for independently advancing resources."
+    },
+    {
+      "id": "C-019",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-012",
+              "S-013",
+              "S-052",
+              "S-088"
+            ],
+            "related_observation_ids": [
+              "O-004"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Desired/reported deployment state is a candidate model for release control."
+    },
+    {
+      "id": "C-020",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-004",
+              "S-087",
+              "S-113",
+              "S-114"
+            ],
+            "related_observation_ids": [
+              "O-005"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Local state plus deltas and reconciliation are a working model for offline behavior."
+    },
+    {
+      "id": "C-021",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-085",
+              "S-086",
+              "S-120"
+            ],
+            "related_observation_ids": [],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Distributed retention/deletion acknowledgement is a candidate lifecycle abstraction."
+    },
+    {
+      "id": "C-022",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-055",
+              "S-096"
+            ],
+            "related_observation_ids": [],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "Deployment friction may feed reusable primitives and coordinated releases."
+    },
+    {
+      "id": "C-023",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-061",
+              "S-100",
+              "S-101",
+              "S-102",
+              "S-103",
+              "S-113"
+            ],
+            "related_observation_ids": [
+              "O-001",
+              "O-002",
+              "O-005"
+            ],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "HYPOTHESIS",
+          "changes": {}
+        }
+      ],
+      "statement": "The architecture may have multiple distinct consistency domains rather than a global ACID boundary."
+    },
+    {
+      "id": "C-024",
+      "events": [
+        {
+          "commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "recorded_at": "2026-12-27T12:52:12Z",
+          "revision_reason": "Release PALPATINE 1.0: public EWTAR methodology, reconstruction and reproducible research models",
+          "previous_commit": null,
+          "changed_fields": [
+            "INITIAL_PUBLIC_RECORD"
+          ],
+          "review_event": false,
+          "status": "UNKNOWN",
+          "changes": {},
+          "initial_source_links": {
+            "public_source_ids": [
+              "S-054",
+              "S-074",
+              "S-097"
+            ],
+            "related_observation_ids": [],
+            "proposed_observation_ids": []
+          }
+        },
+        {
+          "commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "recorded_at": "2026-12-27T13:14:12Z",
+          "revision_reason": "PALPATINE Research 1.1: publish international architecture atlas and evidence-aware presentation",
+          "previous_commit": "54a67965134dd0b0400a10bfd69a66dc5b19c85d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "UNKNOWN",
+          "changes": {}
+        },
+        {
+          "commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "recorded_at": "2026-12-27T13:26:51Z",
+          "revision_reason": "Palpatine 1.2 · Illustrate the operational loop, link evidence and reproduce the retraction case",
+          "previous_commit": "317673e3af3cd43330d31d05033674b1531890df",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "UNKNOWN",
+          "changes": {}
+        },
+        {
+          "commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "recorded_at": "2026-12-27T14:27:20Z",
+          "revision_reason": "Palpatine 1.3 · Verify evidence provenance and preserve scoped hypotheses",
+          "previous_commit": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "UNKNOWN",
+          "changes": {}
+        },
+        {
+          "commit": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+          "recorded_at": "2026-12-27T15:20:37Z",
+          "revision_reason": "Palpatine 1.4 · Formalize EWTAR evidence and guarded review transitions",
+          "previous_commit": "b1a6873e8f99e73916cf997640d08af81594586d",
+          "changed_fields": [],
+          "review_event": false,
+          "status": "UNKNOWN",
+          "changes": {}
+        }
+      ],
+      "statement": "Dynamic model routing/fallback is unproven in the generic production path."
+    }
+  ],
+  "coverage": {
+    "public_commits": 6,
+    "registry_snapshots_read": 5,
+    "claim_snapshots": 120,
+    "statements_changed": 0,
+    "statuses_changed": 0,
+    "changed_link_snapshots": 5
+  }
+}

@@ -1,0 +1,1274 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha": "b9d3f1125660eb0f8570e920eb0f3aceb5e2f2f6",
+  "historical_cutoff": "2026-08-23",
+  "claim_count": 24,
+  "unknown_count": 12,
+  "claims": [
+    {
+      "id": "C-001",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/0"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-058",
+        "S-061",
+        "S-117"
+      ],
+      "observation_ids": [
+        "O-001"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-001-01",
+        "A-C-001-02"
+      ],
+      "assumption_ids": [
+        "AS-C-001-01"
+      ],
+      "edge_ids": [
+        "E-0116",
+        "E-0117",
+        "E-0118",
+        "E-0119"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Versioned action and workflow docs.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-002",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/1"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-061",
+        "S-086",
+        "S-091",
+        "S-124"
+      ],
+      "observation_ids": [
+        "O-001"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-002-01",
+        "A-C-002-02"
+      ],
+      "assumption_ids": [
+        "AS-C-002-01"
+      ],
+      "edge_ids": [
+        "E-0123",
+        "E-0124",
+        "E-0125",
+        "E-0126",
+        "E-0127"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Resource and action/lineage API schemas.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-003",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/2"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-052",
+        "S-061",
+        "S-085",
+        "S-113"
+      ],
+      "observation_ids": [
+        "O-004",
+        "O-001",
+        "O-005"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-003-01",
+        "A-C-003-02"
+      ],
+      "assumption_ids": [
+        "AS-C-003-01"
+      ],
+      "edge_ids": [
+        "E-0131",
+        "E-0132",
+        "E-0133",
+        "E-0134",
+        "E-0135",
+        "E-0136",
+        "E-0137"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Public delivery, lifecycle and offline contracts.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-004",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/3"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-061",
+        "S-099",
+        "S-103"
+      ],
+      "observation_ids": [
+        "O-001",
+        "O-002"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-004-01",
+        "A-C-004-02"
+      ],
+      "assumption_ids": [
+        "AS-C-004-01"
+      ],
+      "edge_ids": [
+        "E-0141",
+        "E-0142",
+        "E-0143",
+        "E-0144",
+        "E-0145"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Versioned Ontology and object-backend documentation.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-005",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/4"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-061",
+        "S-084"
+      ],
+      "observation_ids": [
+        "O-001"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-005-01",
+        "A-C-005-02"
+      ],
+      "assumption_ids": [
+        "AS-C-005-01"
+      ],
+      "edge_ids": [
+        "E-0149",
+        "E-0150",
+        "E-0151"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Public mapping and entity resolution contracts.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-006",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/5"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-100",
+        "S-101",
+        "S-102",
+        "S-103"
+      ],
+      "observation_ids": [
+        "O-002"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-006-01",
+        "A-C-006-02"
+      ],
+      "assumption_ids": [
+        "AS-C-006-01"
+      ],
+      "edge_ids": [
+        "E-0155",
+        "E-0156",
+        "E-0157",
+        "E-0158",
+        "E-0159"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Versioned troubleshooting and service contract.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-007",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/6"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-098",
+        "S-099",
+        "S-103"
+      ],
+      "observation_ids": [
+        "O-002"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-007-01",
+        "A-C-007-02"
+      ],
+      "assumption_ids": [
+        "AS-C-007-01"
+      ],
+      "edge_ids": [
+        "E-0163",
+        "E-0164",
+        "E-0165",
+        "E-0166"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "OSv2 documentation and version-specific boundaries.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-008",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/7"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-098",
+        "S-099",
+        "S-103"
+      ],
+      "observation_ids": [
+        "O-002"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-008-01",
+        "A-C-008-02"
+      ],
+      "assumption_ids": [
+        "AS-C-008-01"
+      ],
+      "edge_ids": [
+        "E-0170",
+        "E-0171",
+        "E-0172",
+        "E-0173"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Versioned backend identity and resource type evidence.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-009",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/8"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-098",
+        "S-100",
+        "S-101",
+        "S-102",
+        "S-103"
+      ],
+      "observation_ids": [
+        "O-002"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-009-01",
+        "A-C-009-02"
+      ],
+      "assumption_ids": [
+        "AS-C-009-01"
+      ],
+      "edge_ids": [
+        "E-0177",
+        "E-0178",
+        "E-0179",
+        "E-0180",
+        "E-0181",
+        "E-0182"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Documented pipeline migration transitions and recovery.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-010",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/9"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-106",
+        "S-107",
+        "S-119"
+      ],
+      "observation_ids": [],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-010-01",
+        "A-C-010-02"
+      ],
+      "assumption_ids": [
+        "AS-C-010-01"
+      ],
+      "edge_ids": [
+        "E-0186",
+        "E-0187",
+        "E-0188"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Query interfaces, scheduling documentation and patent applicability.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-011",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/10"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-035",
+        "S-036",
+        "S-037",
+        "S-038",
+        "S-039",
+        "S-040",
+        "S-041",
+        "S-042",
+        "S-043",
+        "S-044",
+        "S-045",
+        "S-046",
+        "S-047",
+        "S-048",
+        "S-049",
+        "S-050",
+        "S-107"
+      ],
+      "observation_ids": [],
+      "proposed_observation_ids": [
+        "O-026"
+      ],
+      "alternative_ids": [
+        "A-C-011-01",
+        "A-C-011-02"
+      ],
+      "assumption_ids": [
+        "AS-C-011-01"
+      ],
+      "edge_ids": [
+        "E-0192",
+        "E-0193",
+        "E-0194",
+        "E-0195",
+        "E-0196",
+        "E-0197",
+        "E-0198",
+        "E-0199",
+        "E-0200",
+        "E-0201",
+        "E-0202",
+        "E-0203",
+        "E-0204",
+        "E-0205",
+        "E-0206",
+        "E-0207",
+        "E-0208",
+        "E-0209"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Patent family and independent deployment-specific public docs.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-012",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/11"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-070",
+        "S-102",
+        "S-110",
+        "S-103",
+        "S-113"
+      ],
+      "observation_ids": [
+        "O-002",
+        "O-005"
+      ],
+      "proposed_observation_ids": [
+        "O-056",
+        "O-088",
+        "O-095"
+      ],
+      "alternative_ids": [
+        "A-C-012-01",
+        "A-C-012-02"
+      ],
+      "assumption_ids": [
+        "AS-C-012-01"
+      ],
+      "edge_ids": [
+        "E-0213",
+        "E-0214",
+        "E-0215",
+        "E-0216",
+        "E-0217",
+        "E-0218",
+        "E-0219",
+        "E-0220",
+        "E-0221",
+        "E-0222"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Versioned stream, RPC and workflow contracts.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-013",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/12"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-070",
+        "S-102",
+        "S-103"
+      ],
+      "observation_ids": [
+        "O-002"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-013-01",
+        "A-C-013-02"
+      ],
+      "assumption_ids": [
+        "AS-C-013-01"
+      ],
+      "edge_ids": [
+        "E-0226",
+        "E-0227",
+        "E-0228",
+        "E-0229"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Published streaming interface, OSS and release docs.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-014",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/13"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-127",
+        "S-128"
+      ],
+      "observation_ids": [],
+      "proposed_observation_ids": [
+        "O-110",
+        "O-111"
+      ],
+      "alternative_ids": [
+        "A-C-014-01",
+        "A-C-014-02"
+      ],
+      "assumption_ids": [
+        "AS-C-014-01"
+      ],
+      "edge_ids": [
+        "E-0233",
+        "E-0234",
+        "E-0235",
+        "E-0236"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Public OSS repositories and versioned API examples.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-015",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/14"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-054",
+        "S-077",
+        "S-108",
+        "S-109",
+        "S-129"
+      ],
+      "observation_ids": [
+        "O-003"
+      ],
+      "proposed_observation_ids": [
+        "O-112"
+      ],
+      "alternative_ids": [
+        "A-C-015-01",
+        "A-C-015-02"
+      ],
+      "assumption_ids": [
+        "AS-C-015-01"
+      ],
+      "edge_ids": [
+        "E-0240",
+        "E-0241",
+        "E-0242",
+        "E-0243",
+        "E-0244",
+        "E-0245",
+        "E-0246"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Agent/session/tool documentation.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-016",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/15"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-075",
+        "S-076",
+        "S-112",
+        "S-129"
+      ],
+      "observation_ids": [],
+      "proposed_observation_ids": [
+        "O-112"
+      ],
+      "alternative_ids": [
+        "A-C-016-01",
+        "A-C-016-02",
+        "A-C-016-03",
+        "A-C-016-04"
+      ],
+      "assumption_ids": [
+        "AS-C-016-01"
+      ],
+      "edge_ids": [
+        "E-0252",
+        "E-0253",
+        "E-0254",
+        "E-0255",
+        "E-0256"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Versioned memory API or implementation documentation.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-017",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/16"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-054",
+        "S-061",
+        "S-065",
+        "S-122",
+        "S-123"
+      ],
+      "observation_ids": [
+        "O-003",
+        "O-001"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-017-01",
+        "A-C-017-02"
+      ],
+      "assumption_ids": [
+        "AS-C-017-01"
+      ],
+      "edge_ids": [
+        "E-0260",
+        "E-0261",
+        "E-0262",
+        "E-0263",
+        "E-0264",
+        "E-0265",
+        "E-0266"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Public policy, filter and action authorization specifications.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-018",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/17"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-088",
+        "S-092",
+        "S-098",
+        "S-099"
+      ],
+      "observation_ids": [],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-018-01",
+        "A-C-018-02"
+      ],
+      "assumption_ids": [
+        "AS-C-018-01"
+      ],
+      "edge_ids": [
+        "E-0270",
+        "E-0271",
+        "E-0272",
+        "E-0273"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Versioned resource and schema contracts.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-019",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/18"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-012",
+        "S-013",
+        "S-052",
+        "S-088"
+      ],
+      "observation_ids": [
+        "O-004"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-019-01",
+        "A-C-019-02"
+      ],
+      "assumption_ids": [
+        "AS-C-019-01"
+      ],
+      "edge_ids": [
+        "E-0277",
+        "E-0278",
+        "E-0279",
+        "E-0280",
+        "E-0281"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Apollo public delivery and state descriptions.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-020",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/19"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-004",
+        "S-087",
+        "S-113",
+        "S-114"
+      ],
+      "observation_ids": [
+        "O-005"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-020-01",
+        "A-C-020-02",
+        "A-C-020-03"
+      ],
+      "assumption_ids": [
+        "AS-C-020-01"
+      ],
+      "edge_ids": [
+        "E-0286",
+        "E-0287",
+        "E-0288",
+        "E-0289",
+        "E-0290"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Public offline semantics and conflict examples.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-021",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/20"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-085",
+        "S-086",
+        "S-120"
+      ],
+      "observation_ids": [],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-021-01",
+        "A-C-021-02"
+      ],
+      "assumption_ids": [
+        "AS-C-021-01"
+      ],
+      "edge_ids": [
+        "E-0294",
+        "E-0295",
+        "E-0296"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Public retention and lineage documentation.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-022",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/21"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-055",
+        "S-096"
+      ],
+      "observation_ids": [],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-022-01",
+        "A-C-022-02"
+      ],
+      "assumption_ids": [
+        "AS-C-022-01"
+      ],
+      "edge_ids": [
+        "E-0300",
+        "E-0301"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Public engineering accounts/release chronology.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-023",
+      "status": "HYPOTHESIS",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/22"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-061",
+        "S-100",
+        "S-101",
+        "S-102",
+        "S-103",
+        "S-113"
+      ],
+      "observation_ids": [
+        "O-001",
+        "O-002",
+        "O-005"
+      ],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-023-01",
+        "A-C-023-02"
+      ],
+      "assumption_ids": [
+        "AS-C-023-01"
+      ],
+      "edge_ids": [
+        "E-0305",
+        "E-0306",
+        "E-0307",
+        "E-0308",
+        "E-0309",
+        "E-0310",
+        "E-0311",
+        "E-0312",
+        "E-0313"
+      ],
+      "coverage": "CONTEXT_ONLY_OR_PROPOSED_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Cross-domain consistency/transaction docs.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "C-024",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/CLAIMS.json",
+        "json_pointer": "/claims/23"
+      },
+      "scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "source_ids": [
+        "S-054",
+        "S-074",
+        "S-097"
+      ],
+      "observation_ids": [],
+      "proposed_observation_ids": [],
+      "alternative_ids": [
+        "A-C-024-01",
+        "A-C-024-02",
+        "A-C-024-03"
+      ],
+      "assumption_ids": [
+        "AS-C-024-01"
+      ],
+      "edge_ids": [
+        "E-0318",
+        "E-0319",
+        "E-0320"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Public model gateway and capability contracts.",
+      "current_review_status": "NOT_REVIEWED_AS_VENDOR_MECHANISM",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "U-01",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/UNKNOWNS.md",
+        "heading": "U-01 — Highbury physical engine",
+        "line": 5
+      },
+      "source_ids": [
+        "S-098",
+        "S-099",
+        "S-103"
+      ],
+      "alternative_ids": [
+        "A-U-01-01",
+        "A-U-01-02",
+        "A-U-01-03"
+      ],
+      "assumption_ids": [
+        "AS-U-01-01"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Publicly documented storage/replication/index format tied to a Highbury version; do not infer technology from its name.",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "U-02",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/UNKNOWNS.md",
+        "heading": "U-02 — Funnel crash consistency",
+        "line": 11
+      },
+      "source_ids": [
+        "S-100",
+        "S-101",
+        "S-102",
+        "S-103"
+      ],
+      "alternative_ids": [
+        "A-U-02-01",
+        "A-U-02-02",
+        "A-U-02-03"
+      ],
+      "assumption_ids": [
+        "AS-U-02-01"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Documented failure/retry behavior, ACK persistence, replay version and crash boundary; distinguish effect-once from delivery-once.",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "U-03",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/UNKNOWNS.md",
+        "heading": "U-03 — Optimizer statistics and caches",
+        "line": 17
+      },
+      "source_ids": [
+        "S-106",
+        "S-107",
+        "S-119"
+      ],
+      "alternative_ids": [
+        "A-U-03-01",
+        "A-U-03-02",
+        "A-U-03-03",
+        "A-U-03-04"
+      ],
+      "assumption_ids": [
+        "AS-U-03-01"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Versioned plan/diagnostic descriptions revealing cost inputs, cache behavior or plan selection; patent alone is insufficient.",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "U-04",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/UNKNOWNS.md",
+        "heading": "U-04 — Cross-store atomicity",
+        "line": 23
+      },
+      "source_ids": [
+        "S-061",
+        "S-100",
+        "S-101",
+        "S-102",
+        "S-103",
+        "S-113"
+      ],
+      "alternative_ids": [
+        "A-U-04-01",
+        "A-U-04-02",
+        "A-U-04-03"
+      ],
+      "assumption_ids": [
+        "AS-U-04-01"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Published consistency guarantees and failure recovery examples for a defined cross-store update.",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "U-05",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/UNKNOWNS.md",
+        "heading": "U-05 — Agent context compiler",
+        "line": 29
+      },
+      "source_ids": [
+        "S-054",
+        "S-077",
+        "S-108",
+        "S-109"
+      ],
+      "alternative_ids": [
+        "A-U-05-01",
+        "A-U-05-02",
+        "A-U-05-03"
+      ],
+      "assumption_ids": [
+        "AS-U-05-01"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Documented session/context, truncation and tool-visibility behavior for a defined agent interface.",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "U-06",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/UNKNOWNS.md",
+        "heading": "U-06 — Model router",
+        "line": 35
+      },
+      "source_ids": [
+        "S-054",
+        "S-074",
+        "S-097"
+      ],
+      "alternative_ids": [
+        "A-U-06-01",
+        "A-U-06-02",
+        "A-U-06-03"
+      ],
+      "assumption_ids": [
+        "AS-U-06-01"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Versioned model configuration and supported retry/fallback behavior.",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "U-07",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/UNKNOWNS.md",
+        "heading": "U-07 — Generic agent memory",
+        "line": 41
+      },
+      "source_ids": [
+        "S-075",
+        "S-076",
+        "S-112"
+      ],
+      "alternative_ids": [
+        "A-U-07-01",
+        "A-U-07-02",
+        "A-U-07-03",
+        "A-U-07-04"
+      ],
+      "assumption_ids": [
+        "AS-U-07-01"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Publicly described memory write/read lifecycle, scope, deletion and version semantics.",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "U-08",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/UNKNOWNS.md",
+        "heading": "U-08 — Internal event topology",
+        "line": 47
+      },
+      "source_ids": [
+        "S-070",
+        "S-102",
+        "S-110"
+      ],
+      "alternative_ids": [
+        "A-U-08-01",
+        "A-U-08-02",
+        "A-U-08-03"
+      ],
+      "assumption_ids": [
+        "AS-U-08-01"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Public service protocol and documented ordering, deduplication and recovery boundaries; do not infer global topology.",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "U-09",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/UNKNOWNS.md",
+        "heading": "U-09 — Edge/local merge",
+        "line": 53
+      },
+      "source_ids": [
+        "S-004",
+        "S-087",
+        "S-113",
+        "S-114"
+      ],
+      "alternative_ids": [
+        "A-U-09-01",
+        "A-U-09-02",
+        "A-U-09-03"
+      ],
+      "assumption_ids": [
+        "AS-U-09-01"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Public conflict states and reconciliation guarantees under disconnected concurrent edits.",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "U-10",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/UNKNOWNS.md",
+        "heading": "U-10 — Artifact store and rollback",
+        "line": 59
+      },
+      "source_ids": [
+        "S-012",
+        "S-013",
+        "S-052",
+        "S-088"
+      ],
+      "alternative_ids": [
+        "A-U-10-01",
+        "A-U-10-02",
+        "A-U-10-03"
+      ],
+      "assumption_ids": [
+        "AS-U-10-01"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Versioned manifest, artifact identity and rollback semantics; no inference of private keys or storage layout.",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "U-11",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/UNKNOWNS.md",
+        "heading": "U-11 — Entity resolution ensemble",
+        "line": 65
+      },
+      "source_ids": [
+        "S-061",
+        "S-084"
+      ],
+      "alternative_ids": [
+        "A-U-11-01",
+        "A-U-11-02",
+        "A-U-11-03"
+      ],
+      "assumption_ids": [
+        "AS-U-11-01"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Public matching/configuration and evaluation methodology, without private domain data.",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    },
+    {
+      "id": "U-12",
+      "status": "UNKNOWN",
+      "locator": {
+        "path": "reconstruction/UNKNOWNS.md",
+        "heading": "U-12 — Private organization/deployment map",
+        "line": 71
+      },
+      "source_ids": [
+        "S-055",
+        "S-096"
+      ],
+      "alternative_ids": [
+        "A-U-12-01",
+        "A-U-12-02",
+        "A-U-12-03"
+      ],
+      "assumption_ids": [
+        "AS-U-12-01"
+      ],
+      "coverage": "PUBLIC_LEADS_WITH_EXPLICIT_GAP",
+      "evidence_gap": "Public professional documentation and published technical ownership; private customer schemas and internal personal data remain out of scope.",
+      "claim_status_effect": "NONE_AUTOMATIC",
+      "direct_mechanism_evidence_count": 0
+    }
+  ],
+  "coverage": {
+    "covered_claims": 24,
+    "covered_unknowns": 12,
+    "covered_by_implementation_proof": 0,
+    "explicit_gap_count": 36
+  },
+  "caveat": "Coverage is traceability or explicit gap; not confirmed architecture coverage."
+}

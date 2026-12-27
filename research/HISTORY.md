@@ -7,3 +7,5 @@ The public edition consolidates the authors' EWTAR methodology, dated reconstruc
 The independent prototype is outside this research edition. The formal-design contracts and models are not production implementations of Palantir.
 
 Edition 1.1 adds the public architectural atlas and international reading paths without changing any registered claim status or mathematical model source.
+
+Editions 1.2–1.4 enhance presentation, source provenance and EWTAR formalization. Edition 1.5 adds an explicit [public claim snapshot history](../reconstruction/provenance/claim_history.json), [graph](../reconstruction/provenance/evidence_graph.json) and [vendor-document chronology](../reconstruction/provenance/timeline.md). Repository commit timestamps and vendor reported event dates are different axes. No prior claim wording or review status has been rewritten.

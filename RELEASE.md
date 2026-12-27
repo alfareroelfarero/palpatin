@@ -1,4 +1,4 @@
-# PALPATINE — Public Research Edition 1.4 / Formal EWTAR
+# PALPATINE — Public Research Edition 1.5 / Provenance and timeline
 
 **Release 2026-12-27.** Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
 
@@ -11,6 +11,13 @@ The [evidence map](docs/EVIDENCE_MAP.md) links five reviewed and 107 proposed so
 - Public evidence and reconstruction are clearly separated from our independent mathematical reference design.
 - 129 public source pointers (126 original classified, three new); five reviewed and 107 proposed scoped observations; 24 registered hypotheses/unknowns; 12 open architectural questions.
 - 17 bounded models, original model sources and replay retained.
+
+## Provenance and chronology
+
+- [Provenance atlas](reconstruction/provenance/README.md): 519 typed nodes, 526 edges, 24 claims and 12 unresolved questions with explicit evidence gaps. No reviewed hidden-mechanism proof edges.
+- [Timeline](reconstruction/provenance/timeline.md): distinct reported event, publication, revision, retrieval and applicability dates; eight proposed public historical sources, 17 milestone records and four unresolved chronology branches. No historical deployment backdating.
+- Public Git snapshot lineage preserves all 24 claim statements/statuses across the five available historical registers. See [claim history](reconstruction/provenance/claim_history.json).
+- Separate version-date projection resolves historical artifact timestamps without rewriting frozen EWTAR-0.1 review history.
 
 ## Formal EWTAR
 
