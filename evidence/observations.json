@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "scope": "Direct observations of public documentation only, not production access.",
+  "observations": [
+    {
+      "id": "O-001",
+      "section": "How the Ontology models decisions; The Ontology Language, Ontology Engine, and Ontology Toolchain",
+      "observation": "Palantir's public architecture description combines data, logic, actions and security in its Ontology and distinguishes language, engine and tooling.",
+      "limit": "Describes published architecture concepts, not private component topology or proof of a universal transaction domain.",
+      "source_id": "S-061",
+      "retrieved_date": "2026-12-27",
+      "status": "PUBLISHED_CONTRACT_OBSERVED"
+    },
+    {
+      "id": "O-002",
+      "section": "Indexing",
+      "observation": "The OSv2 indexing documentation identifies Object Data Funnel as the orchestration service for batch and streaming pipelines, and lists direct datasources as an option for low-latency writes.",
+      "limit": "Establishes documented indexing interfaces only; does not establish Highbury internals, crash recovery or exact cutover implementation.",
+      "source_id": "S-103",
+      "retrieved_date": "2026-12-27",
+      "status": "PUBLISHED_CONTRACT_OBSERVED"
+    },
+    {
+      "id": "O-003",
+      "section": "How pro-code agents work; Key capabilities",
+      "observation": "Public pro-code agent documentation describes custom Foundry code published as a function, Ontology binding, tool configuration and scoped authentication.",
+      "limit": "Does not establish generic production memory, model-routing or hidden context construction.",
+      "source_id": "S-054",
+      "retrieved_date": "2026-12-27",
+      "status": "PUBLISHED_CONTRACT_OBSERVED"
+    },
+    {
+      "id": "O-004",
+      "section": "Technical overview; Hubs; Spokes",
+      "observation": "The public Apollo architecture describes Hubs issuing Plans and Spoke Control Planes reporting observed state and executing Plans; orchestration uses release catalog and environment constraints.",
+      "limit": "The document explicitly describes constraint-based choices rather than one target version; exact deployment internals and rollback transaction semantics remain unknown.",
+      "source_id": "S-052",
+      "retrieved_date": "2026-12-27",
+      "status": "PUBLISHED_CONTRACT_OBSERVED"
+    },
+    {
+      "id": "O-005",
+      "section": "Ontology peering; Object references and mappings",
+      "observation": "Ontology peering documentation describes synchronization of object and link types across enrollments, with object identifiers translated and properties mapped across peer connections.",
+      "limit": "Does not establish offline local storage, conflict resolution or convergence algorithms.",
+      "source_id": "S-113",
+      "retrieved_date": "2026-12-27",
+      "status": "PUBLISHED_CONTRACT_OBSERVED"
+    }
+  ]
+}

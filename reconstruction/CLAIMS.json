@@ -1,0 +1,599 @@
+{
+  "schema_version": 2,
+  "scope": "Public research hypotheses. Related source pointers and observed public contracts constrain hypotheses but do not confirm private implementations.",
+  "claims": [
+    {
+      "id": "C-001",
+      "domain": "system",
+      "claim": "A governed operational cycle is a parsimonious representation of the platform.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "A collection of loosely integrated applications",
+        "A data platform with separate decision services"
+      ],
+      "prediction": "Public contracts exhibit data-to-action feedback with traceable permissions.",
+      "falsification": "Applicable contracts show no supported link between decisions and effects.",
+      "next_evidence": "Versioned action and workflow docs.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-058",
+        "S-061",
+        "S-117"
+      ],
+      "related_observation_ids": [
+        "O-001"
+      ]
+    },
+    {
+      "id": "C-002",
+      "domain": "graphs",
+      "claim": "Four coupled graphs are a conceptual decomposition, not four physical stores.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "One graph with multiple edge types",
+        "Several federated metadata services"
+      ],
+      "prediction": "Resources can be correlated with semantic, lineage and execution identifiers.",
+      "falsification": "The decomposition cannot represent a demonstrated cross-domain relation.",
+      "next_evidence": "Resource and action/lineage API schemas.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-061",
+        "S-086",
+        "S-091",
+        "S-124"
+      ],
+      "related_observation_ids": [
+        "O-001"
+      ]
+    },
+    {
+      "id": "C-003",
+      "domain": "loops",
+      "claim": "Five coupled control loops explain the reported system behavior.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Independent control loops without common coordinator",
+        "Additional domain-specific loops"
+      ],
+      "prediction": "Observable outcomes, release states, edge reconciliation and deletion acknowledgements can be related.",
+      "falsification": "A demonstrated loop cannot fit the abstraction without unsupported assumptions.",
+      "next_evidence": "Public delivery, lifecycle and offline contracts.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-052",
+        "S-061",
+        "S-085",
+        "S-113"
+      ],
+      "related_observation_ids": [
+        "O-001",
+        "O-004",
+        "O-005"
+      ]
+    },
+    {
+      "id": "C-004",
+      "domain": "ontology",
+      "claim": "Logical semantics and physical object representations should be modeled separately.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "A tightly bound single backend",
+        "A logical layer with multiple independently implemented backends"
+      ],
+      "prediction": "Schema changes and serving representation versions can differ.",
+      "falsification": "Applicable documentation establishes inseparable logical and physical lifecycle.",
+      "next_evidence": "Versioned Ontology and object-backend documentation.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-061",
+        "S-099",
+        "S-103"
+      ],
+      "related_observation_ids": [
+        "O-001",
+        "O-002"
+      ]
+    },
+    {
+      "id": "C-005",
+      "domain": "entity-resolution",
+      "claim": "Semantic mapping and identity resolution are reported parts of onboarding operational entities.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Deterministic mapping only",
+        "Customer-specific probabilistic matching"
+      ],
+      "prediction": "Public interfaces expose mapping and identity matching boundaries.",
+      "falsification": "A scope-matched primary source excludes separate identity resolution.",
+      "next_evidence": "Public mapping and entity resolution contracts.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-061",
+        "S-084"
+      ],
+      "related_observation_ids": [
+        "O-001"
+      ]
+    },
+    {
+      "id": "C-006",
+      "domain": "indexing",
+      "claim": "Funnel is hypothesized as a semantic-to-physical materialization coordinator.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Independent per-backend indexers",
+        "A control-plane scheduler delegating compilation"
+      ],
+      "prediction": "Versioned changes can be related to materialization updates.",
+      "falsification": "Public protocol shows Funnel does not coordinate these changes in the claimed scope.",
+      "next_evidence": "Versioned troubleshooting and service contract.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-100",
+        "S-101",
+        "S-102",
+        "S-103"
+      ],
+      "related_observation_ids": [
+        "O-002"
+      ]
+    },
+    {
+      "id": "C-007",
+      "domain": "backend",
+      "claim": "OSv2 is described as an object-backend generation with separate indexing/query concerns.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "One integrated engine with separated interfaces",
+        "Federated physical engines"
+      ],
+      "prediction": "Index and query states have different observable contracts.",
+      "falsification": "Applicable primary contract denies or contradicts the separation.",
+      "next_evidence": "OSv2 documentation and version-specific boundaries.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-098",
+        "S-099",
+        "S-103"
+      ],
+      "related_observation_ids": [
+        "O-002"
+      ]
+    },
+    {
+      "id": "C-008",
+      "domain": "highbury",
+      "claim": "Highbury is reported as a physical backend identity; its storage engine is unknown.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Dedicated storage engine",
+        "Service abstraction over another engine"
+      ],
+      "prediction": "A public resource/type identifier can coexist with distinct indexing or query state.",
+      "falsification": "Applicable primary documentation establishes a different identity or scope.",
+      "next_evidence": "Versioned backend identity and resource type evidence.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-098",
+        "S-099",
+        "S-103"
+      ],
+      "related_observation_ids": [
+        "O-002"
+      ]
+    },
+    {
+      "id": "C-009",
+      "domain": "cutover",
+      "claim": "Index replacement can use independently versioned active/replacement representations.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Atomic pointer swap",
+        "Scoped dual-read or phased routing"
+      ],
+      "prediction": "Public transition states show active and replacement pipelines before cutover.",
+      "falsification": "A precise same-version contract rules out simultaneous representations.",
+      "next_evidence": "Documented pipeline migration transitions and recovery.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-098",
+        "S-100",
+        "S-101",
+        "S-102",
+        "S-103"
+      ],
+      "related_observation_ids": [
+        "O-002"
+      ]
+    },
+    {
+      "id": "C-010",
+      "domain": "query",
+      "claim": "Capability routing and resource scheduling are distinct analytical responsibilities.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "One scheduler/planner process",
+        "Distributed routers and compute-specific schedulers"
+      ],
+      "prediction": "Plan choice and queue/permit state are separately observable.",
+      "falsification": "Applicable primary evidence shows no distinct planning or scheduling decision.",
+      "next_evidence": "Query interfaces, scheduling documentation and patent applicability.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-106",
+        "S-107",
+        "S-119"
+      ],
+      "related_observation_ids": []
+    },
+    {
+      "id": "C-011",
+      "domain": "optimizer",
+      "claim": "A sample-based cost model is a candidate optimizer mechanism, not demonstrated production behavior.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Rule-based routing",
+        "Statistics-based cost model without sampling"
+      ],
+      "prediction": "Public trace or documentation identifies sample estimates affecting plan selection.",
+      "falsification": "A versioned primary source excludes sampled costing for defined query path.",
+      "next_evidence": "Patent family and independent deployment-specific public docs.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-035",
+        "S-036",
+        "S-037",
+        "S-038",
+        "S-039",
+        "S-040",
+        "S-041",
+        "S-042",
+        "S-043",
+        "S-044",
+        "S-045",
+        "S-046",
+        "S-047",
+        "S-048",
+        "S-049",
+        "S-050",
+        "S-107"
+      ],
+      "related_observation_ids": []
+    },
+    {
+      "id": "C-012",
+      "domain": "transport",
+      "claim": "Specialized transports with distinct consistency domains are a plausible reconstruction.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Shared broker with adapters",
+        "Multiple brokers and RPC"
+      ],
+      "prediction": "Different public contracts expose different ordering and recovery guarantees.",
+      "falsification": "Same-scope evidence establishes a single guaranteed ordering and transaction domain.",
+      "next_evidence": "Versioned stream, RPC and workflow contracts.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-070",
+        "S-102",
+        "S-110"
+      ],
+      "related_observation_ids": [
+        "O-002",
+        "O-005"
+      ]
+    },
+    {
+      "id": "C-013",
+      "domain": "streams",
+      "claim": "Partitioned streams and checkpointed processing are reported as observable mechanisms.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Alternative stateful stream processor",
+        "Batch replay with change logs"
+      ],
+      "prediction": "Versioned stream interfaces expose offsets and recovery state.",
+      "falsification": "Applicable evidence rules out the named mechanism in that scope.",
+      "next_evidence": "Published streaming interface, OSS and release docs.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-070",
+        "S-102",
+        "S-103"
+      ],
+      "related_observation_ids": [
+        "O-002"
+      ]
+    },
+    {
+      "id": "C-014",
+      "domain": "rpc",
+      "claim": "Conjure/Dialogue are reported as typed RPC mechanisms.",
+      "status": "HYPOTHESIS",
+      "source_verification": "NO_PUBLIC_POINTER",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Alternative protocol for some services",
+        "Generated client over other transport"
+      ],
+      "prediction": "Public contract/client code identifies typed requests and errors.",
+      "falsification": "Verified code shows the claim does not apply to specified boundary.",
+      "next_evidence": "Public OSS repositories and versioned API examples.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [],
+      "related_observation_ids": []
+    },
+    {
+      "id": "C-015",
+      "domain": "agent",
+      "claim": "An agent can be represented as versioned permissioned actor using operational tools.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Standalone orchestration service with remote ontology adapters",
+        "Mostly stateless model invocations with persisted traces"
+      ],
+      "prediction": "Version/session identities, action permissions and tool traces correlate.",
+      "falsification": "Applicable source establishes incompatible version/identity behavior.",
+      "next_evidence": "Agent/session/tool documentation.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-054",
+        "S-077",
+        "S-108",
+        "S-109"
+      ],
+      "related_observation_ids": [
+        "O-003"
+      ]
+    },
+    {
+      "id": "C-016",
+      "domain": "memory",
+      "claim": "No single generic long-term agent memory mechanism is established.",
+      "status": "UNKNOWN",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Ontology-backed memory",
+        "External retrieval",
+        "Session-only persistence",
+        "Hybrid memory"
+      ],
+      "prediction": "Public contracts would distinguish write, retrieval, lifecycle and session boundaries.",
+      "falsification": "A scope-matched primary description establishes a specific generic mechanism.",
+      "next_evidence": "Versioned memory API or implementation documentation.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-075",
+        "S-076",
+        "S-112"
+      ],
+      "related_observation_ids": []
+    },
+    {
+      "id": "C-017",
+      "domain": "security",
+      "claim": "Identity and authorization enter query and allowed-action semantics.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Central authorization service",
+        "Per-domain authorization with common policy inputs"
+      ],
+      "prediction": "Allowed query/tool results differ across documented authorization contexts.",
+      "falsification": "Applicable contract proves authorization is absent on a particular claimed boundary.",
+      "next_evidence": "Public policy, filter and action authorization specifications.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-054",
+        "S-061",
+        "S-065",
+        "S-122",
+        "S-123"
+      ],
+      "related_observation_ids": [
+        "O-001",
+        "O-003"
+      ]
+    },
+    {
+      "id": "C-018",
+      "domain": "versions",
+      "claim": "A version lattice is an abstraction for independently advancing resources.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Global coordinated epochs",
+        "Independent per-resource version vectors"
+      ],
+      "prediction": "Public APIs expose independently varying schema/data/agent/release versions.",
+      "falsification": "An applicable primary contract enforces one global version for all represented resources.",
+      "next_evidence": "Versioned resource and schema contracts.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-088",
+        "S-092",
+        "S-098",
+        "S-099"
+      ],
+      "related_observation_ids": []
+    },
+    {
+      "id": "C-019",
+      "domain": "delivery",
+      "claim": "Desired/reported deployment state is a candidate model for release control.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Central rollout controller",
+        "Hierarchical reconciliation agents"
+      ],
+      "prediction": "Public release/deployment state exposes promotion or rollback distinctions.",
+      "falsification": "A scope-matched contract disproves desired/reported reconciliation.",
+      "next_evidence": "Apollo public delivery and state descriptions.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-012",
+        "S-013",
+        "S-052",
+        "S-088"
+      ],
+      "related_observation_ids": [
+        "O-004"
+      ]
+    },
+    {
+      "id": "C-020",
+      "domain": "edge",
+      "claim": "Local state plus deltas and reconciliation are a working model for offline behavior.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Server-log replay",
+        "Peer conflict resolution",
+        "Manual import"
+      ],
+      "prediction": "Offline/online documentation distinguishes pending local effects and reconciliation.",
+      "falsification": "Applicable source shows no local mutation or reconciliation for the claimed mode.",
+      "next_evidence": "Public offline semantics and conflict examples.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-004",
+        "S-087",
+        "S-113",
+        "S-114"
+      ],
+      "related_observation_ids": [
+        "O-005"
+      ]
+    },
+    {
+      "id": "C-021",
+      "domain": "lifecycle",
+      "claim": "Distributed retention/deletion acknowledgement is a candidate lifecycle abstraction.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Central orchestrator",
+        "Independent handlers with periodic reconciliation"
+      ],
+      "prediction": "Public procedures identify deletion/retention status and dependent resources.",
+      "falsification": "A scope-matched contract contradicts distributed acknowledgement.",
+      "next_evidence": "Public retention and lineage documentation.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-085",
+        "S-086",
+        "S-120"
+      ],
+      "related_observation_ids": []
+    },
+    {
+      "id": "C-022",
+      "domain": "organization",
+      "claim": "Deployment friction may feed reusable primitives and coordinated releases.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Top-down roadmap only",
+        "Mixed decentralized feedback"
+      ],
+      "prediction": "Dated public engineering histories connect field requirements with reusable capabilities.",
+      "falsification": "A specific proposed historical causal chain is contradicted by dated provenance.",
+      "next_evidence": "Public engineering accounts/release chronology.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-055",
+        "S-096"
+      ],
+      "related_observation_ids": []
+    },
+    {
+      "id": "C-023",
+      "domain": "consistency",
+      "claim": "The architecture may have multiple distinct consistency domains rather than a global ACID boundary.",
+      "status": "HYPOTHESIS",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Shared transaction broker for a subset",
+        "Strong per-domain guarantees with asynchronous linkage"
+      ],
+      "prediction": "Published contracts distinguish stream ordering, version checks and reconciliation.",
+      "falsification": "Primary evidence establishes global atomicity across the claimed full scope.",
+      "next_evidence": "Cross-domain consistency/transaction docs.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-061",
+        "S-100",
+        "S-101",
+        "S-102",
+        "S-103",
+        "S-113"
+      ],
+      "related_observation_ids": [
+        "O-001",
+        "O-002",
+        "O-005"
+      ]
+    },
+    {
+      "id": "C-024",
+      "domain": "model routing",
+      "claim": "Dynamic model routing/fallback is unproven in the generic production path.",
+      "status": "UNKNOWN",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
+      "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
+      "alternatives": [
+        "Pinned per-session model",
+        "Static configured fallback",
+        "Dynamic policy router"
+      ],
+      "prediction": "Published versioned configuration or fallback traces distinguish alternatives.",
+      "falsification": "Direct scoped documentation establishes one mechanism.",
+      "next_evidence": "Public model gateway and capability contracts.",
+      "provenance": "Prior private research synthesis; underlying archive withheld from public release",
+      "public_source_ids": [
+        "S-054",
+        "S-074",
+        "S-097"
+      ],
+      "related_observation_ids": []
+    }
+  ]
+}

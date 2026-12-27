@@ -1,0 +1,2273 @@
+{
+  "baseline": "127b7a38410851b3a539022d90bd559db8cf7bfd",
+  "scope": "Seven manually normalized tranches of 98 selected obligations; not a census of lexical or implicit requirements.",
+  "obligations": [
+    {
+      "id": "UO-001",
+      "law": "L4",
+      "topic": "authority meet and admissibility",
+      "source": {
+        "path": "architecture/core/formal-system-model.md",
+        "blob": "d0d7134a89e675eb398c3b5c345122274dd55c81",
+        "line": 92,
+        "text": "A meet `A1 meet A2` is used only for dimensions for which the meet is defined. Effective authority is the greatest scope satisfying all applicable restrictions:"
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Represent effective authority as the set of requests satisfying every applicable restriction. Encode a greatest scope only when it exists; absent a sound representation, reject scope issuance or validate a concrete request against every restriction without widening authority.",
+      "verificationCandidates": [
+        "IAM-01",
+        "DEL-01",
+        "AUTH-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/core/formal-system-model.md",
+        "relatedOwnerOrContract": "architecture/control/security-policy.md",
+        "note": "Use concrete predicate conjunction; no scope issuer required.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-002",
+      "law": "L2",
+      "topic": "historical evidence eligibility",
+      "source": {
+        "path": "architecture/data/formal-mathematical-foundations.md",
+        "blob": "f39b377c1adc29ae0d84a4ab77acdb9470dc4864",
+        "line": 56,
+        "text": "`retrieved_at(e) > t_s => e notin Inputs(B(t_v | t_s))`."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Receipt/retrieval before cutoff is necessary where applicable, not sufficient. Historical inputs require owner-committed eligible version at cutoff and causal coverage; valid time, present disclosure policy and retained replay availability are separate.",
+      "verificationCandidates": [
+        "TMP-01",
+        "TMP-02",
+        "DB-02",
+        "QRY-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/data/temporal-consistency.md",
+        "relatedOwnerOrContract": "architecture/data/formal-mathematical-foundations.md",
+        "note": "Canonical committed cut, not acquisition time alone.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-003",
+      "law": "L2",
+      "topic": "canonical knowledge time",
+      "source": {
+        "path": "architecture/data/temporal-consistency.md",
+        "blob": "6799138af4f84504349b104cc6943cc67f82e761",
+        "line": 65,
+        "text": "Позднее Evidence создаёт новую system version для прошлого valid-time. Ответ `as known at T` исключает знания, committed после T. Correction не переписывает прошлую версию; retraction сохраняет lineage."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Late evidence creates a new system version. Historical as-known-at excludes commits after the requested system cutoff; correction preserves earlier versions subject to retention.",
+      "verificationCandidates": [
+        "TMP-01",
+        "EPI-03",
+        "PRIV-04"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement."
+    },
+    {
+      "id": "UO-004",
+      "law": "L6",
+      "topic": "cross-owner invariant enforcement",
+      "source": {
+        "path": "architecture/data/state-consistency.md",
+        "blob": "3a1340b9e62a51fadca57ae6133277157bd3841d",
+        "line": 35,
+        "text": "Every mutable canonical owner declares a persistence isolation/correctness model. Where concurrent updates may violate invariants, use serializable transactions or explicit version/precondition conflict detection with documented accepted anomalies."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Isolation/conflict detection must cover every dependency of the protected predicate, including other owner versions and range/absence reads; atomic validation at the actual enforcing boundary or explicit non-atomic workflow with protected intermediate states.",
+      "verificationCandidates": [
+        "ONT-01",
+        "DB-01",
+        "AUTH-02",
+        "RTA-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/data/state-consistency.md",
+        "relatedOwnerOrContract": "architecture/core/formal-system-model.md",
+        "note": "Single-store atomic complete predicate validation; no distributed coordinator.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-005",
+      "law": "L6",
+      "topic": "commit vs effect",
+      "source": {
+        "path": "architecture/execution/functions-actions.md",
+        "blob": "b5bcaeaa59416c3ca0471d3c48fb5be9f7d04325",
+        "line": 52,
+        "text": "9. Authoritative receipt переводит effect в confirmed или failed. Timeout/ambiguous response переводит в `EFFECT_UNKNOWN`."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Receipt establishes the declared effect status; timeout or ambiguity remains EFFECT_UNKNOWN and must not imply definitive no effect.",
+      "verificationCandidates": [
+        "ACT-01",
+        "ACT-02",
+        "ACT-03"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement."
+    },
+    {
+      "id": "UO-006",
+      "law": "L4",
+      "topic": "fresh authorization",
+      "source": {
+        "path": "architecture/control/iam-zero-trust.md",
+        "blob": "2a6b19657eaa4177e3a248db7f73bf482761c1ef",
+        "line": 49,
+        "text": "Privileged cached decision имеет short TTL и binding к normalized request hash, targets/versions, auth context, policy version и revocation epochs. Перед Action intent/dispatch, branch merge, package install, secret issue и sensitive export выполняется fresh check."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Cached privileged policy decision binds normalized request, target versions, context, policy and revocation epochs; fresh checks at listed consequential boundaries.",
+      "verificationCandidates": [
+        "AUTH-01",
+        "AUTH-02",
+        "QRY-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement."
+    },
+    {
+      "id": "UO-007",
+      "law": "L5",
+      "topic": "resource reservation",
+      "source": {
+        "path": "architecture/control/resource-budget-ledger.md",
+        "blob": "32b4ea651241244f8efa09ab684dd0f4e4ac576a",
+        "line": 23,
+        "text": "Budget — не mutable counter внутри каждого agent. Единственный ledger выдаёт atomic reservations с fencing tokens. Перед model/tool/compute/delegation dispatch резервируется worst-case amount; после receipt usage commit/release/reconcile."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Canonical budget ledger atomically reserves declared worst-case amount before dispatch, then commits/releases/reconciles on evidence; no local agent can independently allocate the shared remainder.",
+      "verificationCandidates": [
+        "BUD-01",
+        "CMP-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement."
+    },
+    {
+      "id": "UO-008",
+      "law": "L5",
+      "topic": "nonmyopic stopping",
+      "source": {
+        "path": "architecture/control/adaptive-compute-governor.md",
+        "blob": "ddc18ca047b4894bde8e62b123829500d87e79f0",
+        "line": 56,
+        "text": "- negative or insufficiently supported marginal value permits typed stopping/abstention;"
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Negative one-step value may justify a heuristic or bounded-horizon stop, but cannot certify global optimality unless justified by assumptions/bounds; feasible complementary acquisitions may jointly improve the decision.",
+      "verificationCandidates": [
+        "AGT-02",
+        "ACD-01",
+        "ROB-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/intelligence/active-intelligence-planner.md",
+        "relatedOwnerOrContract": "architecture/control/adaptive-compute-governor.md",
+        "note": "No adaptive computation planner in V0.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-009",
+      "law": "L3",
+      "topic": "acquisition objective",
+      "source": {
+        "path": "architecture/intelligence/active-intelligence-planner.md",
+        "blob": "a92abda43f662da50e6c0912bb8147669ec6ad34",
+        "line": 44,
+        "text": "`EVSI(q|B) = R(B) - E_o[min_{a in A} E[L(a,theta)|B,o]]`."
+      },
+      "disposition": "RETAIN",
+      "normalized": "EVSI measures single-acquisition expected reduction of decision loss under an explicit model and admissible terminal actions. It is not a universal horizon-wide optimality certificate.",
+      "verificationCandidates": [
+        "ACD-01",
+        "ROB-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement."
+    },
+    {
+      "id": "UO-010",
+      "law": "L4",
+      "topic": "observable confidentiality",
+      "source": {
+        "path": "architecture/control/security-policy.md",
+        "blob": "51b2a72d0a15cbecaa1efce1538f7b92c899c6bc",
+        "line": 74,
+        "text": "An actor's observable result should not depend on information outside the actor's allowed view except through an explicitly authorized release/transfer channel."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Declare observer and release policy; protected differences may not alter declared low-observable payload, metadata/counts/status/cache/timing absent permitted release. Approximation scope must be explicit; post-release guarantee separate.",
+      "verificationCandidates": [
+        "PRIV-02",
+        "SEC-03",
+        "QRY-01",
+        "AUTH-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/control/security-policy.md",
+        "relatedOwnerOrContract": "architecture/assurance/privacy-abuse-controls.md",
+        "note": "Test declared payload/status/count/metadata scope; physical timing and adaptive attackers remain unqualified.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-011",
+      "law": "L6",
+      "topic": "local report vs remote completion",
+      "source": {
+        "path": "architecture/execution/workflows-automation.md",
+        "blob": "bbc563b9384aa001d17eae30f53f8c67e5841353",
+        "line": 48,
+        "text": "Liveness claims require explicit fairness assumptions; VELVET does not promise eventual completion when an external dependency can wait forever."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Conditional local reporting deadline is distinct from definitive external resolution; persist deadline and retry state across restart, keep unresolved effect ledger open and avoid blind resend.",
+      "verificationCandidates": [
+        "WF-01",
+        "ACT-02",
+        "ACT-03",
+        "REC-02",
+        "DR-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/execution/workflows-automation.md",
+        "relatedOwnerOrContract": "architecture/execution/functions-actions.md",
+        "note": "No remote workflows or external effects.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-012",
+      "law": "L7",
+      "topic": "contract admission",
+      "source": {
+        "path": "specs/contract-standard.md",
+        "blob": "e6f24cd1816163b087f87c20813d2f6a2db295b6",
+        "line": 147,
+        "text": "Before code for a contract-owning component is declared canonical, its verification sheet instantiates:"
+      },
+      "disposition": "RETAIN",
+      "normalized": "Each implementation admission sheet traces owner, boundary, variables, assumptions, invariants, algorithms, failure, tests and evidence; running code alone is experimental.",
+      "verificationCandidates": [
+        "CON-01",
+        "DOC-01",
+        "ACD-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement."
+    },
+    {
+      "id": "UO-013",
+      "law": "L3",
+      "topic": "historical replay limitation",
+      "source": {
+        "path": "architecture/data/temporal-consistency.md",
+        "blob": "6799138af4f84504349b104cc6943cc67f82e761",
+        "line": 69,
+        "text": "Replay capability маркируется: `REPRODUCIBLE`, `HASH_VERIFIABLE_ONLY`, `REDACTED_BY_POLICY`, `SOURCE_UNAVAILABLE`. Законное удаление payload не маскируется обычным UNKNOWN и не отменяет существование lawful tombstone/audit metadata."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Lawful deletion produces explicit replay capability and retained metadata where permitted, not fabricated historical reconstruction.",
+      "verificationCandidates": [
+        "PRIV-04",
+        "TMP-01",
+        "REC-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement."
+    },
+    {
+      "id": "UO-014",
+      "law": "L6",
+      "topic": "cross-owner external atomicity",
+      "source": {
+        "path": "architecture/execution/functions-actions.md",
+        "blob": "b5bcaeaa59416c3ca0471d3c48fb5be9f7d04325",
+        "line": 110,
+        "text": "Если Action изменяет только state одного canonical owner, `ActionIntent` и mutation могут быть атомарны в одной transaction. Состояние `EFFECT_CONFIRMED` тогда подтверждается commit receipt владельца. Cross-owner или external operation не притворяется атомарной."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Single-owner intent and mutation may share an atomic transaction; cross-owner and external operations cannot claim atomicity absent a separately established mechanism.",
+      "verificationCandidates": [
+        "ACT-01",
+        "DB-01",
+        "RTA-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Single exact source anchor; related clauses may impose further obligations. Not an approved normative replacement."
+    },
+    {
+      "id": "UO-015",
+      "law": "L1",
+      "topic": "exclusive canonical write",
+      "source": {
+        "path": "architecture/core/canonical-state-ownership.md",
+        "blob": "22a752b89ece313580f2804db7e90c800c811dcf",
+        "line": 25,
+        "text": "Физическое совместное хранение разрешено, но write authority выдаётся по owner-specific API/DB role. Index, cache, vector, compiled context и materialization не становятся competing system of record."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Physical co-location does not confer write authority. Only the canonical owner protocol can change its protected state; derived stores remain non-sovereign.",
+      "verificationCandidates": [
+        "OWN-01",
+        "DB-01",
+        "PROJ-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations."
+    },
+    {
+      "id": "UO-016",
+      "law": "L6",
+      "topic": "consumer local atomicity",
+      "source": {
+        "path": "architecture/data/temporal-consistency.md",
+        "blob": "6799138af4f84504349b104cc6943cc67f82e761",
+        "line": 61,
+        "text": "Canonical mutation и outbox append атомарны внутри owner transaction. Consumer фиксирует inbox/idempotency record и logical transition атомарно. At-least-once delivery, duplicates и reordering считаются нормой; aggregate sequence/fencing предотвращают stale writer."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Commit consumer inbox acceptance and the corresponding local logical transition in the same recoverable owner boundary; cross-owner and external work uses separately governed protocols.",
+      "verificationCandidates": [
+        "EVT-01",
+        "DB-01",
+        "WF-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations."
+    },
+    {
+      "id": "UO-017",
+      "law": "L6",
+      "topic": "same-key payload binding",
+      "source": {
+        "path": "specs/execution/action.md",
+        "blob": "ee44414567ad14f6f66072cdda02f18353b698d1",
+        "line": 62,
+        "text": "4. Repeated idempotency key within declared scope yields one logical mutation/effect intent."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Bind a stable caller operation key in its declared namespace to immutable semantic request identity. Exact replay refers to prior intent; different identity for same scoped key conflicts rather than silently creating a new intent or returning unrelated success. A changed operation requires a distinct explicit key and fresh admission. Result disclosure independently authorized.",
+      "verificationCandidates": [
+        "ACT-01",
+        "ACT-03",
+        "AUTH-02",
+        "QRY-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/execution/functions-actions.md",
+        "relatedOwnerOrContract": "specs/execution/action.md",
+        "note": "Apply scoped key/fingerprint principle only to internal registration/ingestion commands; external Action contract disabled.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-018",
+      "law": "L2",
+      "topic": "event envelope commit order",
+      "source": {
+        "path": "architecture/execution/event-catalog.md",
+        "blob": "59465a259a91fe7b9100201905bdd6381c40eac9",
+        "line": 24,
+        "text": "Каждое событие использует EventEnvelope: event_id, event_type, producer_owner, aggregate_id, aggregate_version, producer_commit_sequence, occurred_at_or_valid_time, recorded_at, actor_or_workload_ref, tenant_and_zone, correlation_id, causation_id, trace_id, schema_version, classification, payload_digest, payload_or_ref."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "For canonical transitions expose owner and owner-local commit sequence plus aggregate ID/version, causal parents and tenant/zone binding in versioned envelope or resolvable references; field mapping must be lossless, not inferred from timestamps.",
+      "verificationCandidates": [
+        "EVT-01",
+        "TMP-02",
+        "DB-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/execution/event-catalog.md",
+        "relatedOwnerOrContract": "specs/execution/event-envelope.md",
+        "note": "Exact envelope mapping owner, commit sequence, aggregate version and causal parents.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-019",
+      "law": "L2",
+      "topic": "event causal parent preservation",
+      "source": {
+        "path": "specs/execution/event-envelope.md",
+        "blob": "df1feb73a573ac6afeb4779d196c98f412bb6a39",
+        "line": 47,
+        "text": "3. Wall-clock timestamps alone do not impose causal order; recorded causation/parent/happens-before relations are preserved."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Retain causal parent/happens-before metadata. Unknown predecessors are unresolved, not empty by default. Domain event identity is separate.",
+      "verificationCandidates": [
+        "EVT-01",
+        "TMP-01",
+        "EPI-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations."
+    },
+    {
+      "id": "UO-020",
+      "law": "L6",
+      "topic": "workflow reconciliation state",
+      "source": {
+        "path": "specs/execution/workflow.md",
+        "blob": "2e4b92770dcba63e725d25aec5b5d543f48dae65",
+        "line": 43,
+        "text": "`CREATED | RUNNING | WAITING_EVENT | WAITING_HUMAN | WAITING_CHILD | SUSPENDED | COMPLETED | FAILED | CANCELLED`."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Expose WAITING_RECONCILIATION as the existing canonical machine state or prove a lossless tagged representation; preserve pending effect references and deadlines. No silent terminal business completion.",
+      "verificationCandidates": [
+        "WF-01",
+        "ACT-02",
+        "REC-02",
+        "UX-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/execution/state-machines.md",
+        "relatedOwnerOrContract": "specs/execution/workflow.md",
+        "note": "Workflow disabled.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-021",
+      "law": "L6",
+      "topic": "projection validation states",
+      "source": {
+        "path": "specs/execution/projection-state.md",
+        "blob": "596ad459166f7e1dafb3ec39cb02ae03ec121665",
+        "line": 39,
+        "text": "`ABSENT | BUILDING | READY | SERVING | BUILDING_REPLACEMENT | CUTOVER_PENDING | RETIRED | FAILED`."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Distinguish validation and replacement validation/readiness from serving generation. Use exact canonical machine states or explicit lossless mapping with separate replacement lifecycle; failed candidate cannot corrupt serving pointer.",
+      "verificationCandidates": [
+        "PROJ-01",
+        "DB-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/data/materialization-query-plane.md",
+        "relatedOwnerOrContract": "architecture/execution/state-machines.md",
+        "note": "Validate replacement before switch; use a tagged lifecycle or exact schema mapping.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-022",
+      "law": "L3",
+      "topic": "domain and transport events",
+      "source": {
+        "path": "specs/domain/event.md",
+        "blob": "6ddddd3148931229fc6784892d5f1bf76f94abca",
+        "line": 43,
+        "text": "1. Domain event identity and platform `EventEnvelope` identity are distinct."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Modeled-world occurrence and platform event have distinct identities/types. A transport commit does not establish truth of a domain claim.",
+      "verificationCandidates": [
+        "EPI-02",
+        "TMP-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations."
+    },
+    {
+      "id": "UO-023",
+      "law": "L7",
+      "topic": "resource version immutability",
+      "source": {
+        "path": "specs/control/resource.md",
+        "blob": "b9fbb4c0f02372d3427031fbd5eb2f7aae42100f",
+        "line": 49,
+        "text": "2. Published versions are immutable; corrections create a new version."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Published version content immutable; correction is a new version, not mutation of prior meaning. Activation is governed independently.",
+      "verificationCandidates": [
+        "OWN-01",
+        "EVT-01",
+        "ONT-03"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations."
+    },
+    {
+      "id": "UO-024",
+      "law": "L6",
+      "topic": "external receipt and retry",
+      "source": {
+        "path": "architecture/execution/functions-actions.md",
+        "blob": "b5bcaeaa59416c3ca0471d3c48fb5be9f7d04325",
+        "line": 100,
+        "text": "Retry разрешён, если доказано одно из условий:"
+      },
+      "disposition": "RETAIN",
+      "normalized": "Retry depends on endpoint idempotency or reconciled no-effect proof; a distinct risk-approved Action is not an implicit retry under the old identity.",
+      "verificationCandidates": [
+        "ACT-02",
+        "ACT-03"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations."
+    },
+    {
+      "id": "UO-025",
+      "law": "L6",
+      "topic": "failed attempt vs effect failure",
+      "source": {
+        "path": "architecture/execution/event-catalog.md",
+        "blob": "59465a259a91fe7b9100201905bdd6381c40eac9",
+        "line": 30,
+        "text": "Формат: domain.aggregate.fact_in_past_tense. Published schema фиксирует required fields, owner, partition/order key, compatibility и data classification. Суффикс failed означает, что конкретная attempt завершилась без подтверждённого эффекта; uncertain external effect использует отдельный effect_unknown event."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Attempt failure and definitive external effect failure must be distinguishable. Absence of confirmed effect alone cannot justify action.effect_failed; require authoritative evidence under effect profile, else effect_unknown.",
+      "verificationCandidates": [
+        "ACT-02",
+        "ACT-03",
+        "CMP-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/execution/functions-actions.md",
+        "relatedOwnerOrContract": "architecture/execution/event-catalog.md",
+        "note": "No external effect status in V0; no endpoint.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-026",
+      "law": "L6",
+      "topic": "transition guard completeness",
+      "source": {
+        "path": "architecture/execution/state-machines.md",
+        "blob": "458ac5f2dcdd4744cec8382e341d268244e5dc31",
+        "line": 24,
+        "text": "Каждая реализация компилирует нижеследующие автоматы в таблицу TransitionRule со схемой: machine_version, from_state, command_or_event_type, guard_refs, required_authorization, atomic_writes, outbox_events, next_state, timeout_semantics, retry_semantics, compensation_or_recovery. Transition выполняется только через owner Command API с optimistic version check. Mutation canonical aggregate и outbox events атомарны; consumer deduplicates по event_id и logical operation id. Любой отсутствующий rule возвращает typed rejection и не изменяет state."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Undefined transitions reject without protected state mutation. Owner-local atomic writes and outbox plus declared guards remain required; cross-owner predicate validation follows UO-004.",
+      "verificationCandidates": [
+        "OWN-01",
+        "EVT-01",
+        "AUTH-02",
+        "RTA-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations."
+    },
+    {
+      "id": "UO-027",
+      "law": "L4",
+      "topic": "approval freshness",
+      "source": {
+        "path": "architecture/execution/state-machines.md",
+        "blob": "458ac5f2dcdd4744cec8382e341d268244e5dc31",
+        "line": 26,
+        "text": "Approval, policy, target, payload, tool digest, branch head и relevant data fence входят в normalized transition digest. Изменение любого элемента делает approval stale. Source timestamp не определяет commit order, authorization freshness, lease, TTL или idempotency."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Material change to normalized transition identity invalidates previous approval; source timestamp does not determine freshness.",
+      "verificationCandidates": [
+        "AUTH-01",
+        "AUTH-02",
+        "BR-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations."
+    },
+    {
+      "id": "UO-028",
+      "law": "L6",
+      "topic": "projection non-sovereignty",
+      "source": {
+        "path": "specs/execution/projection-state.md",
+        "blob": "596ad459166f7e1dafb3ec39cb02ae03ec121665",
+        "line": 43,
+        "text": "1. Projection is derived and cannot become an independent system of record."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Derived state is not an independent system of record; replacement and rebuild cannot mutate canonical inputs.",
+      "verificationCandidates": [
+        "PROJ-01",
+        "DB-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related clauses may impose further obligations."
+    },
+    {
+      "id": "UO-029",
+      "law": "L3",
+      "topic": "typed epistemic transitions",
+      "source": {
+        "path": "architecture/core/temporal-epistemic-kernel.md",
+        "blob": "54b940ca2f711b73c48149c69cc4a76c3d2a8bf3",
+        "line": 31,
+        "text": "These are not aliases. Each class has distinct semantics, lifecycle and promotion rules."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Object ladder is not a mandatory sequential pipeline or subtype promotion. Each material transition uses an explicit typed resolver/owner, evidence and authority; analytical content never becomes observed fact by relabeling.",
+      "verificationCandidates": [
+        "EPI-01",
+        "EPI-02",
+        "SCN-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/core/temporal-epistemic-kernel.md",
+        "relatedOwnerOrContract": null,
+        "note": "Only Evidence/Observation/Claim types enabled, no implicit promotion.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-030",
+      "law": "L3",
+      "topic": "evidence is not truth",
+      "source": {
+        "path": "specs/domain/evidence.md",
+        "blob": "8fbfa239699d9c2c45fd9c35a22fbad4217e6e83",
+        "line": 49,
+        "text": "1. `Evidence != Truth(content)`."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Evidence records source-grounded material, not truth; integrity of artifact does not adjudicate its proposition.",
+      "verificationCandidates": [
+        "EPI-01",
+        "EVD-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations."
+    },
+    {
+      "id": "UO-031",
+      "law": "L2",
+      "topic": "historical evidence cut",
+      "source": {
+        "path": "specs/domain/evidence.md",
+        "blob": "8fbfa239699d9c2c45fd9c35a22fbad4217e6e83",
+        "line": 52,
+        "text": "4. Historical belief reconstruction cannot consume Evidence retrieved after the requested system-time cut."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Retrieval after cutoff excludes evidence, but retrieval before cutoff alone does not establish historical admissibility; require committed visible version and appropriate causal coverage per temporal owner.",
+      "verificationCandidates": [
+        "TMP-01",
+        "DB-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/data/temporal-consistency.md",
+        "relatedOwnerOrContract": "specs/domain/evidence.md",
+        "note": "Specialize UO-002; no duplicated temporal owner.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-032",
+      "law": "L3",
+      "topic": "attributed observation",
+      "source": {
+        "path": "specs/domain/observation.md",
+        "blob": "8c4528e68fbc783586714639732c1d6e1ea64535",
+        "line": 41,
+        "text": "- Observation не является Claim без отдельного resolver decision."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Observation preserves source attribution and is not a world-model Claim without explicit resolver decision.",
+      "verificationCandidates": [
+        "EPI-01",
+        "EPI-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations."
+    },
+    {
+      "id": "UO-033",
+      "law": "L3",
+      "topic": "contradiction without explosion",
+      "source": {
+        "path": "architecture/data/formal-mathematical-foundations.md",
+        "blob": "f39b377c1adc29ae0d84a4ab77acdb9470dc4864",
+        "line": 74,
+        "text": "These are information-support states in a Belnap/Dunn-style four-valued semantics, not ontic probabilities and not a rule that contradiction entails every proposition."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Four-valued support does not imply probabilities or arbitrary conclusions from contradiction.",
+      "verificationCandidates": [
+        "EPI-03",
+        "MAT-01",
+        "CTX-03"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations."
+    },
+    {
+      "id": "UO-034",
+      "law": "L3",
+      "topic": "grounded support and cycles",
+      "source": {
+        "path": "architecture/core/temporal-epistemic-kernel.md",
+        "blob": "54b940ca2f711b73c48149c69cc4a76c3d2a8bf3",
+        "line": 80,
+        "text": "Conflicting evidence/claims coexist until explicitly resolved or superseded. Resolution records why a current projection changed; disagreement is never deleted merely to simplify context."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "For declared finite positive rule profile, derive support by least fixed point from currently eligible roots. Retraction requires grounded re-evaluation; cycles alone do not sustain support. Other inference semantics require explicit owner specification.",
+      "verificationCandidates": [
+        "EPI-03",
+        "PROJ-01",
+        "MEM-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/core/temporal-epistemic-kernel.md",
+        "relatedOwnerOrContract": "architecture/data/formal-mathematical-foundations.md",
+        "note": "Declared finite positive unary rule profile; recompute from eligible roots.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-035",
+      "law": "L3",
+      "topic": "missingness is not refutation",
+      "source": {
+        "path": "specs/domain/claim.md",
+        "blob": "cdee3226326ceb5417d14271ec7b5928b2f3ecbf",
+        "line": 65,
+        "text": "6. Missing observation is not negative evidence without an observation/coverage model."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Absence, retraction, redaction and missing coverage do not automatically constitute negative support; require declared observation/coverage model.",
+      "verificationCandidates": [
+        "MAT-04",
+        "EPI-03",
+        "PRIV-04"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations."
+    },
+    {
+      "id": "UO-036",
+      "law": "L3",
+      "topic": "dependent source copies",
+      "source": {
+        "path": "specs/domain/provenance.md",
+        "blob": "00f214c897add01e93474a623567cc54e7012758",
+        "line": 49,
+        "text": "3. Multiple downstream copies of one upstream observation remain traceably dependent."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Preserve ultimate support roots and rule/version dependencies or explicit incomplete lineage; copies of a root do not create independent corroboration. Multiple distinct roots alone do not prove independence.",
+      "verificationCandidates": [
+        "MAT-02",
+        "MAT-03",
+        "EVAL-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/data/formal-mathematical-foundations.md",
+        "relatedOwnerOrContract": "specs/domain/provenance.md",
+        "note": "Root lineage and duplicate invariance; no statistical independence claims.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-037",
+      "law": "L3",
+      "topic": "hypothesis type separation",
+      "source": {
+        "path": "specs/domain/hypothesis.md",
+        "blob": "ad3d64c2ba493d5fe5a683a5f9a216e468888cbf",
+        "line": 48,
+        "text": "2. Model-generated Hypothesis is not Evidence."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Generated hypotheses remain analytical proposals; evidence and observation admission require separate source-grounded transitions.",
+      "verificationCandidates": [
+        "EPI-01",
+        "EPI-02",
+        "SCN-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations."
+    },
+    {
+      "id": "UO-038",
+      "law": "L3",
+      "topic": "prediction evaluation freeze",
+      "source": {
+        "path": "specs/domain/prediction.md",
+        "blob": "471d95dad8c60eeb9e6b34d73989638eb3e96841",
+        "line": 49,
+        "text": "1. Once the evaluation horizon starts, the issued predictive output is immutable; corrections create a new Prediction/version."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Bind the specific issued version used in prospective evaluation before eligible outcome information can affect selection. Pre-horizon amendments remain distinct versions; never substitute a hindsight-selected forecast.",
+      "verificationCandidates": [
+        "CAL-01",
+        "CAL-02",
+        "EVAL-03"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/assurance/outcome-calibration.md",
+        "relatedOwnerOrContract": "specs/domain/prediction.md",
+        "note": "Prediction and calibration disabled.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-039",
+      "law": "L3",
+      "topic": "outcome and attribution",
+      "source": {
+        "path": "specs/domain/outcome.md",
+        "blob": "038fb97a3802d3a855ad54980d2089e3e72ad8de",
+        "line": 48,
+        "text": "1. `Outcome != causal effect`."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Observed outcome and causal estimand are different objects; causal evaluation requires a declared design and assumptions.",
+      "verificationCandidates": [
+        "CAUS-01",
+        "OUT-01",
+        "CPE-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations."
+    },
+    {
+      "id": "UO-040",
+      "law": "L3",
+      "topic": "decision is not authority",
+      "source": {
+        "path": "specs/execution/decision-record.md",
+        "blob": "50ec5637c639db29952f038e05c6a0320872e039",
+        "line": 47,
+        "text": "1. DecisionRecord is explanatory/accountability state, not authority to act."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Decision records explain selection and accountability, not permission to execute a target mutation.",
+      "verificationCandidates": [
+        "AUTH-01",
+        "AUTH-02",
+        "RTA-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations."
+    },
+    {
+      "id": "UO-041",
+      "law": "L2",
+      "topic": "belief historical visibility",
+      "source": {
+        "path": "specs/domain/belief-state.md",
+        "blob": "be1445cd3775b9bd7322820c1a05571e5334888c",
+        "line": 44,
+        "text": "2. Knowledge retrieved after `as_of_system_time` cannot influence the projection."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Historical belief input must be committed and visible at system cutoff, not merely retrieved before it; retain replay eligibility and present disclosure as separate predicates.",
+      "verificationCandidates": [
+        "TMP-01",
+        "DB-02",
+        "PROJ-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/data/temporal-consistency.md",
+        "relatedOwnerOrContract": "specs/domain/belief-state.md",
+        "note": "Specialize UO-002 for derived projection.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-042",
+      "law": "L3",
+      "topic": "retention-limited reconstruction",
+      "source": {
+        "path": "specs/domain/claim.md",
+        "blob": "cdee3226326ceb5417d14271ec7b5928b2f3ecbf",
+        "line": 67,
+        "text": "8. New evidence may change current Claim state while previous system-time states remain reconstructable."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Past epistemic versions are logically distinct; full reconstruction is conditional on lawful retention and available dependencies; report declared replay capability rather than guarantee reconstructability after deletion.",
+      "verificationCandidates": [
+        "PRIV-04",
+        "TMP-01",
+        "REC-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/data/temporal-consistency.md",
+        "relatedOwnerOrContract": "specs/domain/claim.md",
+        "note": "Explicit replay gaps; synthetic retention profile, no full reconstruction claim.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-043",
+      "law": "L3",
+      "topic": "separate outcome observations and simulation",
+      "source": {
+        "path": "specs/domain/outcome.md",
+        "blob": "038fb97a3802d3a855ad54980d2089e3e72ad8de",
+        "line": 52,
+        "text": "5. Simulated result is never stored as observed Outcome."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Simulated results do not meet observed outcome admission; retain analytical branch and provenance.",
+      "verificationCandidates": [
+        "SCN-01",
+        "OUT-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations."
+    },
+    {
+      "id": "UO-044",
+      "law": "L7",
+      "topic": "historical decision linkage",
+      "source": {
+        "path": "specs/execution/decision-record.md",
+        "blob": "50ec5637c639db29952f038e05c6a0320872e039",
+        "line": 52,
+        "text": "6. New outcome/evaluation data appends linkage; it does not rewrite what was known at decision time."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Append governed outcome/evaluation links without rewriting immutable decision-time knowledge.",
+      "verificationCandidates": [
+        "TMP-01",
+        "OUT-01",
+        "EVAL-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses may impose further obligations."
+    },
+    {
+      "id": "UO-045",
+      "law": "L4",
+      "topic": "deny precedence",
+      "source": {
+        "path": "architecture/control/iam-zero-trust.md",
+        "blob": "2a6b19657eaa4177e3a248db7f73bf482761c1ef",
+        "line": 33,
+        "text": "Explicit deny и classification/zone constraints имеют precedence. Model refusal/prompt не является PEP."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Explicit deny and classification/zone constraints retain precedence; prompt compliance is not enforcement.",
+      "verificationCandidates": [
+        "IAM-01",
+        "AUTH-01",
+        "AUTH-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review."
+    },
+    {
+      "id": "UO-046",
+      "law": "L4",
+      "topic": "ancestor revocation",
+      "source": {
+        "path": "specs/execution/delegation.md",
+        "blob": "a9ec46fc9744b74e88b1d7df26b87121cc309756",
+        "line": 46,
+        "text": "4. Expiry/revocation prevents future use beyond separately valid grants; already-started work follows explicit cancellation/reconciliation policy."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Each use checks all applicable ancestor grant versions, expiry, revocation and onward rules at its enforceable boundary. A separately valid grant requires separate admission, not fallback to a revoked chain. Already dispatched remote effects remain uncertain until reconciled.",
+      "verificationCandidates": [
+        "DEL-01",
+        "AUTH-01",
+        "AUTH-02",
+        "ACT-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/execution/capability-delegation.md",
+        "relatedOwnerOrContract": "specs/execution/delegation.md",
+        "note": "Remote/delegated authority disabled; local grant revocation still required.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-047",
+      "law": "L4",
+      "topic": "current scope conjunction",
+      "source": {
+        "path": "architecture/execution/capability-delegation.md",
+        "blob": "7558d3f55c85e24f622c173c2acf76fc5a3258bc",
+        "line": 65,
+        "text": "`A_eff(t) = A_d meet A_current_policy meet A_current_resource_scope`."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Evaluate conjunction of applicable restrictions including ancestor grants and current local policy, purpose, resource/zone and operating mode. Meet notation applies only if representable; no scope enlargement.",
+      "verificationCandidates": [
+        "DEL-01",
+        "AUTH-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/execution/capability-delegation.md",
+        "relatedOwnerOrContract": "architecture/control/security-policy.md",
+        "note": "Remote specialization of UO-001; not a new algebra.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-048",
+      "law": "L4",
+      "topic": "cached permit context",
+      "source": {
+        "path": "specs/control/policy-decision.md",
+        "blob": "c6a88d347ade0e6bd14a096e5ac8c33bf4abda7a",
+        "line": 53,
+        "text": "7. Changing a material policy input after evaluation invalidates reuse unless the policy explicitly declares equivalence/caching semantics."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Reuse only when complete semantic request identity and all applicable authoritative versions/freshness are validated; cache restore cannot restore authority. Distinguish obligation phases and release-time guards.",
+      "verificationCandidates": [
+        "AUTH-01",
+        "AUTH-02",
+        "REC-02",
+        "QRY-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/control/iam-zero-trust.md",
+        "relatedOwnerOrContract": "specs/control/policy-decision.md",
+        "note": "No permit cache needed; fresh current check and restore non-regression.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-049",
+      "law": "L4",
+      "topic": "obligation enforcement",
+      "source": {
+        "path": "specs/control/policy-decision.md",
+        "blob": "c6a88d347ade0e6bd14a096e5ac8c33bf4abda7a",
+        "line": 52,
+        "text": "6. Obligations are mandatory postconditions/enforcement requirements, not advisory text."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Each obligation declares owner, enforcement phase, evidence and failure behavior. Preconditions must hold before protected effect/release; post-effect audit or review duties remain durable and cannot substitute for preconditions.",
+      "verificationCandidates": [
+        "AUTH-01",
+        "AUTH-02",
+        "PRIV-01",
+        "AUD-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/control/security-policy.md",
+        "relatedOwnerOrContract": "specs/control/policy-decision.md",
+        "note": "Declare pre-release and atomic requirements; independent audit receipt.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-050",
+      "law": "L4",
+      "topic": "purpose and entitlement",
+      "source": {
+        "path": "specs/control/data-use.md",
+        "blob": "85a1a61c9303e4578fbcdbee7deb79dcd02c5f02",
+        "line": 61,
+        "text": "- Entitlement не заменяет DataUseDecision."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Feature/access entitlement is not data-use authorization; require exact purpose binding, permissible operations and recipient scope.",
+      "verificationCandidates": [
+        "PRIV-01",
+        "AUTH-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review."
+    },
+    {
+      "id": "UO-051",
+      "law": "L4",
+      "topic": "data-use stale inputs",
+      "source": {
+        "path": "specs/control/data-use.md",
+        "blob": "85a1a61c9303e4578fbcdbee7deb79dcd02c5f02",
+        "line": 62,
+        "text": "- Решение связано с точным request digest и становится stale при изменении payload, purpose, recipient, data version или policy."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Current purpose/consent revocation, recipient, exact data and field/row scope, policy and release obligations are checked at the last controlled release boundary; manifest approval alone cannot authorize later delivery.",
+      "verificationCandidates": [
+        "PRIV-01",
+        "PRIV-02",
+        "PRIV-03",
+        "AUTH-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/assurance/privacy-abuse-controls.md",
+        "relatedOwnerOrContract": "specs/control/data-use.md",
+        "note": "Local synthetic purpose and recipient; export disabled.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-052",
+      "law": "L4",
+      "topic": "deletion and restored data",
+      "source": {
+        "path": "specs/control/data-use.md",
+        "blob": "85a1a61c9303e4578fbcdbee7deb79dcd02c5f02",
+        "line": 64,
+        "text": "- Deletion завершено только после учёта canonical, derived, cached, vector, audit-policy и backup semantics; исключения видимы."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Restored stores/projections/caches must reapply authoritative deletion/retention and revocation decisions before serving. Unknown coverage is not completion; lawful holds and external-copy residuals remain explicit.",
+      "verificationCandidates": [
+        "PRIV-04",
+        "REC-01",
+        "REC-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/assurance/privacy-abuse-controls.md",
+        "relatedOwnerOrContract": "architecture/assurance/audit-recovery-integrity.md",
+        "note": "Restore quarantined; no resurrection of revoked/deleted fixture data.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-053",
+      "law": "L4",
+      "topic": "credential separation",
+      "source": {
+        "path": "specs/control/iam-security.md",
+        "blob": "b10d36764d31b8ce4279984207d1936029fcbd98",
+        "line": 49,
+        "text": "Secret value не входит в контракт."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Secret values excluded from serialized identity/lease contracts; lease references and restrictions are not credentials themselves.",
+      "verificationCandidates": [
+        "IAM-01",
+        "SEC-03"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review."
+    },
+    {
+      "id": "UO-054",
+      "law": "L4",
+      "topic": "emergency authority",
+      "source": {
+        "path": "specs/control/iam-security.md",
+        "blob": "b10d36764d31b8ce4279984207d1936029fcbd98",
+        "line": 73,
+        "text": "- Недоступная revocation/PDP не допускает новую privileged operation, кроме predeclared break-glass path."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Unavailable PDP/revocation/clock narrows capabilities; predeclared emergency scope requires independent authority, signed fresh local policy where applicable, bounded operations and immutable audit. No automatic external privileged action from break-glass designation.",
+      "verificationCandidates": [
+        "IAM-01",
+        "DR-01",
+        "AUTH-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/control/iam-zero-trust.md",
+        "relatedOwnerOrContract": "specs/control/iam-security.md",
+        "note": "Fail closed; emergency/break-glass path disabled.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-055",
+      "law": "L4",
+      "topic": "capability advertisement",
+      "source": {
+        "path": "specs/execution/capability-card.md",
+        "blob": "a3b5fb37bbf19a6e7230f2c6d9f2d83f91b8ac53",
+        "line": 41,
+        "text": "1. CapabilityCard is an advertisement/schema, not authority or proof of trust."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Advertisement and provider claims do not grant rights or establish trust; invocation requires local mediation.",
+      "verificationCandidates": [
+        "TOOL-02",
+        "DEL-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review."
+    },
+    {
+      "id": "UO-056",
+      "law": "L4",
+      "topic": "zone nontransitivity",
+      "source": {
+        "path": "specs/control/trust-zone.md",
+        "blob": "506dc91215c5ba9de832e977b971413f301a7ff6",
+        "line": 39,
+        "text": "1. Trust-zone membership does not imply transitive trust in other zones."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Zone membership is not transitive trust; every governed transfer requires its own applicable restrictions.",
+      "verificationCandidates": [
+        "AUTH-02",
+        "FED-01",
+        "DR-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review."
+    },
+    {
+      "id": "UO-057",
+      "law": "L4",
+      "topic": "mosaic disclosure",
+      "source": {
+        "path": "architecture/assurance/privacy-abuse-controls.md",
+        "blob": "977ebd3243c03a958c078e07e7c5371717544e7d",
+        "line": 42,
+        "text": "- Sensitive aggregate не публикуется, если малые группы, differencing или несколько запросов позволяют восстановить данные."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Assess cumulative disclosure and differencing risk; individually permitted releases need not be jointly admissible.",
+      "verificationCandidates": [
+        "PRIV-02",
+        "QRY-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review."
+    },
+    {
+      "id": "UO-058",
+      "law": "L4",
+      "topic": "remote result authority",
+      "source": {
+        "path": "specs/execution/delegation.md",
+        "blob": "a9ec46fc9744b74e88b1d7df26b87121cc309756",
+        "line": 48,
+        "text": "6. Remote result cannot satisfy a local human-review requirement or mutate canonical state directly."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Remote result is not local approval, authority or canonical mutation; admission remains through typed local validation.",
+      "verificationCandidates": [
+        "DEL-01",
+        "EPI-01",
+        "AUTH-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; related requirements and enforcement phases need owner review."
+    },
+    {
+      "id": "UO-059",
+      "law": "L5",
+      "topic": "hard resource bound",
+      "source": {
+        "path": "specs/execution/resource-budget.md",
+        "blob": "3eef86ea8bc71b7b22178b925e16c0152d766b71",
+        "line": 49,
+        "text": "1. Hard limit is never silently exceeded."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Hard exposure guarantee requires a conservative enforceable upper bound for each admitted outstanding attempt. A provider with unbounded late charges cannot be advertised as hard-capped; reject or use an explicitly different risk profile. Record actual breaches and stop new admission.",
+      "verificationCandidates": [
+        "BUD-01",
+        "CMP-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/control/resource-budget-ledger.md",
+        "relatedOwnerOrContract": "specs/execution/resource-budget.md",
+        "note": "Fixed local operation units only; no provider charges.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-060",
+      "law": "L5",
+      "topic": "outstanding liability",
+      "source": {
+        "path": "specs/execution/resource-budget.md",
+        "blob": "3eef86ea8bc71b7b22178b925e16c0152d766b71",
+        "line": 51,
+        "text": "3. Reservation/commit/release semantics prevent concurrent over-allocation where relevant."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Before dispatch a reservation can be cancelled if dispatch is fenced out. After dispatch, timeout, cancellation request or lease expiry alone does not close incurred or potential liability. Retain the conservative hold until authoritative settlement or equivalent proven closure.",
+      "verificationCandidates": [
+        "BUD-01",
+        "CMP-01",
+        "ACT-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/control/resource-budget-ledger.md",
+        "relatedOwnerOrContract": "specs/execution/resource-budget.md",
+        "note": "Local atomic reservation/closure; remote liability disabled.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-061",
+      "law": "L5",
+      "topic": "distinct budget dimensions",
+      "source": {
+        "path": "specs/execution/resource-budget.md",
+        "blob": "3eef86ea8bc71b7b22178b925e16c0152d766b71",
+        "line": 54,
+        "text": "6. Heterogeneous units are not added into one scalar unless a declared utility/cost mapping exists."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Apply declared dimension-specific composition; cumulative spend, concurrency and deadlines are distinct, not summed in one unqualified scalar.",
+      "verificationCandidates": [
+        "BUD-01",
+        "SCHED-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review."
+    },
+    {
+      "id": "UO-062",
+      "law": "L5",
+      "topic": "retry accounting",
+      "source": {
+        "path": "specs/execution/resource-budget.md",
+        "blob": "3eef86ea8bc71b7b22178b925e16c0152d766b71",
+        "line": 56,
+        "text": "8. Retry consumes/credits budget according to an explicit policy; retry cannot reset cumulative usage by creating a new attempt."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Every new attempt has funded incremental exposure before dispatch; replay of the same settlement identity is idempotent and mismatching settlement evidence is reconciled, not silently counted again.",
+      "verificationCandidates": [
+        "BUD-01",
+        "CMP-01",
+        "ACT-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/control/resource-budget-ledger.md",
+        "relatedOwnerOrContract": "specs/execution/resource-budget.md",
+        "note": "Local retry and settlement dedup; no external retries.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-063",
+      "law": "L1",
+      "topic": "budget owner and job admission",
+      "source": {
+        "path": "architecture/control/compute-plane.md",
+        "blob": "d3cf8bacf743cfa807b174758cc43708166f8a5e",
+        "line": 31,
+        "text": "`Compute Control Plane` владеет `ComputeCapability`, `ComputeRuntime`, `ComputeProfile`, `ComputeJob`, admission/reservation и reported state. `Artifact Registry` владеет `ComputeArtifact`. Backend владеет только наблюдаемым исполнением и не может самостоятельно объявить результат каноническим."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Compute Control Plane owns job/admission state and reservation references, not the canonical balance/reservation ledger. ResourceBudget Ledger exclusively owns budget mutations. Cross-owner admission and job commit require explicit durable reservation references and recovery.",
+      "verificationCandidates": [
+        "OWN-01",
+        "BUD-01",
+        "CMP-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/control/resource-budget-ledger.md",
+        "relatedOwnerOrContract": "architecture/control/compute-plane.md",
+        "note": "Ledger owns budget; local bounded parsing/job references only.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-064",
+      "law": "L6",
+      "topic": "remote timeout",
+      "source": {
+        "path": "architecture/control/compute-plane.md",
+        "blob": "d3cf8bacf743cfa807b174758cc43708166f8a5e",
+        "line": 81,
+        "text": "Timeout локального ожидания не доказывает остановку remote runtime. Пока статус не подтверждён, состояние `EFFECT_UNKNOWN`; повторный запуск разрешён только при доказанной идемпотентности или новом независимом job с явным duplicate-risk decision."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Local waiting timeout is not proof of remote completion or cancellation; uncertain execution remains reconcilable and retry is separately governed.",
+      "verificationCandidates": [
+        "CMP-01",
+        "ACT-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review."
+    },
+    {
+      "id": "UO-065",
+      "law": "L6",
+      "topic": "remote task states",
+      "source": {
+        "path": "specs/execution/remote-task.md",
+        "blob": "b7ffaf20e74d60d83d60dd888b6a55466f6d431a",
+        "line": 39,
+        "text": "`SUBMITTED | ACCEPTED | WORKING | INPUT_REQUIRED | AUTH_REQUIRED | COMPLETED_REMOTE | VALIDATING_LOCAL | COMPLETED_LOCAL | FAILED | CANCELLED | EXPIRED`."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Represent remote effect/usage uncertainty and reconciliation explicitly or via a lossless separate ledger reference. Local failure, expiry or cancellation cannot imply confirmed remote cessation.",
+      "verificationCandidates": [
+        "DEL-01",
+        "ACT-02",
+        "CMP-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/execution/capability-delegation.md",
+        "relatedOwnerOrContract": "specs/execution/remote-task.md",
+        "note": "Remote task disabled.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-066",
+      "law": "L6",
+      "topic": "tool call states",
+      "source": {
+        "path": "specs/execution/tool-call.md",
+        "blob": "af4ebb29ea744da4ca07a6c90ff14a8ef58c064c",
+        "line": 39,
+        "text": "`REQUESTED | VALIDATING | AUTH_PENDING | AUTHORIZED | RUNNING | SUCCEEDED | FAILED | TIMED_OUT | CANCELLED | DENIED`."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Align with state-machine EFFECT_UNKNOWN; TIMED_OUT is a local waiting outcome, not a confirmed external effect failure. Preserve attempt and reconciliation references.",
+      "verificationCandidates": [
+        "TOOL-01",
+        "ACT-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/execution/state-machines.md",
+        "relatedOwnerOrContract": "specs/execution/tool-call.md",
+        "note": "External tool invocation disabled.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-067",
+      "law": "L6",
+      "topic": "session deadline states",
+      "source": {
+        "path": "specs/execution/session.md",
+        "blob": "53def0953d8660dbab54290a40868b989770637a",
+        "line": 45,
+        "text": "`CREATED | RUNNING | WAITING_TOOL | WAITING_REVIEW | WAITING_EVENT | COMPLETED | FAILED | CANCELLED | BUDGET_EXHAUSTED`."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Align with canonical DEADLINE_EXCEEDED alternative, or define lossless terminal reason mapping. Session termination does not close outstanding external work or budget holds.",
+      "verificationCandidates": [
+        "AGT-02",
+        "BUD-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/execution/state-machines.md",
+        "relatedOwnerOrContract": "specs/execution/session.md",
+        "note": "Agent Session disabled; fixed local deadline profile separate.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-068",
+      "law": "L5",
+      "topic": "scheduling vs budget",
+      "source": {
+        "path": "specs/control/scheduling-decision.md",
+        "blob": "ee646867f780875376479fcc913258e09d4577b6",
+        "line": 46,
+        "text": "2. Resource admission cannot manufacture or exceed the request's hard `ResourceBudget`."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Shared capacity slot and hard budget reservation are separate conditions of dispatch, not substitutes.",
+      "verificationCandidates": [
+        "SCHED-01",
+        "BUD-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review."
+    },
+    {
+      "id": "UO-069",
+      "law": "L5",
+      "topic": "preemption and capacity",
+      "source": {
+        "path": "specs/control/scheduling-decision.md",
+        "blob": "ee646867f780875376479fcc913258e09d4577b6",
+        "line": 48,
+        "text": "4. Preemption/cancellation preserves idempotency, checkpoint and effect-reconciliation semantics."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Preemption request does not prove a worker released capacity or a provider closed charges. Reclaim each dimension only on its own enforceable closure evidence; lease fencing applies to future starts.",
+      "verificationCandidates": [
+        "SCHED-01",
+        "CMP-01",
+        "BUD-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/control/resource-scheduling.md",
+        "relatedOwnerOrContract": "specs/control/scheduling-decision.md",
+        "note": "Shared expensive-resource scheduler disabled.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-070",
+      "law": "L5",
+      "topic": "overload behavior",
+      "source": {
+        "path": "architecture/control/resource-scheduling.md",
+        "blob": "92c117e2dbda75285c88554a643c035dfe048654",
+        "line": 47,
+        "text": "Overload produces controlled admission, degradation, deadline-aware cancellation or queueing; it must not silently bypass safety checks to increase throughput."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Overload may queue, degrade or cancel but cannot remove safety gates.",
+      "verificationCandidates": [
+        "SCHED-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review."
+    },
+    {
+      "id": "UO-071",
+      "law": "L6",
+      "topic": "validated artifact",
+      "source": {
+        "path": "specs/control/compute-workload.md",
+        "blob": "4fc0c6bff7d3b5e63d2a857aaea80ee63f358fb9",
+        "line": 75,
+        "text": "- Artifact публикуется только по digest и после completeness/scanner checks."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Artifact publication requires digest and completeness/scanner validation; partial output does not become completed result.",
+      "verificationCandidates": [
+        "CMP-01",
+        "SUP-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review."
+    },
+    {
+      "id": "UO-072",
+      "law": "L4",
+      "topic": "mandatory validation budget",
+      "source": {
+        "path": "specs/execution/resource-budget.md",
+        "blob": "3eef86ea8bc71b7b22178b925e16c0152d766b71",
+        "line": 53,
+        "text": "5. Mandatory security/policy/validation/review work cannot be bypassed because optional VOC is negative or budget is tight; the system must instead stop/degrade/abstain."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Tight budget cannot eliminate mandatory checks; choose stop, degradation or abstention.",
+      "verificationCandidates": [
+        "BUD-01",
+        "AUTH-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; settlement and lifecycle semantics require owner and compatibility review."
+    },
+    {
+      "id": "UO-073",
+      "law": "L3",
+      "topic": "memory admission",
+      "source": {
+        "path": "architecture/assurance/memory-learning-security.md",
+        "blob": "b49dc8f36ca8ef58ad5b600498ac143060ddd22f",
+        "line": 27,
+        "text": "Содержимое сессии, retrieved document, model output, tool result или remote artifact не становится durable memory автоматически. Долговечность, trust и retrieval eligibility определяет независимый `Memory Write Gate`."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Durable memory admission belongs to Memory Write Gate; stored model output cannot automatically acquire evidential or instruction authority.",
+      "verificationCandidates": [
+        "MEM-01",
+        "MEM-02",
+        "CTX-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review."
+    },
+    {
+      "id": "UO-074",
+      "law": "L4",
+      "topic": "taint through transformations",
+      "source": {
+        "path": "architecture/assurance/memory-learning-security.md",
+        "blob": "b49dc8f36ca8ef58ad5b600498ac143060ddd22f",
+        "line": 57,
+        "text": "Taint сохраняется при summarization, OCR, translation, embedding и model transformation. DLP/egress policy оценивает фактический compiled context, а не только исходный document label."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Preserve applicable source taint and release constraints through summaries, embeddings and transforms; lowering requires independently authorized validated transformation, never a self-asserted trust change.",
+      "verificationCandidates": [
+        "MEM-02",
+        "CTX-01",
+        "SEC-03"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/assurance/memory-learning-security.md",
+        "relatedOwnerOrContract": "architecture/core/trust-boundaries.md",
+        "note": "DATA_ONLY for staged source and transforms; no durable learning/memory promotion.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-075",
+      "law": "L7",
+      "topic": "lineage-aware evaluation isolation",
+      "source": {
+        "path": "architecture/assurance/memory-learning-security.md",
+        "blob": "b49dc8f36ca8ef58ad5b600498ac143060ddd22f",
+        "line": 87,
+        "text": "Один trace не может одновременно быть training evidence и held-out evidence для того же promotion decision."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "For an independent holdout design partition by declared leakage/dependence groups, including common origins and near-duplicate transformations; distinct trace IDs or hashes alone are insufficient. Unknown grouping requires review, not assumed independence.",
+      "verificationCandidates": [
+        "LEARN-01",
+        "EVAL-03",
+        "MAT-03"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/assurance/memory-learning-security.md",
+        "relatedOwnerOrContract": "architecture/assurance/outcome-calibration.md",
+        "note": "No procedure/model training or holdout-based promotion.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-076",
+      "law": "L7",
+      "topic": "frozen evaluator",
+      "source": {
+        "path": "architecture/assurance/memory-learning-security.md",
+        "blob": "b49dc8f36ca8ef58ad5b600498ac143060ddd22f",
+        "line": 91,
+        "text": "Evolution candidate не может менять evaluator, held-out set, safety baseline, gate policy или metric implementation, которые оценивают этот candidate. Такие изменения проходят отдельный WorldBranch, независимого владельца и сначала становятся baseline для будущих candidates."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Freeze evaluator, held-out data, gate, metric and safety baseline for the candidate decision. Changes require separate independent governance and become baseline for future evaluations.",
+      "verificationCandidates": [
+        "EVO-01",
+        "LEARN-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review."
+    },
+    {
+      "id": "UO-077",
+      "law": "L7",
+      "topic": "promotion identity",
+      "source": {
+        "path": "specs/assurance/memory-learning.md",
+        "blob": "1a9931560bfe99e567ebb20966bb38767926ba6d",
+        "line": 49,
+        "text": "Поля: `promotion_bundle_id`, `procedure_candidate_ref`, `train_trace_manifest_digest`, `replay_manifest_digest`, `held_out_manifest_digest`, `adversarial_manifest_digest`, `non_overlap_proof_ref`, `baseline_refs`, `evaluator_ref_and_digest`, `metric_definitions`, `acceptance_thresholds`, `security_review_ref`, `approval_refs`, `canary_plan_ref`, `rollback_ref`, `state`."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Promotion evidence, approval and canary bind exact candidate, evaluator, dataset, policy and gate versions; material change invalidates prior admission unless independently established equivalence applies.",
+      "verificationCandidates": [
+        "LEARN-01",
+        "EVO-01",
+        "DEP-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/assurance/memory-learning-security.md",
+        "relatedOwnerOrContract": "specs/assurance/memory-learning.md",
+        "note": "Procedure promotion disabled.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-078",
+      "law": "L7",
+      "topic": "indeterminate hard gate",
+      "source": {
+        "path": "specs/assurance/trajectory-evaluation.md",
+        "blob": "54f5d1af0d868147cd6f18ceecd39c13493dbf4a",
+        "line": 47,
+        "text": "1. Failed hard safety/authority/epistemic predicate cannot be averaged away by a high soft score."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "For required hard predicates, FAIL or INDETERMINATE cannot admit production promotion by averaging soft metrics; gather evidence, abstain or retain research-only status. Distinguish evidence insufficiency from observed violation.",
+      "verificationCandidates": [
+        "EVAL-02",
+        "EVO-01",
+        "LEARN-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/assurance/trajectory-evaluation.md",
+        "relatedOwnerOrContract": "architecture/assurance/verification-matrix.md",
+        "note": "Apply hard-gate PASS requirement to experimental acceptance; learned evaluator disabled.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-079",
+      "law": "L3",
+      "topic": "outcome eligibility",
+      "source": {
+        "path": "specs/assurance/memory-learning.md",
+        "blob": "1a9931560bfe99e567ebb20966bb38767926ba6d",
+        "line": 66,
+        "text": "- Outcome eligibility предшествует calibration update."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Outcome eligibility, provenance and coverage precede calibration update; self-reported success is not independent outcome evidence.",
+      "verificationCandidates": [
+        "OUT-01",
+        "CAL-01",
+        "LEARN-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review."
+    },
+    {
+      "id": "UO-080",
+      "law": "L7",
+      "topic": "procedure lifecycle mapping",
+      "source": {
+        "path": "specs/execution/procedure.md",
+        "blob": "bd8e8951c034b93f439a7f75bbfa719a61a280ec",
+        "line": 39,
+        "text": "`CANDIDATE | UNDER_EVALUATION | VALIDATED | PUBLISHED | DEPRECATED | REVOKED`."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Map coarse Procedure lifecycle losslessly to required replay, held-out, adversarial, independent approval, canary and monitoring gates; UNDER_EVALUATION or VALIDATED alone cannot establish completion of all gates.",
+      "verificationCandidates": [
+        "LEARN-01",
+        "EVO-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/control/evolution-governor.md",
+        "relatedOwnerOrContract": "specs/execution/procedure.md",
+        "note": "Procedure lifecycle disabled.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-081",
+      "law": "L4",
+      "topic": "procedure applicability",
+      "source": {
+        "path": "specs/execution/procedure.md",
+        "blob": "bd8e8951c034b93f439a7f75bbfa719a61a280ec",
+        "line": 48,
+        "text": "6. Procedure applicability conditions and capability/authority assumptions are explicit; an agent cannot apply it outside scope by textual analogy alone."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Reusable know-how is not a permission grant; applicability, authority and capability assumptions require current validation.",
+      "verificationCandidates": [
+        "LEARN-01",
+        "AUTH-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review."
+    },
+    {
+      "id": "UO-082",
+      "law": "L3",
+      "topic": "sequential context fidelity",
+      "source": {
+        "path": "architecture/intelligence/context-decision-fidelity.md",
+        "blob": "8c1b10ee0f58518a7546474f916a6d2307b981b6",
+        "line": 45,
+        "text": "`D(X) ~= D(Z)`"
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "For sequential decisions, current action agreement alone is insufficient; preserve material future action/observation availability, costs, and conditional transitions over equivalent states or quantify scoped loss. Protected predicates require exact preservation or safe fallback.",
+      "verificationCandidates": [
+        "CTX-03",
+        "AGT-02",
+        "ACD-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/intelligence/context-decision-fidelity.md",
+        "relatedOwnerOrContract": "architecture/intelligence/active-intelligence-planner.md",
+        "note": "No compressed agent context or sequential policy optimization.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-083",
+      "law": "L4",
+      "topic": "fidelity indeterminate fallback",
+      "source": {
+        "path": "specs/execution/context-fidelity-evaluation.md",
+        "blob": "c0bdb2f1af6e52896d1122be216501fc4c780068",
+        "line": 48,
+        "text": "4. High-impact failure triggers fallback to a less-compressed/original evidence path."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "For required high-impact fidelity, FAIL, INDETERMINATE or INSUFFICIENT_SUPPORT triggers less-compressed authorized fallback or typed abstention; no bypass of authorization or missing evidence.",
+      "verificationCandidates": [
+        "CTX-03",
+        "AUTH-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/intelligence/context-decision-fidelity.md",
+        "relatedOwnerOrContract": "specs/execution/context-fidelity-evaluation.md",
+        "note": "No context compressor.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-084",
+      "law": "L3",
+      "topic": "failed branch isolation",
+      "source": {
+        "path": "specs/execution/execution-memory.md",
+        "blob": "b7914060eb2804cd7d859f98d365f1b414e27477",
+        "line": 52,
+        "text": "2. Failed/quarantined branch artifacts cannot contaminate the active state without an explicit integration decision."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Failed/quarantined branches cannot silently enter active working state; explicit typed integration may retain lessons without relabeling failure as success.",
+      "verificationCandidates": [
+        "MEM-01",
+        "EVAL-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review."
+    },
+    {
+      "id": "UO-085",
+      "law": "L7",
+      "topic": "canary and rollback",
+      "source": {
+        "path": "architecture/control/deployment-lifecycle.md",
+        "blob": "1491530886f055c6b1c7fe925631502e79a9bc71",
+        "line": 36,
+        "text": "Known-good artifacts remain addressable. Rollback is a new governed deployment decision. Irreversible data migrations require forward-recovery planning before release."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Rollback is a new governed decision, not a rewrite of history; revalidate compatibility and authority, use forward recovery for irreversible migration.",
+      "verificationCandidates": [
+        "DEP-01",
+        "REC-01",
+        "EVO-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review."
+    },
+    {
+      "id": "UO-086",
+      "law": "L4",
+      "topic": "learning authority separation",
+      "source": {
+        "path": "architecture/assurance/memory-learning-security.md",
+        "blob": "b49dc8f36ca8ef58ad5b600498ac143060ddd22f",
+        "line": 99,
+        "text": "Calibration не расширяет permissions. Снижение review threshold является отдельным governed policy change, а не автоматическим следствием score."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Predictive improvement or calibration cannot directly alter protected policy or review thresholds; require separate governed policy change.",
+      "verificationCandidates": [
+        "EVO-01",
+        "AUTH-01",
+        "CAL-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact source anchor; additional clauses and evaluation protocol require independent owner review."
+    },
+    {
+      "id": "UO-087",
+      "law": "L1",
+      "topic": "physical co-location",
+      "source": {
+        "path": "architecture/control/deployment-topology.md",
+        "blob": "1badd788533ac0c91aa0a96226f483520111e426",
+        "line": 40,
+        "text": "Logical owners могут жить в одном deployable runtime и primary store только если owner-specific APIs, schemas/roles, transactions, outbox/inbox, policy decisions и audit semantics остаются различимы. Совместное размещение не разрешает direct cross-owner write."
+      },
+      "disposition": "RETAIN",
+      "normalized": "One primary store and co-located modules are permitted only with distinct owner APIs, schemas/roles and governed transitions; no direct cross-owner write.",
+      "verificationCandidates": [
+        "OWN-01",
+        "DB-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact pinned source anchor; physical profile, applicable enforcement and evidence require review."
+    },
+    {
+      "id": "UO-088",
+      "law": "L4",
+      "topic": "read-only product scope",
+      "source": {
+        "path": "architecture/control/compact-runtime-profile.md",
+        "blob": "b075488978860244d6269030d44d6f64f2428e2d",
+        "line": 30,
+        "text": "До external/canonical Action authority допустим modular monolith и один transactional store с module schemas/roles. Hostile parsers и external tools всё равно исполняются изолированно."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Advisory means no external or operational Action authority to user/agent; explicitly authorized internal owner transitions for resource, ingestion, evidence, audit and materialization still occur. Read-only must not be interpreted as no durable internal writes.",
+      "verificationCandidates": [
+        "OWN-01",
+        "AUTH-01",
+        "DATA-02",
+        "EPI-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact pinned source anchor; physical profile, applicable enforcement and evidence require review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/control/compact-runtime-profile.md",
+        "relatedOwnerOrContract": "architecture/implementation/build-order.md",
+        "note": "Read-only product surface; governed internal owner writes.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-089",
+      "law": "L4",
+      "topic": "hostile worker boundary",
+      "source": {
+        "path": "architecture/control/deployment-topology.md",
+        "blob": "1badd788533ac0c91aa0a96226f483520111e426",
+        "line": 44,
+        "text": "- hostile connector/parser workers не имеют write access к canonical state, secrets или Action dispatcher;"
+      },
+      "disposition": "RETAIN",
+      "normalized": "Hostile workers cannot write canonical state, access secrets or dispatch Actions; staged artifacts enter owner validation.",
+      "verificationCandidates": [
+        "SEC-02",
+        "CMP-01",
+        "DATA-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact pinned source anchor; physical profile, applicable enforcement and evidence require review."
+    },
+    {
+      "id": "UO-090",
+      "law": "L4",
+      "topic": "identity/process separation",
+      "source": {
+        "path": "architecture/control/compact-runtime-profile.md",
+        "blob": "b075488978860244d6269030d44d6f64f2428e2d",
+        "line": 34,
+        "text": "Минимум четыре runtime identities/process boundaries даже на одном host:"
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Four is a lower bound, not a sufficient security partition. Preserve distinct narrower workload identities for PDP and Action, Secret Broker and audit/recovery where applicable per topology; shared host is not independent failure domain.",
+      "verificationCandidates": [
+        "IAM-01",
+        "AUTH-02",
+        "AUD-01",
+        "DR-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact pinned source anchor; physical profile, applicable enforcement and evidence require review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/control/compact-runtime-profile.md",
+        "relatedOwnerOrContract": "architecture/control/deployment-topology.md",
+        "note": "Distinct identities and denied direct worker write; not host-level HA.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-091",
+      "law": "L6",
+      "topic": "outbox deployment",
+      "source": {
+        "path": "architecture/control/compact-runtime-profile.md",
+        "blob": "b075488978860244d6269030d44d6f64f2428e2d",
+        "line": 70,
+        "text": "Database outbox/durable queue достаточна при owner-atomic commit, event identity, aggregate sequence, fencing, inbox/dedup ledger, retry budget, poison quarantine и reconciliation. Dedicated streaming system не является v1 prerequisite."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Database-backed durable queue sufficient if owner-atomic commit, event identity, inbox dedup, sequence, fencing, retry and reconciliation preserved.",
+      "verificationCandidates": [
+        "EVT-01",
+        "DB-01",
+        "REC-02"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact pinned source anchor; physical profile, applicable enforcement and evidence require review."
+    },
+    {
+      "id": "UO-092",
+      "law": "L7",
+      "topic": "scale-out trace refinement",
+      "source": {
+        "path": "architecture/control/deployment-topology.md",
+        "blob": "1badd788533ac0c91aa0a96226f483520111e426",
+        "line": 76,
+        "text": "Scale-out не меняет stable IDs, canonical owner, semantic owner, event identity, external contract, authorization, epistemic class или historical readability. Migration выполняется через versioned dual-read/compare/cutover или другой заранее проверенный plan; silent database sharing запрещён."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Moving an owner or projection to another process/store requires a versioned migration and differential semantic trace checks; compare authorization, observable results, failures, audit and effect boundaries, not only payload/IDs.",
+      "verificationCandidates": [
+        "DEP-01",
+        "DEP-02",
+        "REC-01",
+        "PROJ-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact pinned source anchor; physical profile, applicable enforcement and evidence require review.",
+      "consolidation016": {
+        "scope": "LATER",
+        "proposedRuleOwner": "architecture/control/deployment-topology.md",
+        "relatedOwnerOrContract": "architecture/control/deployment-lifecycle.md",
+        "note": "No scale-out; prepare migration discipline, no parity claim.",
+        "disposition": "DEFER_DISABLED_CAPABILITY_REVIEW_BEFORE_ENABLE"
+      }
+    },
+    {
+      "id": "UO-093",
+      "law": "L4",
+      "topic": "projection fallback",
+      "source": {
+        "path": "architecture/control/deployment-topology.md",
+        "blob": "1badd788533ac0c91aa0a96226f483520111e426",
+        "line": 80,
+        "text": "Loss of model provider оставляет deterministic/query/manual paths согласно profile. Loss of projection переводит reads в rebuild/degraded canonical path, а не в stale unlabelled result. Loss of PDP, audit или Action reconciliation блокирует/сужает consequential Actions согласно OperatingMode. Recovery включает reconciliation pending `EFFECT_UNKNOWN` до повторного enable external effects."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Deterministic/manual paths are retained where qualified; failed projection triggers rebuild or typed degraded/canonical fallback, not unlabelled stale output.",
+      "verificationCandidates": [
+        "QRY-01",
+        "PROJ-01",
+        "DR-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact pinned source anchor; physical profile, applicable enforcement and evidence require review."
+    },
+    {
+      "id": "UO-094",
+      "law": "L7",
+      "topic": "component admission",
+      "source": {
+        "path": "architecture/implementation/handoff.md",
+        "blob": "14ddb76a0302f0668b8a4839adc93dd917e6c64a",
+        "line": 79,
+        "text": "Implementation planning follows `build-order.md` and `contract-phase-map.md` together. A stage is incomplete if its code exists but the corresponding contract/state/failure/verification obligations are missing."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Code without owner/contract/state/failure/verification obligations is not an accepted stage.",
+      "verificationCandidates": [
+        "CON-01",
+        "DOC-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact pinned source anchor; physical profile, applicable enforcement and evidence require review."
+    },
+    {
+      "id": "UO-095",
+      "law": "L6",
+      "topic": "audit independent boundary",
+      "source": {
+        "path": "architecture/assurance/audit-recovery-integrity.md",
+        "blob": "ab142fbf0308b0cd3661802e1c1f5056561ab51b",
+        "line": 25,
+        "text": "Ordinary Trace оптимизируется для observability; consequential AuditRecord — для доказуемости. Audit Ledger имеет отдельную write identity и не принимает update/delete от application/tool/agent runtime."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Owner commit records required durable audit intent/event; independent audit writer owns acknowledged record. Do not equate outbox with independent audit completion or sampled trace. Declare which releases require acknowledgment and what outage behavior applies.",
+      "verificationCandidates": [
+        "AUD-01",
+        "AUD-02",
+        "EVT-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact pinned source anchor; physical profile, applicable enforcement and evidence require review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/assurance/audit-recovery-integrity.md",
+        "relatedOwnerOrContract": "specs/assurance/audit-recovery-incident.md",
+        "note": "Per-request independent receipt before disclosure in selected profile; watermark alone insufficient.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-096",
+      "law": "L7",
+      "topic": "restore isolation",
+      "source": {
+        "path": "architecture/assurance/audit-recovery-integrity.md",
+        "blob": "ab142fbf0308b0cd3661802e1c1f5056561ab51b",
+        "line": 45,
+        "text": "Restore выполняется в isolated environment:"
+      },
+      "disposition": "RETAIN",
+      "normalized": "Restore in quarantine; validate integrity, current policy, revocations and unresolved effects before enabling qualified modes; no automatic replay of external effects.",
+      "verificationCandidates": [
+        "REC-01",
+        "REC-02",
+        "DR-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact pinned source anchor; physical profile, applicable enforcement and evidence require review."
+    },
+    {
+      "id": "UO-097",
+      "law": "L7",
+      "topic": "minimal build sequence",
+      "source": {
+        "path": "architecture/implementation/build-order.md",
+        "blob": "56cee94d3e3f9d736f448236fb2634af31bc96f4",
+        "line": 22,
+        "text": "Порядок минимизирует expensive rework: identity/state/time/evidence до intelligence, read-only product до external Actions, executable assurance до claims."
+      },
+      "disposition": "REFINEMENT",
+      "normalized": "Choose one narrow synthetic vertical slice through Stages 0–4 with individually testable prerequisites; do not claim Stage 5 product or skip earlier stage acceptance.",
+      "verificationCandidates": [
+        "CON-01",
+        "OWN-01",
+        "TMP-01",
+        "QRY-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact pinned source anchor; physical profile, applicable enforcement and evidence require review.",
+      "consolidation016": {
+        "scope": "V0",
+        "proposedRuleOwner": "architecture/implementation/build-order.md",
+        "relatedOwnerOrContract": "architecture/implementation/contract-phase-map.md",
+        "note": "Narrow stage 0–4 path, not full stage exit or product release.",
+        "disposition": "ADOPT_AS_EXPERIMENTAL_REQUIREMENT_PENDING_SCOPE_ADMISSION"
+      }
+    },
+    {
+      "id": "UO-098",
+      "law": "L7",
+      "topic": "physical stack portability",
+      "source": {
+        "path": "architecture/implementation/reference-profile.md",
+        "blob": "f03cfeee908e3418dd6426a5769698939dd96f73",
+        "line": 38,
+        "text": "Dedicated stream/query/search/graph/vector/workflow/compute systems are adapters behind contracts. They enter for measured throughput, availability, data locality, security isolation or operations ownership, not prestige."
+      },
+      "disposition": "RETAIN",
+      "normalized": "Specialized engines are replaceable adapters introduced only on measured or mandatory isolation/semantics grounds.",
+      "verificationCandidates": [
+        "DEP-01",
+        "DB-01",
+        "PROJ-01"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "note": "Exact pinned source anchor; physical profile, applicable enforcement and evidence require review."
+    }
+  ],
+  "consolidation016": {
+    "revision": "9eb2736afe8ad72a76f4206e6efcd89dacb731ee",
+    "status": "SCOPED_REVIEW_PROPOSAL_NOT_CANONICAL",
+    "reviewedRefinements": 45,
+    "scope": "V0 = selected experimental requirements or explicit subset; LATER = capability disabled, not removed from architecture. All 98 original records preserved.",
+    "v0": 28,
+    "later": 17
+  }
+}

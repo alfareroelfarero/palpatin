@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "edition": "2026-12-27",
+  "evidence_cutoff": "2026-08-23",
+  "publication_scope": "PUBLIC_RESEARCH_ONLY",
+  "private_corpus_included": false,
+  "models": [
+    {
+      "path": "research/unified-core-authority-model.mjs",
+      "sha256": "b28d4c36e7cb9b896db1c1feaf65dda4aff79d5a3387b908d848673caf5f5475"
+    },
+    {
+      "path": "research/unified-core-bounded-model.mjs",
+      "sha256": "cd3d69647922d7eeffc3f21bf002a220c648feb47189482a0cb483dd1dd089d9"
+    },
+    {
+      "path": "research/unified-core-composition-model.mjs",
+      "sha256": "35dda01a7a1188c54d032a7afe563e0f79e9cc203e83650df679081c4d0b22b4"
+    },
+    {
+      "path": "research/unified-core-contract-model.mjs",
+      "sha256": "5b2feae31c1ab3ce01d27276c2fa989b1906bb9050abf2ca5068bcd7b99dae87"
+    },
+    {
+      "path": "research/unified-core-epistemic-model.mjs",
+      "sha256": "ba620980ff6c93cfa47ee11dc1972a54ea01d6a32050c31745ac25cf7894cd62"
+    },
+    {
+      "path": "research/unified-core-evolution-model.mjs",
+      "sha256": "84fc77fadff9b098f53369f695304efd552624d9f3fe6430ab9d1175833262bc"
+    },
+    {
+      "path": "research/unified-core-geometry-model.mjs",
+      "sha256": "b49058d9445d47e8672d1c8e6715e595798d4508a7b938534396622ff44c4bf0"
+    },
+    {
+      "path": "research/unified-core-independence-model.mjs",
+      "sha256": "a609a906d82188c9862cdb0142f57fc2392abd7059416d8d03dcc46c0edc28b1"
+    },
+    {
+      "path": "research/unified-core-intelligence-model.mjs",
+      "sha256": "8c11236880f23172253c18dbe1df2f4eb3bd2ce049419c5731e32d8fc4b67be3"
+    },
+    {
+      "path": "research/unified-core-joint-model.mjs",
+      "sha256": "1452798c2bd452a5fb0621963fa40d08394df65e098852cfa38260a78fa2bf97"
+    },
+    {
+      "path": "research/unified-core-liveness-model.mjs",
+      "sha256": "7e2b74afae83698a640ed57be18cfa806c7bbc1d954f6bd91ca1509abdc0554e"
+    },
+    {
+      "path": "research/unified-core-normalization-model.mjs",
+      "sha256": "b8ca3bdbae153ef0cc0310669981079f4aaff960834ef67d85ef799390a834e6"
+    },
+    {
+      "path": "research/unified-core-optimization-model.mjs",
+      "sha256": "336773ffa76d39926b21809c4dff46d6ee01a1c88a4b6567533dfc403cdd7cd0"
+    },
+    {
+      "path": "research/unified-core-physical-model.mjs",
+      "sha256": "7f512f7d23f583e2f001cda96613b713a5d78aa7c37b93485f3842e872a1104c"
+    },
+    {
+      "path": "research/unified-core-privacy-model.mjs",
+      "sha256": "76a83ec284ae648c9fe7a36d8a1fcb23c2aad43b212ba962d1c0ca91a005ebd5"
+    },
+    {
+      "path": "research/unified-core-readset-model.mjs",
+      "sha256": "c95f3320396bf4ab6144fde1b70e7a75fd38ccd7b0ac199e7aa0011476d29296"
+    },
+    {
+      "path": "research/unified-core-resource-model.mjs",
+      "sha256": "23fc478ef613b4f1a60aa05e4271f57c2ad4509510ebb053798479dd993abfb7"
+    },
+    {
+      "path": "research/unified-core-run-suite.mjs",
+      "sha256": "c6755a48c21475473d2d3bbe0ff789e0f98161e111bfb84f6e4bb6aa188c5a16"
+    }
+  ],
+  "replay": {
+    "path": "evidence/model-replay-local.json",
+    "sha256": "09f83000ef33049dc194010c41b7ef45cdf8a3c8ee4f13ba7e5b22559f0a6904",
+    "node_version": "v24.24.0",
+    "matched_prior_parsed_outputs": true
+  },
+  "public_source_count": 126,
+  "observations_count": 5
+}
