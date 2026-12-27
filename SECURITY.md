@@ -1,5 +1,7 @@
 # Политика безопасности PALPATINE
 
+> **Public research scope:** no deployable target system or access to Palantir infrastructure is included. The implementation-oriented controls below apply solely to the independent reference architecture. Report research publication/privacy errors privately to the repository owner. Do not probe a third-party system on the basis of any model.
+
 <!-- PALPATINE-DIRECT-PASSPORT -->
 ## Паспорт security-документа
 

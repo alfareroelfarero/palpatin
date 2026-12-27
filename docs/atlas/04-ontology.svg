@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="718" viewBox="0 0 1200 718" role="img" aria-labelledby="title description">
+<title id="title">Ontology: public boundary vs reconstruction</title><desc id="description">Published concepts are shown in blue; inferred physical arrangements are shown in amber.. O-001 describes language, engine and tooling; O-002 describes OSv2 indexing. Private engine topology remains unknown..</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#62748A"/></marker><marker id="bluearrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#2061A8"/></marker></defs>
+<rect width="1200" height="718" rx="16" fill="#F5F7FA"/>
+<rect x="0" y="0" width="1200" height="8" fill="#2061A8"/>
+<text x="44" y="37" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#536477">PALPATINE / ARCHITECTURAL ATLAS / 04</text>
+<text x="44" y="80" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0" fill="#162333">Ontology: public boundary vs reconstruction</text>
+<text x="44" y="111" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#536477">Published concepts are shown in blue; inferred physical arrangements are shown in amber.</text>
+<line x1="44" y1="129" x2="1156" y2="129" stroke="#CCD5DE" stroke-width="1" />
+<text x="48" y="156" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.7" fill="#536477">OBSERVED PUBLIC CONCEPTS  /  O-001</text>
+<rect x="48" y="172" width="258" height="94" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="61" y="192" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="177.0" y="223.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Data</text>
+<text x="177.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Semantic inputs</text>
+<rect x="330" y="172" width="258" height="94" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="343" y="192" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="459.0" y="223.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Logic</text>
+<text x="459.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Functions</text>
+<rect x="612" y="172" width="258" height="94" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="625" y="192" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="741.0" y="223.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Actions</text>
+<text x="741.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Operations</text>
+<rect x="894" y="172" width="258" height="94" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="907" y="192" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="1023.0" y="223.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Security</text>
+<text x="1023.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Permission scope</text>
+<rect x="48" y="302" width="1104" height="96" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="61" y="322" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="600.0" y="354.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Ontology language · engine · toolchain</text>
+<text x="600.0" y="380.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Published conceptual distinction; no private topology implied</text>
+<path d="M177 266 L177 302" fill="none" stroke="#2061A8" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#bluearrow)"/>
+<path d="M459 266 L459 302" fill="none" stroke="#2061A8" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#bluearrow)"/>
+<path d="M741 266 L741 302" fill="none" stroke="#2061A8" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#bluearrow)"/>
+<path d="M1023 266 L1023 302" fill="none" stroke="#2061A8" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#bluearrow)"/>
+<text x="48" y="433" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.7" fill="#536477">PROPOSED PHYSICAL READING  /  C-004–C-007</text>
+<rect x="48" y="450" width="340" height="104" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="61" y="470" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="218.0" y="506.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Logical semantics</text>
+<text x="218.0" y="532.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Types / mappings</text>
+<rect x="430" y="450" width="340" height="104" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="443" y="470" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="600.0" y="506.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Materialization</text>
+<text x="600.0" y="532.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Versioned representations</text>
+<rect x="812" y="450" width="340" height="104" rx="11" fill="#EDF0F3" stroke="#5C6978" stroke-width="1.8" stroke-dasharray="7 5"/>
+<text x="825" y="470" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#5C6978">U</text>
+<text x="982.0" y="506.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Physical state</text>
+<text x="982.0" y="532.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Engine and atomicity unresolved</text>
+<path d="M388 502 L430 502" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<path d="M770 502 L812 502" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="48" y="576" width="1104" height="52" rx="11" fill="#FFFFFF" stroke="#5C6978" stroke-width="1.5" />
+<text x="64" y="596" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="0" fill="#5C6978">Boundary</text>
+<text x="64" y="616" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#162333">An architectural concept does not identify a database, transaction protocol or hidden engine.</text>
+<line x1="44" y1="632" x2="1156" y2="632" stroke="#CCD5DE" stroke-width="1" />
+<rect x="45" y="645" width="17" height="17" rx="3" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.3" />
+<text x="70" y="659" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#2061A8">PUBLIC OBSERVATION</text>
+<rect x="242" y="645" width="17" height="17" rx="3" fill="#FFF0D8" stroke="#936009" stroke-width="1.3" />
+<text x="267" y="659" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#936009">HYPOTHESIS</text>
+<rect x="375" y="645" width="17" height="17" rx="3" fill="#EDF0F3" stroke="#5C6978" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="400" y="659" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#5C6978">UNKNOWN</text>
+<rect x="484" y="645" width="17" height="17" rx="3" fill="#E5F4EE" stroke="#156A52" stroke-width="1.3" />
+<text x="509" y="659" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#156A52">REFERENCE MODEL</text>
+<text x="45" y="692" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#536477">O-001 describes language, engine and tooling; O-002 describes OSv2 indexing. Private engine topology remains unknown.</text>
+</svg>

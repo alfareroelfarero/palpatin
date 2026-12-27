@@ -1,5 +1,7 @@
 # Индекс архитектуры PALPATINE
 
+> **Research scope / Граница исследования:** this index is the independent PALPATINE reference design. Its implementation-ready terminology refers to that proposed design only, not to Palantir or a deliverable product. For the public investigation begin with [the visual atlas](../docs/ATLAS.md), [reconstruction](../reconstruction/README.md) and [repository map](../docs/REPOSITORY_MAP.md).
+
 <!-- PALPATINE-DIRECT-PASSPORT -->
 ## Паспорт документа
 

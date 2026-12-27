@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740" role="img" aria-labelledby="title description">
+<title id="title">From the world to governed action</title><desc id="description">A loop from external world through data, semantic mapping, ontology, decisions, actions and outcome.. Conceptual reconstruction · C-001, C-004, C-015, C-017, C-023 · O-001–O-003 constrain only public interfaces..</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#62748A"/></marker><marker id="bluearrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#2061A8"/></marker></defs>
+<rect width="1200" height="740" rx="16" fill="#F5F7FA"/>
+<rect x="0" y="0" width="1200" height="8" fill="#2061A8"/>
+<text x="44" y="37" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#536477">PALPATINE / ARCHITECTURAL ATLAS / 01</text>
+<text x="44" y="80" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0" fill="#162333">From the world to governed action</text>
+<text x="44" y="111" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#536477">A single reading model of the platform — not a discovered deployment topology.</text>
+<line x1="44" y1="129" x2="1156" y2="129" stroke="#CCD5DE" stroke-width="1" />
+<rect x="48" y="164" width="258" height="112" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="61" y="184" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="177.0" y="224.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">External world</text>
+<text x="177.0" y="250.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Sources and events</text>
+<rect x="330" y="164" width="258" height="112" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="343" y="184" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="459.0" y="224.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Connectivity</text>
+<text x="459.0" y="250.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Ingest / observe</text>
+<rect x="612" y="164" width="258" height="112" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="625" y="184" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="741.0" y="224.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Data &amp; compute</text>
+<text x="741.0" y="250.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Persist / transform</text>
+<rect x="894" y="164" width="258" height="112" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="907" y="184" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="1023.0" y="224.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Semantic mapping</text>
+<text x="1023.0" y="250.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Resolve / classify</text>
+<path d="M306 220 L330 220" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<path d="M588 220 L612 220" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<path d="M870 220 L894 220" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="894" y="326" width="258" height="115" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="907" y="346" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="1023.0" y="375.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Operational</text>
+<text x="1023.0" y="399.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">ontology</text>
+<text x="1023.0" y="425.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Objects / links / actions</text>
+<path d="M1023 276 L1023 326" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="612" y="326" width="258" height="115" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="625" y="346" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="741.0" y="387.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Query &amp; authority</text>
+<text x="741.0" y="413.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Visible state</text>
+<rect x="330" y="326" width="258" height="115" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="343" y="346" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="459.0" y="387.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Human / agent</text>
+<text x="459.0" y="413.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Decision proposal</text>
+<rect x="48" y="326" width="258" height="115" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="61" y="346" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="177.0" y="387.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Governed action</text>
+<text x="177.0" y="413.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Effect / outcome</text>
+<path d="M894 383 L870 383" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<path d="M612 383 L588 383" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<path d="M330 383 L306 383" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<path d="M48 383 L30 383 L30 220 L48 220" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="48" y="471" width="1104" height="74" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.5" />
+<text x="64" y="496" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="0" fill="#936009">CROSS-CUTTING CONCERNS — analytical decomposition</text>
+<text x="64" y="522" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#162333">Identity &amp; permissions  ·  versions &amp; lineage  ·  execution &amp; delivery  ·  retention &amp; reconciliation</text>
+<rect x="48" y="558" width="1104" height="76" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.5" />
+<text x="64" y="583" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="0" fill="#2061A8">PUBLIC ANCHORS  O-001 / O-002 / O-003</text>
+<text x="64" y="609" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#162333">Ontology concepts, Funnel indexing and pro-code agent interfaces are documented; the complete topology is not.</text>
+<line x1="44" y1="654" x2="1156" y2="654" stroke="#CCD5DE" stroke-width="1" />
+<rect x="45" y="667" width="17" height="17" rx="3" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.3" />
+<text x="70" y="681" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#2061A8">PUBLIC OBSERVATION</text>
+<rect x="242" y="667" width="17" height="17" rx="3" fill="#FFF0D8" stroke="#936009" stroke-width="1.3" />
+<text x="267" y="681" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#936009">HYPOTHESIS</text>
+<rect x="375" y="667" width="17" height="17" rx="3" fill="#EDF0F3" stroke="#5C6978" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="400" y="681" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#5C6978">UNKNOWN</text>
+<rect x="484" y="667" width="17" height="17" rx="3" fill="#E5F4EE" stroke="#156A52" stroke-width="1.3" />
+<text x="509" y="681" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#156A52">REFERENCE MODEL</text>
+<text x="45" y="714" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#536477">Conceptual reconstruction · C-001, C-004, C-015, C-017, C-023 · O-001–O-003 constrain only public interfaces.</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="752" viewBox="0 0 1200 752" role="img" aria-labelledby="title description">
+<title id="title">OSv2 and Funnel indexing</title><desc id="description">Documented orchestration, then a clearly separate set of candidate mechanisms.. O-002 · C-006–C-009 · U-01, U-02, U-04. The replacement and crash semantics are unverified..</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#62748A"/></marker><marker id="bluearrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#2061A8"/></marker></defs>
+<rect width="1200" height="752" rx="16" fill="#F5F7FA"/>
+<rect x="0" y="0" width="1200" height="8" fill="#2061A8"/>
+<text x="44" y="37" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#536477">PALPATINE / ARCHITECTURAL ATLAS / 05</text>
+<text x="44" y="80" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0" fill="#162333">OSv2 and Funnel indexing</text>
+<text x="44" y="111" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#536477">Documented orchestration, then a clearly separate set of candidate mechanisms.</text>
+<line x1="44" y1="129" x2="1156" y2="129" stroke="#CCD5DE" stroke-width="1" />
+<text x="48" y="156" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.7" fill="#536477">PUBLISHED INDEXING INTERFACE  /  O-002</text>
+<rect x="48" y="174" width="320" height="110" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="61" y="194" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="208.0" y="233.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Batch pipeline</text>
+<text x="208.0" y="259.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Documented</text>
+<rect x="440" y="174" width="320" height="110" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="453" y="194" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="600.0" y="233.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Streaming pipeline</text>
+<text x="600.0" y="259.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Documented</text>
+<rect x="832" y="174" width="320" height="110" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="845" y="194" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="992.0" y="233.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Direct datasource</text>
+<text x="992.0" y="259.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Alternative for writes</text>
+<rect x="48" y="320" width="712" height="100" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="61" y="340" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="404.0" y="374.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Object Data Funnel</text>
+<text x="404.0" y="400.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Pipeline orchestration</text>
+<path d="M208 320 L208 284" fill="none" stroke="#2061A8" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#bluearrow)"/>
+<path d="M600 320 L600 284" fill="none" stroke="#2061A8" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#bluearrow)"/>
+<rect x="832" y="320" width="320" height="100" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="845" y="340" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="992.0" y="374.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Ontology updates</text>
+<text x="992.0" y="400.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Documented options</text>
+<path d="M760 370 L832 370" fill="none" stroke="#2061A8" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#bluearrow)"/>
+<path d="M992 284 L992 320" fill="none" stroke="#2061A8" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#bluearrow)"/>
+<text x="48" y="451" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.7" fill="#536477">COMPETING INTERNAL MECHANISMS  /  C-009</text>
+<rect x="48" y="471" width="340" height="106" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="61" y="491" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="218.0" y="528.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Active / replacement</text>
+<text x="218.0" y="554.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Version-scoped cutover</text>
+<rect x="430" y="471" width="340" height="106" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="443" y="491" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="600.0" y="528.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Scoped routing</text>
+<text x="600.0" y="554.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Alternative transition</text>
+<rect x="812" y="471" width="340" height="106" rx="11" fill="#EDF0F3" stroke="#5C6978" stroke-width="1.8" stroke-dasharray="7 5"/>
+<text x="825" y="491" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#5C6978">U</text>
+<text x="982.0" y="528.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Crash / ACK boundary</text>
+<text x="982.0" y="554.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Highbury internals unknown</text>
+<rect x="48" y="597" width="1104" height="58" rx="11" fill="#FFFFFF" stroke="#5C6978" stroke-width="1.5" />
+<text x="64" y="617" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="0" fill="#5C6978">Discriminator</text>
+<text x="64" y="637" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#162333">Look for versioned public recovery and transition contracts; don&#x27;t infer an engine from its name.</text>
+<line x1="44" y1="666" x2="1156" y2="666" stroke="#CCD5DE" stroke-width="1" />
+<rect x="45" y="679" width="17" height="17" rx="3" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.3" />
+<text x="70" y="693" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#2061A8">PUBLIC OBSERVATION</text>
+<rect x="242" y="679" width="17" height="17" rx="3" fill="#FFF0D8" stroke="#936009" stroke-width="1.3" />
+<text x="267" y="693" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#936009">HYPOTHESIS</text>
+<rect x="375" y="679" width="17" height="17" rx="3" fill="#EDF0F3" stroke="#5C6978" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="400" y="693" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#5C6978">UNKNOWN</text>
+<rect x="484" y="679" width="17" height="17" rx="3" fill="#E5F4EE" stroke="#156A52" stroke-width="1.3" />
+<text x="509" y="693" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#156A52">REFERENCE MODEL</text>
+<text x="45" y="726" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#536477">O-002 · C-006–C-009 · U-01, U-02, U-04. The replacement and crash semantics are unverified.</text>
+</svg>

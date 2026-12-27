@@ -1,5 +1,7 @@
 # EWTAR — Evidence-Weighted Temporal Architectural Reconstruction
 
+> **Visual method:** [EWTAR feedback loop](../docs/ATLAS.md#10--ewtar) and [worked index-replacement hypothesis](../docs/ATLAS.md#11--worked-hypothesis). These schematics illustrate the method rather than provide additional evidence.
+
 **Метод доказательно-взвешенной временной реконструкции архитектуры.**
 
 Ниже — авторская операциональная редакция методологии для повторного исследования иных закрытых систем. Исходные приватные обсуждения не являются частью публичной публикации.

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="718" viewBox="0 0 1200 718" role="img" aria-labelledby="title description">
+<title id="title">Peering is not proof of offline merge</title><desc id="description">Public cross-enrollment synchronization versus a separate candidate offline model.. O-005 describes cross-enrollment peering. C-020, U-09 concern unverified local storage and conflict resolution..</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#62748A"/></marker><marker id="bluearrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#2061A8"/></marker></defs>
+<rect width="1200" height="718" rx="16" fill="#F5F7FA"/>
+<rect x="0" y="0" width="1200" height="8" fill="#2061A8"/>
+<text x="44" y="37" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#536477">PALPATINE / ARCHITECTURAL ATLAS / 08</text>
+<text x="44" y="80" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0" fill="#162333">Peering is not proof of offline merge</text>
+<text x="44" y="111" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#536477">Public cross-enrollment synchronization versus a separate candidate offline model.</text>
+<line x1="44" y1="129" x2="1156" y2="129" stroke="#CCD5DE" stroke-width="1" />
+<text x="48" y="156" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.7" fill="#536477">DOCUMENTED CROSS-ENROLLMENT PEERING  /  O-005</text>
+<rect x="48" y="175" width="340" height="116" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="61" y="195" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="218.0" y="237.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Enrollment A</text>
+<text x="218.0" y="263.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Object / link types</text>
+<rect x="430" y="175" width="340" height="116" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="443" y="195" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="600.0" y="237.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Peer connection</text>
+<text x="600.0" y="263.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">RID translation / mapping</text>
+<rect x="812" y="175" width="340" height="116" rx="11" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.8" />
+<text x="825" y="195" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#2061A8">O</text>
+<text x="982.0" y="237.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Enrollment B</text>
+<text x="982.0" y="263.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Mapped objects / links</text>
+<path d="M388 233 L430 233" fill="none" stroke="#2061A8" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#bluearrow)"/>
+<path d="M770 233 L812 233" fill="none" stroke="#2061A8" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#bluearrow)"/>
+<text x="48" y="340" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.7" fill="#536477">CANDIDATE OFFLINE CONTROL LOOP  /  C-020</text>
+<rect x="48" y="356" width="258" height="108" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="61" y="376" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="177.0" y="414.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Local subset</text>
+<text x="177.0" y="440.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Versioned state</text>
+<rect x="330" y="356" width="258" height="108" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="343" y="376" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="459.0" y="414.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Offline action</text>
+<text x="459.0" y="440.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Tentative effect</text>
+<rect x="612" y="356" width="258" height="108" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="625" y="376" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="741.0" y="414.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Reconnect</text>
+<text x="741.0" y="440.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Delta or replay</text>
+<rect x="894" y="356" width="258" height="108" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="907" y="376" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="1023.0" y="414.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Reconcile</text>
+<text x="1023.0" y="440.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Conflict outcome</text>
+<path d="M306 410 L330 410" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<path d="M588 410 L612 410" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<path d="M870 410 L894 410" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="48" y="504" width="1104" height="104" rx="11" fill="#EDF0F3" stroke="#5C6978" stroke-width="1.8" stroke-dasharray="7 5"/>
+<text x="61" y="524" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#5C6978">U</text>
+<text x="600.0" y="560.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">UNKNOWN: local merge algorithm</text>
+<text x="600.0" y="586.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Server authority, peer merge, or version conflict with explicit manual review</text>
+<line x1="44" y1="632" x2="1156" y2="632" stroke="#CCD5DE" stroke-width="1" />
+<rect x="45" y="645" width="17" height="17" rx="3" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.3" />
+<text x="70" y="659" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#2061A8">PUBLIC OBSERVATION</text>
+<rect x="242" y="645" width="17" height="17" rx="3" fill="#FFF0D8" stroke="#936009" stroke-width="1.3" />
+<text x="267" y="659" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#936009">HYPOTHESIS</text>
+<rect x="375" y="645" width="17" height="17" rx="3" fill="#EDF0F3" stroke="#5C6978" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="400" y="659" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#5C6978">UNKNOWN</text>
+<rect x="484" y="645" width="17" height="17" rx="3" fill="#E5F4EE" stroke="#156A52" stroke-width="1.3" />
+<text x="509" y="659" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#156A52">REFERENCE MODEL</text>
+<text x="45" y="692" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#536477">O-005 describes cross-enrollment peering. C-020, U-09 concern unverified local storage and conflict resolution.</text>
+</svg>

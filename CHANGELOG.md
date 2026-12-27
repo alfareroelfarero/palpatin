@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1 — 2026-12-27 — Architecture Atlas
+
+- Reworked the public entry into an international English overview and a full Russian overview.
+- Added thirteen deterministic, editable SVG block diagrams with source/claim/unknown IDs, scope notes and accessible alternatives.
+- Added an atlas, reader's guide, glossary, repository map and a reproducible presentation validator.
+- Clarified research versus independent reference design throughout the primary section indexes and contribution/security guidance.
+- Preserved all original model sources, claim/evidence records and substantive formal contracts. No private archival material added; no hypotheses promoted.
+
 ## 1.0 — 2026-12-27 — Public research edition
 
 - Published the consolidated EWTAR research methodology and architectural reconstruction.

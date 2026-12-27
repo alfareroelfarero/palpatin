@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title description">
+<title id="title">Formal verification: what was actually tested</title><desc id="description">Independent finite mathematical experiments; no execution of Palantir&#x27;s production system.. 17 model scripts plus runner · evidence/model-replay-local.json · research/REPRODUCTION.md · bounded scope only..</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#62748A"/></marker><marker id="bluearrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#2061A8"/></marker></defs>
+<rect width="1200" height="760" rx="16" fill="#F5F7FA"/>
+<rect x="0" y="0" width="1200" height="8" fill="#2061A8"/>
+<text x="44" y="37" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#536477">PALPATINE / ARCHITECTURAL ATLAS / 12</text>
+<text x="44" y="80" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0" fill="#162333">Formal verification: what was actually tested</text>
+<text x="44" y="111" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#536477">Independent finite mathematical experiments; no execution of Palantir&#x27;s production system.</text>
+<line x1="44" y1="129" x2="1156" y2="129" stroke="#CCD5DE" stroke-width="1" />
+<rect x="48" y="163" width="258" height="118" rx="11" fill="#E5F4EE" stroke="#156A52" stroke-width="1.8" />
+<text x="61" y="183" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#156A52">M</text>
+<text x="177.0" y="226.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Assumptions</text>
+<text x="177.0" y="252.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Finite domains</text>
+<rect x="330" y="163" width="258" height="118" rx="11" fill="#E5F4EE" stroke="#156A52" stroke-width="1.8" />
+<text x="343" y="183" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#156A52">M</text>
+<text x="459.0" y="226.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Enumerate</text>
+<text x="459.0" y="252.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">States / transitions</text>
+<rect x="612" y="163" width="258" height="118" rx="11" fill="#E5F4EE" stroke="#156A52" stroke-width="1.8" />
+<text x="625" y="183" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#156A52">M</text>
+<text x="741.0" y="226.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Compare oracle</text>
+<text x="741.0" y="252.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Check properties</text>
+<rect x="894" y="163" width="258" height="118" rx="11" fill="#E5F4EE" stroke="#156A52" stroke-width="1.8" />
+<text x="907" y="183" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#156A52">M</text>
+<text x="1023.0" y="226.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Record results</text>
+<text x="1023.0" y="252.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Pass / counterexample</text>
+<path d="M306 222 L330 222" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<path d="M588 222 L612 222" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<path d="M870 222 L894 222" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="48" y="320" width="340" height="130" rx="11" fill="#E5F4EE" stroke="#156A52" stroke-width="1.8" />
+<text x="61" y="340" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#156A52">M</text>
+<text x="218.0" y="379.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">196,608</text>
+<text x="218.0" y="405.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Epistemic comparisons</text>
+<text x="218.0" y="425.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">0 oracle mismatches</text>
+<rect x="430" y="320" width="340" height="130" rx="11" fill="#E5F4EE" stroke="#156A52" stroke-width="1.8" />
+<text x="443" y="340" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#156A52">M</text>
+<text x="600.0" y="379.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">14,168</text>
+<text x="600.0" y="405.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Joint-model transitions</text>
+<text x="600.0" y="425.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">0 monitored violations</text>
+<rect x="812" y="320" width="340" height="130" rx="11" fill="#E5F4EE" stroke="#156A52" stroke-width="1.8" />
+<text x="825" y="340" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#156A52">M</text>
+<text x="982.0" y="379.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">296,352</text>
+<text x="982.0" y="405.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Allocation configurations</text>
+<text x="982.0" y="425.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">0 oracle mismatches</text>
+<rect x="48" y="475" width="532" height="113" rx="11" fill="#E5F4EE" stroke="#156A52" stroke-width="1.8" />
+<text x="61" y="495" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#156A52">M</text>
+<text x="314.0" y="535.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">17 / 17 passing</text>
+<text x="314.0" y="561.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Bounded suite at publication</text>
+<rect x="612" y="475" width="540" height="113" rx="11" fill="#E5F4EE" stroke="#156A52" stroke-width="1.8" />
+<text x="625" y="495" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#156A52">M</text>
+<text x="882.0" y="535.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">17,668 counterexamples</text>
+<text x="882.0" y="561.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Intentionally weakened warm-start variant</text>
+<rect x="48" y="609" width="1104" height="42" rx="11" fill="#EDF0F3" stroke="#5C6978" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="64" y="636.0" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="0" fill="#5C6978">LIMIT: finite models and chosen oracles — not production proof or unbounded correctness.</text>
+<line x1="44" y1="674" x2="1156" y2="674" stroke="#CCD5DE" stroke-width="1" />
+<rect x="45" y="687" width="17" height="17" rx="3" fill="#E5F4EE" stroke="#156A52" stroke-width="1.3" />
+<text x="70" y="701" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#156A52">REFERENCE MODEL</text>
+<rect x="218" y="687" width="17" height="17" rx="3" fill="#EDF0F3" stroke="#5C6978" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="243" y="701" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#5C6978">UNKNOWN</text>
+<text x="45" y="734" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#536477">17 model scripts plus runner · evidence/model-replay-local.json · research/REPRODUCTION.md · bounded scope only.</text>
+</svg>

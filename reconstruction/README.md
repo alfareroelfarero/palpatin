@@ -1,5 +1,7 @@
 # Canonical architectural reconstruction — historical hypothesis snapshot 2026-08-23
 
+> **Visual reading:** [System map, four graphs, five control loops and subsystem boundaries](../docs/ATLAS.md). All figures mark public observations (O), hypotheses (H), unknowns (U), and independent models (M). Read the exact O/C/U records before drawing conclusions.
+
 This is a research abstraction, not an independently verified production topology. Read the [public evidence](../evidence/README.md) and [claim register](CLAIMS.json). The original private corpus is withheld.
 
 ## A coupled operational system

@@ -1,5 +1,7 @@
 # Palpatine / GitHub-native research design
 
+> **Public atlas 1.1:** [13 presentation diagrams](ATLAS.md) are the primary visual entry for the investigation. The legacy assets described below remain available as independent reference-design diagrams; they are not vendor topology. Atlas source is [generate-atlas.py](../scripts/generate-atlas.py) and [figure register](atlas/index.json).
+
 Palpatine uses a restrained neutral-and-blue palette, native system typography and a consistent 880-unit canvas with 28-unit figure margins. All four compositions have separate dark and light SVG versions, selected by GitHub-compatible picture tags. No external images, fonts, scripts, or animated dependencies.
 
 The hero is an original conceptual seven-node geometric emblem, not a scientific figure or a franchise image. Figure 02 is the four-valued support model and a hypothetical historical sequence. Figure 01 displays the recorded grounded-retraction experiment; its bar axis is explicitly 0–20%, with the same denominator for the two algorithms. Figure 03 is a proposed transition architecture, not a deployed system.

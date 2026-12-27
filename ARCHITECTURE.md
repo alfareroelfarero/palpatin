@@ -1,5 +1,7 @@
 # Архитектура PALPATINE — эталонная модель
 
+> **Reader navigation:** [Visual reconstruction atlas](docs/ATLAS.md) · [Reading guide](docs/READING_GUIDE.md) · [Public evidence](evidence/README.md). The following normative design is the third, independent formal-design layer; it must never be treated as evidence of Palantir's implementation.
+
 > **Граница исследовательской редакции 1.0 (2026-12-27).** Ниже сохранена нормативная архитектура независимой абстрактной системы PALPATINE из предыдущего релиза. Её статусы implementation-ready, контракты и обязательства относятся исключительно к этой эталонной модели, а не к скрытой реализации Palantir и не к плану создания продукта. Канонический результат расследования находится в [reconstruction/README.md](reconstruction/README.md); правила свидетельств — в [methodology/README.md](methodology/README.md). Исторический текст ниже не меняется по существу.
 
 <!-- PALPATINE-DIRECT-PASSPORT -->

@@ -1,5 +1,7 @@
 # Канонические контракты PALPATINE
 
+> **Scope:** these formal contracts describe the independently proposed PALPATINE model. They are not extracted schemas or authenticated APIs of Palantir. For the public investigation and epistemic statuses see [the atlas](../docs/ATLAS.md) and [claim register](../reconstruction/CLAIMS.json).
+
 <!-- PALPATINE-DIRECT-PASSPORT -->
 ## Паспорт каталога
 

@@ -1,5 +1,7 @@
 # Внесение изменений в PALPATINE
 
+> **Public research first:** PALPATINE is an investigation, not a planned product or a Palantir implementation. For an evidence correction, cite a public primary source with locator/date/scope, identify the O/C/U ID, distinguish observation from inference, and disclose competing explanations. Do not publish private materials or credentials. The inherited rules below apply only to changes in the independent reference design. [Methodology](methodology/README.md) · [Public atlas](docs/ATLAS.md).
+
 <!-- PALPATINE-DIRECT-PASSPORT -->
 ## Паспорт governance-документа
 

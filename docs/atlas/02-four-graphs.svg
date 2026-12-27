@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title description">
+<title id="title">Four coupled graphs</title><desc id="description">Four conceptual graphs connected by shared resource identity and a version lattice.. Analytical reconstruction · C-002, C-018 · O-001 is a related public contract, not proof of graph stores..</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#62748A"/></marker><marker id="bluearrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#2061A8"/></marker></defs>
+<rect width="1200" height="700" rx="16" fill="#F5F7FA"/>
+<rect x="0" y="0" width="1200" height="8" fill="#2061A8"/>
+<text x="44" y="37" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#536477">PALPATINE / ARCHITECTURAL ATLAS / 02</text>
+<text x="44" y="80" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0" fill="#162333">Four coupled graphs</text>
+<text x="44" y="111" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#536477">One resource can participate in several graphs; no claim of four physical graph databases.</text>
+<line x1="44" y1="129" x2="1156" y2="129" stroke="#CCD5DE" stroke-width="1" />
+<rect x="48" y="156" width="382" height="146" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="61" y="176" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="239.0" y="223.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Resource graph</text>
+<text x="239.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Identity · ownership</text>
+<text x="239.0" y="269.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Projects · datasets · models</text>
+<rect x="770" y="156" width="382" height="146" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="783" y="176" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="961.0" y="223.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Operational graph</text>
+<text x="961.0" y="249.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Object types · links</text>
+<text x="961.0" y="269.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Actions · Functions</text>
+<rect x="48" y="348" width="382" height="146" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="61" y="368" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="239.0" y="415.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Dependency graph</text>
+<text x="239.0" y="441.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Lineage · mapping · build</text>
+<text x="239.0" y="461.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Release · retention</text>
+<rect x="770" y="348" width="382" height="146" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="783" y="368" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="961.0" y="415.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Execution graph</text>
+<text x="961.0" y="441.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Query · agent trace</text>
+<text x="961.0" y="461.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Decision · effect</text>
+<rect x="474" y="252" width="252" height="146" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.8" />
+<text x="487" y="272" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.5" fill="#936009">H</text>
+<text x="600.0" y="317.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">Shared identity</text>
+<text x="600.0" y="341.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#162333">&amp; versions</text>
+<text x="600.0" y="367.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#536477">Analytical coupling</text>
+<path d="M430 230 L450 230 L450 300 L474 300" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<path d="M770 230 L750 230 L750 300 L726 300" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<path d="M430 420 L450 420 L450 350 L474 350" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<path d="M770 420 L750 420 L750 350 L726 350" fill="none" stroke="#62748A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="48" y="528" width="1104" height="76" rx="11" fill="#FFF0D8" stroke="#936009" stroke-width="1.5" />
+<text x="64" y="553" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="0" fill="#936009">READING RULE</text>
+<text x="64" y="579" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#162333">A version lattice is an abstraction for independently advancing resources, not a literal common storage engine.</text>
+<line x1="44" y1="614" x2="1156" y2="614" stroke="#CCD5DE" stroke-width="1" />
+<rect x="45" y="627" width="17" height="17" rx="3" fill="#E7F2FC" stroke="#2061A8" stroke-width="1.3" />
+<text x="70" y="641" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#2061A8">PUBLIC OBSERVATION</text>
+<rect x="242" y="627" width="17" height="17" rx="3" fill="#FFF0D8" stroke="#936009" stroke-width="1.3" />
+<text x="267" y="641" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#936009">HYPOTHESIS</text>
+<rect x="375" y="627" width="17" height="17" rx="3" fill="#EDF0F3" stroke="#5C6978" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="400" y="641" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#5C6978">UNKNOWN</text>
+<rect x="484" y="627" width="17" height="17" rx="3" fill="#E5F4EE" stroke="#156A52" stroke-width="1.3" />
+<text x="509" y="641" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0" fill="#156A52">REFERENCE MODEL</text>
+<text x="45" y="674" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="0" fill="#536477">Analytical reconstruction · C-002, C-018 · O-001 is a related public contract, not proof of graph stores.</text>
+</svg>

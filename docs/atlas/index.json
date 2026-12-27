@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "figures": [
+    {
+      "number": 1,
+      "file": "01-system-map.svg",
+      "title": "From the world to governed action",
+      "alt": "A loop from external world through data, semantic mapping, ontology, decisions, actions and outcome.",
+      "scope": "Conceptual reconstruction · C-001, C-004, C-015, C-017, C-023 · O-001–O-003 constrain only public interfaces.",
+      "references": [
+        "C-001",
+        "C-004",
+        "C-015",
+        "C-017",
+        "C-023",
+        "O-001",
+        "O-002",
+        "O-003"
+      ]
+    },
+    {
+      "number": 2,
+      "file": "02-four-graphs.svg",
+      "title": "Four coupled graphs",
+      "alt": "Four conceptual graphs connected by shared resource identity and a version lattice.",
+      "scope": "Analytical reconstruction · C-002, C-018 · O-001 is a related public contract, not proof of graph stores.",
+      "references": [
+        "C-002",
+        "C-018",
+        "O-001"
+      ]
+    },
+    {
+      "number": 3,
+      "file": "03-control-loops.svg",
+      "title": "Five coupled control loops",
+      "alt": "Five rows show operational, software-delivery, organizational learning, edge reconciliation and lifecycle loops.",
+      "scope": "Conceptual synthesis · C-003, C-019–C-022 · O-001, O-004, O-005 bound related published behavior.",
+      "references": [
+        "C-003",
+        "C-019",
+        "C-020",
+        "C-021",
+        "C-022",
+        "O-001",
+        "O-004",
+        "O-005"
+      ]
+    },
+    {
+      "number": 4,
+      "file": "04-ontology.svg",
+      "title": "Ontology: public boundary vs reconstruction",
+      "alt": "Published concepts are shown in blue; inferred physical arrangements are shown in amber.",
+      "scope": "O-001 describes language, engine and tooling; O-002 describes OSv2 indexing. Private engine topology remains unknown.",
+      "references": [
+        "O-001",
+        "O-002",
+        "C-004",
+        "C-005",
+        "C-006",
+        "C-007",
+        "U-01",
+        "U-04"
+      ]
+    },
+    {
+      "number": 5,
+      "file": "05-indexing.svg",
+      "title": "OSv2 and Funnel indexing",
+      "alt": "Documented orchestration, then a clearly separate set of candidate mechanisms.",
+      "scope": "O-002 · C-006–C-009 · U-01, U-02, U-04. The replacement and crash semantics are unverified.",
+      "references": [
+        "O-002",
+        "C-006",
+        "C-007",
+        "C-008",
+        "C-009",
+        "U-01",
+        "U-02",
+        "U-04"
+      ]
+    },
+    {
+      "number": 6,
+      "file": "06-agent-decision.svg",
+      "title": "The agent inside the operational system",
+      "alt": "Public pro-code agent interface, distinct from the reconstructed decision and execution path.",
+      "scope": "O-003, O-001 · C-015–C-017, C-024 · U-05–U-07. No private prompt, memory or routing implementation established.",
+      "references": [
+        "O-003",
+        "O-001",
+        "C-015",
+        "C-016",
+        "C-017",
+        "C-024",
+        "U-05",
+        "U-06",
+        "U-07"
+      ]
+    },
+    {
+      "number": 7,
+      "file": "07-delivery.svg",
+      "title": "Apollo: delivery and observed state",
+      "alt": "Published Hub/Spoke relationship, with explicit limits on undocumented transaction semantics.",
+      "scope": "O-004 supports the documented Hub/Spoke interaction. C-019, U-10 concern inferred delivery and rollback machinery.",
+      "references": [
+        "O-004",
+        "C-019",
+        "U-10"
+      ]
+    },
+    {
+      "number": 8,
+      "file": "08-peering-edge.svg",
+      "title": "Peering is not proof of offline merge",
+      "alt": "Public cross-enrollment synchronization versus a separate candidate offline model.",
+      "scope": "O-005 describes cross-enrollment peering. C-020, U-09 concern unverified local storage and conflict resolution.",
+      "references": [
+        "O-005",
+        "C-020",
+        "U-09"
+      ]
+    },
+    {
+      "number": 9,
+      "file": "09-authority.svg",
+      "title": "Authority is not model confidence",
+      "alt": "A proposed safety boundary: read, propose, validate and dispatch are distinct roles.",
+      "scope": "O-001 and O-003 establish published security/scoped permissions. Enforcement chain is PALPATINE's reference abstraction.",
+      "references": [
+        "O-001",
+        "O-003",
+        "C-017",
+        "C-023"
+      ]
+    },
+    {
+      "number": 10,
+      "file": "10-ewtar.svg",
+      "title": "EWTAR: investigation as a closed loop",
+      "alt": "Evidence-Weighted Temporal Architectural Reconstruction.",
+      "scope": "PALPATINE method · statuses are not probabilities. Only scope-matched direct evidence can establish a factual claim.",
+      "references": [
+        "C-001",
+        "C-009",
+        "U-02"
+      ]
+    },
+    {
+      "number": 11,
+      "file": "11-worked-hypothesis.svg",
+      "title": "A worked investigation: index replacement",
+      "alt": "One observation, multiple explanations, and evidence that could distinguish them.",
+      "scope": "O-002 establishes Funnel orchestration, not C-009's cutover mechanism. U-02 remains open.",
+      "references": [
+        "O-002",
+        "C-009",
+        "U-02"
+      ]
+    },
+    {
+      "number": 12,
+      "file": "12-bounded-models.svg",
+      "title": "Formal verification: what was actually tested",
+      "alt": "Independent finite mathematical experiments; no execution of Palantir's production system.",
+      "scope": "17 model scripts plus runner · evidence/model-replay-local.json · research/REPRODUCTION.md · bounded scope only.",
+      "references": [
+        "M-REPLAY"
+      ]
+    },
+    {
+      "number": 13,
+      "file": "13-research-layers.svg",
+      "title": "Three layers of the PALPATINE research",
+      "alt": "Do not confuse public documentation, inferred explanations and independent formal design.",
+      "scope": "Public research snapshot · see evidence/, reconstruction/, architecture/, specs/ and research/.",
+      "references": [
+        "O-001",
+        "O-002",
+        "O-003",
+        "O-004",
+        "O-005",
+        "M-REPLAY"
+      ]
+    }
+  ]
+}
