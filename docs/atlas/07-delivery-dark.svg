@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="657" viewBox="0 0 1200 657" role="img" aria-labelledby="title description"><title id="title">How Apollo coordinates change</title><desc id="description">Published Hub/Spoke relationship, with explicit limits on undocumented transaction semantics. O-004 supports the documented Hub/Spoke interaction. C-019, U-10 concern inferred delivery and rollback machinery.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="655" rx="16"/></clipPath>
+<linearGradient id="glass" x2="90%" y2="70%"><stop offset="0" stop-color="#516883"/><stop offset="0.25" stop-color="#0a1525"/><stop offset="0.5" stop-color="#375c7d"/><stop offset="0.75" stop-color="#0c192c"/><stop offset="1" stop-color="#4f708e"/></linearGradient>
+<linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#122334"/><stop offset="0.25" stop-color="#96c4e6"/><stop offset="0.5" stop-color="#1b2b3c"/><stop offset="0.75" stop-color="#67829c"/><stop offset="1" stop-color="#243a53"/></linearGradient>
+<linearGradient id="flare" x2="80%" y2="70%"><stop offset="0" stop-color="#0389ff"/><stop offset="0.3333333333333333" stop-color="#66e4ff"/><stop offset="0.6666666666666666" stop-color="#c9fbff"/><stop offset="1" stop-color="#207cff"/></linearGradient>
+<linearGradient id="fade" x2="100%" y2="0%"><stop offset="0" stop-color="#0c121a"/><stop offset="0.5" stop-color="#0c121a"/><stop offset="1" stop-color="#11263d"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#20baff" stop-opacity=".85"/><stop offset="1" stop-color="#1388ff" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)">
+<rect x="0" y="0" width="1200" height="657" rx="0" fill="#0c121a" stroke="none" opacity="1"/>
+<text x="42" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">PALPATINE   /   07</text>
+<text x="1156" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="end" letter-spacing="1.2">O-004   C-019   U-10</text>
+<text x="42" y="103" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="39" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="-0.9">How Apollo coordinates change</text>
+<text x="43" y="143" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">The Hub issues Plans. The Spoke executes them and reports observed state.</text>
+<path d="M42 174L1158 174" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="49" cy="211" r="5" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+<text x="65" y="217" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">O-004   /   PUBLISHED CONTROL PATH</text>
+<g transform="translate(242 321)">
+<path d="M-43 16l43 19.78v6l-43 -19.78Z" fill="url(#edge)" stroke="#344351" stroke-width="0.65" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 35.78l43 -19.78v6l-43 19.78Z" fill="#16293d" stroke="#acbccc" stroke-width="0.55" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-43 16l43 -19.78l43 19.78l-43 19.78Z" fill="url(#glass)" stroke="#a6c6df" stroke-width="0.88" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-43 0l43 19.78v6l-43 -19.78Z" fill="url(#edge)" stroke="#344351" stroke-width="0.65" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 19.78l43 -19.78v6l-43 19.78Z" fill="#16293d" stroke="#acbccc" stroke-width="0.55" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-43 0l43 -19.78l43 19.78l-43 19.78Z" fill="url(#glass)" stroke="#a6c6df" stroke-width="0.88" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-43 -16l43 19.78v6l-43 -19.78Z" fill="url(#edge)" stroke="#344351" stroke-width="0.65" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 3.780000000000001l43 -19.78v6l-43 19.78Z" fill="#16293d" stroke="#acbccc" stroke-width="0.55" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-43 -16l43 -19.78l43 19.78l-43 19.78Z" fill="url(#glass)" stroke="#a6c6df" stroke-width="0.88" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="242" y="402" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="30" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Hub</text>
+<text x="242" y="442" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="middle" letter-spacing="0">Catalog and constraints</text>
+<g transform="translate(958 321)">
+<path d="M0 -30L-33 0" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M0 -30L33 0" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M-33 0L-45 30" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M-33 0L-18 30" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M33 0L24 30" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M33 0L48 30" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<circle cx="0" cy="-30" r="7" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="-33" cy="0" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="33" cy="0" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="-45" cy="30" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="-18" cy="30" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="24" cy="30" r="7" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="48" cy="30" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+</g>
+<text x="958" y="402" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="30" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Spoke</text>
+<text x="958" y="442" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="middle" letter-spacing="0">Local control plane</text>
+<path d="M385 314L815 314" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(815 314) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="600" y="293" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#77beff" text-anchor="middle" letter-spacing="0">Plans</text>
+<path d="M815 398L385 398" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(385 398) rotate(180)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="600" y="438" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="600" fill="#77beff" text-anchor="middle" letter-spacing="0">State and telemetry</text>
+<path d="M42 581L1158 581" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="50" cy="620" r="5" fill="#acbccc" stroke="none" stroke-width="1" opacity="1"/>
+<text x="66" y="626" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="start" letter-spacing="1.2">U-10   /   UNKNOWN</text>
+<text x="1156" y="627" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="end" letter-spacing="0">Exact rollback and storage semantics remain unresolved.</text>
+</g>
+<rect x="1" y="1" width="1198" height="655" rx="16" fill="none" stroke="#344351" opacity="1"/>
+</svg>

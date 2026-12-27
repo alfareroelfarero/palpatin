@@ -1,5 +1,7 @@
 # Public evidence
 
+[Browse observations, linked hypotheses and source URLs](../docs/EVIDENCE_MAP.md)
+
 > **Traceability:** [visual atlas](../docs/ATLAS.md) uses O identifiers only for observed public documentation and preserves C/U statuses. Figures are not additional primary evidence.
 
 This release intentionally excludes private conversations, archive texts, images and private document identifiers. No claim has been promoted solely because it appeared in an unpublished report.

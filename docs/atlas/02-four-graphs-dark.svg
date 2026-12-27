@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="739" viewBox="0 0 1200 739" role="img" aria-labelledby="title description"><title id="title">One work order, four graph views</title><desc id="description">Resource, operational, dependency and execution graphs answer four questions about a single work order. Analytical reconstruction · C-002, C-018 · O-001 is a related public contract, not proof of graph stores.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="737" rx="16"/></clipPath>
+<linearGradient id="glass" x2="90%" y2="70%"><stop offset="0" stop-color="#516883"/><stop offset="0.25" stop-color="#0a1525"/><stop offset="0.5" stop-color="#375c7d"/><stop offset="0.75" stop-color="#0c192c"/><stop offset="1" stop-color="#4f708e"/></linearGradient>
+<linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#122334"/><stop offset="0.25" stop-color="#96c4e6"/><stop offset="0.5" stop-color="#1b2b3c"/><stop offset="0.75" stop-color="#67829c"/><stop offset="1" stop-color="#243a53"/></linearGradient>
+<linearGradient id="flare" x2="80%" y2="70%"><stop offset="0" stop-color="#0389ff"/><stop offset="0.3333333333333333" stop-color="#66e4ff"/><stop offset="0.6666666666666666" stop-color="#c9fbff"/><stop offset="1" stop-color="#207cff"/></linearGradient>
+<linearGradient id="fade" x2="100%" y2="0%"><stop offset="0" stop-color="#0c121a"/><stop offset="0.5" stop-color="#0c121a"/><stop offset="1" stop-color="#11263d"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#20baff" stop-opacity=".85"/><stop offset="1" stop-color="#1388ff" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)">
+<rect x="0" y="0" width="1200" height="739" rx="0" fill="#0c121a" stroke="none" opacity="1"/>
+<text x="42" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">PALPATINE   /   02</text>
+<text x="1156" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="end" letter-spacing="1.2">C-002   C-018   O-001</text>
+<text x="42" y="103" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="39" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="-0.9">One work order, four graph views</text>
+<text x="43" y="143" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">Each graph answers a different question about the same object.</text>
+<path d="M42 174L1158 174" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(112 235)">
+<path d="M0 -30L-33 0" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M0 -30L33 0" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M-33 0L-45 30" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M-33 0L-18 30" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M33 0L24 30" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M33 0L48 30" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<circle cx="0" cy="-30" r="7" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="-33" cy="0" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="33" cy="0" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="-45" cy="30" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="-18" cy="30" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="24" cy="30" r="7" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="48" cy="30" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+</g>
+<text x="207" y="241" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Resource</text>
+<text x="498" y="226" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Who owns this work order?</text>
+<text x="498" y="259" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">Asset, project, owner</text>
+<path d="M42 294L1158 294" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(112 353)">
+<path d="M-40 -20L0 -30" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M-40 -20L-28 24" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M0 -30L0 0" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M35 -4L15 30" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M35 -4L0 0" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M-28 24L0 0" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M15 30L0 0" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<circle cx="-40" cy="-20" r="7" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="0" cy="-30" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="35" cy="-4" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="-28" cy="24" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="15" cy="30" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="0" cy="0" r="7" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+</g>
+<text x="207" y="359" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Operational</text>
+<text x="498" y="344" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Which equipment needs service?</text>
+<text x="498" y="377" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">Pump, fault, work order</text>
+<path d="M42 412L1158 412" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(112 471)">
+<path d="M-45 0L-13 0" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M-13 0L15 -24" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M-13 0L15 24" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M15 -24L48 -24" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M15 24L48 24" stroke="#77beff" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<circle cx="-45" cy="0" r="7" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="-13" cy="0" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="15" cy="-24" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="15" cy="24" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="48" cy="-24" r="6" fill="#131f2c" stroke="#77beff" stroke-width="2.5" opacity="1"/>
+<circle cx="48" cy="24" r="7" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+</g>
+<text x="207" y="477" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Dependency</text>
+<text x="498" y="462" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Which reading triggered the request?</text>
+<text x="498" y="495" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">Sensor, dataset, mapping</text>
+<path d="M42 530L1158 530" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(112 589)">
+<path d="M-31 5A32 32 0 1 1-12 30M-31 5l-10 -11M-31 5l11 -10" fill="none" stroke="#77beff" stroke-width="3" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="0" r="6" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+</g>
+<text x="207" y="595" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Execution</text>
+<text x="498" y="580" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Who approved the action?</text>
+<text x="498" y="613" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">Proposal, approval, effect</text>
+<path d="M42 663L1158 663" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="50" cy="702" r="5" fill="#ffbf70" stroke="none" stroke-width="1" opacity="1"/>
+<text x="66" y="708" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#ffbf70" text-anchor="start" letter-spacing="1.2">CONCEPTUAL MODEL</text>
+<text x="1156" y="709" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="end" letter-spacing="0">Shared object identity connects the four views.</text>
+</g>
+<rect x="1" y="1" width="1198" height="737" rx="16" fill="none" stroke="#344351" opacity="1"/>
+</svg>

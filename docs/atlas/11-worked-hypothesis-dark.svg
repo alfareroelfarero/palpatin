@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="739" viewBox="0 0 1200 739" role="img" aria-labelledby="title description"><title id="title">What would distinguish three cutover strategies?</title><desc id="description">Atomic swaps, dual routing and phased cutovers imply different visibility and timing observations. O-002 establishes Funnel orchestration, not C-009's cutover mechanism. U-02 remains open.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="737" rx="16"/></clipPath>
+<linearGradient id="glass" x2="90%" y2="70%"><stop offset="0" stop-color="#516883"/><stop offset="0.25" stop-color="#0a1525"/><stop offset="0.5" stop-color="#375c7d"/><stop offset="0.75" stop-color="#0c192c"/><stop offset="1" stop-color="#4f708e"/></linearGradient>
+<linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#122334"/><stop offset="0.25" stop-color="#96c4e6"/><stop offset="0.5" stop-color="#1b2b3c"/><stop offset="0.75" stop-color="#67829c"/><stop offset="1" stop-color="#243a53"/></linearGradient>
+<linearGradient id="flare" x2="80%" y2="70%"><stop offset="0" stop-color="#0389ff"/><stop offset="0.3333333333333333" stop-color="#66e4ff"/><stop offset="0.6666666666666666" stop-color="#c9fbff"/><stop offset="1" stop-color="#207cff"/></linearGradient>
+<linearGradient id="fade" x2="100%" y2="0%"><stop offset="0" stop-color="#0c121a"/><stop offset="0.5" stop-color="#0c121a"/><stop offset="1" stop-color="#11263d"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#20baff" stop-opacity=".85"/><stop offset="1" stop-color="#1388ff" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)">
+<rect x="0" y="0" width="1200" height="739" rx="0" fill="#0c121a" stroke="none" opacity="1"/>
+<text x="42" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">PALPATINE   /   11</text>
+<text x="1156" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="end" letter-spacing="1.2">O-002   C-009   U-02</text>
+<text x="42" y="103" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="39" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="-0.9">What would distinguish three cutover strategies?</text>
+<text x="43" y="143" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">A documented indexing service leaves several possible migration paths.</text>
+<path d="M42 174L1158 174" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<rect x="42" y="201" width="1116" height="86" rx="8" fill="#131f2c" stroke="#344351" opacity="1"/>
+<rect x="42" y="201" width="4" height="86" rx="2" fill="#77beff" stroke="none" opacity="1"/>
+<text x="65" y="251" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">O-002   /   DOCUMENTED</text>
+<text x="400" y="252" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="500" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Funnel orchestrates OSv2 batch and streaming pipelines.</text>
+<text x="60" y="347" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#ffbf70" text-anchor="start" letter-spacing="1.2">C-009   /   CANDIDATES</text>
+<text x="598" y="347" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="start" letter-spacing="1.2">EVIDENCE TO SEEK</text>
+<circle cx="69" cy="402" r="6" fill="#ffbf70" stroke="none" stroke-width="1" opacity="1"/>
+<text x="100" y="411" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Atomic pointer swap</text>
+<path d="M446 401L550 401" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="6 6"/>
+<g transform="translate(550 401) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="598" y="411" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">Does every reader switch at once?</text>
+<path d="M52 445L1148 445" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<circle cx="69" cy="495" r="6" fill="#ffbf70" stroke="none" stroke-width="1" opacity="1"/>
+<text x="100" y="504" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Dual routing</text>
+<path d="M446 494L550 494" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="6 6"/>
+<g transform="translate(550 494) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="598" y="504" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">Can both versions serve reads?</text>
+<path d="M52 538L1148 538" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<circle cx="69" cy="588" r="6" fill="#ffbf70" stroke="none" stroke-width="1" opacity="1"/>
+<text x="100" y="597" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Phased cutover</text>
+<path d="M446 587L550 587" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="6 6"/>
+<g transform="translate(550 587) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="598" y="597" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">Does each scope switch separately?</text>
+<path d="M42 663L1158 663" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="50" cy="702" r="5" fill="#acbccc" stroke="none" stroke-width="1" opacity="1"/>
+<text x="66" y="708" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="start" letter-spacing="1.2">U-02   /   OPEN</text>
+<text x="1156" y="709" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="end" letter-spacing="0">Recovery after interruption requires separate evidence.</text>
+</g>
+<rect x="1" y="1" width="1198" height="737" rx="16" fill="none" stroke="#344351" opacity="1"/>
+</svg>

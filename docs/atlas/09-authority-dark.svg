@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="682" viewBox="0 0 1200 682" role="img" aria-labelledby="title description"><title id="title">A proposal needs authorization</title><desc id="description">A proposed safety boundary: read, propose, validate and dispatch are distinct roles. O-001 and O-003 establish published security/scoped permissions. Enforcement chain is PALPATINE's reference abstraction.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="680" rx="16"/></clipPath>
+<linearGradient id="glass" x2="90%" y2="70%"><stop offset="0" stop-color="#516883"/><stop offset="0.25" stop-color="#0a1525"/><stop offset="0.5" stop-color="#375c7d"/><stop offset="0.75" stop-color="#0c192c"/><stop offset="1" stop-color="#4f708e"/></linearGradient>
+<linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#122334"/><stop offset="0.25" stop-color="#96c4e6"/><stop offset="0.5" stop-color="#1b2b3c"/><stop offset="0.75" stop-color="#67829c"/><stop offset="1" stop-color="#243a53"/></linearGradient>
+<linearGradient id="flare" x2="80%" y2="70%"><stop offset="0" stop-color="#0389ff"/><stop offset="0.3333333333333333" stop-color="#66e4ff"/><stop offset="0.6666666666666666" stop-color="#c9fbff"/><stop offset="1" stop-color="#207cff"/></linearGradient>
+<linearGradient id="fade" x2="100%" y2="0%"><stop offset="0" stop-color="#0c121a"/><stop offset="0.5" stop-color="#0c121a"/><stop offset="1" stop-color="#11263d"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#20baff" stop-opacity=".85"/><stop offset="1" stop-color="#1388ff" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)">
+<rect x="0" y="0" width="1200" height="682" rx="0" fill="#0c121a" stroke="none" opacity="1"/>
+<text x="42" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">PALPATINE   /   09</text>
+<text x="1156" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="end" letter-spacing="1.2">O-001   O-003   C-017   C-023</text>
+<text x="42" y="103" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="39" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="-0.9">A proposal needs authorization</text>
+<text x="43" y="143" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">PALPATINE separates proposing an action from permission to perform it.</text>
+<path d="M42 174L1158 174" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="49" cy="212" r="5" fill="#71ddbf" stroke="none" stroke-width="1" opacity="1"/>
+<text x="65" y="218" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#71ddbf" text-anchor="start" letter-spacing="1.2">INDEPENDENT REFERENCE DESIGN</text>
+<g transform="translate(181.5 298)">
+<circle cx="-6" cy="-5" r="25" fill="#131f2c" stroke="#71ddbf" stroke-width="2.5" opacity="1"/>
+<path d="M12 14L37 39" fill="none" stroke="#71ddbf" stroke-width="6" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-18 -5L6 -5" stroke="#71ddbf" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M-6 -17L-6 7" stroke="#71ddbf" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+</g>
+<text x="181.5" y="381" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="25" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Observe</text>
+<text x="181.5" y="414" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="middle" letter-spacing="0">Authorized state</text>
+<path d="M253.5 298L388.5 298" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(388.5 298) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(460.5 298)">
+<circle cx="0" cy="-18" r="15" fill="#131f2c" stroke="#71ddbf" stroke-width="2.5" opacity="1"/>
+<path d="M-31 31Q-28 4 0 4Q28 4 31 31Z" fill="none" stroke="#71ddbf" stroke-width="2.5" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 -22h18m-9 -9v18" fill="none" stroke="#71ddbf" stroke-width="2.7" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="460.5" y="381" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="25" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Propose</text>
+<text x="460.5" y="414" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="middle" letter-spacing="0">Candidate intent</text>
+<path d="M532.5 298L667.5 298" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(667.5 298) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(739.5 298)">
+<path d="M-34 -21L0 -35L34 -21V0Q34 25 0 38Q-34 25 -34 0Z" fill="none" stroke="#71ddbf" stroke-width="2.7" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-15 0L-4 12L17 -13" fill="none" stroke="#71ddbf" stroke-width="3.8" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="739.5" y="381" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="25" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Check policy</text>
+<text x="739.5" y="414" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="middle" letter-spacing="0">Scope and validity</text>
+<path d="M811.5 298L946.5 298" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(946.5 298) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(1018.5 298)">
+<circle cx="0" cy="0" r="33" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1"/>
+<circle cx="0" cy="0" r="20" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1"/>
+<circle cx="0" cy="0" r="7" fill="#71ddbf" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M0 0L42 -36" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(42 -36) rotate(-40.60129464500447)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<text x="1018.5" y="381" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="25" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Dispatch</text>
+<text x="1018.5" y="414" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="middle" letter-spacing="0">Permitted effect</text>
+<path d="M739 438L739 483" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(739 483) rotate(90)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="525" y="485" width="428" height="67" rx="9" fill="#131f2c" stroke="#344351" opacity="1"/>
+<text x="739" y="527" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#71ddbf" text-anchor="middle" letter-spacing="0">Deny or hold if unresolved</text>
+<path d="M42 606L1158 606" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="50" cy="645" r="5" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+<text x="66" y="651" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">RELATED DOCUMENTATION</text>
+<text x="1156" y="652" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="end" letter-spacing="0">O-001 and O-003 describe public security concepts.</text>
+</g>
+<rect x="1" y="1" width="1198" height="680" rx="16" fill="none" stroke="#344351" opacity="1"/>
+</svg>

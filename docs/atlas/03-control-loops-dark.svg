@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="854" viewBox="0 0 1200 854" role="img" aria-labelledby="title description"><title id="title">Five feedback loops</title><desc id="description">Five rows show operational, software-delivery, organizational learning, edge reconciliation and lifecycle loops. Conceptual synthesis · C-003, C-019–C-022 · O-001, O-004, O-005 bound related published behavior.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="852" rx="16"/></clipPath>
+<linearGradient id="glass" x2="90%" y2="70%"><stop offset="0" stop-color="#516883"/><stop offset="0.25" stop-color="#0a1525"/><stop offset="0.5" stop-color="#375c7d"/><stop offset="0.75" stop-color="#0c192c"/><stop offset="1" stop-color="#4f708e"/></linearGradient>
+<linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#122334"/><stop offset="0.25" stop-color="#96c4e6"/><stop offset="0.5" stop-color="#1b2b3c"/><stop offset="0.75" stop-color="#67829c"/><stop offset="1" stop-color="#243a53"/></linearGradient>
+<linearGradient id="flare" x2="80%" y2="70%"><stop offset="0" stop-color="#0389ff"/><stop offset="0.3333333333333333" stop-color="#66e4ff"/><stop offset="0.6666666666666666" stop-color="#c9fbff"/><stop offset="1" stop-color="#207cff"/></linearGradient>
+<linearGradient id="fade" x2="100%" y2="0%"><stop offset="0" stop-color="#0c121a"/><stop offset="0.5" stop-color="#0c121a"/><stop offset="1" stop-color="#11263d"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#20baff" stop-opacity=".85"/><stop offset="1" stop-color="#1388ff" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)">
+<rect x="0" y="0" width="1200" height="854" rx="0" fill="#0c121a" stroke="none" opacity="1"/>
+<text x="42" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">PALPATINE   /   03</text>
+<text x="1156" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="end" letter-spacing="1.2">C-003   C-019   C-020   C-021   C-022   O-001</text>
+<text x="42" y="103" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="39" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="-0.9">Five feedback loops</text>
+<text x="43" y="143" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">Dotted return paths show how an outcome can inform the next cycle.</text>
+<path d="M42 174L1158 174" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<text x="46" y="211" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#ffbf70" text-anchor="start" letter-spacing="1.2">OPERATIONS</text>
+<text x="187.5" y="252" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Observe</text>
+<path d="M306 244L344 244" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(344 244) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="462.5" y="252" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Model</text>
+<path d="M581 244L619 244" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(619 244) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="737.5" y="252" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Decide</text>
+<path d="M856 244L894 244" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(894 244) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="1012.5" y="252" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Act</text>
+<path d="M1012.5 265v16H187.5v-16" fill="none" stroke="#ffbf70" stroke-width="1.7" opacity="0.95" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M182.5 271l5 -7l5 7" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 297L1158 297" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<text x="46" y="327" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#ffbf70" text-anchor="start" letter-spacing="1.2">SOFTWARE DELIVERY</text>
+<text x="187.5" y="368" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Build</text>
+<path d="M306 360L344 360" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(344 360) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="462.5" y="368" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Release</text>
+<path d="M581 360L619 360" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(619 360) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="737.5" y="368" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Deploy</text>
+<path d="M856 360L894 360" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(894 360) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="1012.5" y="368" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Report state</text>
+<path d="M1012.5 381v16H187.5v-16" fill="none" stroke="#ffbf70" stroke-width="1.7" opacity="0.95" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M182.5 387l5 -7l5 7" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 413L1158 413" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<text x="46" y="443" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#ffbf70" text-anchor="start" letter-spacing="1.2">ORGANIZATIONAL LEARNING</text>
+<text x="187.5" y="484" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Identify friction</text>
+<path d="M306 476L344 476" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(344 476) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="462.5" y="484" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Generalize</text>
+<path d="M581 476L619 476" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(619 476) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="737.5" y="484" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Release</text>
+<path d="M856 476L894 476" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(894 476) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="1012.5" y="484" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Observe use</text>
+<path d="M1012.5 497v16H187.5v-16" fill="none" stroke="#ffbf70" stroke-width="1.7" opacity="0.95" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M182.5 503l5 -7l5 7" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 529L1158 529" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<text x="46" y="559" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#ffbf70" text-anchor="start" letter-spacing="1.2">EDGE RECONCILIATION</text>
+<text x="187.5" y="600" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Local state</text>
+<path d="M306 592L344 592" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(344 592) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="462.5" y="600" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Offline action</text>
+<path d="M581 592L619 592" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(619 592) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="737.5" y="600" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Reconnect</text>
+<path d="M856 592L894 592" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(894 592) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="1012.5" y="600" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Reconcile</text>
+<path d="M1012.5 613v16H187.5v-16" fill="none" stroke="#ffbf70" stroke-width="1.7" opacity="0.95" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M182.5 619l5 -7l5 7" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 645L1158 645" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<text x="46" y="675" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#ffbf70" text-anchor="start" letter-spacing="1.2">DATA LIFECYCLE</text>
+<text x="187.5" y="716" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Create</text>
+<path d="M306 708L344 708" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(344 708) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="462.5" y="716" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Track use</text>
+<path d="M581 708L619 708" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(619 708) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="737.5" y="716" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Apply policy</text>
+<path d="M856 708L894 708" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(894 708) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="1012.5" y="716" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="24" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Audit</text>
+<path d="M1012.5 729v16H187.5v-16" fill="none" stroke="#ffbf70" stroke-width="1.7" opacity="0.95" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M182.5 735l5 -7l5 7" fill="none" stroke="#ffbf70" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 778L1158 778" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="50" cy="817" r="5" fill="#ffbf70" stroke="none" stroke-width="1" opacity="1"/>
+<text x="66" y="823" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#ffbf70" text-anchor="start" letter-spacing="1.2">WORKING HYPOTHESIS</text>
+<text x="1156" y="824" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="end" letter-spacing="0">Specific implementations may differ across deployments.</text>
+</g>
+<rect x="1" y="1" width="1198" height="852" rx="16" fill="none" stroke="#344351" opacity="1"/>
+</svg>

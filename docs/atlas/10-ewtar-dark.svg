@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="741" viewBox="0 0 1200 741" role="img" aria-labelledby="title description"><title id="title">How an architectural hypothesis is tested</title><desc id="description">Collect public traces, check their scope, propose rival hypotheses, test predictions and revise the record. PALPATINE method · statuses are not probabilities. Only scope-matched direct evidence can establish a factual claim.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="739" rx="16"/></clipPath>
+<linearGradient id="glass" x2="90%" y2="70%"><stop offset="0" stop-color="#516883"/><stop offset="0.25" stop-color="#0a1525"/><stop offset="0.5" stop-color="#375c7d"/><stop offset="0.75" stop-color="#0c192c"/><stop offset="1" stop-color="#4f708e"/></linearGradient>
+<linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#122334"/><stop offset="0.25" stop-color="#96c4e6"/><stop offset="0.5" stop-color="#1b2b3c"/><stop offset="0.75" stop-color="#67829c"/><stop offset="1" stop-color="#243a53"/></linearGradient>
+<linearGradient id="flare" x2="80%" y2="70%"><stop offset="0" stop-color="#0389ff"/><stop offset="0.3333333333333333" stop-color="#66e4ff"/><stop offset="0.6666666666666666" stop-color="#c9fbff"/><stop offset="1" stop-color="#207cff"/></linearGradient>
+<linearGradient id="fade" x2="100%" y2="0%"><stop offset="0" stop-color="#0c121a"/><stop offset="0.5" stop-color="#0c121a"/><stop offset="1" stop-color="#11263d"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#20baff" stop-opacity=".85"/><stop offset="1" stop-color="#1388ff" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)">
+<rect x="0" y="0" width="1200" height="741" rx="0" fill="#0c121a" stroke="none" opacity="1"/>
+<text x="42" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">PALPATINE   /   10</text>
+<text x="1156" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="end" letter-spacing="1.2">C-001   C-009   U-02</text>
+<text x="42" y="103" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="39" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="-0.9">How an architectural hypothesis is tested</text>
+<text x="43" y="143" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">EWTAR weighs each observation against its source, date and scope.</text>
+<path d="M42 174L1158 174" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="49" cy="213" r="5" fill="#71ddbf" stroke="none" stroke-width="1" opacity="1"/>
+<text x="65" y="219" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#71ddbf" text-anchor="start" letter-spacing="1.2">EVIDENCE-WEIGHTED TEMPORAL ARCHITECTURAL RECONSTRUCTION</text>
+<g transform="translate(153.6 306)">
+<rect x="-46" y="-35" width="13" height="13" rx="2" fill="#71ddbf" stroke="none" opacity="1"/>
+<rect x="-46" y="-15" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+<rect x="-46" y="5" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+<rect x="-46" y="25" width="13" height="13" rx="2" fill="#71ddbf" stroke="none" opacity="1"/>
+<rect x="-26" y="-35" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+<rect x="-26" y="-15" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+<rect x="-26" y="5" width="13" height="13" rx="2" fill="#71ddbf" stroke="none" opacity="1"/>
+<rect x="-26" y="25" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+<rect x="-6" y="-35" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+<rect x="-6" y="-15" width="13" height="13" rx="2" fill="#71ddbf" stroke="none" opacity="1"/>
+<rect x="-6" y="5" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+<rect x="-6" y="25" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+<rect x="14" y="-35" width="13" height="13" rx="2" fill="#71ddbf" stroke="none" opacity="1"/>
+<rect x="14" y="-15" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+<rect x="14" y="5" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+<rect x="14" y="25" width="13" height="13" rx="2" fill="#71ddbf" stroke="none" opacity="1"/>
+<rect x="34" y="-35" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+<rect x="34" y="-15" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+<rect x="34" y="5" width="13" height="13" rx="2" fill="#71ddbf" stroke="none" opacity="1"/>
+<rect x="34" y="25" width="13" height="13" rx="2" fill="#344351" stroke="none" opacity="1"/>
+</g>
+<text x="153.6" y="389" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="25" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Collect</text>
+<text x="153.6" y="422" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="middle" letter-spacing="0">Public traces</text>
+<path d="M225.6 306L304.79999999999995 306" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(304.79999999999995 306) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(376.79999999999995 306)">
+<circle cx="-6" cy="-5" r="25" fill="#131f2c" stroke="#71ddbf" stroke-width="2.5" opacity="1"/>
+<path d="M12 14L37 39" fill="none" stroke="#71ddbf" stroke-width="6" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-18 -5L6 -5" stroke="#71ddbf" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+<path d="M-6 -17L-6 7" stroke="#71ddbf" stroke-width="2.1" opacity="1" stroke-dasharray="none"/>
+</g>
+<text x="376.79999999999995" y="389" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="25" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Qualify</text>
+<text x="376.79999999999995" y="422" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="middle" letter-spacing="0">Source and scope</text>
+<path d="M448.79999999999995 306L528 306" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(528 306) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(600 306)">
+<path d="M-48 0H-20L6 -24H45M-20 0L6 24H45" fill="none" stroke="#71ddbf" stroke-width="2.5" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="-20" cy="0" r="5" fill="#131f2c" stroke="#71ddbf" stroke-width="2.5" opacity="1"/>
+<circle cx="45" cy="-24" r="5" fill="#131f2c" stroke="#71ddbf" stroke-width="2.5" opacity="1"/>
+<circle cx="45" cy="24" r="5" fill="#131f2c" stroke="#71ddbf" stroke-width="2.5" opacity="1"/>
+</g>
+<text x="600" y="389" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="25" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Explain</text>
+<text x="600" y="422" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="middle" letter-spacing="0">Rival hypotheses</text>
+<path d="M672 306L751.2 306" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(751.2 306) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(823.1999999999999 306)">
+<path d="M-34 -21L0 -35L34 -21V0Q34 25 0 38Q-34 25 -34 0Z" fill="none" stroke="#71ddbf" stroke-width="2.7" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-15 0L-4 12L17 -13" fill="none" stroke="#71ddbf" stroke-width="3.8" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="823.1999999999999" y="389" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="25" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Test</text>
+<text x="823.1999999999999" y="422" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="middle" letter-spacing="0">Distinct predictions</text>
+<path d="M895.1999999999999 306L974.3999999999999 306" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(974.3999999999999 306) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(1046.4 306)">
+<path d="M-31 5A32 32 0 1 1-12 30M-31 5l-10 -11M-31 5l11 -10" fill="none" stroke="#71ddbf" stroke-width="3" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="0" r="6" fill="#71ddbf" stroke="none" stroke-width="1" opacity="1"/>
+</g>
+<text x="1046.4" y="389" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="25" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Revise</text>
+<text x="1046.4" y="422" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="middle" letter-spacing="0">Record uncertainty</text>
+<path d="M1046 453V479H154V453" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="7 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147 462l7 -10l7 10" fill="none" stroke="#71ddbf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="366" y="455" width="468" height="46" rx="0" fill="#0c121a" stroke="none" opacity="1"/>
+<text x="600" y="486" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="600" fill="#71ddbf" text-anchor="middle" letter-spacing="0">Seek evidence that separates the rivals</text>
+<rect x="42" y="539" width="1116" height="86" rx="8" fill="#131f2c" stroke="#344351" opacity="1"/>
+<rect x="42" y="539" width="4" height="86" rx="2" fill="#acbccc" stroke="none" opacity="1"/>
+<text x="65" y="589" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="start" letter-spacing="1.2">STOPPING RULE</text>
+<text x="400" y="590" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="500" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Keep the question open if the evidence fits several mechanisms.</text>
+<path d="M42 665L1158 665" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="50" cy="704" r="5" fill="#71ddbf" stroke="none" stroke-width="1" opacity="1"/>
+<text x="66" y="710" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#71ddbf" text-anchor="start" letter-spacing="1.2">INVESTIGATION METHOD</text>
+<text x="1156" y="711" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="end" letter-spacing="0">Record contradictions and preserve earlier assessments.</text>
+</g>
+<rect x="1" y="1" width="1198" height="739" rx="16" fill="none" stroke="#344351" opacity="1"/>
+</svg>

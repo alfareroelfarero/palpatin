@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-labelledby="title description"><title id="title">Palpatine / Общая схема</title><desc id="description">Пример обслуживания насоса. Данные попадают в модель оборудования. Оператор или агент предлагает заявку. Apollo управляет развёртыванием ПО.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="688" rx="16"/></clipPath>
+<linearGradient id="glass" x2="90%" y2="70%"><stop offset="0" stop-color="#9cb9d1"/><stop offset="0.25" stop-color="#f5fbff"/><stop offset="0.5" stop-color="#c6d9ee"/><stop offset="0.75" stop-color="#fcffff"/><stop offset="1" stop-color="#86a6c1"/></linearGradient>
+<linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#6e899f"/><stop offset="0.25" stop-color="#f4faff"/><stop offset="0.5" stop-color="#b5cada"/><stop offset="0.75" stop-color="#5c7996"/><stop offset="1" stop-color="#dce9ef"/></linearGradient>
+<linearGradient id="flare" x2="80%" y2="70%"><stop offset="0" stop-color="#064695"/><stop offset="0.3333333333333333" stop-color="#007bdd"/><stop offset="0.6666666666666666" stop-color="#40bdff"/><stop offset="1" stop-color="#0258ac"/></linearGradient>
+<linearGradient id="fade" x2="100%" y2="0%"><stop offset="0" stop-color="#f8fafc"/><stop offset="0.5" stop-color="#f8fafc"/><stop offset="1" stop-color="#e3effb"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#20baff" stop-opacity=".85"/><stop offset="1" stop-color="#1388ff" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)">
+<rect x="0" y="0" width="1200" height="690" rx="0" fill="#f8fafc" stroke="none" opacity="1"/>
+<text x="44" y="49" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#075eaf" text-anchor="start" letter-spacing="1.2">ОБЩАЯ СХЕМА  /  ПРИМЕР ОБСЛУЖИВАНИЯ</text>
+<text x="1156" y="49" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#9d4b0d" text-anchor="end" letter-spacing="1.2">РЕКОНСТРУКЦИЯ</text>
+<text x="43" y="111" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="39" font-weight="700" fill="#101e30" text-anchor="start" letter-spacing="-0.9">Как из показания датчика возникает заявка</text>
+<path d="M42 143L1158 143" stroke="#c8d4e0" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<text x="48" y="198" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" fill="#101e30" text-anchor="start" letter-spacing="0">Foundry</text>
+<text x="48" y="233" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" fill="#465b71" text-anchor="start" letter-spacing="0">Сопоставить данные</text>
+<text x="436" y="198" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" fill="#101e30" text-anchor="start" letter-spacing="0">Ontology</text>
+<text x="436" y="233" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" fill="#465b71" text-anchor="start" letter-spacing="0">Связать объекты</text>
+<text x="868" y="198" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" fill="#101e30" text-anchor="start" letter-spacing="0">AIP</text>
+<text x="868" y="233" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" fill="#465b71" text-anchor="start" letter-spacing="0">Предложить действие</text>
+<path d="M386 170L386 302" stroke="#c8d4e0" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<path d="M386 383L386 489" stroke="#c8d4e0" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<path d="M806 170L806 302" stroke="#c8d4e0" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<path d="M806 383L806 489" stroke="#c8d4e0" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<path d="M54 285L306 285" stroke="#c8d4e0" stroke-width="1" opacity="0.65" stroke-dasharray="none"/>
+<path d="M54 314L306 314" stroke="#c8d4e0" stroke-width="1" opacity="0.65" stroke-dasharray="none"/>
+<path d="M54 343L306 343" stroke="#c8d4e0" stroke-width="1" opacity="0.65" stroke-dasharray="none"/>
+<path d="M54 372L306 372" stroke="#c8d4e0" stroke-width="1" opacity="0.65" stroke-dasharray="none"/>
+<path d="M54 401L306 401" stroke="#c8d4e0" stroke-width="1" opacity="0.65" stroke-dasharray="none"/>
+<path d="M54 362L56 355.19L58 355.11L60 360.68L62 365.45L64 364.75L66 360.71L68 359.65L70 364.67L72 371.9L74 374.62L76 370.4L78 363.48L80 359.78L82 360.49L84 361.6L86 359.55L88 356.15L90 356.71L92 363.49L94 372.12L96 375.48L98 371.14L100 363.92L102 360.66L104 363.03L106 366.19L108 364.69L110 358.93L112 354.72L114 356.77L116 363.44L118 368.75L120 369.08L122 366.78L124 366.67L126 369.68L128 371.33L130 367.07L132 358.28L134 351.86L136 353.33L138 361.01L140 367.81L142 368.61L144 365.26L146 363.71L148 366.84L150 371.18L152 371.1L154 365.49L156 359.13L158 357.35L160 360.14L162 362.62L164 361.22L166 358.26L168 359.32L170 366.38L172 374.55L174 376.63L176 370.57L178 361.7L180 357.21L182 358.89L184 362.13L186 361.86L188 358.49L190 357.04L192 360.86L194 367.22L196 370.16L198 367.09L200 361.65L202 359.2L204 360.38L206 360.14L208 353.69L210 342.5L212 333.51L214 331.98L216 335.91L218 338.19L220 334.07L222 325.68L224 318.88L226 316.32L228 314.83L230 309.8L232 301.36L234 294.76L236 294.6L238 299.38L240 303L242 301.59L244 297.77L246 297.55L248 303.06L250 309.51L252 310.04L254 303.06L256 294.09L258 290.03L260 292.26L262 296.15L264 297.06L266 295.65L268 296.5L270 301.81L272 307.92L274 308.93L276 303.44L278 296.49L280 294.28L282 297.46L284 300.6L286 298.58L288 292.62L290 289.23L292 293.02L294 301.57L296 307.88L298 307.67L300 303.34L302 300.37" fill="none" stroke="#075eaf" stroke-width="3.8" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="302" cy="298" r="6" fill="#075eaf" stroke="#f8fafc" stroke-width="2" opacity="1"/>
+<path d="M333 341L427 341" stroke="#9d4b0d" stroke-width="2" opacity="1" stroke-dasharray="6 6"/>
+<g transform="translate(427 341) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#9d4b0d" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M757 341L851 341" stroke="#9d4b0d" stroke-width="2" opacity="1" stroke-dasharray="6 6"/>
+<g transform="translate(851 341) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#9d4b0d" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M602 281L510 392" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<path d="M602 281L682 392" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<rect x="525" y="259" width="154" height="50" rx="25" fill="#ffffff" stroke="#075eaf" opacity="1"/>
+<text x="602" y="291" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="600" fill="#101e30" text-anchor="middle" letter-spacing="0">Насос 07</text>
+<rect x="441.5" y="367" width="139" height="50" rx="25" fill="#ffffff" stroke="#075eaf" opacity="1"/>
+<text x="511" y="399" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="600" fill="#101e30" text-anchor="middle" letter-spacing="0">Датчик</text>
+<rect x="618" y="367" width="132" height="50" rx="25" fill="#ffffff" stroke="#075eaf" opacity="1"/>
+<text x="684" y="399" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="600" fill="#101e30" text-anchor="middle" letter-spacing="0">Заявка</text>
+<g transform="translate(926 340)">
+<circle cx="0" cy="-18" r="15" fill="#ffffff" stroke="#075eaf" stroke-width="2.5" opacity="1"/>
+<path d="M-31 31Q-28 4 0 4Q28 4 31 31Z" fill="none" stroke="#075eaf" stroke-width="2.5" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 -22h18m-9 -9v18" fill="none" stroke="#075eaf" stroke-width="2.7" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M982 340L1031 340" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(1031 340) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(1090 340)">
+<path d="M-34 -21L0 -35L34 -21V0Q34 25 0 38Q-34 25 -34 0Z" fill="none" stroke="#075eaf" stroke-width="2.7" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-15 0L-4 12L17 -13" fill="none" stroke="#075eaf" stroke-width="3.8" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="183" y="468" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="500" fill="#465b71" text-anchor="middle" letter-spacing="0">Рост температуры</text>
+<text x="597" y="468" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="500" fill="#465b71" text-anchor="middle" letter-spacing="0">Оборудование и его история</text>
+<text x="1002" y="468" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="500" fill="#465b71" text-anchor="middle" letter-spacing="0">Проверка полномочий</text>
+<path d="M1003 494V526H180V494" fill="none" stroke="#9d4b0d" stroke-width="2" opacity="1" stroke-dasharray="7 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M173 503l7 -10l7 10" fill="none" stroke="#9d4b0d" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="358" y="501" width="465" height="46" rx="0" fill="#f8fafc" stroke="none" opacity="1"/>
+<text x="590" y="534" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="600" fill="#9d4b0d" text-anchor="middle" letter-spacing="0">Проверить результат обслуживания</text>
+<rect x="42" y="569" width="1116" height="84" rx="9" fill="#ffffff" stroke="#c8d4e0" opacity="1"/>
+<text x="70" y="620" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" fill="#101e30" text-anchor="start" letter-spacing="0">Apollo</text>
+<text x="193" y="620" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" fill="#465b71" text-anchor="start" letter-spacing="0">Развёртывание ПО</text>
+<text x="576" y="620" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="600" fill="#101e30" text-anchor="middle" letter-spacing="0">Hub</text>
+<path d="M631 603L1004 603" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(1004 603) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M1004 626L631 626" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(631 626) rotate(180)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="692" y="581" width="250" height="57" rx="0" fill="#ffffff" stroke="none" opacity="1"/>
+<text x="817" y="610" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="19" font-weight="600" fill="#075eaf" text-anchor="middle" letter-spacing="0">Планы</text>
+<text x="817" y="634" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="19" font-weight="600" fill="#075eaf" text-anchor="middle" letter-spacing="0">Состояние среды</text>
+<text x="1080" y="620" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="600" fill="#101e30" text-anchor="middle" letter-spacing="0">Spoke</text>
+</g>
+<rect x="1" y="1" width="1198" height="688" rx="16" fill="none" stroke="#c8d4e0" opacity="1"/>
+</svg>

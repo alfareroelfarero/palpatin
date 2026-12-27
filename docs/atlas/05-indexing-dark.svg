@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="646" viewBox="0 0 1200 646" role="img" aria-labelledby="title description"><title id="title">How data reaches Object Storage v2</title><desc id="description">Funnel coordinates batch and streaming pipelines. A direct datasource is an alternative path for writes. O-002 · C-006–C-009 · U-01, U-02, U-04. The replacement and crash semantics are unverified.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="644" rx="16"/></clipPath>
+<linearGradient id="glass" x2="90%" y2="70%"><stop offset="0" stop-color="#516883"/><stop offset="0.25" stop-color="#0a1525"/><stop offset="0.5" stop-color="#375c7d"/><stop offset="0.75" stop-color="#0c192c"/><stop offset="1" stop-color="#4f708e"/></linearGradient>
+<linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#122334"/><stop offset="0.25" stop-color="#96c4e6"/><stop offset="0.5" stop-color="#1b2b3c"/><stop offset="0.75" stop-color="#67829c"/><stop offset="1" stop-color="#243a53"/></linearGradient>
+<linearGradient id="flare" x2="80%" y2="70%"><stop offset="0" stop-color="#0389ff"/><stop offset="0.3333333333333333" stop-color="#66e4ff"/><stop offset="0.6666666666666666" stop-color="#c9fbff"/><stop offset="1" stop-color="#207cff"/></linearGradient>
+<linearGradient id="fade" x2="100%" y2="0%"><stop offset="0" stop-color="#0c121a"/><stop offset="0.5" stop-color="#0c121a"/><stop offset="1" stop-color="#11263d"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#20baff" stop-opacity=".85"/><stop offset="1" stop-color="#1388ff" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)">
+<rect x="0" y="0" width="1200" height="646" rx="0" fill="#0c121a" stroke="none" opacity="1"/>
+<text x="42" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">PALPATINE   /   05</text>
+<text x="1156" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="end" letter-spacing="1.2">O-002   C-006   C-007   C-008   C-009   U-01</text>
+<text x="42" y="103" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="39" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="-0.9">How data reaches Object Storage v2</text>
+<text x="43" y="143" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">The documentation describes two pipeline types and a direct option.</text>
+<path d="M42 174L1158 174" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="49" cy="214" r="5" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+<text x="65" y="220" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">O-002   /   DOCUMENTED INDEXING</text>
+<rect x="44" y="308" width="216" height="62" rx="8" fill="#131f2c" stroke="#344351" opacity="1"/>
+<text x="152" y="347" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Funnel</text>
+<rect x="405" y="258" width="345" height="62" rx="8" fill="#131f2c" stroke="#344351" opacity="1"/>
+<text x="577.5" y="297" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Batch pipeline</text>
+<rect x="405" y="355" width="345" height="62" rx="8" fill="#131f2c" stroke="#344351" opacity="1"/>
+<text x="577.5" y="394" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Streaming pipeline</text>
+<rect x="893" y="308" width="261" height="62" rx="8" fill="#131f2c" stroke="#344351" opacity="1"/>
+<text x="1023.5" y="347" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Ontology updates</text>
+<path d="M260 339H329V289" fill="none" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M329 289L405 289" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(405 289) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M750 289H820V339" fill="none" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M260 339H329V386" fill="none" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M329 386L405 386" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(405 386) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M750 386H820V339" fill="none" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M820 339L893 339" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(893 339) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="405" y="464" width="345" height="62" rx="8" fill="#131f2c" stroke="#344351" opacity="1"/>
+<text x="577.5" y="503" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="600" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Direct datasource</text>
+<path d="M750 495H1024" fill="none" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1024 495L1024 370" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(1024 370) rotate(-90)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M42 570L1158 570" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="50" cy="609" r="5" fill="#acbccc" stroke="none" stroke-width="1" opacity="1"/>
+<text x="66" y="615" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="start" letter-spacing="1.2">OPEN QUESTION</text>
+<text x="1156" y="616" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="end" letter-spacing="0">The public description leaves crash recovery unresolved.</text>
+</g>
+<rect x="1" y="1" width="1198" height="644" rx="16" fill="none" stroke="#344351" opacity="1"/>
+</svg>

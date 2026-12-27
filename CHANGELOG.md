@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2 — 2026-12-27 — Illustrated investigation
+
+- Added bilingual illustrated overviews, a worked maintenance example and an executable support-retraction example.
+- Redrew all 13 atlas figures for light and dark environments.
+- Linked public observations and hypotheses in a generated evidence map.
+- Extended validation to HTML picture markup, entry point anchors and read-only regeneration checks.
+
 ## 1.1 — 2026-12-27 — Architecture Atlas
 
 - Reworked the public entry into an international English overview and a full Russian overview.

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="581" viewBox="0 0 1200 581" role="img" aria-labelledby="title description"><title id="title">Palpatine / Отзыв свидетельства</title><desc id="description">Если отозвать единственный источник, пересчёт от старого состояния может оставить цикл без основания.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="579" rx="16"/></clipPath>
+<linearGradient id="glass" x2="90%" y2="70%"><stop offset="0" stop-color="#9cb9d1"/><stop offset="0.25" stop-color="#f5fbff"/><stop offset="0.5" stop-color="#c6d9ee"/><stop offset="0.75" stop-color="#fcffff"/><stop offset="1" stop-color="#86a6c1"/></linearGradient>
+<linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#6e899f"/><stop offset="0.25" stop-color="#f4faff"/><stop offset="0.5" stop-color="#b5cada"/><stop offset="0.75" stop-color="#5c7996"/><stop offset="1" stop-color="#dce9ef"/></linearGradient>
+<linearGradient id="flare" x2="80%" y2="70%"><stop offset="0" stop-color="#064695"/><stop offset="0.3333333333333333" stop-color="#007bdd"/><stop offset="0.6666666666666666" stop-color="#40bdff"/><stop offset="1" stop-color="#0258ac"/></linearGradient>
+<linearGradient id="fade" x2="100%" y2="0%"><stop offset="0" stop-color="#f8fafc"/><stop offset="0.5" stop-color="#f8fafc"/><stop offset="1" stop-color="#e3effb"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#20baff" stop-opacity=".85"/><stop offset="1" stop-color="#1388ff" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)">
+<rect x="0" y="0" width="1200" height="581" rx="0" fill="#f8fafc" stroke="none" opacity="1"/>
+<text x="44" y="49" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#00735c" text-anchor="start" letter-spacing="1.2">КОНЕЧНЫЙ ЭКСПЕРИМЕНТ  /  ОТЗЫВ СВИДЕТЕЛЬСТВА</text>
+<text x="43" y="109" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="38" font-weight="700" fill="#101e30" text-anchor="start" letter-spacing="-0.7">Что останется после отзыва источника?</text>
+<path d="M42 141L1158 141" stroke="#c8d4e0" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<text x="220" y="198" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#101e30" text-anchor="middle" letter-spacing="0">До отзыва</text>
+<rect x="96" y="280" width="28" height="28" rx="4" fill="#075eaf" stroke="#075eaf" opacity="1"/>
+<path d="M134 294L175 294" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(175 294) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="204" cy="294" r="24" fill="#075eaf" stroke="#075eaf" stroke-width="2" opacity="1"/>
+<text x="204" y="301" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" fill="#f8fafc" text-anchor="middle" letter-spacing="0">A</text>
+<circle cx="322" cy="294" r="24" fill="#075eaf" stroke="#075eaf" stroke-width="2" opacity="1"/>
+<text x="322" y="301" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" fill="#f8fafc" text-anchor="middle" letter-spacing="0">B</text>
+<path d="M238 283L289 283" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(289 283) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M289 305L238 305" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(238 305) rotate(180)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#075eaf" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="220" y="379" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="600" fill="#075eaf" text-anchor="middle" letter-spacing="0">Есть основание для A</text>
+<text x="600" y="198" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#101e30" text-anchor="middle" letter-spacing="0">Со старым состоянием</text>
+<path d="M410 169L410 415" stroke="#c8d4e0" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<rect x="476" y="280" width="28" height="28" rx="4" fill="#f8fafc" stroke="#9d4b0d" opacity="1"/>
+<path d="M472 312L508 276" stroke="#9d4b0d" stroke-width="2.4" opacity="1" stroke-dasharray="none"/>
+<path d="M514 294L555 294" stroke="#c8d4e0" stroke-width="2" opacity="1" stroke-dasharray="6 6"/>
+<g transform="translate(555 294) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#c8d4e0" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="584" cy="294" r="24" fill="#9d4b0d" stroke="#9d4b0d" stroke-width="2" opacity="1"/>
+<text x="584" y="301" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" fill="#f8fafc" text-anchor="middle" letter-spacing="0">A</text>
+<circle cx="702" cy="294" r="24" fill="#9d4b0d" stroke="#9d4b0d" stroke-width="2" opacity="1"/>
+<text x="702" y="301" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" fill="#f8fafc" text-anchor="middle" letter-spacing="0">B</text>
+<path d="M618 283L669 283" stroke="#9d4b0d" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(669 283) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#9d4b0d" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M669 305L618 305" stroke="#9d4b0d" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(618 305) rotate(180)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#9d4b0d" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="600" y="379" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="600" fill="#9d4b0d" text-anchor="middle" letter-spacing="0">A и B сохраняются</text>
+<text x="980" y="198" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#101e30" text-anchor="middle" letter-spacing="0">Пересчёт с нуля</text>
+<path d="M790 169L790 415" stroke="#c8d4e0" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<rect x="856" y="280" width="28" height="28" rx="4" fill="#f8fafc" stroke="#465b71" opacity="1"/>
+<path d="M852 312L888 276" stroke="#465b71" stroke-width="2.4" opacity="1" stroke-dasharray="none"/>
+<path d="M894 294L935 294" stroke="#c8d4e0" stroke-width="2" opacity="1" stroke-dasharray="6 6"/>
+<g transform="translate(935 294) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#c8d4e0" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="964" cy="294" r="24" fill="#ffffff" stroke="#465b71" stroke-width="2" opacity="1"/>
+<text x="964" y="301" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" fill="#465b71" text-anchor="middle" letter-spacing="0">A</text>
+<circle cx="1082" cy="294" r="24" fill="#ffffff" stroke="#465b71" stroke-width="2" opacity="1"/>
+<text x="1082" y="301" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" fill="#465b71" text-anchor="middle" letter-spacing="0">B</text>
+<path d="M998 283L1049 283" stroke="#465b71" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(1049 283) rotate(0)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#465b71" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M1049 305L998 305" stroke="#465b71" stroke-width="2" opacity="1" stroke-dasharray="none"/>
+<g transform="translate(998 305) rotate(180)">
+<path d="M-10 -6L0 0L-10 6" fill="none" stroke="#465b71" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="980" y="379" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="600" fill="#465b71" text-anchor="middle" letter-spacing="0">Оба теряют опору</text>
+<path d="M42 433L1158 433" stroke="#c8d4e0" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<text x="44" y="525" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="56" font-weight="700" fill="#9d4b0d" text-anchor="start" letter-spacing="0">13,48%</text>
+<text x="295" y="493" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="600" fill="#101e30" text-anchor="start" letter-spacing="0">Ложная поддержка в 17 668 из 131 072 пересчётов со старым состоянием.</text>
+<text x="295" y="533" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" fill="#465b71" text-anchor="start" letter-spacing="0">Пересчёт с нуля во всех случаях совпал с обходом графа.</text>
+</g>
+<rect x="1" y="1" width="1198" height="579" rx="16" fill="none" stroke="#c8d4e0" opacity="1"/>
+</svg>

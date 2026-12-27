@@ -1,74 +1,89 @@
-# PALPATINE
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/cover-dark.svg">
+  <img src="docs/plates/cover.svg" width="100%" alt="Palpatine. Reconstructing the architecture of Palantir Foundry, AIP and Apollo.">
+</picture>
 
-### Architectural investigation of Palantir · EWTAR
+<p align="center">
+  <a href="README.ru.md">Русский</a> · <a href="docs/ATLAS.md">Architecture atlas</a> · <a href="docs/EVIDENCE_MAP.md">Evidence map</a> · <a href="#experiment">Experiment</a> · <a href="#reproduce">Reproduce</a>
+</p>
 
-**Public Research Edition 1.1 — Architecture Atlas**  
-Historical hypothesis cutoff: **23 August 2026** · Public contract observations: **27 December 2026**
+**Palpatine** investigates how Palantir connects data, decisions and software delivery across Foundry, AIP and Apollo. Follow a single maintenance request from a sensor to an authorized action, then inspect the sources behind each step.
 
-[Русский язык](README.ru.md) · [Visual atlas](docs/ATLAS.md) · [Reading guide](docs/READING_GUIDE.md) · [Methodology](methodology/README.md) · [Evidence](evidence/README.md)
+[**13 diagrams**](docs/ATLAS.md) · [**5 public observations**](docs/EVIDENCE_MAP.md#public-observations) · [**22 hypotheses**](docs/EVIDENCE_MAP.md#hypotheses) · [**12 open questions**](reconstruction/UNKNOWNS.md)
 
-PALPATINE is an independent investigation into the architecture of Palantir's Foundry, AIP and Apollo ecosystem. It asks a precise question: **how can a system transform observations about an organization into a governed operational model, decisions, actions and feedback?**
+## Architecture
 
-The study combines public technical evidence, temporal reconstruction, abductive reasoning, competing hypotheses and independent finite mathematical experiments. **It is not a Palantir product, source code, clone, deployment or claim of access to private systems.**
+A pump starts running hot. Which sensor reported the change? Which pump does it belong to? Who can open a work order? Each question calls for a different view of the same event.
 
-![Figure 01 — Conceptual operational cycle, not an observed deployment topology](docs/atlas/01-system-map.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/map-dark.svg">
+  <img src="docs/plates/map.svg" width="100%" alt="Illustrative workflow from a rising pump temperature to a reviewed maintenance order. Apollo coordinates software delivery separately.">
+</picture>
 
-*Our conceptual reconstruction. Amber blocks are hypotheses. Blue blocks identify publicly documented boundaries, not private implementation details.*
+This fictional example separates the operational loop from the software delivery loop. The diagram combines [documented Ontology concepts](docs/EVIDENCE_MAP.md#o-001), [agent permissions](docs/EVIDENCE_MAP.md#o-003) and [Apollo’s Hub and Spoke model](docs/EVIDENCE_MAP.md#o-004). The sequence is our proposed explanation.
 
-## The architecture in one minute
-
-An operational system does more than store and analyze information. It can connect data to a semantic representation of the world, give humans and agents governed means of reasoning about that world, and connect permitted actions and their outcomes back to it.
-
-Our working reconstruction organizes that system into four overlapping **analytical graphs**:
-- **Resource** — identity, ownership, projects and assets.
-- **Operational** — objects, relationships, functions and actions.
-- **Dependency** — lineage, transformation, releases and retention.
-- **Execution** — queries, decisions, workflows and effects.
-
-These are a research decomposition, **not four discovered databases**. Five proposed control loops connect operations, delivery, organizational learning, edge reconciliation and lifecycle governance.
-
-[See the complete system map, four graphs and five control loops →](docs/ATLAS.md#01--system-map)
-
-## Evidence, inference and design are separate
-
-![Figure 13 — Three layers of the PALPATINE research](docs/atlas/13-research-layers.svg)
-
-| Layer | Contents | What it establishes |
+| View | What it tells you | Explore |
 |---|---|---|
-| Public observations | 5 scoped observations from official documentation; 126 public source pointers (most not reverified) | Published capabilities, not private production implementation |
-| Reconstruction | 24 registered hypotheses or unknowns; 12 unresolved questions | Working explanations, alternatives and discriminating tests |
-| Independent mathematics | 17 bounded executable models; reference architecture and contracts | Properties of the explicitly encoded models only |
+| Resources | Who owns the asset and who can use it | [Four graphs](docs/ATLAS.md#02--four-graphs) |
+| Operations | How equipment, readings and work orders relate | [Ontology](docs/ATLAS.md#04--ontology) |
+| Dependencies | How the reading reached the object | [OSv2 and Funnel](docs/ATLAS.md#05--osv2-and-funnel) |
+| Execution | Who proposed, approved and recorded the action | [Agents](docs/ATLAS.md#06--agent-and-decision) · [Authority](docs/ATLAS.md#09--authority) |
 
-The public evidence register describes Ontology concepts, OSv2 indexing, pro-code agents, Apollo's Hub/Spoke relationship and cross-enrollment Ontology peering. It does not disclose Highbury internals, a generic memory architecture, a universal transaction protocol, or exact hidden model-routing logic.
+## Where the evidence ends
 
-## Explore the investigation
+**How does an index switch versions while readers still use it?** Palantir [documents the role of Funnel](https://www.palantir.com/docs/foundry/object-indexing/overview) in coordinating indexing pipelines. That leaves several ways to move readers to a replacement index.
 
-| Read | Start here | Time |
-|---|---|---|
-| Understand the system | [Visual architecture atlas](docs/ATLAS.md) | 5–15 min |
-| Follow a concrete case | [How to read PALPATINE](docs/READING_GUIDE.md) | 10 min |
-| Learn the method | [EWTAR](methodology/README.md) · [Protocol](methodology/PROTOCOL.md) | 20 min |
-| Audit a conclusion | [Observations](evidence/observations.json) · [Claims](reconstruction/CLAIMS.json) · [Unknowns](reconstruction/UNKNOWNS.md) | 30+ min |
-| Explore the reference design | [Architecture](ARCHITECTURE.md) · [Architecture index](architecture/README.md) · [Contracts](specs/README.md) | Deep reading |
-| Reproduce the models | [Research](research/README.md) · [Results and limitations](research/REPRODUCTION.md) | Technical review |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas/11-worked-hypothesis-dark.svg">
+  <img src="docs/atlas/11-worked-hypothesis.svg" width="100%" alt="Three candidate cutovers and the public evidence needed to distinguish them.">
+</picture>
 
-The [glossary](docs/GLOSSARY.md) and [repository map](docs/REPOSITORY_MAP.md) explain the terminology and distinguish the normative **independent reference-design** files from investigation findings.
+[Inspect C-009](docs/EVIDENCE_MAP.md#c-009) to see the prediction, competing explanations and evidence that would rule the hypothesis out. The [EWTAR method](methodology/README.md) uses this sequence throughout the investigation. It records source dates and shared origins so that multiple retellings of one observation count only once.
 
-## Reproduce the research
+## Experiment
 
-Requirements: Python 3.10+ and Node.js (model replay reproduced with Node 24.24.0). No access to Palantir systems is needed.
+**What if the original source disappears?** Suppose one source supports A, A supports B and B supports A. A calculation that starts from its previous answer can keep both conclusions alive after their only source is withdrawn.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/retraction-dark.svg">
+  <img src="docs/plates/retraction.svg" width="100%" alt="Warm restart retained false support in 13.48 percent of the finite retraction cases. Recomputing from scratch matched traversal.">
+</picture>
+
+The [four-literal model](research/unified-core-epistemic-model.mjs) enumerates 4,096 directed graphs. The deliberately weakened warm restart retained false support in **17,668 of 131,072** single-source retractions. Recomputing from empty support matched independent graph traversal in all 196,608 comparisons, including 65,536 baseline cases. The rate applies only to this finite test space.
+
+[Recorded output](evidence/model-replay-local.json) · [Mathematical assumptions](research/FOUNDATIONS.md) · [All 17 models](research/README.md)
+
+## Reproduce
+
+Run the experiment locally with Node.js. The recorded environment used Node 24.24.0. No third-party packages or platform credentials are required.
 
 ```sh
-python3 scripts/validate-investigation.py
+git clone https://github.com/alfareroelfarero/palpatin.git
+cd palpatin
+node research/unified-core-epistemic-model.mjs
+```
+
+Look for `cyclicFalseSupport` and the first counterexample under `witness`. The two relevant bitmasks are `correct = 0` and `warm = 3`.
+
+<details>
+<summary>Run the full suite and check the publication</summary>
+
+The validators also require Python 3.10 or later.
+
+```sh
 node research/unified-core-run-suite.mjs
-python3 scripts/generate-atlas.py
+python3 scripts/validate-investigation.py
 python3 scripts/validate-atlas.py
 ```
 
-All 17 bounded models passed the recorded replay. The validation checks local integrity and traceability; it neither certifies an unbounded theorem nor observes Palantir's proprietary implementation.
+[Reproduction notes](research/REPRODUCTION.md) · [Figure sources](scripts/plates.mjs) · [Method protocol](methodology/PROTOCOL.md)
 
-## Publication boundary
+</details>
 
-The research snapshot and reference design are public; private dialogues and archival documents are withheld. Public sources checked on 27 December 2026 are not retroactively attributed to the August cutoff. The investigation is open to correction; see [contribution guidance](CONTRIBUTING.md) and [release notes](RELEASE.md). Public visibility does not grant an open-source license: no new license has been assigned.
+## Research scope
 
-Independent research. Not affiliated with or endorsed by Palantir Technologies.
+The historical reconstruction covers **23 August 2026**. Five of the [126 public pointers](evidence/source-index.json) were checked on **27 December 2026**. The [claim register](docs/EVIDENCE_MAP.md#hypotheses) contains 22 hypotheses and two entries marked unknown. The [open questions](reconstruction/UNKNOWNS.md) track 12 broader gaps.
+
+Palpatine is independent of Palantir Technologies. Its [reference architecture](ARCHITECTURE.md), [contracts](specs/README.md) and mathematical results describe our own design. Private materials and vendor source code are outside this publication. No open-source license has been assigned.
+
+[Reading guide](docs/READING_GUIDE.md) · [Glossary](docs/GLOSSARY.md) · [Repository map](docs/REPOSITORY_MAP.md) · [Contribute evidence](CONTRIBUTING.md) · [Release notes](RELEASE.md)

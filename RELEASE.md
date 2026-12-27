@@ -1,8 +1,10 @@
-# PALPATINE — Public Research Edition 1.1 / Architecture Atlas
+# PALPATINE — Public Research Edition 1.2 / Illustrated investigation
 
 **Release 2026-12-27.** Historical hypothesis cutoff: 2026-08-23; five public documentation observations dated 2026-12-27.
 
 ## Presentation
+
+The [evidence map](docs/EVIDENCE_MAP.md) links 5 documentation observations to related claims. The two overviews explain an illustrative maintenance case and a finite support-retraction experiment. All 13 diagrams include light and dark variants.
 
 - English-first [README](README.md), complete [Russian overview](README.ru.md), [reading guide](docs/READING_GUIDE.md), [glossary](docs/GLOSSARY.md) and [repository map](docs/REPOSITORY_MAP.md).
 - [13 editable block diagrams](docs/ATLAS.md) with a consistent O/H/U/M legend and explicit record references; deterministic generator and validator.

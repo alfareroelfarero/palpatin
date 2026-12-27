@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="715" viewBox="0 0 1200 715" role="img" aria-labelledby="title description"><title id="title">What the bounded models checked</title><desc id="description">Independent finite mathematical experiments; no execution of Palantir's production system. 17 model scripts plus runner · evidence/model-replay-local.json · research/REPRODUCTION.md · bounded scope only.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="713" rx="16"/></clipPath>
+<linearGradient id="glass" x2="90%" y2="70%"><stop offset="0" stop-color="#516883"/><stop offset="0.25" stop-color="#0a1525"/><stop offset="0.5" stop-color="#375c7d"/><stop offset="0.75" stop-color="#0c192c"/><stop offset="1" stop-color="#4f708e"/></linearGradient>
+<linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#122334"/><stop offset="0.25" stop-color="#96c4e6"/><stop offset="0.5" stop-color="#1b2b3c"/><stop offset="0.75" stop-color="#67829c"/><stop offset="1" stop-color="#243a53"/></linearGradient>
+<linearGradient id="flare" x2="80%" y2="70%"><stop offset="0" stop-color="#0389ff"/><stop offset="0.3333333333333333" stop-color="#66e4ff"/><stop offset="0.6666666666666666" stop-color="#c9fbff"/><stop offset="1" stop-color="#207cff"/></linearGradient>
+<linearGradient id="fade" x2="100%" y2="0%"><stop offset="0" stop-color="#0c121a"/><stop offset="0.5" stop-color="#0c121a"/><stop offset="1" stop-color="#11263d"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#20baff" stop-opacity=".85"/><stop offset="1" stop-color="#1388ff" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)">
+<rect x="0" y="0" width="1200" height="715" rx="0" fill="#0c121a" stroke="none" opacity="1"/>
+<text x="42" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">PALPATINE   /   12</text>
+<text x="1156" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="end" letter-spacing="1.2">M-REPLAY</text>
+<text x="42" y="103" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="39" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="-0.9">What the bounded models checked</text>
+<text x="43" y="143" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">Each experiment has its own finite domain and comparison rule.</text>
+<path d="M42 174L1158 174" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="49" cy="212" r="5" fill="#71ddbf" stroke="none" stroke-width="1" opacity="1"/>
+<text x="65" y="218" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#71ddbf" text-anchor="start" letter-spacing="1.2">17 OF 17 MODEL RUNS PASSED</text>
+<text x="44" y="294" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="600" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Epistemic support</text>
+<text x="44" y="365" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="54" font-weight="700" fill="#71ddbf" text-anchor="start" letter-spacing="0">196,608</text>
+<text x="44" y="405" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">comparisons</text>
+<text x="44" y="450" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">0 oracle mismatches</text>
+<text x="421" y="294" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="600" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Joint transitions</text>
+<text x="421" y="365" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="54" font-weight="700" fill="#71ddbf" text-anchor="start" letter-spacing="0">14,168</text>
+<text x="421" y="405" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">transitions</text>
+<text x="421" y="450" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">0 monitored violations</text>
+<text x="798" y="294" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="600" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Allocation</text>
+<text x="798" y="365" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="54" font-weight="700" fill="#71ddbf" text-anchor="start" letter-spacing="0">296,352</text>
+<text x="798" y="405" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">configurations</text>
+<text x="798" y="450" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">0 oracle mismatches</text>
+<rect x="42" y="503" width="1116" height="86" rx="8" fill="#131f2c" stroke="#344351" opacity="1"/>
+<rect x="42" y="503" width="4" height="86" rx="2" fill="#71ddbf" stroke="none" opacity="1"/>
+<text x="65" y="553" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#71ddbf" text-anchor="start" letter-spacing="1.2">WEAKENED VARIANT</text>
+<text x="400" y="554" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="500" fill="#f3f6fb" text-anchor="start" letter-spacing="0">17,668 cases retained false support after a source was removed.</text>
+<path d="M42 639L1158 639" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="50" cy="678" r="5" fill="#71ddbf" stroke="none" stroke-width="1" opacity="1"/>
+<text x="66" y="684" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#71ddbf" text-anchor="start" letter-spacing="1.2">FINITE MODEL RESULTS</text>
+<text x="1156" y="685" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="end" letter-spacing="0">These experiments measure properties of the encoded models.</text>
+</g>
+<rect x="1" y="1" width="1198" height="713" rx="16" fill="none" stroke="#344351" opacity="1"/>
+</svg>

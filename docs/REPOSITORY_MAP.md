@@ -3,7 +3,7 @@
 | Family | Role | Start |
 |---|---|---|
 | Root | Public explanation, research scope, release and contribution guidance | [README](../README.md), [Russian version](../README.ru.md), [release](../RELEASE.md) |
-| docs | Visual presentation and reader navigation, not primary evidence | [Atlas](ATLAS.md), [reading guide](READING_GUIDE.md), [glossary](GLOSSARY.md) |
+| docs | Visual presentation and reader navigation, not primary evidence | [Atlas](ATLAS.md), [evidence map](EVIDENCE_MAP.md), [reading guide](READING_GUIDE.md), [glossary](GLOSSARY.md) |
 | methodology | Investigation protocol and epistemic schema | [EWTAR](../methodology/README.md), [protocol](../methodology/PROTOCOL.md), [schema](../methodology/SCHEMA.md) |
 | evidence | Scope-bounded observations, public pointers, integrity manifest and recorded replay | [Evidence](../evidence/README.md) |
 | reconstruction | Working architecture, hypotheses and open questions | [System reconstruction](../reconstruction/README.md), [claims](../reconstruction/CLAIMS.json), [unknowns](../reconstruction/UNKNOWNS.md) |

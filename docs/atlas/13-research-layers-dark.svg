@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="709" viewBox="0 0 1200 709" role="img" aria-labelledby="title description"><title id="title">Three kinds of research results</title><desc id="description">Do not confuse public documentation, inferred explanations and independent formal design. Public research snapshot · see evidence/, reconstruction/, architecture/, specs/ and research/.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="707" rx="16"/></clipPath>
+<linearGradient id="glass" x2="90%" y2="70%"><stop offset="0" stop-color="#516883"/><stop offset="0.25" stop-color="#0a1525"/><stop offset="0.5" stop-color="#375c7d"/><stop offset="0.75" stop-color="#0c192c"/><stop offset="1" stop-color="#4f708e"/></linearGradient>
+<linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#122334"/><stop offset="0.25" stop-color="#96c4e6"/><stop offset="0.5" stop-color="#1b2b3c"/><stop offset="0.75" stop-color="#67829c"/><stop offset="1" stop-color="#243a53"/></linearGradient>
+<linearGradient id="flare" x2="80%" y2="70%"><stop offset="0" stop-color="#0389ff"/><stop offset="0.3333333333333333" stop-color="#66e4ff"/><stop offset="0.6666666666666666" stop-color="#c9fbff"/><stop offset="1" stop-color="#207cff"/></linearGradient>
+<linearGradient id="fade" x2="100%" y2="0%"><stop offset="0" stop-color="#0c121a"/><stop offset="0.5" stop-color="#0c121a"/><stop offset="1" stop-color="#11263d"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#20baff" stop-opacity=".85"/><stop offset="1" stop-color="#1388ff" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)">
+<rect x="0" y="0" width="1200" height="709" rx="0" fill="#0c121a" stroke="none" opacity="1"/>
+<text x="42" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">PALPATINE   /   13</text>
+<text x="1156" y="46" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="end" letter-spacing="1.2">O-001   O-002   O-003   O-004   O-005   M-REPLAY</text>
+<text x="42" y="103" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="39" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="-0.9">Three kinds of research results</text>
+<text x="43" y="143" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">An observation, a hypothesis and a model run answer different questions.</text>
+<path d="M42 174L1158 174" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="52" cy="245" r="5" fill="#77beff" stroke="none" stroke-width="1" opacity="1"/>
+<text x="68" y="251" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#77beff" text-anchor="start" letter-spacing="1.2">PUBLIC DOCUMENTATION</text>
+<text x="420" y="239" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">What behavior does Palantir describe?</text>
+<text x="420" y="272" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">5 observations from 126 indexed source pointers</text>
+<path d="M42 317L1158 317" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<circle cx="52" cy="390" r="5" fill="#ffbf70" stroke="none" stroke-width="1" opacity="1"/>
+<text x="68" y="396" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#ffbf70" text-anchor="start" letter-spacing="1.2">RECONSTRUCTION</text>
+<text x="420" y="384" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">Which mechanisms could explain it?</text>
+<text x="420" y="417" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">22 hypotheses and 2 unknowns in the claim register</text>
+<path d="M42 462L1158 462" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
+<circle cx="52" cy="535" r="5" fill="#71ddbf" stroke="none" stroke-width="1" opacity="1"/>
+<text x="68" y="541" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#71ddbf" text-anchor="start" letter-spacing="1.2">FORMAL EXPERIMENTS</text>
+<text x="420" y="529" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="0">What follows from our assumptions?</text>
+<text x="420" y="562" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" fill="#acbccc" text-anchor="start" letter-spacing="0">17 executable models over finite domains</text>
+<path d="M42 633L1158 633" stroke="#344351" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
+<circle cx="50" cy="672" r="5" fill="#acbccc" stroke="none" stroke-width="1" opacity="1"/>
+<text x="66" y="678" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#acbccc" text-anchor="start" letter-spacing="1.2">12 OPEN QUESTIONS</text>
+<text x="1156" y="679" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#acbccc" text-anchor="end" letter-spacing="0">The unknown register tracks mechanisms still unresolved.</text>
+</g>
+<rect x="1" y="1" width="1198" height="707" rx="16" fill="none" stroke="#344351" opacity="1"/>
+</svg>
