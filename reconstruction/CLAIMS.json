@@ -1,6 +1,9 @@
 {
   "schema_version": 2,
   "scope": "Public research hypotheses. Related source pointers and observed public contracts constrain hypotheses but do not confirm private implementations.",
+  "relationship_semantics": "public_source_ids are all research pointers (baseline preserved). direct_source_ids designate direct public disclosure/contract of a narrowly scoped behavior, not proof of private production. contextual_source_ids mark context-only; source_relationships distinguishes those from other-topic and unreviewed research leads. related_observation_ids preserve original published-contract links. proposed_observation_ids remain candidates. No claim status promotion.",
+  "historical_cutoff": "2026-08-23",
+  "audit_date": "2026-12-27",
   "claims": [
     {
       "id": "C-001",
@@ -24,7 +27,40 @@
       ],
       "related_observation_ids": [
         "O-001"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-058",
+        "S-061",
+        "S-117"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-061"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-058",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-061",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-001"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-117",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-002",
@@ -49,7 +85,47 @@
       ],
       "related_observation_ids": [
         "O-001"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-061",
+        "S-086",
+        "S-091",
+        "S-124"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-061"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-061",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-001"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-086",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-091",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-124",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-003",
@@ -76,7 +152,53 @@
         "O-001",
         "O-004",
         "O-005"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-052",
+        "S-061",
+        "S-085",
+        "S-113"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-052",
+        "S-061",
+        "S-113"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-052",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-004"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-061",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-001"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-085",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-113",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-005"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-004",
@@ -101,7 +223,43 @@
       "related_observation_ids": [
         "O-001",
         "O-002"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-061",
+        "S-099",
+        "S-103"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-061",
+        "S-103"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-061",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-001"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-099",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-103",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-002"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-005",
@@ -124,7 +282,33 @@
       ],
       "related_observation_ids": [
         "O-001"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-061",
+        "S-084"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-061"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-061",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-001"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-084",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-006",
@@ -149,7 +333,47 @@
       ],
       "related_observation_ids": [
         "O-002"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-100",
+        "S-101",
+        "S-102",
+        "S-103"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-103"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-100",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-101",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-102",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-103",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-002"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-007",
@@ -173,7 +397,40 @@
       ],
       "related_observation_ids": [
         "O-002"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-098",
+        "S-099",
+        "S-103"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-103"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-098",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-099",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-103",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-002"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-008",
@@ -197,7 +454,40 @@
       ],
       "related_observation_ids": [
         "O-002"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-098",
+        "S-099",
+        "S-103"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-103"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-098",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-099",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-103",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-002"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-009",
@@ -223,7 +513,54 @@
       ],
       "related_observation_ids": [
         "O-002"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-098",
+        "S-100",
+        "S-101",
+        "S-102",
+        "S-103"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-103"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-098",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-100",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-101",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-102",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-103",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-002"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-010",
@@ -245,7 +582,36 @@
         "S-107",
         "S-119"
       ],
-      "related_observation_ids": []
+      "related_observation_ids": [],
+      "baseline_public_source_ids": [
+        "S-106",
+        "S-107",
+        "S-119"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-106",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-107",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-119",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-011",
@@ -281,7 +647,145 @@
         "S-050",
         "S-107"
       ],
-      "related_observation_ids": []
+      "related_observation_ids": [],
+      "baseline_public_source_ids": [
+        "S-035",
+        "S-036",
+        "S-037",
+        "S-038",
+        "S-039",
+        "S-040",
+        "S-041",
+        "S-042",
+        "S-043",
+        "S-044",
+        "S-045",
+        "S-046",
+        "S-047",
+        "S-048",
+        "S-049",
+        "S-050",
+        "S-107"
+      ],
+      "direct_source_ids": [
+        "S-036"
+      ],
+      "contextual_source_ids": [
+        "S-035",
+        "S-037",
+        "S-050",
+        "S-107"
+      ],
+      "proposed_observation_ids": [
+        "O-026"
+      ],
+      "source_relationships": [
+        {
+          "source_id": "S-035",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [],
+          "limit": "Query costing/routing or usage context, not direct evidence for sample estimation or production optimizer."
+        },
+        {
+          "source_id": "S-036",
+          "relation": "DIRECT_DISCLOSURE_NOT_DEPLOYMENT",
+          "observation_ids": [
+            "O-026"
+          ],
+          "limit": "Direct disclosure of candidate sample-based costing; not evidence that the optimizer uses it in production."
+        },
+        {
+          "source_id": "S-037",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [],
+          "limit": "Query costing/routing or usage context, not direct evidence for sample estimation or production optimizer."
+        },
+        {
+          "source_id": "S-038",
+          "relation": "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011",
+          "observation_ids": [],
+          "limit": "Separate patent disclosure in another topic; retained as historical pointer, not evidence for C-011 sampled costing."
+        },
+        {
+          "source_id": "S-039",
+          "relation": "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011",
+          "observation_ids": [],
+          "limit": "Separate patent disclosure in another topic; retained as historical pointer, not evidence for C-011 sampled costing."
+        },
+        {
+          "source_id": "S-040",
+          "relation": "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011",
+          "observation_ids": [],
+          "limit": "Separate patent disclosure in another topic; retained as historical pointer, not evidence for C-011 sampled costing."
+        },
+        {
+          "source_id": "S-041",
+          "relation": "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011",
+          "observation_ids": [],
+          "limit": "Separate patent disclosure in another topic; retained as historical pointer, not evidence for C-011 sampled costing."
+        },
+        {
+          "source_id": "S-042",
+          "relation": "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011",
+          "observation_ids": [],
+          "limit": "Separate patent disclosure in another topic; retained as historical pointer, not evidence for C-011 sampled costing."
+        },
+        {
+          "source_id": "S-043",
+          "relation": "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011",
+          "observation_ids": [],
+          "limit": "Separate patent disclosure in another topic; retained as historical pointer, not evidence for C-011 sampled costing."
+        },
+        {
+          "source_id": "S-044",
+          "relation": "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011",
+          "observation_ids": [],
+          "limit": "Separate patent disclosure in another topic; retained as historical pointer, not evidence for C-011 sampled costing."
+        },
+        {
+          "source_id": "S-045",
+          "relation": "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011",
+          "observation_ids": [],
+          "limit": "Separate patent disclosure in another topic; retained as historical pointer, not evidence for C-011 sampled costing."
+        },
+        {
+          "source_id": "S-046",
+          "relation": "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011",
+          "observation_ids": [],
+          "limit": "Separate patent disclosure in another topic; retained as historical pointer, not evidence for C-011 sampled costing."
+        },
+        {
+          "source_id": "S-047",
+          "relation": "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011",
+          "observation_ids": [],
+          "limit": "Separate patent disclosure in another topic; retained as historical pointer, not evidence for C-011 sampled costing."
+        },
+        {
+          "source_id": "S-048",
+          "relation": "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011",
+          "observation_ids": [],
+          "limit": "Separate patent disclosure in another topic; retained as historical pointer, not evidence for C-011 sampled costing."
+        },
+        {
+          "source_id": "S-049",
+          "relation": "TOPICAL_OTHER_CLAIMS_NOT_DIRECT_C011",
+          "observation_ids": [],
+          "limit": "Separate patent disclosure in another topic; retained as historical pointer, not evidence for C-011 sampled costing."
+        },
+        {
+          "source_id": "S-050",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [],
+          "limit": "Query costing/routing or usage context, not direct evidence for sample estimation or production optimizer."
+        },
+        {
+          "source_id": "S-107",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [],
+          "limit": "Query costing/routing or usage context, not direct evidence for sample estimation or production optimizer."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-012",
@@ -301,12 +805,76 @@
       "public_source_ids": [
         "S-070",
         "S-102",
-        "S-110"
+        "S-110",
+        "S-103",
+        "S-113"
       ],
       "related_observation_ids": [
         "O-002",
         "O-005"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-070",
+        "S-102",
+        "S-110"
+      ],
+      "direct_source_ids": [
+        "S-070",
+        "S-102",
+        "S-110"
+      ],
+      "contextual_source_ids": [
+        "S-103",
+        "S-113"
+      ],
+      "proposed_observation_ids": [
+        "O-056",
+        "O-088",
+        "O-095"
+      ],
+      "source_relationships": [
+        {
+          "source_id": "S-070",
+          "relation": "DIRECT_PUBLIC_INTERFACE_CONTRACT_NOT_TOPOLOGY",
+          "observation_ids": [
+            "O-056"
+          ],
+          "limit": "Documented ordering, subscription or interface behavior only; does not establish a transport topology or global consistency domain."
+        },
+        {
+          "source_id": "S-102",
+          "relation": "DIRECT_PUBLIC_INTERFACE_CONTRACT_NOT_TOPOLOGY",
+          "observation_ids": [
+            "O-088"
+          ],
+          "limit": "Documented ordering, subscription or interface behavior only; does not establish a transport topology or global consistency domain."
+        },
+        {
+          "source_id": "S-110",
+          "relation": "DIRECT_PUBLIC_INTERFACE_CONTRACT_NOT_TOPOLOGY",
+          "observation_ids": [
+            "O-095"
+          ],
+          "limit": "Documented ordering, subscription or interface behavior only; does not establish a transport topology or global consistency domain."
+        },
+        {
+          "source_id": "S-103",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-002"
+          ],
+          "limit": "Indexing or peering observation constrains context only, not a direct transport-topology demonstration."
+        },
+        {
+          "source_id": "S-113",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-005"
+          ],
+          "limit": "Indexing or peering observation constrains context only, not a direct transport-topology demonstration."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-013",
@@ -330,14 +898,47 @@
       ],
       "related_observation_ids": [
         "O-002"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-070",
+        "S-102",
+        "S-103"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-103"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-070",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-102",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-103",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-002"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-014",
       "domain": "rpc",
       "claim": "Conjure/Dialogue are reported as typed RPC mechanisms.",
       "status": "HYPOTHESIS",
-      "source_verification": "NO_PUBLIC_POINTER",
+      "source_verification": "PUBLIC_POINTERS_ONLY",
       "time_scope": "Historical hypothesis snapshot: 2026-08-23; deployment scope not independently verified. Public document observations retrieved 2026-12-27 are separate and do not retroactively date historical claims.",
       "alternatives": [
         "Alternative protocol for some services",
@@ -347,8 +948,40 @@
       "falsification": "Verified code shows the claim does not apply to specified boundary.",
       "next_evidence": "Public OSS repositories and versioned API examples.",
       "provenance": "Prior private research synthesis; underlying archive withheld from public release",
-      "public_source_ids": [],
-      "related_observation_ids": []
+      "public_source_ids": [
+        "S-127",
+        "S-128"
+      ],
+      "related_observation_ids": [],
+      "baseline_public_source_ids": [],
+      "direct_source_ids": [
+        "S-127",
+        "S-128"
+      ],
+      "contextual_source_ids": [],
+      "proposed_observation_ids": [
+        "O-110",
+        "O-111"
+      ],
+      "source_relationships": [
+        {
+          "source_id": "S-127",
+          "relation": "DIRECT_PUBLIC_LIBRARY_CONTRACT_NOT_DEPLOYMENT",
+          "observation_ids": [
+            "O-110"
+          ],
+          "limit": "Public pinned library contract identifies a typed RPC mechanism; no proof of its use by a particular vendor component."
+        },
+        {
+          "source_id": "S-128",
+          "relation": "DIRECT_PUBLIC_LIBRARY_CONTRACT_NOT_DEPLOYMENT",
+          "observation_ids": [
+            "O-111"
+          ],
+          "limit": "Public pinned library contract identifies a typed RPC mechanism; no proof of its use by a particular vendor component."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-015",
@@ -369,11 +1002,63 @@
         "S-054",
         "S-077",
         "S-108",
-        "S-109"
+        "S-109",
+        "S-129"
       ],
       "related_observation_ids": [
         "O-003"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-054",
+        "S-077",
+        "S-108",
+        "S-109"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-054",
+        "S-129"
+      ],
+      "proposed_observation_ids": [
+        "O-112"
+      ],
+      "source_relationships": [
+        {
+          "source_id": "S-054",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-003"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-077",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-108",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-109",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-129",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-112"
+          ],
+          "limit": "Current session/context contract only: no universal long-term memory, hidden context compiler or model routing established."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-016",
@@ -395,9 +1080,51 @@
       "public_source_ids": [
         "S-075",
         "S-076",
+        "S-112",
+        "S-129"
+      ],
+      "related_observation_ids": [],
+      "baseline_public_source_ids": [
+        "S-075",
+        "S-076",
         "S-112"
       ],
-      "related_observation_ids": []
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-129"
+      ],
+      "proposed_observation_ids": [
+        "O-112"
+      ],
+      "source_relationships": [
+        {
+          "source_id": "S-075",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-076",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-112",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-129",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-112"
+          ],
+          "limit": "Current session/context contract only: no universal long-term memory, hidden context compiler or model routing established."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-017",
@@ -424,7 +1151,57 @@
       "related_observation_ids": [
         "O-001",
         "O-003"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-054",
+        "S-061",
+        "S-065",
+        "S-122",
+        "S-123"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-054",
+        "S-061"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-054",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-003"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-061",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-001"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-065",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-122",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-123",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-018",
@@ -447,7 +1224,43 @@
         "S-098",
         "S-099"
       ],
-      "related_observation_ids": []
+      "related_observation_ids": [],
+      "baseline_public_source_ids": [
+        "S-088",
+        "S-092",
+        "S-098",
+        "S-099"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-088",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-092",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-098",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-099",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-019",
@@ -472,7 +1285,47 @@
       ],
       "related_observation_ids": [
         "O-004"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-012",
+        "S-013",
+        "S-052",
+        "S-088"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-052"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-012",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-013",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-052",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-004"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-088",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-020",
@@ -498,7 +1351,47 @@
       ],
       "related_observation_ids": [
         "O-005"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-004",
+        "S-087",
+        "S-113",
+        "S-114"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-113"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-004",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-087",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-113",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-005"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-114",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-021",
@@ -520,7 +1413,36 @@
         "S-086",
         "S-120"
       ],
-      "related_observation_ids": []
+      "related_observation_ids": [],
+      "baseline_public_source_ids": [
+        "S-085",
+        "S-086",
+        "S-120"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-085",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-086",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-120",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-022",
@@ -541,7 +1463,29 @@
         "S-055",
         "S-096"
       ],
-      "related_observation_ids": []
+      "related_observation_ids": [],
+      "baseline_public_source_ids": [
+        "S-055",
+        "S-096"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-055",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-096",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-023",
@@ -570,7 +1514,67 @@
         "O-001",
         "O-002",
         "O-005"
-      ]
+      ],
+      "baseline_public_source_ids": [
+        "S-061",
+        "S-100",
+        "S-101",
+        "S-102",
+        "S-103",
+        "S-113"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [
+        "S-061",
+        "S-103",
+        "S-113"
+      ],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-061",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-001"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-100",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-101",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-102",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-103",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-002"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        },
+        {
+          "source_id": "S-113",
+          "relation": "CONTEXT_ONLY",
+          "observation_ids": [
+            "O-005"
+          ],
+          "limit": "Related public observation only; it does not establish the hypothesized mechanism."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     },
     {
       "id": "C-024",
@@ -593,7 +1597,36 @@
         "S-074",
         "S-097"
       ],
-      "related_observation_ids": []
+      "related_observation_ids": [],
+      "baseline_public_source_ids": [
+        "S-054",
+        "S-074",
+        "S-097"
+      ],
+      "direct_source_ids": [],
+      "contextual_source_ids": [],
+      "proposed_observation_ids": [],
+      "source_relationships": [
+        {
+          "source_id": "S-054",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-074",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        },
+        {
+          "source_id": "S-097",
+          "relation": "PUBLIC_LEAD",
+          "observation_ids": [],
+          "limit": "Research pointer retained from baseline; no new claim-level evaluation or deployment proof asserted."
+        }
+      ],
+      "claim_status_effect": "NONE_AUTOMATIC"
     }
   ]
 }

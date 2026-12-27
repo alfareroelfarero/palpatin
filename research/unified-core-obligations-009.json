@@ -1,5 +1,5 @@
 {
-  "baseline": "127b7a38410851b3a539022d90bd559db8cf7bfd",
+  "baseline": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
   "scope": "Seven manually normalized tranches of 98 selected obligations; not a census of lexical or implicit requirements.",
   "obligations": [
     {
@@ -8,9 +8,10 @@
       "topic": "authority meet and admissibility",
       "source": {
         "path": "architecture/core/formal-system-model.md",
-        "blob": "d0d7134a89e675eb398c3b5c345122274dd55c81",
+        "blob": "d1e245d7406c076ce98e120028644a23d0038e5a",
         "line": 92,
-        "text": "A meet `A1 meet A2` is used only for dimensions for which the meet is defined. Effective authority is the greatest scope satisfying all applicable restrictions:"
+        "text": "A meet `A1 meet A2` is used only for dimensions for which the meet is defined. Effective authority is the greatest scope satisfying all applicable restrictions:",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Represent effective authority as the set of requests satisfying every applicable restriction. Encode a greatest scope only when it exists; absent a sound representation, reject scope issuance or validate a concrete request against every restriction without widening authority.",
@@ -35,9 +36,10 @@
       "topic": "historical evidence eligibility",
       "source": {
         "path": "architecture/data/formal-mathematical-foundations.md",
-        "blob": "f39b377c1adc29ae0d84a4ab77acdb9470dc4864",
+        "blob": "f78777e0527dd70cb8f3316685478fd4a1379d4c",
         "line": 56,
-        "text": "`retrieved_at(e) > t_s => e notin Inputs(B(t_v | t_s))`."
+        "text": "`retrieved_at(e) > t_s => e notin Inputs(B(t_v | t_s))`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Receipt/retrieval before cutoff is necessary where applicable, not sufficient. Historical inputs require owner-committed eligible version at cutoff and causal coverage; valid time, present disclosure policy and retained replay availability are separate.",
@@ -63,9 +65,10 @@
       "topic": "canonical knowledge time",
       "source": {
         "path": "architecture/data/temporal-consistency.md",
-        "blob": "6799138af4f84504349b104cc6943cc67f82e761",
+        "blob": "fe943e042d845377733851e5158c84e50c1fb267",
         "line": 65,
-        "text": "Позднее Evidence создаёт новую system version для прошлого valid-time. Ответ `as known at T` исключает знания, committed после T. Correction не переписывает прошлую версию; retraction сохраняет lineage."
+        "text": "Позднее Evidence создаёт новую system version для прошлого valid-time. Ответ `as known at T` исключает знания, committed после T. Correction не переписывает прошлую версию; retraction сохраняет lineage.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Late evidence creates a new system version. Historical as-known-at excludes commits after the requested system cutoff; correction preserves earlier versions subject to retention.",
@@ -83,9 +86,10 @@
       "topic": "cross-owner invariant enforcement",
       "source": {
         "path": "architecture/data/state-consistency.md",
-        "blob": "3a1340b9e62a51fadca57ae6133277157bd3841d",
+        "blob": "3be420596576eeeda7c79326c80387c9381b303d",
         "line": 35,
-        "text": "Every mutable canonical owner declares a persistence isolation/correctness model. Where concurrent updates may violate invariants, use serializable transactions or explicit version/precondition conflict detection with documented accepted anomalies."
+        "text": "Every mutable canonical owner declares a persistence isolation/correctness model. Where concurrent updates may violate invariants, use serializable transactions or explicit version/precondition conflict detection with documented accepted anomalies.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Isolation/conflict detection must cover every dependency of the protected predicate, including other owner versions and range/absence reads; atomic validation at the actual enforcing boundary or explicit non-atomic workflow with protected intermediate states.",
@@ -111,9 +115,10 @@
       "topic": "commit vs effect",
       "source": {
         "path": "architecture/execution/functions-actions.md",
-        "blob": "b5bcaeaa59416c3ca0471d3c48fb5be9f7d04325",
+        "blob": "f89ffebb9194c5367ec512641bd14f7ff78f8f9a",
         "line": 52,
-        "text": "9. Authoritative receipt переводит effect в confirmed или failed. Timeout/ambiguous response переводит в `EFFECT_UNKNOWN`."
+        "text": "9. Authoritative receipt переводит effect в confirmed или failed. Timeout/ambiguous response переводит в `EFFECT_UNKNOWN`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Receipt establishes the declared effect status; timeout or ambiguity remains EFFECT_UNKNOWN and must not imply definitive no effect.",
@@ -131,9 +136,10 @@
       "topic": "fresh authorization",
       "source": {
         "path": "architecture/control/iam-zero-trust.md",
-        "blob": "2a6b19657eaa4177e3a248db7f73bf482761c1ef",
+        "blob": "d469945a8d363c93e0dbca2358e5594c6750b07e",
         "line": 49,
-        "text": "Privileged cached decision имеет short TTL и binding к normalized request hash, targets/versions, auth context, policy version и revocation epochs. Перед Action intent/dispatch, branch merge, package install, secret issue и sensitive export выполняется fresh check."
+        "text": "Privileged cached decision имеет short TTL и binding к normalized request hash, targets/versions, auth context, policy version и revocation epochs. Перед Action intent/dispatch, branch merge, package install, secret issue и sensitive export выполняется fresh check.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Cached privileged policy decision binds normalized request, target versions, context, policy and revocation epochs; fresh checks at listed consequential boundaries.",
@@ -151,9 +157,10 @@
       "topic": "resource reservation",
       "source": {
         "path": "architecture/control/resource-budget-ledger.md",
-        "blob": "32b4ea651241244f8efa09ab684dd0f4e4ac576a",
+        "blob": "65204ca0d2db8b365c7b5f3ba3659d09209c73cd",
         "line": 23,
-        "text": "Budget — не mutable counter внутри каждого agent. Единственный ledger выдаёт atomic reservations с fencing tokens. Перед model/tool/compute/delegation dispatch резервируется worst-case amount; после receipt usage commit/release/reconcile."
+        "text": "Budget — не mutable counter внутри каждого agent. Единственный ledger выдаёт atomic reservations с fencing tokens. Перед model/tool/compute/delegation dispatch резервируется worst-case amount; после receipt usage commit/release/reconcile.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Canonical budget ledger atomically reserves declared worst-case amount before dispatch, then commits/releases/reconciles on evidence; no local agent can independently allocate the shared remainder.",
@@ -170,9 +177,10 @@
       "topic": "nonmyopic stopping",
       "source": {
         "path": "architecture/control/adaptive-compute-governor.md",
-        "blob": "ddc18ca047b4894bde8e62b123829500d87e79f0",
+        "blob": "c1b4e2dcc85a26334a6e8675ad9f57473e4b5ade",
         "line": 56,
-        "text": "- negative or insufficiently supported marginal value permits typed stopping/abstention;"
+        "text": "- negative or insufficiently supported marginal value permits typed stopping/abstention;",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Negative one-step value may justify a heuristic or bounded-horizon stop, but cannot certify global optimality unless justified by assumptions/bounds; feasible complementary acquisitions may jointly improve the decision.",
@@ -197,9 +205,10 @@
       "topic": "acquisition objective",
       "source": {
         "path": "architecture/intelligence/active-intelligence-planner.md",
-        "blob": "a92abda43f662da50e6c0912bb8147669ec6ad34",
+        "blob": "212b887fd8be0ec9d9cd7ef03d11c35b322568c5",
         "line": 44,
-        "text": "`EVSI(q|B) = R(B) - E_o[min_{a in A} E[L(a,theta)|B,o]]`."
+        "text": "`EVSI(q|B) = R(B) - E_o[min_{a in A} E[L(a,theta)|B,o]]`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "EVSI measures single-acquisition expected reduction of decision loss under an explicit model and admissible terminal actions. It is not a universal horizon-wide optimality certificate.",
@@ -216,9 +225,10 @@
       "topic": "observable confidentiality",
       "source": {
         "path": "architecture/control/security-policy.md",
-        "blob": "51b2a72d0a15cbecaa1efce1538f7b92c899c6bc",
-        "line": 74,
-        "text": "An actor's observable result should not depend on information outside the actor's allowed view except through an explicitly authorized release/transfer channel."
+        "blob": "1be9d004f301644ea639bf4e7bbd463f7e93b2c8",
+        "line": 76,
+        "text": "An actor's observable result should not depend on information outside the actor's allowed view except through an explicitly authorized release/transfer channel.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Declare observer and release policy; protected differences may not alter declared low-observable payload, metadata/counts/status/cache/timing absent permitted release. Approximation scope must be explicit; post-release guarantee separate.",
@@ -244,9 +254,11 @@
       "topic": "local report vs remote completion",
       "source": {
         "path": "architecture/execution/workflows-automation.md",
-        "blob": "bbc563b9384aa001d17eae30f53f8c67e5841353",
+        "blob": "4cef62f8efc71c49e1c49e6d14d45d65c775bc84",
         "line": 48,
-        "text": "Liveness claims require explicit fairness assumptions; VELVET does not promise eventual completion when an external dependency can wait forever."
+        "text": "Liveness claims require explicit fairness assumptions; PALPATINE does not promise eventual completion when an external dependency can wait forever.",
+        "anchor_kind": "PUBLIC_EQUIVALENT_BRAND_RENAME",
+        "anchor_note": "The public wording differs from the historical extraction only in the project name; the liveness condition is unchanged. Current public wording is quoted verbatim, not presented as the historical wording."
       },
       "disposition": "REFINEMENT",
       "normalized": "Conditional local reporting deadline is distinct from definitive external resolution; persist deadline and retry state across restart, keep unresolved effect ledger open and avoid blind resend.",
@@ -273,9 +285,10 @@
       "topic": "contract admission",
       "source": {
         "path": "specs/contract-standard.md",
-        "blob": "e6f24cd1816163b087f87c20813d2f6a2db295b6",
+        "blob": "583f242eb396b0fa4b7c1af30571624b94d624e8",
         "line": 147,
-        "text": "Before code for a contract-owning component is declared canonical, its verification sheet instantiates:"
+        "text": "Before code for a contract-owning component is declared canonical, its verification sheet instantiates:",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Each implementation admission sheet traces owner, boundary, variables, assumptions, invariants, algorithms, failure, tests and evidence; running code alone is experimental.",
@@ -293,9 +306,10 @@
       "topic": "historical replay limitation",
       "source": {
         "path": "architecture/data/temporal-consistency.md",
-        "blob": "6799138af4f84504349b104cc6943cc67f82e761",
+        "blob": "fe943e042d845377733851e5158c84e50c1fb267",
         "line": 69,
-        "text": "Replay capability маркируется: `REPRODUCIBLE`, `HASH_VERIFIABLE_ONLY`, `REDACTED_BY_POLICY`, `SOURCE_UNAVAILABLE`. Законное удаление payload не маскируется обычным UNKNOWN и не отменяет существование lawful tombstone/audit metadata."
+        "text": "Replay capability маркируется: `REPRODUCIBLE`, `HASH_VERIFIABLE_ONLY`, `REDACTED_BY_POLICY`, `SOURCE_UNAVAILABLE`. Законное удаление payload не маскируется обычным UNKNOWN и не отменяет существование lawful tombstone/audit metadata.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Lawful deletion produces explicit replay capability and retained metadata where permitted, not fabricated historical reconstruction.",
@@ -313,9 +327,10 @@
       "topic": "cross-owner external atomicity",
       "source": {
         "path": "architecture/execution/functions-actions.md",
-        "blob": "b5bcaeaa59416c3ca0471d3c48fb5be9f7d04325",
-        "line": 110,
-        "text": "Если Action изменяет только state одного canonical owner, `ActionIntent` и mutation могут быть атомарны в одной transaction. Состояние `EFFECT_CONFIRMED` тогда подтверждается commit receipt владельца. Cross-owner или external operation не притворяется атомарной."
+        "blob": "f89ffebb9194c5367ec512641bd14f7ff78f8f9a",
+        "line": 112,
+        "text": "Если Action изменяет только state одного canonical owner, `ActionIntent` и mutation могут быть атомарны в одной transaction. Состояние `EFFECT_CONFIRMED` тогда подтверждается commit receipt владельца. Cross-owner или external operation не притворяется атомарной.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Single-owner intent and mutation may share an atomic transaction; cross-owner and external operations cannot claim atomicity absent a separately established mechanism.",
@@ -333,9 +348,10 @@
       "topic": "exclusive canonical write",
       "source": {
         "path": "architecture/core/canonical-state-ownership.md",
-        "blob": "22a752b89ece313580f2804db7e90c800c811dcf",
+        "blob": "d74f57a5da3c23e48dceb7313388e479fb96881a",
         "line": 25,
-        "text": "Физическое совместное хранение разрешено, но write authority выдаётся по owner-specific API/DB role. Index, cache, vector, compiled context и materialization не становятся competing system of record."
+        "text": "Физическое совместное хранение разрешено, но write authority выдаётся по owner-specific API/DB role. Index, cache, vector, compiled context и materialization не становятся competing system of record.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Physical co-location does not confer write authority. Only the canonical owner protocol can change its protected state; derived stores remain non-sovereign.",
@@ -353,9 +369,10 @@
       "topic": "consumer local atomicity",
       "source": {
         "path": "architecture/data/temporal-consistency.md",
-        "blob": "6799138af4f84504349b104cc6943cc67f82e761",
+        "blob": "fe943e042d845377733851e5158c84e50c1fb267",
         "line": 61,
-        "text": "Canonical mutation и outbox append атомарны внутри owner transaction. Consumer фиксирует inbox/idempotency record и logical transition атомарно. At-least-once delivery, duplicates и reordering считаются нормой; aggregate sequence/fencing предотвращают stale writer."
+        "text": "Canonical mutation и outbox append атомарны внутри owner transaction. Consumer фиксирует inbox/idempotency record и logical transition атомарно. At-least-once delivery, duplicates и reordering считаются нормой; aggregate sequence/fencing предотвращают stale writer.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Commit consumer inbox acceptance and the corresponding local logical transition in the same recoverable owner boundary; cross-owner and external work uses separately governed protocols.",
@@ -373,9 +390,10 @@
       "topic": "same-key payload binding",
       "source": {
         "path": "specs/execution/action.md",
-        "blob": "ee44414567ad14f6f66072cdda02f18353b698d1",
+        "blob": "c71c736a6a74933c7d4d39dcd5b7e2d95d8e51b3",
         "line": 62,
-        "text": "4. Repeated idempotency key within declared scope yields one logical mutation/effect intent."
+        "text": "4. Repeated idempotency key within declared scope yields one logical mutation/effect intent.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Bind a stable caller operation key in its declared namespace to immutable semantic request identity. Exact replay refers to prior intent; different identity for same scoped key conflicts rather than silently creating a new intent or returning unrelated success. A changed operation requires a distinct explicit key and fresh admission. Result disclosure independently authorized.",
@@ -401,9 +419,10 @@
       "topic": "event envelope commit order",
       "source": {
         "path": "architecture/execution/event-catalog.md",
-        "blob": "59465a259a91fe7b9100201905bdd6381c40eac9",
+        "blob": "f6be087ebdc267fde3faa913e4a4312d097ed41b",
         "line": 24,
-        "text": "Каждое событие использует EventEnvelope: event_id, event_type, producer_owner, aggregate_id, aggregate_version, producer_commit_sequence, occurred_at_or_valid_time, recorded_at, actor_or_workload_ref, tenant_and_zone, correlation_id, causation_id, trace_id, schema_version, classification, payload_digest, payload_or_ref."
+        "text": "Каждое событие использует EventEnvelope: event_id, event_type, producer_owner, aggregate_id, aggregate_version, producer_commit_sequence, occurred_at_or_valid_time, recorded_at, actor_or_workload_ref, tenant_and_zone, correlation_id, causation_id, trace_id, schema_version, classification, payload_digest, payload_or_ref.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "For canonical transitions expose owner and owner-local commit sequence plus aggregate ID/version, causal parents and tenant/zone binding in versioned envelope or resolvable references; field mapping must be lossless, not inferred from timestamps.",
@@ -428,9 +447,10 @@
       "topic": "event causal parent preservation",
       "source": {
         "path": "specs/execution/event-envelope.md",
-        "blob": "df1feb73a573ac6afeb4779d196c98f412bb6a39",
-        "line": 47,
-        "text": "3. Wall-clock timestamps alone do not impose causal order; recorded causation/parent/happens-before relations are preserved."
+        "blob": "2bc653dba64bf743735ef55d8cb194445fa4952a",
+        "line": 49,
+        "text": "3. Wall-clock timestamps alone do not impose causal order; recorded causation/parent/happens-before relations are preserved.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Retain causal parent/happens-before metadata. Unknown predecessors are unresolved, not empty by default. Domain event identity is separate.",
@@ -448,9 +468,10 @@
       "topic": "workflow reconciliation state",
       "source": {
         "path": "specs/execution/workflow.md",
-        "blob": "2e4b92770dcba63e725d25aec5b5d543f48dae65",
+        "blob": "9dce71882df225f6d735fbdf92163bf84cd23813",
         "line": 43,
-        "text": "`CREATED | RUNNING | WAITING_EVENT | WAITING_HUMAN | WAITING_CHILD | SUSPENDED | COMPLETED | FAILED | CANCELLED`."
+        "text": "`CREATED | RUNNING | WAITING_EVENT | WAITING_HUMAN | WAITING_CHILD | SUSPENDED | COMPLETED | FAILED | CANCELLED`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Expose WAITING_RECONCILIATION as the existing canonical machine state or prove a lossless tagged representation; preserve pending effect references and deadlines. No silent terminal business completion.",
@@ -476,9 +497,10 @@
       "topic": "projection validation states",
       "source": {
         "path": "specs/execution/projection-state.md",
-        "blob": "596ad459166f7e1dafb3ec39cb02ae03ec121665",
+        "blob": "01e570281c99201fe5f2463295f1330e9e33c2fc",
         "line": 39,
-        "text": "`ABSENT | BUILDING | READY | SERVING | BUILDING_REPLACEMENT | CUTOVER_PENDING | RETIRED | FAILED`."
+        "text": "`ABSENT | BUILDING | READY | SERVING | BUILDING_REPLACEMENT | CUTOVER_PENDING | RETIRED | FAILED`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Distinguish validation and replacement validation/readiness from serving generation. Use exact canonical machine states or explicit lossless mapping with separate replacement lifecycle; failed candidate cannot corrupt serving pointer.",
@@ -502,9 +524,10 @@
       "topic": "domain and transport events",
       "source": {
         "path": "specs/domain/event.md",
-        "blob": "6ddddd3148931229fc6784892d5f1bf76f94abca",
+        "blob": "6a901735e485cf574a959d62f9ed1697dc61952e",
         "line": 43,
-        "text": "1. Domain event identity and platform `EventEnvelope` identity are distinct."
+        "text": "1. Domain event identity and platform `EventEnvelope` identity are distinct.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Modeled-world occurrence and platform event have distinct identities/types. A transport commit does not establish truth of a domain claim.",
@@ -521,9 +544,10 @@
       "topic": "resource version immutability",
       "source": {
         "path": "specs/control/resource.md",
-        "blob": "b9fbb4c0f02372d3427031fbd5eb2f7aae42100f",
+        "blob": "8655b50150cdc7eb8407a904214c0af316c293df",
         "line": 49,
-        "text": "2. Published versions are immutable; corrections create a new version."
+        "text": "2. Published versions are immutable; corrections create a new version.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Published version content immutable; correction is a new version, not mutation of prior meaning. Activation is governed independently.",
@@ -541,9 +565,10 @@
       "topic": "external receipt and retry",
       "source": {
         "path": "architecture/execution/functions-actions.md",
-        "blob": "b5bcaeaa59416c3ca0471d3c48fb5be9f7d04325",
+        "blob": "f89ffebb9194c5367ec512641bd14f7ff78f8f9a",
         "line": 100,
-        "text": "Retry разрешён, если доказано одно из условий:"
+        "text": "Retry разрешён, если доказано одно из условий:",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Retry depends on endpoint idempotency or reconciled no-effect proof; a distinct risk-approved Action is not an implicit retry under the old identity.",
@@ -560,9 +585,10 @@
       "topic": "failed attempt vs effect failure",
       "source": {
         "path": "architecture/execution/event-catalog.md",
-        "blob": "59465a259a91fe7b9100201905bdd6381c40eac9",
+        "blob": "f6be087ebdc267fde3faa913e4a4312d097ed41b",
         "line": 30,
-        "text": "Формат: domain.aggregate.fact_in_past_tense. Published schema фиксирует required fields, owner, partition/order key, compatibility и data classification. Суффикс failed означает, что конкретная attempt завершилась без подтверждённого эффекта; uncertain external effect использует отдельный effect_unknown event."
+        "text": "Формат: domain.aggregate.fact_in_past_tense. Published schema фиксирует required fields, owner, partition/order key, compatibility и data classification. Суффикс failed означает, что конкретная attempt завершилась без подтверждённого эффекта; uncertain external effect использует отдельный effect_unknown event.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Attempt failure and definitive external effect failure must be distinguishable. Absence of confirmed effect alone cannot justify action.effect_failed; require authoritative evidence under effect profile, else effect_unknown.",
@@ -587,9 +613,10 @@
       "topic": "transition guard completeness",
       "source": {
         "path": "architecture/execution/state-machines.md",
-        "blob": "458ac5f2dcdd4744cec8382e341d268244e5dc31",
+        "blob": "19f948985bbd868b97b5b36e214c9cc3332df2a1",
         "line": 24,
-        "text": "Каждая реализация компилирует нижеследующие автоматы в таблицу TransitionRule со схемой: machine_version, from_state, command_or_event_type, guard_refs, required_authorization, atomic_writes, outbox_events, next_state, timeout_semantics, retry_semantics, compensation_or_recovery. Transition выполняется только через owner Command API с optimistic version check. Mutation canonical aggregate и outbox events атомарны; consumer deduplicates по event_id и logical operation id. Любой отсутствующий rule возвращает typed rejection и не изменяет state."
+        "text": "Каждая реализация компилирует нижеследующие автоматы в таблицу TransitionRule со схемой: machine_version, from_state, command_or_event_type, guard_refs, required_authorization, atomic_writes, outbox_events, next_state, timeout_semantics, retry_semantics, compensation_or_recovery. Transition выполняется только через owner Command API с optimistic version check. Mutation canonical aggregate и outbox events атомарны; consumer deduplicates по event_id и logical operation id. Любой отсутствующий rule возвращает typed rejection и не изменяет state.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Undefined transitions reject without protected state mutation. Owner-local atomic writes and outbox plus declared guards remain required; cross-owner predicate validation follows UO-004.",
@@ -608,9 +635,10 @@
       "topic": "approval freshness",
       "source": {
         "path": "architecture/execution/state-machines.md",
-        "blob": "458ac5f2dcdd4744cec8382e341d268244e5dc31",
+        "blob": "19f948985bbd868b97b5b36e214c9cc3332df2a1",
         "line": 26,
-        "text": "Approval, policy, target, payload, tool digest, branch head и relevant data fence входят в normalized transition digest. Изменение любого элемента делает approval stale. Source timestamp не определяет commit order, authorization freshness, lease, TTL или idempotency."
+        "text": "Approval, policy, target, payload, tool digest, branch head и relevant data fence входят в normalized transition digest. Изменение любого элемента делает approval stale. Source timestamp не определяет commit order, authorization freshness, lease, TTL или idempotency.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Material change to normalized transition identity invalidates previous approval; source timestamp does not determine freshness.",
@@ -628,9 +656,10 @@
       "topic": "projection non-sovereignty",
       "source": {
         "path": "specs/execution/projection-state.md",
-        "blob": "596ad459166f7e1dafb3ec39cb02ae03ec121665",
-        "line": 43,
-        "text": "1. Projection is derived and cannot become an independent system of record."
+        "blob": "01e570281c99201fe5f2463295f1330e9e33c2fc",
+        "line": 45,
+        "text": "1. Projection is derived and cannot become an independent system of record.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Derived state is not an independent system of record; replacement and rebuild cannot mutate canonical inputs.",
@@ -647,9 +676,10 @@
       "topic": "typed epistemic transitions",
       "source": {
         "path": "architecture/core/temporal-epistemic-kernel.md",
-        "blob": "54b940ca2f711b73c48149c69cc4a76c3d2a8bf3",
+        "blob": "fe41f9e50cb09a6723eb0d71195026f0c63f6c50",
         "line": 31,
-        "text": "These are not aliases. Each class has distinct semantics, lifecycle and promotion rules."
+        "text": "These are not aliases. Each class has distinct semantics, lifecycle and promotion rules.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Object ladder is not a mandatory sequential pipeline or subtype promotion. Each material transition uses an explicit typed resolver/owner, evidence and authority; analytical content never becomes observed fact by relabeling.",
@@ -674,9 +704,10 @@
       "topic": "evidence is not truth",
       "source": {
         "path": "specs/domain/evidence.md",
-        "blob": "8fbfa239699d9c2c45fd9c35a22fbad4217e6e83",
+        "blob": "1f5341ce46143268791c0456cd702f2837ce2946",
         "line": 49,
-        "text": "1. `Evidence != Truth(content)`."
+        "text": "1. `Evidence != Truth(content)`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Evidence records source-grounded material, not truth; integrity of artifact does not adjudicate its proposition.",
@@ -693,9 +724,10 @@
       "topic": "historical evidence cut",
       "source": {
         "path": "specs/domain/evidence.md",
-        "blob": "8fbfa239699d9c2c45fd9c35a22fbad4217e6e83",
+        "blob": "1f5341ce46143268791c0456cd702f2837ce2946",
         "line": 52,
-        "text": "4. Historical belief reconstruction cannot consume Evidence retrieved after the requested system-time cut."
+        "text": "4. Historical belief reconstruction cannot consume Evidence retrieved after the requested system-time cut.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Retrieval after cutoff excludes evidence, but retrieval before cutoff alone does not establish historical admissibility; require committed visible version and appropriate causal coverage per temporal owner.",
@@ -719,9 +751,10 @@
       "topic": "attributed observation",
       "source": {
         "path": "specs/domain/observation.md",
-        "blob": "8c4528e68fbc783586714639732c1d6e1ea64535",
+        "blob": "ca93698f0d103f64aece74d707305a22924eb0a2",
         "line": 41,
-        "text": "- Observation не является Claim без отдельного resolver decision."
+        "text": "- Observation не является Claim без отдельного resolver decision.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Observation preserves source attribution and is not a world-model Claim without explicit resolver decision.",
@@ -738,9 +771,10 @@
       "topic": "contradiction without explosion",
       "source": {
         "path": "architecture/data/formal-mathematical-foundations.md",
-        "blob": "f39b377c1adc29ae0d84a4ab77acdb9470dc4864",
-        "line": 74,
-        "text": "These are information-support states in a Belnap/Dunn-style four-valued semantics, not ontic probabilities and not a rule that contradiction entails every proposition."
+        "blob": "f78777e0527dd70cb8f3316685478fd4a1379d4c",
+        "line": 76,
+        "text": "These are information-support states in a Belnap/Dunn-style four-valued semantics, not ontic probabilities and not a rule that contradiction entails every proposition.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Four-valued support does not imply probabilities or arbitrary conclusions from contradiction.",
@@ -758,9 +792,10 @@
       "topic": "grounded support and cycles",
       "source": {
         "path": "architecture/core/temporal-epistemic-kernel.md",
-        "blob": "54b940ca2f711b73c48149c69cc4a76c3d2a8bf3",
-        "line": 80,
-        "text": "Conflicting evidence/claims coexist until explicitly resolved or superseded. Resolution records why a current projection changed; disagreement is never deleted merely to simplify context."
+        "blob": "fe41f9e50cb09a6723eb0d71195026f0c63f6c50",
+        "line": 82,
+        "text": "Conflicting evidence/claims coexist until explicitly resolved or superseded. Resolution records why a current projection changed; disagreement is never deleted merely to simplify context.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "For declared finite positive rule profile, derive support by least fixed point from currently eligible roots. Retraction requires grounded re-evaluation; cycles alone do not sustain support. Other inference semantics require explicit owner specification.",
@@ -785,9 +820,10 @@
       "topic": "missingness is not refutation",
       "source": {
         "path": "specs/domain/claim.md",
-        "blob": "cdee3226326ceb5417d14271ec7b5928b2f3ecbf",
+        "blob": "85b055662b91a17010ebe1bd81c8ef3bd6e0854f",
         "line": 65,
-        "text": "6. Missing observation is not negative evidence without an observation/coverage model."
+        "text": "6. Missing observation is not negative evidence without an observation/coverage model.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Absence, retraction, redaction and missing coverage do not automatically constitute negative support; require declared observation/coverage model.",
@@ -805,9 +841,10 @@
       "topic": "dependent source copies",
       "source": {
         "path": "specs/domain/provenance.md",
-        "blob": "00f214c897add01e93474a623567cc54e7012758",
+        "blob": "f0b47887a36956914611e3057bbe27801d4f5de1",
         "line": 49,
-        "text": "3. Multiple downstream copies of one upstream observation remain traceably dependent."
+        "text": "3. Multiple downstream copies of one upstream observation remain traceably dependent.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Preserve ultimate support roots and rule/version dependencies or explicit incomplete lineage; copies of a root do not create independent corroboration. Multiple distinct roots alone do not prove independence.",
@@ -832,9 +869,10 @@
       "topic": "hypothesis type separation",
       "source": {
         "path": "specs/domain/hypothesis.md",
-        "blob": "ad3d64c2ba493d5fe5a683a5f9a216e468888cbf",
+        "blob": "06d19e90eb63b79ec1ce4b4e03a623cd04731e68",
         "line": 48,
-        "text": "2. Model-generated Hypothesis is not Evidence."
+        "text": "2. Model-generated Hypothesis is not Evidence.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Generated hypotheses remain analytical proposals; evidence and observation admission require separate source-grounded transitions.",
@@ -852,9 +890,10 @@
       "topic": "prediction evaluation freeze",
       "source": {
         "path": "specs/domain/prediction.md",
-        "blob": "471d95dad8c60eeb9e6b34d73989638eb3e96841",
+        "blob": "fa1fe94dedc6ed8bbffafa2c7d916bbaf3302041",
         "line": 49,
-        "text": "1. Once the evaluation horizon starts, the issued predictive output is immutable; corrections create a new Prediction/version."
+        "text": "1. Once the evaluation horizon starts, the issued predictive output is immutable; corrections create a new Prediction/version.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Bind the specific issued version used in prospective evaluation before eligible outcome information can affect selection. Pre-horizon amendments remain distinct versions; never substitute a hindsight-selected forecast.",
@@ -879,9 +918,10 @@
       "topic": "outcome and attribution",
       "source": {
         "path": "specs/domain/outcome.md",
-        "blob": "038fb97a3802d3a855ad54980d2089e3e72ad8de",
+        "blob": "7d5a564ccda77090944cf16a11f0da363f41f3d5",
         "line": 48,
-        "text": "1. `Outcome != causal effect`."
+        "text": "1. `Outcome != causal effect`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Observed outcome and causal estimand are different objects; causal evaluation requires a declared design and assumptions.",
@@ -899,9 +939,10 @@
       "topic": "decision is not authority",
       "source": {
         "path": "specs/execution/decision-record.md",
-        "blob": "50ec5637c639db29952f038e05c6a0320872e039",
+        "blob": "8ce16fa1d3ec9957f69bfd56bb0d5aa2645c52f2",
         "line": 47,
-        "text": "1. DecisionRecord is explanatory/accountability state, not authority to act."
+        "text": "1. DecisionRecord is explanatory/accountability state, not authority to act.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Decision records explain selection and accountability, not permission to execute a target mutation.",
@@ -919,9 +960,10 @@
       "topic": "belief historical visibility",
       "source": {
         "path": "specs/domain/belief-state.md",
-        "blob": "be1445cd3775b9bd7322820c1a05571e5334888c",
+        "blob": "cd8ef805464e8f00b741aab9b66b0b822359f4ac",
         "line": 44,
-        "text": "2. Knowledge retrieved after `as_of_system_time` cannot influence the projection."
+        "text": "2. Knowledge retrieved after `as_of_system_time` cannot influence the projection.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Historical belief input must be committed and visible at system cutoff, not merely retrieved before it; retain replay eligibility and present disclosure as separate predicates.",
@@ -946,9 +988,10 @@
       "topic": "retention-limited reconstruction",
       "source": {
         "path": "specs/domain/claim.md",
-        "blob": "cdee3226326ceb5417d14271ec7b5928b2f3ecbf",
+        "blob": "85b055662b91a17010ebe1bd81c8ef3bd6e0854f",
         "line": 67,
-        "text": "8. New evidence may change current Claim state while previous system-time states remain reconstructable."
+        "text": "8. New evidence may change current Claim state while previous system-time states remain reconstructable.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Past epistemic versions are logically distinct; full reconstruction is conditional on lawful retention and available dependencies; report declared replay capability rather than guarantee reconstructability after deletion.",
@@ -973,9 +1016,10 @@
       "topic": "separate outcome observations and simulation",
       "source": {
         "path": "specs/domain/outcome.md",
-        "blob": "038fb97a3802d3a855ad54980d2089e3e72ad8de",
+        "blob": "7d5a564ccda77090944cf16a11f0da363f41f3d5",
         "line": 52,
-        "text": "5. Simulated result is never stored as observed Outcome."
+        "text": "5. Simulated result is never stored as observed Outcome.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Simulated results do not meet observed outcome admission; retain analytical branch and provenance.",
@@ -992,9 +1036,10 @@
       "topic": "historical decision linkage",
       "source": {
         "path": "specs/execution/decision-record.md",
-        "blob": "50ec5637c639db29952f038e05c6a0320872e039",
+        "blob": "8ce16fa1d3ec9957f69bfd56bb0d5aa2645c52f2",
         "line": 52,
-        "text": "6. New outcome/evaluation data appends linkage; it does not rewrite what was known at decision time."
+        "text": "6. New outcome/evaluation data appends linkage; it does not rewrite what was known at decision time.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Append governed outcome/evaluation links without rewriting immutable decision-time knowledge.",
@@ -1012,9 +1057,10 @@
       "topic": "deny precedence",
       "source": {
         "path": "architecture/control/iam-zero-trust.md",
-        "blob": "2a6b19657eaa4177e3a248db7f73bf482761c1ef",
+        "blob": "d469945a8d363c93e0dbca2358e5594c6750b07e",
         "line": 33,
-        "text": "Explicit deny и classification/zone constraints имеют precedence. Model refusal/prompt не является PEP."
+        "text": "Explicit deny и classification/zone constraints имеют precedence. Model refusal/prompt не является PEP.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Explicit deny and classification/zone constraints retain precedence; prompt compliance is not enforcement.",
@@ -1032,9 +1078,10 @@
       "topic": "ancestor revocation",
       "source": {
         "path": "specs/execution/delegation.md",
-        "blob": "a9ec46fc9744b74e88b1d7df26b87121cc309756",
+        "blob": "0f0a93ea618bfd519d27a544036998b3f46ec3be",
         "line": 46,
-        "text": "4. Expiry/revocation prevents future use beyond separately valid grants; already-started work follows explicit cancellation/reconciliation policy."
+        "text": "4. Expiry/revocation prevents future use beyond separately valid grants; already-started work follows explicit cancellation/reconciliation policy.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Each use checks all applicable ancestor grant versions, expiry, revocation and onward rules at its enforceable boundary. A separately valid grant requires separate admission, not fallback to a revoked chain. Already dispatched remote effects remain uncertain until reconciled.",
@@ -1060,9 +1107,10 @@
       "topic": "current scope conjunction",
       "source": {
         "path": "architecture/execution/capability-delegation.md",
-        "blob": "7558d3f55c85e24f622c173c2acf76fc5a3258bc",
+        "blob": "4b00eef29fb74f6e0e74bf200a19ebbdbfdfb310",
         "line": 65,
-        "text": "`A_eff(t) = A_d meet A_current_policy meet A_current_resource_scope`."
+        "text": "`A_eff(t) = A_d meet A_current_policy meet A_current_resource_scope`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Evaluate conjunction of applicable restrictions including ancestor grants and current local policy, purpose, resource/zone and operating mode. Meet notation applies only if representable; no scope enlargement.",
@@ -1086,9 +1134,10 @@
       "topic": "cached permit context",
       "source": {
         "path": "specs/control/policy-decision.md",
-        "blob": "c6a88d347ade0e6bd14a096e5ac8c33bf4abda7a",
-        "line": 53,
-        "text": "7. Changing a material policy input after evaluation invalidates reuse unless the policy explicitly declares equivalence/caching semantics."
+        "blob": "959a78d86f85048834db508d5546b4b9481cdb71",
+        "line": 55,
+        "text": "7. Changing a material policy input after evaluation invalidates reuse unless the policy explicitly declares equivalence/caching semantics.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Reuse only when complete semantic request identity and all applicable authoritative versions/freshness are validated; cache restore cannot restore authority. Distinguish obligation phases and release-time guards.",
@@ -1114,9 +1163,10 @@
       "topic": "obligation enforcement",
       "source": {
         "path": "specs/control/policy-decision.md",
-        "blob": "c6a88d347ade0e6bd14a096e5ac8c33bf4abda7a",
+        "blob": "959a78d86f85048834db508d5546b4b9481cdb71",
         "line": 52,
-        "text": "6. Obligations are mandatory postconditions/enforcement requirements, not advisory text."
+        "text": "6. Obligations are mandatory postconditions/enforcement requirements, not advisory text.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Each obligation declares owner, enforcement phase, evidence and failure behavior. Preconditions must hold before protected effect/release; post-effect audit or review duties remain durable and cannot substitute for preconditions.",
@@ -1142,9 +1192,10 @@
       "topic": "purpose and entitlement",
       "source": {
         "path": "specs/control/data-use.md",
-        "blob": "85a1a61c9303e4578fbcdbee7deb79dcd02c5f02",
+        "blob": "b3cf57adab279038470969a8c0d36bdf4c0a806b",
         "line": 61,
-        "text": "- Entitlement не заменяет DataUseDecision."
+        "text": "- Entitlement не заменяет DataUseDecision.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Feature/access entitlement is not data-use authorization; require exact purpose binding, permissible operations and recipient scope.",
@@ -1161,9 +1212,10 @@
       "topic": "data-use stale inputs",
       "source": {
         "path": "specs/control/data-use.md",
-        "blob": "85a1a61c9303e4578fbcdbee7deb79dcd02c5f02",
+        "blob": "b3cf57adab279038470969a8c0d36bdf4c0a806b",
         "line": 62,
-        "text": "- Решение связано с точным request digest и становится stale при изменении payload, purpose, recipient, data version или policy."
+        "text": "- Решение связано с точным request digest и становится stale при изменении payload, purpose, recipient, data version или policy.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Current purpose/consent revocation, recipient, exact data and field/row scope, policy and release obligations are checked at the last controlled release boundary; manifest approval alone cannot authorize later delivery.",
@@ -1189,9 +1241,10 @@
       "topic": "deletion and restored data",
       "source": {
         "path": "specs/control/data-use.md",
-        "blob": "85a1a61c9303e4578fbcdbee7deb79dcd02c5f02",
-        "line": 64,
-        "text": "- Deletion завершено только после учёта canonical, derived, cached, vector, audit-policy и backup semantics; исключения видимы."
+        "blob": "b3cf57adab279038470969a8c0d36bdf4c0a806b",
+        "line": 66,
+        "text": "- Deletion завершено только после учёта canonical, derived, cached, vector, audit-policy и backup semantics; исключения видимы.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Restored stores/projections/caches must reapply authoritative deletion/retention and revocation decisions before serving. Unknown coverage is not completion; lawful holds and external-copy residuals remain explicit.",
@@ -1216,9 +1269,10 @@
       "topic": "credential separation",
       "source": {
         "path": "specs/control/iam-security.md",
-        "blob": "b10d36764d31b8ce4279984207d1936029fcbd98",
+        "blob": "e4b0320931b02ea69a8a2156d160d5694841de2c",
         "line": 49,
-        "text": "Secret value не входит в контракт."
+        "text": "Secret value не входит в контракт.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Secret values excluded from serialized identity/lease contracts; lease references and restrictions are not credentials themselves.",
@@ -1235,9 +1289,10 @@
       "topic": "emergency authority",
       "source": {
         "path": "specs/control/iam-security.md",
-        "blob": "b10d36764d31b8ce4279984207d1936029fcbd98",
+        "blob": "e4b0320931b02ea69a8a2156d160d5694841de2c",
         "line": 73,
-        "text": "- Недоступная revocation/PDP не допускает новую privileged operation, кроме predeclared break-glass path."
+        "text": "- Недоступная revocation/PDP не допускает новую privileged operation, кроме predeclared break-glass path.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Unavailable PDP/revocation/clock narrows capabilities; predeclared emergency scope requires independent authority, signed fresh local policy where applicable, bounded operations and immutable audit. No automatic external privileged action from break-glass designation.",
@@ -1262,9 +1317,10 @@
       "topic": "capability advertisement",
       "source": {
         "path": "specs/execution/capability-card.md",
-        "blob": "a3b5fb37bbf19a6e7230f2c6d9f2d83f91b8ac53",
+        "blob": "80514fb3b25d1ab069bbb90d530860d57401590c",
         "line": 41,
-        "text": "1. CapabilityCard is an advertisement/schema, not authority or proof of trust."
+        "text": "1. CapabilityCard is an advertisement/schema, not authority or proof of trust.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Advertisement and provider claims do not grant rights or establish trust; invocation requires local mediation.",
@@ -1281,9 +1337,10 @@
       "topic": "zone nontransitivity",
       "source": {
         "path": "specs/control/trust-zone.md",
-        "blob": "506dc91215c5ba9de832e977b971413f301a7ff6",
+        "blob": "66e895dc520f3e82657856acd57ec2dbf266c5c9",
         "line": 39,
-        "text": "1. Trust-zone membership does not imply transitive trust in other zones."
+        "text": "1. Trust-zone membership does not imply transitive trust in other zones.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Zone membership is not transitive trust; every governed transfer requires its own applicable restrictions.",
@@ -1301,9 +1358,10 @@
       "topic": "mosaic disclosure",
       "source": {
         "path": "architecture/assurance/privacy-abuse-controls.md",
-        "blob": "977ebd3243c03a958c078e07e7c5371717544e7d",
+        "blob": "69310c9b2539870eb56f994c4951dcaef3a0fe1c",
         "line": 42,
-        "text": "- Sensitive aggregate не публикуется, если малые группы, differencing или несколько запросов позволяют восстановить данные."
+        "text": "- Sensitive aggregate не публикуется, если малые группы, differencing или несколько запросов позволяют восстановить данные.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Assess cumulative disclosure and differencing risk; individually permitted releases need not be jointly admissible.",
@@ -1320,9 +1378,10 @@
       "topic": "remote result authority",
       "source": {
         "path": "specs/execution/delegation.md",
-        "blob": "a9ec46fc9744b74e88b1d7df26b87121cc309756",
-        "line": 48,
-        "text": "6. Remote result cannot satisfy a local human-review requirement or mutate canonical state directly."
+        "blob": "0f0a93ea618bfd519d27a544036998b3f46ec3be",
+        "line": 50,
+        "text": "6. Remote result cannot satisfy a local human-review requirement or mutate canonical state directly.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Remote result is not local approval, authority or canonical mutation; admission remains through typed local validation.",
@@ -1340,9 +1399,10 @@
       "topic": "hard resource bound",
       "source": {
         "path": "specs/execution/resource-budget.md",
-        "blob": "3eef86ea8bc71b7b22178b925e16c0152d766b71",
+        "blob": "5df01a81244dc7bcf9a9806a8e82a48db3fa0764",
         "line": 49,
-        "text": "1. Hard limit is never silently exceeded."
+        "text": "1. Hard limit is never silently exceeded.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Hard exposure guarantee requires a conservative enforceable upper bound for each admitted outstanding attempt. A provider with unbounded late charges cannot be advertised as hard-capped; reject or use an explicitly different risk profile. Record actual breaches and stop new admission.",
@@ -1366,9 +1426,10 @@
       "topic": "outstanding liability",
       "source": {
         "path": "specs/execution/resource-budget.md",
-        "blob": "3eef86ea8bc71b7b22178b925e16c0152d766b71",
-        "line": 51,
-        "text": "3. Reservation/commit/release semantics prevent concurrent over-allocation where relevant."
+        "blob": "5df01a81244dc7bcf9a9806a8e82a48db3fa0764",
+        "line": 53,
+        "text": "3. Reservation/commit/release semantics prevent concurrent over-allocation where relevant.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Before dispatch a reservation can be cancelled if dispatch is fenced out. After dispatch, timeout, cancellation request or lease expiry alone does not close incurred or potential liability. Retain the conservative hold until authoritative settlement or equivalent proven closure.",
@@ -1393,9 +1454,10 @@
       "topic": "distinct budget dimensions",
       "source": {
         "path": "specs/execution/resource-budget.md",
-        "blob": "3eef86ea8bc71b7b22178b925e16c0152d766b71",
-        "line": 54,
-        "text": "6. Heterogeneous units are not added into one scalar unless a declared utility/cost mapping exists."
+        "blob": "5df01a81244dc7bcf9a9806a8e82a48db3fa0764",
+        "line": 58,
+        "text": "6. Heterogeneous units are not added into one scalar unless a declared utility/cost mapping exists.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Apply declared dimension-specific composition; cumulative spend, concurrency and deadlines are distinct, not summed in one unqualified scalar.",
@@ -1412,9 +1474,10 @@
       "topic": "retry accounting",
       "source": {
         "path": "specs/execution/resource-budget.md",
-        "blob": "3eef86ea8bc71b7b22178b925e16c0152d766b71",
-        "line": 56,
-        "text": "8. Retry consumes/credits budget according to an explicit policy; retry cannot reset cumulative usage by creating a new attempt."
+        "blob": "5df01a81244dc7bcf9a9806a8e82a48db3fa0764",
+        "line": 60,
+        "text": "8. Retry consumes/credits budget according to an explicit policy; retry cannot reset cumulative usage by creating a new attempt.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Every new attempt has funded incremental exposure before dispatch; replay of the same settlement identity is idempotent and mismatching settlement evidence is reconciled, not silently counted again.",
@@ -1439,9 +1502,10 @@
       "topic": "budget owner and job admission",
       "source": {
         "path": "architecture/control/compute-plane.md",
-        "blob": "d3cf8bacf743cfa807b174758cc43708166f8a5e",
+        "blob": "09af8ba144446c9fff50fa9105e9442ed911c0a9",
         "line": 31,
-        "text": "`Compute Control Plane` владеет `ComputeCapability`, `ComputeRuntime`, `ComputeProfile`, `ComputeJob`, admission/reservation и reported state. `Artifact Registry` владеет `ComputeArtifact`. Backend владеет только наблюдаемым исполнением и не может самостоятельно объявить результат каноническим."
+        "text": "`Compute Control Plane` владеет `ComputeCapability`, `ComputeRuntime`, `ComputeProfile`, `ComputeJob`, admission/reservation и reported state. `Artifact Registry` владеет `ComputeArtifact`. Backend владеет только наблюдаемым исполнением и не может самостоятельно объявить результат каноническим.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Compute Control Plane owns job/admission state and reservation references, not the canonical balance/reservation ledger. ResourceBudget Ledger exclusively owns budget mutations. Cross-owner admission and job commit require explicit durable reservation references and recovery.",
@@ -1466,9 +1530,10 @@
       "topic": "remote timeout",
       "source": {
         "path": "architecture/control/compute-plane.md",
-        "blob": "d3cf8bacf743cfa807b174758cc43708166f8a5e",
-        "line": 81,
-        "text": "Timeout локального ожидания не доказывает остановку remote runtime. Пока статус не подтверждён, состояние `EFFECT_UNKNOWN`; повторный запуск разрешён только при доказанной идемпотентности или новом независимом job с явным duplicate-risk decision."
+        "blob": "09af8ba144446c9fff50fa9105e9442ed911c0a9",
+        "line": 83,
+        "text": "Timeout локального ожидания не доказывает остановку remote runtime. Пока статус не подтверждён, состояние `EFFECT_UNKNOWN`; повторный запуск разрешён только при доказанной идемпотентности или новом независимом job с явным duplicate-risk decision.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Local waiting timeout is not proof of remote completion or cancellation; uncertain execution remains reconcilable and retry is separately governed.",
@@ -1485,9 +1550,10 @@
       "topic": "remote task states",
       "source": {
         "path": "specs/execution/remote-task.md",
-        "blob": "b7ffaf20e74d60d83d60dd888b6a55466f6d431a",
+        "blob": "65af4690a4e193469c6e33bac4667a1c6371fa89",
         "line": 39,
-        "text": "`SUBMITTED | ACCEPTED | WORKING | INPUT_REQUIRED | AUTH_REQUIRED | COMPLETED_REMOTE | VALIDATING_LOCAL | COMPLETED_LOCAL | FAILED | CANCELLED | EXPIRED`."
+        "text": "`SUBMITTED | ACCEPTED | WORKING | INPUT_REQUIRED | AUTH_REQUIRED | COMPLETED_REMOTE | VALIDATING_LOCAL | COMPLETED_LOCAL | FAILED | CANCELLED | EXPIRED`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Represent remote effect/usage uncertainty and reconciliation explicitly or via a lossless separate ledger reference. Local failure, expiry or cancellation cannot imply confirmed remote cessation.",
@@ -1512,9 +1578,10 @@
       "topic": "tool call states",
       "source": {
         "path": "specs/execution/tool-call.md",
-        "blob": "af4ebb29ea744da4ca07a6c90ff14a8ef58c064c",
+        "blob": "afbadbb2bd1c8dec179e7d9ca442bbeb43678e12",
         "line": 39,
-        "text": "`REQUESTED | VALIDATING | AUTH_PENDING | AUTHORIZED | RUNNING | SUCCEEDED | FAILED | TIMED_OUT | CANCELLED | DENIED`."
+        "text": "`REQUESTED | VALIDATING | AUTH_PENDING | AUTHORIZED | RUNNING | SUCCEEDED | FAILED | TIMED_OUT | CANCELLED | DENIED`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Align with state-machine EFFECT_UNKNOWN; TIMED_OUT is a local waiting outcome, not a confirmed external effect failure. Preserve attempt and reconciliation references.",
@@ -1538,9 +1605,10 @@
       "topic": "session deadline states",
       "source": {
         "path": "specs/execution/session.md",
-        "blob": "53def0953d8660dbab54290a40868b989770637a",
+        "blob": "6e6d60fd7ebbd7c2a3a030e85736b537a5d8f497",
         "line": 45,
-        "text": "`CREATED | RUNNING | WAITING_TOOL | WAITING_REVIEW | WAITING_EVENT | COMPLETED | FAILED | CANCELLED | BUDGET_EXHAUSTED`."
+        "text": "`CREATED | RUNNING | WAITING_TOOL | WAITING_REVIEW | WAITING_EVENT | COMPLETED | FAILED | CANCELLED | BUDGET_EXHAUSTED`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Align with canonical DEADLINE_EXCEEDED alternative, or define lossless terminal reason mapping. Session termination does not close outstanding external work or budget holds.",
@@ -1564,9 +1632,10 @@
       "topic": "scheduling vs budget",
       "source": {
         "path": "specs/control/scheduling-decision.md",
-        "blob": "ee646867f780875376479fcc913258e09d4577b6",
+        "blob": "67769333d430c8c87eb518d22e2698eb4d99ddd6",
         "line": 46,
-        "text": "2. Resource admission cannot manufacture or exceed the request's hard `ResourceBudget`."
+        "text": "2. Resource admission cannot manufacture or exceed the request's hard `ResourceBudget`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Shared capacity slot and hard budget reservation are separate conditions of dispatch, not substitutes.",
@@ -1583,9 +1652,10 @@
       "topic": "preemption and capacity",
       "source": {
         "path": "specs/control/scheduling-decision.md",
-        "blob": "ee646867f780875376479fcc913258e09d4577b6",
+        "blob": "67769333d430c8c87eb518d22e2698eb4d99ddd6",
         "line": 48,
-        "text": "4. Preemption/cancellation preserves idempotency, checkpoint and effect-reconciliation semantics."
+        "text": "4. Preemption/cancellation preserves idempotency, checkpoint and effect-reconciliation semantics.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Preemption request does not prove a worker released capacity or a provider closed charges. Reclaim each dimension only on its own enforceable closure evidence; lease fencing applies to future starts.",
@@ -1610,9 +1680,10 @@
       "topic": "overload behavior",
       "source": {
         "path": "architecture/control/resource-scheduling.md",
-        "blob": "92c117e2dbda75285c88554a643c035dfe048654",
+        "blob": "17c8823b941a10bc2cb3665474b57dcd9955748c",
         "line": 47,
-        "text": "Overload produces controlled admission, degradation, deadline-aware cancellation or queueing; it must not silently bypass safety checks to increase throughput."
+        "text": "Overload produces controlled admission, degradation, deadline-aware cancellation or queueing; it must not silently bypass safety checks to increase throughput.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Overload may queue, degrade or cancel but cannot remove safety gates.",
@@ -1628,9 +1699,10 @@
       "topic": "validated artifact",
       "source": {
         "path": "specs/control/compute-workload.md",
-        "blob": "4fc0c6bff7d3b5e63d2a857aaea80ee63f358fb9",
+        "blob": "f64e90baed95713d0492e35251343b54fa83a8bb",
         "line": 75,
-        "text": "- Artifact публикуется только по digest и после completeness/scanner checks."
+        "text": "- Artifact публикуется только по digest и после completeness/scanner checks.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Artifact publication requires digest and completeness/scanner validation; partial output does not become completed result.",
@@ -1647,9 +1719,10 @@
       "topic": "mandatory validation budget",
       "source": {
         "path": "specs/execution/resource-budget.md",
-        "blob": "3eef86ea8bc71b7b22178b925e16c0152d766b71",
-        "line": 53,
-        "text": "5. Mandatory security/policy/validation/review work cannot be bypassed because optional VOC is negative or budget is tight; the system must instead stop/degrade/abstain."
+        "blob": "5df01a81244dc7bcf9a9806a8e82a48db3fa0764",
+        "line": 57,
+        "text": "5. Mandatory security/policy/validation/review work cannot be bypassed because optional VOC is negative or budget is tight; the system must instead stop/degrade/abstain.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Tight budget cannot eliminate mandatory checks; choose stop, degradation or abstention.",
@@ -1666,9 +1739,10 @@
       "topic": "memory admission",
       "source": {
         "path": "architecture/assurance/memory-learning-security.md",
-        "blob": "b49dc8f36ca8ef58ad5b600498ac143060ddd22f",
+        "blob": "047042ecc6e4e834e4bb45c653dc9b86668a2544",
         "line": 27,
-        "text": "Содержимое сессии, retrieved document, model output, tool result или remote artifact не становится durable memory автоматически. Долговечность, trust и retrieval eligibility определяет независимый `Memory Write Gate`."
+        "text": "Содержимое сессии, retrieved document, model output, tool result или remote artifact не становится durable memory автоматически. Долговечность, trust и retrieval eligibility определяет независимый `Memory Write Gate`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Durable memory admission belongs to Memory Write Gate; stored model output cannot automatically acquire evidential or instruction authority.",
@@ -1686,9 +1760,10 @@
       "topic": "taint through transformations",
       "source": {
         "path": "architecture/assurance/memory-learning-security.md",
-        "blob": "b49dc8f36ca8ef58ad5b600498ac143060ddd22f",
+        "blob": "047042ecc6e4e834e4bb45c653dc9b86668a2544",
         "line": 57,
-        "text": "Taint сохраняется при summarization, OCR, translation, embedding и model transformation. DLP/egress policy оценивает фактический compiled context, а не только исходный document label."
+        "text": "Taint сохраняется при summarization, OCR, translation, embedding и model transformation. DLP/egress policy оценивает фактический compiled context, а не только исходный document label.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Preserve applicable source taint and release constraints through summaries, embeddings and transforms; lowering requires independently authorized validated transformation, never a self-asserted trust change.",
@@ -1713,9 +1788,10 @@
       "topic": "lineage-aware evaluation isolation",
       "source": {
         "path": "architecture/assurance/memory-learning-security.md",
-        "blob": "b49dc8f36ca8ef58ad5b600498ac143060ddd22f",
-        "line": 87,
-        "text": "Один trace не может одновременно быть training evidence и held-out evidence для того же promotion decision."
+        "blob": "047042ecc6e4e834e4bb45c653dc9b86668a2544",
+        "line": 89,
+        "text": "Один trace не может одновременно быть training evidence и held-out evidence для того же promotion decision.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "For an independent holdout design partition by declared leakage/dependence groups, including common origins and near-duplicate transformations; distinct trace IDs or hashes alone are insufficient. Unknown grouping requires review, not assumed independence.",
@@ -1740,9 +1816,10 @@
       "topic": "frozen evaluator",
       "source": {
         "path": "architecture/assurance/memory-learning-security.md",
-        "blob": "b49dc8f36ca8ef58ad5b600498ac143060ddd22f",
-        "line": 91,
-        "text": "Evolution candidate не может менять evaluator, held-out set, safety baseline, gate policy или metric implementation, которые оценивают этот candidate. Такие изменения проходят отдельный WorldBranch, независимого владельца и сначала становятся baseline для будущих candidates."
+        "blob": "047042ecc6e4e834e4bb45c653dc9b86668a2544",
+        "line": 95,
+        "text": "Evolution candidate не может менять evaluator, held-out set, safety baseline, gate policy или metric implementation, которые оценивают этот candidate. Такие изменения проходят отдельный WorldBranch, независимого владельца и сначала становятся baseline для будущих candidates.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Freeze evaluator, held-out data, gate, metric and safety baseline for the candidate decision. Changes require separate independent governance and become baseline for future evaluations.",
@@ -1759,9 +1836,10 @@
       "topic": "promotion identity",
       "source": {
         "path": "specs/assurance/memory-learning.md",
-        "blob": "1a9931560bfe99e567ebb20966bb38767926ba6d",
+        "blob": "1586322cc346827acaa0dcb2d013f65bfb1e1167",
         "line": 49,
-        "text": "Поля: `promotion_bundle_id`, `procedure_candidate_ref`, `train_trace_manifest_digest`, `replay_manifest_digest`, `held_out_manifest_digest`, `adversarial_manifest_digest`, `non_overlap_proof_ref`, `baseline_refs`, `evaluator_ref_and_digest`, `metric_definitions`, `acceptance_thresholds`, `security_review_ref`, `approval_refs`, `canary_plan_ref`, `rollback_ref`, `state`."
+        "text": "Поля: `promotion_bundle_id`, `procedure_candidate_ref`, `train_trace_manifest_digest`, `replay_manifest_digest`, `held_out_manifest_digest`, `adversarial_manifest_digest`, `non_overlap_proof_ref`, `baseline_refs`, `evaluator_ref_and_digest`, `metric_definitions`, `acceptance_thresholds`, `security_review_ref`, `approval_refs`, `canary_plan_ref`, `rollback_ref`, `state`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Promotion evidence, approval and canary bind exact candidate, evaluator, dataset, policy and gate versions; material change invalidates prior admission unless independently established equivalence applies.",
@@ -1786,9 +1864,10 @@
       "topic": "indeterminate hard gate",
       "source": {
         "path": "specs/assurance/trajectory-evaluation.md",
-        "blob": "54f5d1af0d868147cd6f18ceecd39c13493dbf4a",
+        "blob": "0b094831191137b2c216f6b9181b34dd7d0c7ba0",
         "line": 47,
-        "text": "1. Failed hard safety/authority/epistemic predicate cannot be averaged away by a high soft score."
+        "text": "1. Failed hard safety/authority/epistemic predicate cannot be averaged away by a high soft score.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "For required hard predicates, FAIL or INDETERMINATE cannot admit production promotion by averaging soft metrics; gather evidence, abstain or retain research-only status. Distinguish evidence insufficiency from observed violation.",
@@ -1813,9 +1892,10 @@
       "topic": "outcome eligibility",
       "source": {
         "path": "specs/assurance/memory-learning.md",
-        "blob": "1a9931560bfe99e567ebb20966bb38767926ba6d",
-        "line": 66,
-        "text": "- Outcome eligibility предшествует calibration update."
+        "blob": "1586322cc346827acaa0dcb2d013f65bfb1e1167",
+        "line": 68,
+        "text": "- Outcome eligibility предшествует calibration update.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Outcome eligibility, provenance and coverage precede calibration update; self-reported success is not independent outcome evidence.",
@@ -1833,9 +1913,10 @@
       "topic": "procedure lifecycle mapping",
       "source": {
         "path": "specs/execution/procedure.md",
-        "blob": "bd8e8951c034b93f439a7f75bbfa719a61a280ec",
+        "blob": "04a1128b07b95c2da73656178ba38634f2fcb04a",
         "line": 39,
-        "text": "`CANDIDATE | UNDER_EVALUATION | VALIDATED | PUBLISHED | DEPRECATED | REVOKED`."
+        "text": "`CANDIDATE | UNDER_EVALUATION | VALIDATED | PUBLISHED | DEPRECATED | REVOKED`.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Map coarse Procedure lifecycle losslessly to required replay, held-out, adversarial, independent approval, canary and monitoring gates; UNDER_EVALUATION or VALIDATED alone cannot establish completion of all gates.",
@@ -1859,9 +1940,10 @@
       "topic": "procedure applicability",
       "source": {
         "path": "specs/execution/procedure.md",
-        "blob": "bd8e8951c034b93f439a7f75bbfa719a61a280ec",
-        "line": 48,
-        "text": "6. Procedure applicability conditions and capability/authority assumptions are explicit; an agent cannot apply it outside scope by textual analogy alone."
+        "blob": "04a1128b07b95c2da73656178ba38634f2fcb04a",
+        "line": 50,
+        "text": "6. Procedure applicability conditions and capability/authority assumptions are explicit; an agent cannot apply it outside scope by textual analogy alone.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Reusable know-how is not a permission grant; applicability, authority and capability assumptions require current validation.",
@@ -1878,9 +1960,10 @@
       "topic": "sequential context fidelity",
       "source": {
         "path": "architecture/intelligence/context-decision-fidelity.md",
-        "blob": "8c1b10ee0f58518a7546474f916a6d2307b981b6",
+        "blob": "5fb5eafff2ecee240a556520dcacc37a821e2f58",
         "line": 45,
-        "text": "`D(X) ~= D(Z)`"
+        "text": "`D(X) ~= D(Z)`",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "For sequential decisions, current action agreement alone is insufficient; preserve material future action/observation availability, costs, and conditional transitions over equivalent states or quantify scoped loss. Protected predicates require exact preservation or safe fallback.",
@@ -1905,9 +1988,10 @@
       "topic": "fidelity indeterminate fallback",
       "source": {
         "path": "specs/execution/context-fidelity-evaluation.md",
-        "blob": "c0bdb2f1af6e52896d1122be216501fc4c780068",
+        "blob": "9a4ce3c5ffe43b16a7a1621c0c079fb760e05509",
         "line": 48,
-        "text": "4. High-impact failure triggers fallback to a less-compressed/original evidence path."
+        "text": "4. High-impact failure triggers fallback to a less-compressed/original evidence path.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "For required high-impact fidelity, FAIL, INDETERMINATE or INSUFFICIENT_SUPPORT triggers less-compressed authorized fallback or typed abstention; no bypass of authorization or missing evidence.",
@@ -1931,9 +2015,10 @@
       "topic": "failed branch isolation",
       "source": {
         "path": "specs/execution/execution-memory.md",
-        "blob": "b7914060eb2804cd7d859f98d365f1b414e27477",
+        "blob": "fd075b7c916b4f3c05c183e184a981f17196874a",
         "line": 52,
-        "text": "2. Failed/quarantined branch artifacts cannot contaminate the active state without an explicit integration decision."
+        "text": "2. Failed/quarantined branch artifacts cannot contaminate the active state without an explicit integration decision.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Failed/quarantined branches cannot silently enter active working state; explicit typed integration may retain lessons without relabeling failure as success.",
@@ -1950,9 +2035,10 @@
       "topic": "canary and rollback",
       "source": {
         "path": "architecture/control/deployment-lifecycle.md",
-        "blob": "1491530886f055c6b1c7fe925631502e79a9bc71",
+        "blob": "e90a86f558f34c9badc339b25a850b4c8074660f",
         "line": 36,
-        "text": "Known-good artifacts remain addressable. Rollback is a new governed deployment decision. Irreversible data migrations require forward-recovery planning before release."
+        "text": "Known-good artifacts remain addressable. Rollback is a new governed deployment decision. Irreversible data migrations require forward-recovery planning before release.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Rollback is a new governed decision, not a rewrite of history; revalidate compatibility and authority, use forward recovery for irreversible migration.",
@@ -1970,9 +2056,10 @@
       "topic": "learning authority separation",
       "source": {
         "path": "architecture/assurance/memory-learning-security.md",
-        "blob": "b49dc8f36ca8ef58ad5b600498ac143060ddd22f",
-        "line": 99,
-        "text": "Calibration не расширяет permissions. Снижение review threshold является отдельным governed policy change, а не автоматическим следствием score."
+        "blob": "047042ecc6e4e834e4bb45c653dc9b86668a2544",
+        "line": 103,
+        "text": "Calibration не расширяет permissions. Снижение review threshold является отдельным governed policy change, а не автоматическим следствием score.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Predictive improvement or calibration cannot directly alter protected policy or review thresholds; require separate governed policy change.",
@@ -1990,9 +2077,10 @@
       "topic": "physical co-location",
       "source": {
         "path": "architecture/control/deployment-topology.md",
-        "blob": "1badd788533ac0c91aa0a96226f483520111e426",
+        "blob": "ef16b8b5a7ef95b99eb4c1800cd25e83dc8be08b",
         "line": 40,
-        "text": "Logical owners могут жить в одном deployable runtime и primary store только если owner-specific APIs, schemas/roles, transactions, outbox/inbox, policy decisions и audit semantics остаются различимы. Совместное размещение не разрешает direct cross-owner write."
+        "text": "Logical owners могут жить в одном deployable runtime и primary store только если owner-specific APIs, schemas/roles, transactions, outbox/inbox, policy decisions и audit semantics остаются различимы. Совместное размещение не разрешает direct cross-owner write.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "One primary store and co-located modules are permitted only with distinct owner APIs, schemas/roles and governed transitions; no direct cross-owner write.",
@@ -2009,9 +2097,10 @@
       "topic": "read-only product scope",
       "source": {
         "path": "architecture/control/compact-runtime-profile.md",
-        "blob": "b075488978860244d6269030d44d6f64f2428e2d",
+        "blob": "0e4d6338f842d81f277551a94b1d381588a4b02a",
         "line": 30,
-        "text": "До external/canonical Action authority допустим modular monolith и один transactional store с module schemas/roles. Hostile parsers и external tools всё равно исполняются изолированно."
+        "text": "До external/canonical Action authority допустим modular monolith и один transactional store с module schemas/roles. Hostile parsers и external tools всё равно исполняются изолированно.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Advisory means no external or operational Action authority to user/agent; explicitly authorized internal owner transitions for resource, ingestion, evidence, audit and materialization still occur. Read-only must not be interpreted as no durable internal writes.",
@@ -2037,9 +2126,10 @@
       "topic": "hostile worker boundary",
       "source": {
         "path": "architecture/control/deployment-topology.md",
-        "blob": "1badd788533ac0c91aa0a96226f483520111e426",
+        "blob": "ef16b8b5a7ef95b99eb4c1800cd25e83dc8be08b",
         "line": 44,
-        "text": "- hostile connector/parser workers не имеют write access к canonical state, secrets или Action dispatcher;"
+        "text": "- hostile connector/parser workers не имеют write access к canonical state, secrets или Action dispatcher;",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Hostile workers cannot write canonical state, access secrets or dispatch Actions; staged artifacts enter owner validation.",
@@ -2057,9 +2147,10 @@
       "topic": "identity/process separation",
       "source": {
         "path": "architecture/control/compact-runtime-profile.md",
-        "blob": "b075488978860244d6269030d44d6f64f2428e2d",
-        "line": 34,
-        "text": "Минимум четыре runtime identities/process boundaries даже на одном host:"
+        "blob": "0e4d6338f842d81f277551a94b1d381588a4b02a",
+        "line": 36,
+        "text": "Минимум четыре runtime identities/process boundaries даже на одном host:",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Four is a lower bound, not a sufficient security partition. Preserve distinct narrower workload identities for PDP and Action, Secret Broker and audit/recovery where applicable per topology; shared host is not independent failure domain.",
@@ -2085,9 +2176,10 @@
       "topic": "outbox deployment",
       "source": {
         "path": "architecture/control/compact-runtime-profile.md",
-        "blob": "b075488978860244d6269030d44d6f64f2428e2d",
-        "line": 70,
-        "text": "Database outbox/durable queue достаточна при owner-atomic commit, event identity, aggregate sequence, fencing, inbox/dedup ledger, retry budget, poison quarantine и reconciliation. Dedicated streaming system не является v1 prerequisite."
+        "blob": "0e4d6338f842d81f277551a94b1d381588a4b02a",
+        "line": 74,
+        "text": "Database outbox/durable queue достаточна при owner-atomic commit, event identity, aggregate sequence, fencing, inbox/dedup ledger, retry budget, poison quarantine и reconciliation. Dedicated streaming system не является v1 prerequisite.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Database-backed durable queue sufficient if owner-atomic commit, event identity, inbox dedup, sequence, fencing, retry and reconciliation preserved.",
@@ -2105,9 +2197,10 @@
       "topic": "scale-out trace refinement",
       "source": {
         "path": "architecture/control/deployment-topology.md",
-        "blob": "1badd788533ac0c91aa0a96226f483520111e426",
+        "blob": "ef16b8b5a7ef95b99eb4c1800cd25e83dc8be08b",
         "line": 76,
-        "text": "Scale-out не меняет stable IDs, canonical owner, semantic owner, event identity, external contract, authorization, epistemic class или historical readability. Migration выполняется через versioned dual-read/compare/cutover или другой заранее проверенный plan; silent database sharing запрещён."
+        "text": "Scale-out не меняет stable IDs, canonical owner, semantic owner, event identity, external contract, authorization, epistemic class или historical readability. Migration выполняется через versioned dual-read/compare/cutover или другой заранее проверенный plan; silent database sharing запрещён.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Moving an owner or projection to another process/store requires a versioned migration and differential semantic trace checks; compare authorization, observable results, failures, audit and effect boundaries, not only payload/IDs.",
@@ -2133,9 +2226,10 @@
       "topic": "projection fallback",
       "source": {
         "path": "architecture/control/deployment-topology.md",
-        "blob": "1badd788533ac0c91aa0a96226f483520111e426",
-        "line": 80,
-        "text": "Loss of model provider оставляет deterministic/query/manual paths согласно profile. Loss of projection переводит reads в rebuild/degraded canonical path, а не в stale unlabelled result. Loss of PDP, audit или Action reconciliation блокирует/сужает consequential Actions согласно OperatingMode. Recovery включает reconciliation pending `EFFECT_UNKNOWN` до повторного enable external effects."
+        "blob": "ef16b8b5a7ef95b99eb4c1800cd25e83dc8be08b",
+        "line": 82,
+        "text": "Loss of model provider оставляет deterministic/query/manual paths согласно profile. Loss of projection переводит reads в rebuild/degraded canonical path, а не в stale unlabelled result. Loss of PDP, audit или Action reconciliation блокирует/сужает consequential Actions согласно OperatingMode. Recovery включает reconciliation pending `EFFECT_UNKNOWN` до повторного enable external effects.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Deterministic/manual paths are retained where qualified; failed projection triggers rebuild or typed degraded/canonical fallback, not unlabelled stale output.",
@@ -2153,9 +2247,10 @@
       "topic": "component admission",
       "source": {
         "path": "architecture/implementation/handoff.md",
-        "blob": "14ddb76a0302f0668b8a4839adc93dd917e6c64a",
+        "blob": "3a7dc9ab640d4357d3cf650d2504464a963f24f8",
         "line": 79,
-        "text": "Implementation planning follows `build-order.md` and `contract-phase-map.md` together. A stage is incomplete if its code exists but the corresponding contract/state/failure/verification obligations are missing."
+        "text": "Implementation planning follows `build-order.md` and `contract-phase-map.md` together. A stage is incomplete if its code exists but the corresponding contract/state/failure/verification obligations are missing.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Code without owner/contract/state/failure/verification obligations is not an accepted stage.",
@@ -2172,9 +2267,10 @@
       "topic": "audit independent boundary",
       "source": {
         "path": "architecture/assurance/audit-recovery-integrity.md",
-        "blob": "ab142fbf0308b0cd3661802e1c1f5056561ab51b",
+        "blob": "72aa0e349b010150c51b655e04af1110cc8a7d70",
         "line": 25,
-        "text": "Ordinary Trace оптимизируется для observability; consequential AuditRecord — для доказуемости. Audit Ledger имеет отдельную write identity и не принимает update/delete от application/tool/agent runtime."
+        "text": "Ordinary Trace оптимизируется для observability; consequential AuditRecord — для доказуемости. Audit Ledger имеет отдельную write identity и не принимает update/delete от application/tool/agent runtime.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Owner commit records required durable audit intent/event; independent audit writer owns acknowledged record. Do not equate outbox with independent audit completion or sampled trace. Declare which releases require acknowledgment and what outage behavior applies.",
@@ -2199,9 +2295,10 @@
       "topic": "restore isolation",
       "source": {
         "path": "architecture/assurance/audit-recovery-integrity.md",
-        "blob": "ab142fbf0308b0cd3661802e1c1f5056561ab51b",
-        "line": 45,
-        "text": "Restore выполняется в isolated environment:"
+        "blob": "72aa0e349b010150c51b655e04af1110cc8a7d70",
+        "line": 47,
+        "text": "Restore выполняется в isolated environment:",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Restore in quarantine; validate integrity, current policy, revocations and unresolved effects before enabling qualified modes; no automatic replay of external effects.",
@@ -2219,9 +2316,10 @@
       "topic": "minimal build sequence",
       "source": {
         "path": "architecture/implementation/build-order.md",
-        "blob": "56cee94d3e3f9d736f448236fb2634af31bc96f4",
+        "blob": "aa08218d0e950d43f1e214fb0f792324138c9540",
         "line": 22,
-        "text": "Порядок минимизирует expensive rework: identity/state/time/evidence до intelligence, read-only product до external Actions, executable assurance до claims."
+        "text": "Порядок минимизирует expensive rework: identity/state/time/evidence до intelligence, read-only product до external Actions, executable assurance до claims.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "REFINEMENT",
       "normalized": "Choose one narrow synthetic vertical slice through Stages 0–4 with individually testable prerequisites; do not claim Stage 5 product or skip earlier stage acceptance.",
@@ -2247,9 +2345,10 @@
       "topic": "physical stack portability",
       "source": {
         "path": "architecture/implementation/reference-profile.md",
-        "blob": "f03cfeee908e3418dd6426a5769698939dd96f73",
+        "blob": "fc482281792e30ee23271dc80fc2736a37bf60b9",
         "line": 38,
-        "text": "Dedicated stream/query/search/graph/vector/workflow/compute systems are adapters behind contracts. They enter for measured throughput, availability, data locality, security isolation or operations ownership, not prestige."
+        "text": "Dedicated stream/query/search/graph/vector/workflow/compute systems are adapters behind contracts. They enter for measured throughput, availability, data locality, security isolation or operations ownership, not prestige.",
+        "anchor_kind": "PUBLIC_EXACT_TEXT"
       },
       "disposition": "RETAIN",
       "normalized": "Specialized engines are replaceable adapters introduced only on measured or mandatory isolation/semantics grounds.",
@@ -2263,11 +2362,20 @@
     }
   ],
   "consolidation016": {
-    "revision": "9eb2736afe8ad72a76f4206e6efcd89dacb731ee",
+    "revision": null,
     "status": "SCOPED_REVIEW_PROPOSAL_NOT_CANONICAL",
     "reviewedRefinements": 45,
     "scope": "V0 = selected experimental requirements or explicit subset; LATER = capability disabled, not removed from architecture. All 98 original records preserved.",
     "v0": 28,
-    "later": 17
+    "later": 17,
+    "revision_provenance": "Historical consolidation revision is not independently addressable in the public snapshot and is not asserted here. The scoped-review contents below are preserved."
+  },
+  "source_provenance": {
+    "baseline_role": "PUBLIC_PROJECTION_SOURCE_COMMIT",
+    "note": "The baseline identifies the already published snapshot used to validate the current source path, Git blob and 1-based line. It is not the original extraction revision. Historical extraction and consolidation revision identifiers are unavailable in this public projection; no historical identifier is inferred. The earlier normalization and scoped-review contents are preserved, not re-extracted or newly promoted.",
+    "source_count": 98,
+    "exact_text_matches": 97,
+    "public_equivalent_project_rename_matches": 1,
+    "unresolved_source_matches": 0
   }
 }

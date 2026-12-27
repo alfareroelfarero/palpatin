@@ -9,7 +9,7 @@
 
 **Palpatine** investigates how Palantir connects data, decisions and software delivery across Foundry, AIP and Apollo. Follow a single maintenance request from a sensor to an authorized action, then inspect the sources behind each step.
 
-[**13 diagrams**](docs/ATLAS.md) · [**5 public observations**](docs/EVIDENCE_MAP.md#public-observations) · [**22 hypotheses**](docs/EVIDENCE_MAP.md#hypotheses) · [**12 open questions**](reconstruction/UNKNOWNS.md)
+[**13 diagrams**](docs/ATLAS.md) · [**5 reviewed + 107 proposed observations**](docs/EVIDENCE_MAP.md#public-observations) · [**22 hypotheses**](docs/EVIDENCE_MAP.md#hypotheses) · [**12 open questions**](reconstruction/UNKNOWNS.md)
 
 ## Architecture
 
@@ -73,6 +73,7 @@ The validators also require Python 3.10 or later.
 ```sh
 node research/unified-core-run-suite.mjs
 python3 scripts/validate-investigation.py
+python3 scripts/test-investigation-guards.py
 python3 scripts/validate-atlas.py
 ```
 
@@ -82,7 +83,7 @@ python3 scripts/validate-atlas.py
 
 ## Research scope
 
-The historical reconstruction covers **23 August 2026**. Five of the [126 public pointers](evidence/source-index.json) were checked on **27 December 2026**. The [claim register](docs/EVIDENCE_MAP.md#hypotheses) contains 22 hypotheses and two entries marked unknown. The [open questions](reconstruction/UNKNOWNS.md) track 12 broader gaps.
+The historical reconstruction covers **23 August 2026**. All [126 original public pointers](evidence/source-index.json) were classified on **27 December 2026**: 109 relevant direct/connector reads, 9 relevant indexed excerpts, 4 contextual and 4 restricted records. Three new public sources and 107 proposed observations complement the five reviewed observations; none establishes a private implementation. The [claim register](docs/EVIDENCE_MAP.md#hypotheses) contains 22 hypotheses and two entries marked unknown. The [open questions](reconstruction/UNKNOWNS.md) track 12 broader gaps.
 
 Palpatine is independent of Palantir Technologies. Its [reference architecture](ARCHITECTURE.md), [contracts](specs/README.md) and mathematical results describe our own design. Private materials and vendor source code are outside this publication. No open-source license has been assigned.
 

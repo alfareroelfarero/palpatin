@@ -1,16 +1,22 @@
-# PALPATINE — Public Research Edition 1.2 / Illustrated investigation
+# PALPATINE — Public Research Edition 1.3 / Evidence provenance
 
-**Release 2026-12-27.** Historical hypothesis cutoff: 2026-08-23; five public documentation observations dated 2026-12-27.
+**Release 2026-12-27.** Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
 
 ## Presentation
 
-The [evidence map](docs/EVIDENCE_MAP.md) links 5 documentation observations to related claims. The two overviews explain an illustrative maintenance case and a finite support-retraction experiment. All 13 diagrams include light and dark variants.
+The [evidence map](docs/EVIDENCE_MAP.md) links five reviewed and 107 proposed source observations to the research register. The two overviews explain an illustrative maintenance case and a finite support-retraction experiment. All 13 diagrams include light and dark variants.
 
 - English-first [README](README.md), complete [Russian overview](README.ru.md), [reading guide](docs/READING_GUIDE.md), [glossary](docs/GLOSSARY.md) and [repository map](docs/REPOSITORY_MAP.md).
 - [13 editable block diagrams](docs/ATLAS.md) with a consistent O/H/U/M legend and explicit record references; deterministic generator and validator.
 - Public evidence and reconstruction are clearly separated from our independent mathematical reference design.
-- 126 public source URLs (most not reverified); five scoped observations; 24 registered hypotheses/unknowns; 12 open architectural questions.
+- 129 public source pointers (126 original classified, three new); five reviewed and 107 proposed scoped observations; 24 registered hypotheses/unknowns; 12 open architectural questions.
 - 17 bounded models, original model sources and replay retained.
+
+## Audit results
+
+- [Evidence audit](evidence/README.md): 126/126 baseline pointers classified, 17 public Git commits matched, 16 patent publications in 14 families, 73 official documentation pages read. Three new sources added; no claim promoted.
+- Obligation source locators refer to the public projection; mathematical obligation wording remains independent design, not vendor evidence.
+- Original source identifiers and public claim IDs are preserved. No license or source rights are inferred.
 
 ## Scope and acceptance
 
@@ -23,4 +29,4 @@ The [evidence map](docs/EVIDENCE_MAP.md) links 5 documentation observations to r
 
 ## Limits
 
-No access to Palantir's private systems is claimed. The five 2026-12-27 observations do not retroactively date historical hypotheses. Full private-source replication is not possible with this public release; most source pointers remain to be verified. No license was assigned: public visibility is not an open-source license. PALPATINE is independent and unaffiliated with Palantir Technologies.
+No access to Palantir's private systems is claimed. The 2026-12-27 observations do not retroactively date historical hypotheses. Full private-source replication is not possible with this public release. Four original pointers are restricted and eleven were read only as indexed excerpts; their access limits remain explicit. The current tree excludes closed identifiers from the obligation register; this does not rewrite already published Git history. No license was assigned: public visibility is not an open-source license. PALPATINE is independent and unaffiliated with Palantir Technologies.

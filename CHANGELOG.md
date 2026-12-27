@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3 — 2026-12-27 — Evidence provenance
+
+- Classified all 126 original pointers, retaining access limits and the original source index identifiers; added three bounded new primary-source records.
+- Retained five reviewed observations and added 107 proposed source observations without elevating any architectural claim.
+- Distinguished evidence roots, exact source locators, patent-family disclosures, contextual claim links and modern versus historical scope.
+- Re-anchored independent-design obligations to public source files; no history rewrite or model semantics change.
+- Extended integrity and presentation checks.
+
 ## 1.2 — 2026-12-27 — Illustrated investigation
 
 - Added bilingual illustrated overviews, a worked maintenance example and an executable support-retraction example.

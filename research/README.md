@@ -5,7 +5,7 @@
 This directory contains independent mathematical experiments and reference-design obligations. It is not primary evidence of Palantir's actual architecture; normative status applies only within our own model.
 
 - [Mathematical justification](FOUNDATIONS.md) — consolidated assumptions, derivations, invariant families, counterexamples and scope limits.
-- [Obligations](unified-core-obligations-009.json) — 98 selected records with 45 proposed refinements; some historical source anchors relate to prior internal revisions and are not independently accessible in this public repository.
+- [Obligations](unified-core-obligations-009.json) — 98 selected records with 45 proposed refinements, re-anchored to a pinned public snapshot by file path, Git blob and 1-based line. 97 source lines match the earlier extracted wording exactly; one is equivalent after the project-name change and is explicitly labelled as such. The public snapshot is the source anchor, not the original historical extraction revision. Historical consolidation provenance is unavailable in this public projection; the proposal and its review status remain unchanged.
 - [Recorded replay](unified-core-replay-016.json) — earlier recorded output of 17 finite models.
 - [Public replay](../evidence/model-replay-local.json) — reproduced output.
 - [Research results](../docs/RESEARCH_RESULTS.md) — measured finite-model scope and limitations.

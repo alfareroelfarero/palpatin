@@ -16,7 +16,7 @@
 2. Separate observed interface fact from explanation. Mark missing metadata unknown; never fabricate dates.
 3. Deduplicate roots. Preserve dependent-source edges and contradictions; independent means independently generated evidence, not different domains.
 4. Bound every claim by product, deployment scope and time. A patent can predate or postdate a feature without establishing adoption.
-5. Admit a primary source only after retrieval and reading relevant passages. A pointer is not admission. Store the archive's original status separately from current assessment.
+5. Admit a primary source only after retrieval and reading relevant passages. A pointer is not admission. Store the archive's original status separately from current assessment. Indexed extracts, restricted materials, and unfixed publication dates do not receive new admitted observations; record exact access depth and limitations. Proposed observations are reviewed separately from hypothesis status.
 6. Build a claim graph: supports, contradicts, requires, supersedes, derived-from. Track joint assumptions; avoid circular support or using one's own reconstruction as primary evidence.
 
 ## Claim lifecycle

@@ -9,7 +9,7 @@
 
 **Palpatine** исследует, как в экосистеме Palantir связаны данные, принятие решений и развёртывание ПО. Проследим путь от показания датчика до заявки на обслуживание и разберём, какие звенья этой цепочки подтверждает документация Foundry, AIP и Apollo.
 
-[**13 схем**](docs/ATLAS.md) · [**5 наблюдений**](docs/EVIDENCE_MAP.md#public-observations) · [**22 гипотезы**](docs/EVIDENCE_MAP.md#hypotheses) · [**12 открытых вопросов**](reconstruction/UNKNOWNS.md)
+[**13 схем**](docs/ATLAS.md) · [**5 проверенных + 107 предложенных наблюдений**](docs/EVIDENCE_MAP.md#public-observations) · [**22 гипотезы**](docs/EVIDENCE_MAP.md#hypotheses) · [**12 открытых вопросов**](reconstruction/UNKNOWNS.md)
 
 ## Архитектура
 
@@ -75,6 +75,7 @@ node research/unified-core-epistemic-model.mjs
 ```sh
 node research/unified-core-run-suite.mjs
 python3 scripts/validate-investigation.py
+python3 scripts/test-investigation-guards.py
 python3 scripts/validate-atlas.py
 ```
 
@@ -84,7 +85,7 @@ python3 scripts/validate-atlas.py
 
 ## Границы исследования
 
-Срез гипотез датирован **23 августа 2026 года**. Из [126 публичных указателей](evidence/source-index.json) пять сверены с документацией **27 декабря 2026 года**. В [реестре утверждений](docs/EVIDENCE_MAP.md#hypotheses) 22 гипотезы и две записи со статусом «неизвестно». Отдельно описаны [12 открытых вопросов](reconstruction/UNKNOWNS.md).
+Срез гипотез датирован **23 августа 2026 года**. Все [126 исходных публичных указателей](evidence/source-index.json) классифицированы **27 декабря 2026 года**: 109 релевантных прямых чтений/чтений через GitHub, 9 релевантных индексированных фрагментов, 4 контекстных и 4 ограниченных. Три новых источника и 107 предложенных наблюдений дополняют пять проверенных. Они не подтверждают закрытую реализацию. В [реестре утверждений](docs/EVIDENCE_MAP.md#hypotheses) 22 гипотезы и две записи со статусом «неизвестно». Отдельно описаны [12 открытых вопросов](reconstruction/UNKNOWNS.md).
 
 Palpatine — независимое исследование без аффилиации с Palantir Technologies. [Эталонная архитектура](ARCHITECTURE.md), [контракты](specs/README.md) и математические результаты относятся к нашей собственной модели. Приватные материалы и исходный код Palantir в публикацию не входят. Открытая лицензия не назначена.
 

@@ -13,7 +13,7 @@
 <circle cx="52" cy="245" r="5" fill="#075eaf" stroke="none" stroke-width="1" opacity="1"/>
 <text x="68" y="251" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#075eaf" text-anchor="start" letter-spacing="1.2">PUBLIC DOCUMENTATION</text>
 <text x="420" y="239" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#101e30" text-anchor="start" letter-spacing="0">What behavior does Palantir describe?</text>
-<text x="420" y="272" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" fill="#465b71" text-anchor="start" letter-spacing="0">5 observations from 126 indexed source pointers</text>
+<text x="420" y="272" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" fill="#465b71" text-anchor="start" letter-spacing="0">5 reviewed + 107 proposed; 129 sources</text>
 <path d="M42 317L1158 317" stroke="#c8d4e0" stroke-width="1" opacity="1" stroke-dasharray="none"/>
 <circle cx="52" cy="390" r="5" fill="#9d4b0d" stroke="none" stroke-width="1" opacity="1"/>
 <text x="68" y="396" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#9d4b0d" text-anchor="start" letter-spacing="1.2">RECONSTRUCTION</text>

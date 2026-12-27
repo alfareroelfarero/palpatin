@@ -5,6 +5,10 @@ import {join} from 'node:path';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const json=p=>JSON.parse(read(join(root,p),'utf8'));
 const records=json('docs/atlas/index.json').figures;
+const evidenceSourceCount=json('evidence/source-index.json').sources.length;
+const evidenceObservations=json('evidence/observations.json').observations;
+const reviewedCount=evidenceObservations.filter(o=>o.status==='PUBLISHED_CONTRACT_OBSERVED').length;
+const proposedCount=evidenceObservations.filter(o=>o.status==='PROPOSED_SOURCE_OBSERVATION').length;
 const replay=json('evidence/model-replay-local.json').results.find(x=>x.name==='epistemic').output;
 const fmt=n=>n.toLocaleString('en-US');
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
@@ -283,7 +287,7 @@ for(const f of records){
   break;
  case 13:
   plate(f,'Three kinds of research results','An observation, a hypothesis and a model run answer different questions.',709);
-  [['O','Public documentation','What behavior does Palantir describe?','5 observations from 126 indexed source pointers'],['H','Reconstruction','Which mechanisms could explain it?','22 hypotheses and 2 unknowns in the claim register'],['M','Formal experiments','What follows from our assumptions?','17 executable models over finite domains']].forEach(([k,t,q,s],i)=>{
+  [['O','Public documentation','What behavior does Palantir describe?',reviewedCount+' reviewed + '+proposedCount+' proposed; '+evidenceSourceCount+' sources'],['H','Reconstruction','Which mechanisms could explain it?','22 hypotheses and 2 unknowns in the claim register'],['M','Formal experiments','What follows from our assumptions?','17 executable models over finite domains']].forEach(([k,t,q,s],i)=>{
    let y=239+i*145;tag(47,y+12,k,t.toUpperCase());row(420,y,q,s);
    if(i<2)line(42,y+78,1158,y+78);
   });foot('U','12 OPEN QUESTIONS','The unknown register tracks mechanisms still unresolved.');
@@ -356,13 +360,20 @@ const local=id=>'['+id+'](#'+id.toLowerCase()+')';
 const url=id=>'['+id+']('+sources.get(id).url+')';
 const lines=['# Evidence and hypotheses','','[Overview](../README.md) · [Atlas](ATLAS.md) · [Claim data](../reconstruction/CLAIMS.json) · [Observation data](../evidence/observations.json) · [Source index](../evidence/source-index.json)','',
  'The hypotheses describe the investigation as of 23 August 2026. The documentation checks took place on 27 December 2026. A later observation can constrain an explanation without establishing when that behavior first appeared.','','## Public observations','',
- 'These five observations share one publisher. Each identifies a section of a public document. Linked hypotheses may extend beyond what that document establishes.','','| Document | Observation | Related claims |','|---|---|---|'];
+ 'The five reviewed observations below share one publisher. The expanded source audit classifies all 126 original pointers and adds three primary sources. The proposed observations are bounded source records, not additional confirmed vendor implementation facts. [Audit scope and access depth](../evidence/README.md).','','| Document | Observation | Related claims |','|---|---|---|'];
 const names=['Ontology','Indexing','Pro-code agents','Apollo','Ontology peering'];
-observations.forEach((o,i)=>lines.push('| ['+names[i]+']('+sources.get(o.source_id).url+') | '+local(o.id)+' | '+claims.filter(c=>c.related_observation_ids.includes(o.id)).map(c=>local(c.id)).join(' ')+' |'));
-for(const o of observations) lines.push('','### '+o.id,'',o.observation,'','**Scope**  '+o.limit,'','[Read the original section · '+o.section+']('+sources.get(o.source_id).url+')');
-lines.push('','## Hypotheses','','The 24 entries below retain the original wording, assessment and alternatives. Each source ID links to a research lead. Only the five records above document a page check. An empty observation field means that no specific published observation has been linked.','','| ID | Topic | Status | Observations |','|---|---|---|---|');
+const reviewed=observations.filter(o=>o.status==='PUBLISHED_CONTRACT_OBSERVED');
+const proposed=observations.filter(o=>o.status==='PROPOSED_SOURCE_OBSERVATION');
+const md=x=>String(Array.isArray(x)?x.join(' · '):x??'').replaceAll('|','\\|').replaceAll('\n',' ');
+reviewed.forEach((o,i)=>lines.push('| ['+names[i]+']('+sources.get(o.source_id).url+') | '+local(o.id)+' | '+claims.filter(c=>c.related_observation_ids.includes(o.id)).map(c=>local(c.id)).join(' ')+' |'));
+for(const o of reviewed) lines.push('','### '+o.id,'',md(o.observation),'','**Scope**  '+md(o.limit),'','[Read the original section · '+md(o.section)+']('+sources.get(o.source_id).url+')');
+lines.push('','## Proposed source observations','','These records document what a specific source says or exposes, with scope limits. They are candidates for the later EWTAR review, not confirmations of the linked architectural hypotheses. Patent disclosure, public code and community reports are different evidence types.','','| Source | Proposed record |','|---|---|');
+for(const o of proposed) lines.push('| '+url(o.source_id)+' | '+local(o.id)+' |');
+for(const o of proposed) lines.push('','### '+o.id,'','**PROPOSED · '+md(o.epistemic_kind||'SOURCE_RECORD')+'**','',md(o.observation),'','**Scope and limits**  '+md(o.scope)+' · '+md(o.limit),'','**Locator** '+url(o.source_id)+' · '+md(o.section),'','**Retrieved** '+md(o.retrieved_date)+' · **Historical relation** '+md(o.historical_relation||'not established'));
+
+lines.push('','## Hypotheses','','The 24 entries below retain the original wording, assessment and alternatives. Each source ID links to a classified pointer; evidence context is separate from direct disclosure and never promotes the registered assessment. An empty observation field means that no specific observation has been linked.','','| ID | Topic | Status | Observations |','|---|---|---|---|');
 for(const c of claims) lines.push('| '+local(c.id)+' | '+c.domain+' | '+c.status.toLowerCase()+' | '+(c.related_observation_ids.map(local).join(' ')||'—')+' |');
 for(const c of claims){
- lines.push('','### '+c.id,'','**'+c.domain.toUpperCase()+' · '+c.status+'**','',c.claim,'','| Review question | Registered answer |','|---|---|','| What else could explain it? | '+c.alternatives.join(' · ')+' |','| What would we expect? | '+c.prediction+' |','| What would contradict it? | '+c.falsification+' |','| Where should we look next? | '+c.next_evidence+' |','| Related observations | '+(c.related_observation_ids.map(local).join(' ')||'None linked')+' |','| Public leads | '+(c.public_source_ids.map(url).join(' ')||'None recorded')+' |','','[Back to the claim index](#hypotheses)');
+ lines.push('','### '+c.id,'','**'+c.domain.toUpperCase()+' · '+c.status+'**','',c.claim,'','| Review question | Registered answer |','|---|---|','| What else could explain it? | '+c.alternatives.join(' · ')+' |','| What would we expect? | '+c.prediction+' |','| What would contradict it? | '+c.falsification+' |','| Where should we look next? | '+c.next_evidence+' |','| Related reviewed observations | '+(c.related_observation_ids.map(local).join(' ')||'None linked')+' |','| Related proposed observations (not confirmations) | '+((c.proposed_observation_ids||[]).map(local).join(' ')||'None linked')+' |','| Public pointers | '+(c.public_source_ids.map(url).join(' ')||'None recorded')+' |','| Contextual pointers (not direct corroboration) | '+((c.contextual_source_ids||[]).map(url).join(' ')||'None recorded')+' |','| Source relations | '+((c.source_relationships||[]).map(r=>url(r.source_id||r.id)+' '+md(r.relation||r.status||'')).join(' · ')||'None recorded')+' |','','[Back to the claim index](#hypotheses)');
 }
 write(join(root,'docs/EVIDENCE_MAP.md'),lines.join('\n')+'\n');

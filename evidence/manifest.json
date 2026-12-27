@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "edition": "2026-12-27",
   "evidence_cutoff": "2026-08-23",
   "publication_scope": "PUBLIC_RESEARCH_ONLY",
@@ -84,6 +84,28 @@
     "node_version": "v24.24.0",
     "matched_prior_parsed_outputs": true
   },
-  "public_source_count": 126,
-  "observations_count": 5
+  "public_source_count": 129,
+  "observations_count": 112,
+  "reviewed_observations_count": 5,
+  "proposed_observations_count": 107,
+  "source_projection_baseline": "776933a9095f6566a7933fd1081b0a0c3d41d9de",
+  "baseline_source_id_url_sha256": "dec760db69e02a53118a06de11b197692b48b2e57c2ec51cf5631866918b2474",
+  "evidence_records": [
+    {
+      "path": "evidence/source-index.json",
+      "sha256": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6"
+    },
+    {
+      "path": "evidence/observations.json",
+      "sha256": "51e5c6fedb2f4c13a16b4a5438ccc7e2e4a41ddbf42dde663366221e5cc423d2"
+    },
+    {
+      "path": "reconstruction/CLAIMS.json",
+      "sha256": "927ae19026f0aba5475b17e679b741b8c30b6410321311e08ed7c4cb97427d69"
+    },
+    {
+      "path": "research/unified-core-obligations-009.json",
+      "sha256": "c1e209d4b4d287a5d8219a1db4ee25f295a24ad6118b5513d2de1af48f12aca6"
+    }
+  ]
 }
