@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7 — 2026-12-29 — Scoped falsification
+
+- Added 37 subject cards, 74 comparison alternatives and explicit H0, negative results, leads and deterministic validation.
+- Preserved every canonical source, observation, hypothesis status, history and model. No automatic evidence admission.
+- Added finite synthetic discrimination witness, not a vendor or blind benchmark.
+
 ## 1.6 — 2026-12-29 — System decomposition
 
 - Added a typed logical capability catalog, interface map and C4-equivalent views, including all 12 inherited unknowns and an extra audit coverage gap.

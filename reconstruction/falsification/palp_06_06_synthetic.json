@@ -1,0 +1,77 @@
+{
+  "scope": "fictional local document catalogue, no vendor inference",
+  "worlds": 4,
+  "opaque_packets": 2,
+  "disclosed_packets": 4,
+  "repetition_checks": 12,
+  "results": [
+    {
+      "revealed": false,
+      "packet": [
+        "retained_old_view",
+        null
+      ],
+      "compatible": [
+        "dual_version",
+        "single_replace"
+      ],
+      "outcome": "UNKNOWN"
+    },
+    {
+      "revealed": false,
+      "packet": [
+        "snapshot_read",
+        null
+      ],
+      "compatible": [
+        "dual_version",
+        "single_replace"
+      ],
+      "outcome": "UNKNOWN"
+    },
+    {
+      "revealed": true,
+      "packet": [
+        "retained_old_view",
+        "dual_version"
+      ],
+      "compatible": [
+        "dual_version"
+      ],
+      "outcome": "dual_version"
+    },
+    {
+      "revealed": true,
+      "packet": [
+        "retained_old_view",
+        "single_replace"
+      ],
+      "compatible": [
+        "single_replace"
+      ],
+      "outcome": "single_replace"
+    },
+    {
+      "revealed": true,
+      "packet": [
+        "snapshot_read",
+        "dual_version"
+      ],
+      "compatible": [
+        "dual_version"
+      ],
+      "outcome": "dual_version"
+    },
+    {
+      "revealed": true,
+      "packet": [
+        "snapshot_read",
+        "single_replace"
+      ],
+      "compatible": [
+        "single_replace"
+      ],
+      "outcome": "single_replace"
+    }
+  ]
+}

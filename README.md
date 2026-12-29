@@ -15,6 +15,8 @@
 
 [**System decomposition and interface matrix**](reconstruction/system/README.md)
 
+[**Hypothesis cards and scoped falsification results**](reconstruction/falsification/README.md)
+
 ## Architecture
 
 A pump starts running hot. Which sensor reported the change? Which pump does it belong to? Who can open a work order? Each question calls for a different view of the same event.

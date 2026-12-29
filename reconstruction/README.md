@@ -6,6 +6,8 @@ This is a research abstraction, not an independently verified production topolog
 
 [Stage 05: scoped logical capability catalog and interface views](system/README.md). Historical claims below are unchanged.
 
+[Stage 06: falsification workbook and provisional source leads](falsification/README.md). Historical claims remain unchanged.
+
 ## A coupled operational system
 
 ```mermaid

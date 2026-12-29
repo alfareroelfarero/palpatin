@@ -1,4 +1,4 @@
-# PALPATINE — Public Research Edition 1.6 / System decomposition
+# PALPATINE — Public Research Edition 1.7 / Scoped falsification
 
 **Release dated 2026-12-29.** Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
 
@@ -11,6 +11,12 @@ The [evidence map](docs/EVIDENCE_MAP.md) links five reviewed and 107 proposed so
 - Public evidence and reconstruction are clearly separated from our independent mathematical reference design.
 - 129 public source pointers (126 original classified, three new); five reviewed and 107 proposed scoped observations; 24 registered hypotheses/unknowns; 12 open architectural questions.
 - 17 bounded models, original model sources and replay retained.
+
+## Hypotheses and falsification
+- [37 subject cards](reconstruction/falsification/README.md): 24 claims, 12 canonical unknowns, additional X13 gap; 74 new comparison alternatives plus 37 H0 entries. Original alternatives retained, not an exhaustive partition.
+- Eleven documentary counterexamples to stronger scoped propositions; seven provisional leads, not admitted. No canonical claim changes, no deployment proof.
+- Finite synthetic four-world discrimination witness; two opaque evidence packets leave both mechanisms compatible, four synthetic disclosed packets distinguish them. Not a blind OSS test.
+- Independent lead source-scope checks and deterministic workbook, matrix, no-change log and guard tests.
 
 ## System decomposition
 - [Logical system catalog](reconstruction/system/README.md): 28 public-description capability cards, six groups, 13 opaque boundaries and 36 typed interface entries; all 24 claim records cross-referenced as context, not support.

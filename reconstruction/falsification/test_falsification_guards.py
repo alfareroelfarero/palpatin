@@ -1,0 +1,27 @@
+from validate_falsification import validate,inputs
+from copy import deepcopy
+base=inputs()
+def test(name,mutate):
+ a=list(deepcopy(base));mutate(a)
+ try:validate(*a)
+ except (AssertionError,KeyError):print(name,'rejected');return
+ raise AssertionError('Guard failed: '+name)
+test('missing claim',lambda a:a[0]['claim_cases'].pop())
+test('missing unknown',lambda a:a[0]['unknown_cases'].pop())
+test('claim promoted',lambda a:a[0]['claim_cases'][0].update(canonical_status='CONFIRMED'))
+test('rewritten claim',lambda a:a[0]['claim_cases'][0].update(original_statement='replacement'))
+test('alternative removed',lambda a:a[0]['claim_cases'][0]['alternatives'].pop())
+test('no falsifier',lambda a:a[0]['claim_cases'][0]['alternatives'][0].update(disconfirmation=''))
+test('scope backdated',lambda a:a[0]['claim_cases'][0].update(valid_from='2026-08-23'))
+test('fabricated confidence',lambda a:a[0]['claim_cases'][0].update(confidence=.95))
+test('false proof',lambda a:a[0]['claim_cases'][0].update(claim_status_effect='PROMOTE'))
+test('wrong graph edge',lambda a:a[0]['claim_cases'][0]['context_evidence'][0].update(provenance_edge_id='E-0001' if a[0]['claim_cases'][0]['context_evidence'][0]['provenance_edge_id']!='E-0001' else 'E-0002'))
+test('provisional admitted',lambda a:a[0]['provisional_leads'][0].update(status='ADMITTED'))
+test('lead made historical',lambda a:a[0]['provisional_leads'][0].update(historic_deployment_verified=True))
+test('negative changed to claim refutation',lambda a:a[0]['negative_checks'][0].update(canonical_claim_effect='REFUTED'))
+test('negative source crosswired',lambda a:a[0]['negative_checks'][0].update(provenance_edge_id='E-0001'))
+test('H0 resolved on absence',lambda a:a[0]['claim_cases'][0]['H0'].update(outcome='REFUTED'))
+test('fabricated review',lambda a:a[1]['records'][0].update(canonical_review_event=True))
+test('status drift in log',lambda a:a[1]['records'][0].update(after_status='CONFIRMED'))
+test('log chain tamper',lambda a:a[1]['records'][1].update(previous_entry_hash='bad'))
+print('18/18 negative guards pass; no validation of vendor implementation.')

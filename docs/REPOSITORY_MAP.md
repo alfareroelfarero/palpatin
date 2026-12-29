@@ -14,6 +14,8 @@
 
 [System decomposition, typed interface matrix and opaque boundaries](../reconstruction/system/README.md) (1.6).
 
+[Falsification workbook and negative documentary results](../reconstruction/falsification/README.md) (1.7).
+
 ## Independent reference design: deep reading
 
 The architecture index is the comprehensive map of the legacy normative design corpus. Its owner/contract terminology is internal to that proposed design. For public statements about Palantir, prefer the observation and claim registers.
