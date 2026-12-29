@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/cover-ru-dark.svg">
-  <img src="docs/plates/cover-ru.svg" width="100%" alt="PALPATINE — независимое исследование публичных сведений о Foundry, AIP и Apollo.">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/palpatine-banner-dark.webp">
+  <img src="docs/plates/palpatine-banner-light.webp" width="100%" alt="PALPATINE — скульптурный трон решений, художественная метафора управления и связей, не техническая схема.">
 </picture>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 <a id="b01"></a>
 
-## PALPATINE — исследование архитектуры
+# PALPATINE — исследование архитектуры
 
 **Независимое исследование того, как данные превращаются в проверяемые решения.** Мы изучаем публично описанную архитектуру Foundry, AIP и Apollo, а затем строим собственную явно описанную архитектуру, связывающую данные, рассуждение, полномочия, исполнение и обратную связь.
 

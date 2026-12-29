@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/cover-dark.svg">
-  <img src="docs/plates/cover.svg" width="100%" alt="PALPATINE — independent research into public descriptions of Foundry, AIP and Apollo.">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/palpatine-banner-dark.webp">
+  <img src="docs/plates/palpatine-banner-light.webp" width="100%" alt="PALPATINE — sculptural decision throne, a visual metaphor for control and relationships, not a technical diagram.">
 </picture>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 <a id="b01"></a>
 
-## PALPATINE — architecture research
+# PALPATINE — architecture research
 
 **An independent research project on turning data into accountable decisions.** We investigate the documented architecture of Foundry, AIP and Apollo, then build our own explicit reference design for a system that connects data, reasoning, authorization, execution and feedback.
 

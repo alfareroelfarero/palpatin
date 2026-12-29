@@ -17,6 +17,21 @@ import xml.etree.ElementTree as ET
 
 TEXT_EXT = {'.md', '.json', '.mjs', '.py', '.svg', '.txt', '.csv', '.tsv', '.mmd', '.bib'}
 EXHIBIT_TEXT = {'docs/exhibition/index.html','docs/exhibition/src/index.template.html','docs/exhibition/src/simulator.js','docs/exhibition/src/graph.js','docs/exhibition/src/app.js','docs/exhibition/src/exhibit.css','docs/exhibition/src/graph.css','docs/exhibition/src/test_simulator.js','docs/exhibition/src/test_graph.js','docs/exhibition/src/test_frontend_state.js','docs/exhibition/src/test_projected.js'}
+# Two explicitly reviewed, metadata-free lossless visual assets only. Do not
+# generalize raster admission to arbitrary repository paths.
+BANNER_WEBP = {"docs/plates/palpatine-banner-light.webp", "docs/plates/palpatine-banner-dark.webp"}
+
+def approved_banner(raw):
+    # RIFF / WEBP / exactly one VP8L chunk (no EXIF, XMP, ICC or animation).
+    if not (25 < len(raw) <= 2_500_000 and raw[:4]==b'RIFF' and raw[8:16]==b'WEBPVP8L'):
+        return False
+    if int.from_bytes(raw[4:8],'little')+8 != len(raw): return False
+    n=int.from_bytes(raw[16:20],'little')
+    if n < 5 or 20+n+(n%2) != len(raw) or raw[20] != 0x2f: return False
+    if n%2 and raw[-1] != 0: return False
+    bits=int.from_bytes(raw[21:25],'little')
+    return ((bits & 0x3fff)+1, ((bits>>14)&0x3fff)+1)==(2048,768) and (bits>>28)==0
+
 ROOT_TEXT_NAMES = {'.gitignore','.gitattributes','.editorconfig','LICENSE','COPYING','NOTICE'}
 BLOCKED_PARTS = {'.git','.env','.ssh','.aws','.config','__pycache__','.pytest_cache', 'node_modules','private_root','private-root','corpus','attachments','raw-chats','chat-export'}
 BLOCKED_SUFFIXES = {'.private','.pem','.key','.pfx','.p12','.sqlite','.db','.zip','.tar','.gz','.7z','.pdf','.docx','.xlsx','.png','.jpeg','.jpg'}
@@ -70,6 +85,10 @@ def scan(root: Path):
         if not p.is_file(): issue(rel,'special-file');continue
         counts['files']+=1
         suffix=p.suffix.lower();extension[suffix]+=1
+        if rel in BANNER_WEBP:
+            raw=p.read_bytes();counts['bytes']+=len(raw);counts['editorial_image_files']+=1
+            if not approved_banner(raw):issue(rel,'unapproved-banner-structure')
+            continue
         if suffix in BLOCKED_SUFFIXES or (suffix not in TEXT_EXT and rel not in EXHIBIT_TEXT and not (p.parent==root and p.name in ROOT_TEXT_NAMES)):
             issue(rel,'unexpected-file-type');continue
         raw=p.read_bytes();counts['bytes']+=len(raw)
@@ -112,6 +131,7 @@ def self_test():
         'email-address-bib': ('references.bib','synthetic'+'@'+'example.invalid'),
         'unexpected-file-type': ('payload.zip','not an archive'),
         'unexpected-file-type-html': ('unscoped.html','<p>synthetic</p>'),
+        'unexpected-file-type-webp': ('unscoped.webp','synthetic unapproved raster'),
         'svg-external-media-or-script': ('image.svg','<svg xmlns="http://www.w3.org/2000/svg"><'+'script'+'>1</'+'script'+'></svg>'),
         'svg-external-reference': ('image.svg','<svg xmlns="http://www.w3.org/2000/svg"><use href="https://example.invalid/visual.svg"/></svg>'),
     }
@@ -119,7 +139,7 @@ def self_test():
     for family,(name,synthetic) in cases.items():
         with tempfile.TemporaryDirectory() as d:
             root=Path(d);(root/name).write_text(synthetic,encoding='utf-8');res=scan(root)
-            assert res['status']=='REVIEW_REQUIRED' and (family.removesuffix('-bib').removesuffix('-html')) in {v['family'] for v in res['findings']},family
+            assert res['status']=='REVIEW_REQUIRED' and (family.removesuffix('-bib').removesuffix('-html').removesuffix('-webp')) in {v['family'] for v in res['findings']},family
             assert synthetic not in json.dumps(res), 'scan emits fixture value'
             passed.append(family)
     with tempfile.TemporaryDirectory() as d:
@@ -128,6 +148,10 @@ def self_test():
         root=Path(d);(root/'references.bib').write_text('@misc{Sample, title={Synthetic reference}}');res=scan(root);assert res['status']=='PASS' and res['counts']['utf8_files']==1
     with tempfile.TemporaryDirectory() as d:
         root=Path(d);p=root/'docs/exhibition/index.html';p.parent.mkdir(parents=True);p.write_text('<p>synthetic local exhibit</p>');res=scan(root);assert res['status']=='PASS' and res['counts']['utf8_files']==1
+    with tempfile.TemporaryDirectory() as d:
+        root=Path(d);p=root/'docs/plates/palpatine-banner-dark.webp';p.parent.mkdir(parents=True);p.write_bytes(b'RIFF-not-a-WebP');res=scan(root)
+        assert any(v['family']=='unapproved-banner-structure' for v in res['findings'])
+        passed.append('unapproved-banner-structure')
     return {'status':'PASS','negative_fixture_count':len(passed),'rejected_families':passed,'clean_positive_fixture_count':3,'scope':'constructed fake data and local temporary directories only'}
 
 def main():

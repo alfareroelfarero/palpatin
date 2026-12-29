@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.17.1 — 2026-12-29 — Editorial banner
+
+- Replaced four superseded SVG cover illustrations with two shared light/dark WebP artworks. The sculptural decision throne is a visual metaphor, not a depiction of proprietary runtime topology. Native README title; no research results or implementation claims changed.
+
 ## 1.17 — 2026-12-29 — Research at a glance
 
 - Reorganized both entry pages around quickstart, architecture, example, complete agent lifecycle, evidence and results. Added deterministic explanatory graphics and a human-readable wrapper for the existing simulated scenario. No claim promotions or scientific data changes.

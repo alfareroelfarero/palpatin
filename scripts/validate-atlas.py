@@ -39,13 +39,19 @@ def main():
         for src in [f["file"],f["dark_file"]]:
             check("atlas/"+src in atlas,src)
             expected.add("docs/atlas/"+src)
-    for name in ("cover","map","retraction"):
+    for name in ("map","retraction"):
         for lang in ("","-ru"):
             for theme in ("","-dark"):
                 path=f"docs/plates/{name}{lang}{theme}.svg"
                 check(path in (ROOT/("README.ru.md" if lang else "README.md")).read_text(),path)
                 expected.add(path)
-    check(len(expected)==38,"Missing variant")
+    check(len(expected)==34,"Missing legacy diagram variant")
+    banners={f"docs/plates/palpatine-banner-{theme}.webp" for theme in ("light","dark")}
+    for path in banners:
+        for rootfile in ("README.md","README.ru.md"):
+            check(path in (ROOT/rootfile).read_text(),path+" -> "+rootfile)
+        check((ROOT/path).is_file() and (ROOT/path).read_bytes()[:4]==b"RIFF",path)
+    check({str(p.relative_to(ROOT)) for p in (ROOT/"docs/plates").glob("*.webp")}==banners,"Unexpected banner asset")
     actual={str(p.relative_to(ROOT)) for d in ["docs/atlas","docs/plates"] for p in (ROOT/d).glob("*.svg")}
     check(actual==expected,actual^expected)
     for file in expected:
@@ -77,6 +83,6 @@ def main():
                 check(anchor in anchors(q),f"Unknown section {href} in {p}")
                 fragments+=1
     check(not (ROOT/"evidence/corpus").exists(),"Private corpus present")
-    print(json.dumps(dict(status="PASS",figures=len(records),theme_and_language_assets=len(expected),local_paths=checked,entry_point_fragments=fragments,deterministic=True)))
+    print(json.dumps(dict(status="PASS",figures=len(records),theme_and_language_assets=len(expected)+len(banners),editorial_raster_assets=len(banners),local_paths=checked,entry_point_fragments=fragments,deterministic=True)))
 if __name__=="__main__":
     main()

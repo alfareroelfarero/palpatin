@@ -51,7 +51,7 @@
         "created": {"type": "array", "items": {"$ref": "#/$defs/path"}, "uniqueItems": true},
         "changed": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["path", "old_sha256", "new_sha256"], "properties": {"path": {"$ref": "#/$defs/path"}, "old_sha256": {"$ref": "#/$defs/hash"}, "new_sha256": {"$ref": "#/$defs/hash"}}}, "uniqueItems": true},
         "unchanged_count": {"type": "integer", "minimum": 0},
-        "deleted": {"oneOf": [{"const": []}, {"const": ["docs/editorial/archive/README.1.13.en.txt", "docs/editorial/archive/README.1.13.ru.txt", "docs/editorial/archive/README.md", "docs/reader-paths/archive/README.md", "docs/reader-paths/archive/maintenance-en.md", "docs/reader-paths/archive/maintenance-ru.md", "docs/reader-paths/archive/reading-guide.md", "docs/visual-atlas/general_architecture-dark.svg", "docs/visual-atlas/general_architecture.svg"]}]}
+        "deleted": {"oneOf": [{"const": []}, {"const": ["docs/editorial/archive/README.1.13.en.txt", "docs/editorial/archive/README.1.13.ru.txt", "docs/editorial/archive/README.md", "docs/reader-paths/archive/README.md", "docs/reader-paths/archive/maintenance-en.md", "docs/reader-paths/archive/maintenance-ru.md", "docs/reader-paths/archive/reading-guide.md", "docs/visual-atlas/general_architecture-dark.svg", "docs/visual-atlas/general_architecture.svg"]}, {"const": ["docs/plates/cover-dark.svg", "docs/plates/cover-ru-dark.svg", "docs/plates/cover-ru.svg", "docs/plates/cover.svg"]}]}
       }
     },
     "files": {

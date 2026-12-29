@@ -50,6 +50,8 @@ def subst(text,m):
  out=PAT.sub(f,text);need('{{' not in out and '}}' not in out,'unresolved metric');return out
 def anchor(title):return re.sub(r'[^\w -]','',title.lower()).replace(' ','-')
 def pic(key,lang,alt):
+ if key=='cover':
+  return f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/palpatine-banner-dark.webp">\n  <img src="docs/plates/palpatine-banner-light.webp" width="100%" alt="{html.escape(alt,quote=True)}">\n</picture>\n'
  suffix='-ru' if lang=='ru' else '';return f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/{key}{suffix}-dark.svg">\n  <img src="docs/plates/{key}{suffix}.svg" width="100%" alt="{html.escape(alt,quote=True)}">\n</picture>\n'
 def render(root,c):
  m=metrics(root); blocks=c['blocks'];need([x['id'] for x in blocks]==[f'B{i:02d}' for i in range(1,21)],'20 stable blocks')
@@ -68,7 +70,7 @@ def render(root,c):
   parity.append({'id':row['id'],'heading_en':row['heading_en'],'heading_ru':row['heading_ru'],'metric_ids':dict(l),'evidence_and_trace_id_occurrences':dict(a),'shared_link_targets':[x['path'] for x in refs],'scientific_fact_ids':row.get('fact_ids',[]),'status':'STRUCTURAL_PARITY'})
  for lang in ('en','ru'):
   ru=lang=='ru';heading='heading_'+lang
-  out=pic('cover',lang,'PALPATINE — независимое исследование публичных сведений о Foundry, AIP и Apollo.' if ru else 'PALPATINE — independent research into public descriptions of Foundry, AIP and Apollo.')
+  out=pic('cover',lang,'PALPATINE — скульптурный трон решений, художественная метафора управления и связей, не техническая схема.' if ru else 'PALPATINE — sculptural decision throne, a visual metaphor for control and relationships, not a technical diagram.')
   out+='\n<p align="center">\n  <a href="'+('README.md"'+'>English' if ru else 'README.ru.md"'+'>Русский')+'</a> · <a href="docs/visual-atlas/README.md">'+('Научный атлас' if ru else 'Scientific atlas')+'</a> · <a href="docs/EVIDENCE_MAP.md">'+('Свидетельства' if ru else 'Evidence')+'</a>\n</p>\n'
   route_labels=('Быстрый старт','Архитектура','Пример','Агент','EWTAR','Математика','Данные') if ru else ('Quickstart','Architecture','Example','Agent','EWTAR','Math','Evidence')
   route='\n'+('**Навигация:** ' if ru else '**Explore:** ')+' · '.join(f'[{label}](#{anchor(blocks[i-1][heading])})' for i,label in zip((19,5,4,6,14,18,2),route_labels))+'\n'
@@ -76,7 +78,7 @@ def render(root,c):
   for i in order:
    row=blocks[i-1]
    if i==7:out+='\n## '+('Внутренние механизмы нашего проекта' if ru else 'Inside the proposed system')+'\n'
-   level='###' if 7<=i<=13 or i in (15,16,17) else '##'
+   level='#' if i==1 else ('###' if 7<=i<=13 or i in (15,16,17) else '##')
    out+=f'\n<a id="{row["id"].lower()}"></a>\n\n{level} {row[heading]}\n\n'+subst(row[lang],m).strip()+'\n'
    if i in (5,4,14):
     key,alt_en,alt_ru={5:('architecture','Six phases of the 18-step synthetic architecture, separate software delivery loop.','Шесть фаз условной архитектуры из 18 шагов, отдельно цикл поставки ПО.'),4:('decision','Stock curves for WAIT and SPLIT; 240 unmet versus zero at h96.','Кривые запасов: дефицит 240 против нуля к часу 96.'),14:('evidence','Public contract, alternatives, unconfirmed hypothesis, separate own design.','Публичный контракт, альтернативы, неподтверждённая гипотеза и отдельный собственный проект.')}[i]

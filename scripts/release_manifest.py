@@ -48,6 +48,13 @@ ARCHIVE_BASELINE_CONTENT = '6c0b27b0085a982be3508d679bb45f6ebf6cb9a2c83344c89188
 ARCHIVE_BASELINE_FULL = 'd59601bdf42aa20d49e0bf794886a77ea3bca500cbeefbf20dbd88958c914208'
 ARCHIVE_REMOVALS = ['docs/editorial/archive/README.1.13.en.txt', 'docs/editorial/archive/README.1.13.ru.txt', 'docs/editorial/archive/README.md', 'docs/reader-paths/archive/README.md', 'docs/reader-paths/archive/maintenance-en.md', 'docs/reader-paths/archive/maintenance-ru.md', 'docs/reader-paths/archive/reading-guide.md', 'docs/visual-atlas/general_architecture-dark.svg', 'docs/visual-atlas/general_architecture.svg']
 
+
+# Reviewed header-only replacement of obsolete SVG art by two theme-specific images.
+BANNER_PARENT = '3597afac8e32ac4a8a5ddaaae7cdbc69f25c49f9'
+BANNER_BASELINE_CONTENT = '577fe157f9e1d109d38ea8d006a9aaa61b124d35bc7646f7fd50709ef88d0b6e'
+BANNER_BASELINE_FULL = 'bb5a02528be590027adcf9e2e594812d0d6aeb7b9b95b1f1fd6e9bd27affe8c6'
+BANNER_REMOVALS = ['docs/plates/cover-dark.svg','docs/plates/cover-ru-dark.svg','docs/plates/cover-ru.svg','docs/plates/cover.svg']
+
 class ManifestError(ValueError):
     pass
 
@@ -175,7 +182,7 @@ def load_baseline(path: Path, expected_digest: str) -> tuple[dict, str, str]:
 def delta(entries, baseline):
     current = {p: r['sha256'] for p, r in entries.items()}
     deleted = sorted(set(baseline) - set(current))
-    require(not deleted or (deleted == ARCHIVE_REMOVALS and content_digest(baseline) == ARCHIVE_BASELINE_CONTENT), f'prior tracked paths removed without exact archival approval ({len(deleted)}): {", ".join(deleted[:10])}')
+    require(not deleted or (deleted == ARCHIVE_REMOVALS and content_digest(baseline) == ARCHIVE_BASELINE_CONTENT) or (deleted == BANNER_REMOVALS and content_digest(baseline) == BANNER_BASELINE_CONTENT), f'prior tracked paths removed without exact archival approval ({len(deleted)}): {", ".join(deleted[:10])}')
     changed = [{'path': p, 'old_sha256': baseline[p], 'new_sha256': current[p]} for p in sorted(set(baseline) & set(current)) if baseline[p] != current[p]]
     created = sorted(set(current) - set(baseline))
     return {'created': created, 'changed': changed, 'unchanged_count': len(baseline) - len(changed) - len(deleted), 'deleted': deleted}
@@ -201,7 +208,7 @@ def validate_manifest(m):
     require(isinstance(m['content'], dict) and type(m['content'].get('file_count')) is int and type(m['content'].get('total_bytes')) is int, 'invalid content count types')
     require(m['content'] == {'file_count':len(files), 'total_bytes':sum(r['size_bytes'] for r in files.values()), 'sha256':content_digest(files)}, 'content metadata mismatch')
     d = m['delta']; require(isinstance(d, dict) and set(d) == {'created','changed','unchanged_count','deleted'}, 'bad delta')
-    require(d['deleted'] == [] or (d['deleted'] == ARCHIVE_REMOVALS and m['candidate_version'] == '1.16.1' and m['public_main_at_stage_start'] == ARCHIVE_PARENT and prev['version'] == '1.16' and prev['inventory_sha256'] in (ARCHIVE_BASELINE_CONTENT, ARCHIVE_BASELINE_FULL) and not set(d['deleted']) & set(files)), 'deletions forbidden outside exact reviewed 1.16.1 archival migration')
+    require(d['deleted'] == [] or (d['deleted'] == ARCHIVE_REMOVALS and m['candidate_version'] == '1.16.1' and m['public_main_at_stage_start'] == ARCHIVE_PARENT and prev['version'] == '1.16' and prev['inventory_sha256'] in (ARCHIVE_BASELINE_CONTENT, ARCHIVE_BASELINE_FULL) and not set(d['deleted']) & set(files)) or (d['deleted'] == BANNER_REMOVALS and m['candidate_version'] == '1.17.1' and m['public_main_at_stage_start'] == BANNER_PARENT and prev['version'] == '1.17' and prev['inventory_sha256'] in (BANNER_BASELINE_CONTENT, BANNER_BASELINE_FULL) and not set(d['deleted']) & set(files)), 'deletions forbidden outside exact reviewed archival migrations')
     require(type(d['unchanged_count']) is int and d['unchanged_count'] >= 0, 'bad unchanged count')
     require(isinstance(d['created'], list) and all(isinstance(p, str) and p in files for p in d['created']) and d['created'] == sorted(set(d['created'])), 'bad created list')
     require(isinstance(d['changed'], list), 'bad changed list')

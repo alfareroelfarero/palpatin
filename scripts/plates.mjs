@@ -46,62 +46,8 @@ function cube(x,y,s,z,focus=false){
  path(`M${x} ${y+v}l${s} -${v}v${z}l-${s} ${v}Z`,focus?'#8edbff':muted,.55,focus?'#153e8b':dark?'#16293d':'#87a0ba');
  path(`M${x-s} ${y}l${s} -${v}l${s} ${v}l-${s} ${v}Z`,focus?'#c3eeff':dark?'#a6c6df':'#f9ffff',.88,focus?'url(#flare)':'url(#glass)');
 }
-function hero(ru){
- begin('PALPATINE',ru?'Четыре слоя графа в разрезе. Концептуальная иллюстрация.':'Exploded illustration of four graph views over one shared object.',454);
- rect(0,0,1200,h,'url(#fade)');
- for(let x=45;x<1220;x+=62)for(let y=42;y<460;y+=62)dot(x,y,1.1,muted,'none',0,.19);
- const cx=898,cy=234;
- for(let r of [216,262,308])dot(cx,cy,r,'none',blue,.85,.16);
- for(let i=0;i<96;i++){
-  const t=i*Math.PI/48;let R=i%4?266:273;
-  line(rnd(cx+263*Math.cos(t)),rnd(cy+263*Math.sin(t)),rnd(cx+R*Math.cos(t)),rnd(cy+R*Math.sin(t)),muted,1,.4);
- }
- let seed=8;const rand=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
- const points=[[0,0],[-3,1],[1,3],[2,-3],[-1,-3],[3,0],[-2,3],[-3,-2],[3,3],[1,-1],[-1,1],[0,2],[2,1],[-2,-1],[0,-2],[3,-2],[-2,0],[1,1]];
- for(let k=3;k>=0;k--){
-  const Y=113+k*75;
-  const xy=(u,v)=>[cx+(u-v)*34,Y+(u+v)*14.1];
-  add(`<g transform="translate(${cx} ${Y})">`);
-  for(let n=0;n<4;n++){
-    const dy=(4-n)*3,dx=278;
-    path(`M-${dx} ${dy}l${dx} -115l${dx} 115l-${dx} 115Z`,dark?'#698cab':'#5780a0',.7,'url(#edge)',.65);
-  }
-  path('M-278 0L0 -115L278 0L0 115Z',dark?'#bce3ff':'#8faeca',1.25,'url(#glass)',.91);
-  for(let i=-7;i<=7;i++){
-    let m=i*17,n=i*7.05;
-    for(let d of [-1,1])line(m-136,d*(n+56.4),m+136,d*(n-56.4),dark?'#b8e3ff':'#4b7a9e',.7,i%2?.18:.4);
-  }
-  path('M-278 0L0 115L278 0',dark?'#b6dafe':'white',1.6);
-  path('M-165 47L0 115L143 56',blue,1.9,'none',.74);add('</g>');
-  const coords=points.map(([u,v])=>xy(u,v));
-  for(let j=1;j<coords.length;j++){
-    const [x,y]=coords[j], [X,Z]=coords[(j*3+k*2)%j];
-    const c=j%4===0||j===3;
-    line(x,y,X,Z,c?blue:dark?'#a2cde7':'#487394',c?2:1.2,c?.98:.72);
-    if(k>0 && j%3===0) line(x,y,x,y-75,blue,1.3,.77,'3 4');
-  }
-  if(k===3)for(let u=-3;u<=3;u++)for(let v=-3;v<=3;v++){
-    if(rand()>.36){const [x,y]=xy(u,v);let z=Math.round(4+22*rand());cube(x,y-z,14,z,(u===1&&v===0)||u+v===-3)}
-  }
-  for(const [j,[x,y]] of coords.entries()){
-    if(j===0)continue;
-    if(k===0 && j%3===1){cube(x,y-12,11,12,j===1||j===4);continue}
-    const hot=j%4===0||j===3;
-    if(hot)dot(x,y,17,'url(#halo)');
-    dot(x,y,hot?5:3.3,hot?blue:dark?'#dce8f4':'#395875',paper,1);
-  }
-  dot(cx,Y,54,'url(#halo)');cube(cx,Y-21,28,21,true);
-  if(k>0){line(cx,Y-15,cx,Y-75,'#20b4ff',6,.35);line(cx,Y-15,cx,Y-75,'#b3f4ff',1.8)}
- }
- line(54,85,110,85,blue,6);
- text(52,190,'PALPATINE',81,ink,700,'start',-3);
- text(56,247,ru?'От данных к проверяемым решениям':'From data to accountable decisions',ru?26:29,ink,500,'start',-.75);
- text(56,295,ru?'Foundry · AIP · Apollo  /  исследование':'Foundry · AIP · Apollo  /  research',23,muted);
- line(56,343,497,343,rule,1.5);
- label(56,389,ru?'EWTAR  /  АТЛАС АРХИТЕКТУРЫ':'EWTAR  /  ARCHITECTURE ATLAS',blue);
- save('plates/'+(ru?'cover-ru':'cover')+'.svg');
-}
-hero(false);hero(true);
+// The editorial banner is a separately reviewed raster asset; scientific SVG plates remain deterministic.
+
 const mid=(x,y,s,size=24,c=ink,b=600)=>text(x,y,s,size,c,b,'middle');
 const arrow=(x,y,X,Y,c=muted,dash=false)=>{
  const t=Math.atan2(Y-y,X-x);

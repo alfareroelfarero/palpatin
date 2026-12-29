@@ -1,6 +1,10 @@
-# PALPATINE — Public Research Edition 1.17 / Research at a glance
+# PALPATINE — Public Research Edition 1.17.1 / Editorial banner
 
 **Clean source edition prepared 2026-12-29 from verified GitHub main 1.16 (17b2b22f21099f2b7150dbc08284edc71f0a4942).** Repository distribution is not an external journal publication or DOI deposit. Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
+
+## Editorial banner / Шапка репозитория
+
+The decorative artwork was redesigned as a single sculptural decision throne with radial architectural passages in light and dark themes. It is an artistic metaphor for related information, not a physical or logical depiction of vendor architecture. The previous four cover SVGs remain in the exact public [1.17 revision](https://github.com/alfareroelfarero/palpatin/tree/3597afac8e32ac4a8a5ddaaae7cdbc69f25c49f9). Only the header presentation and its validation changed in this revision; the broader README audit and independent stage-16 review remain separate.
 
 ## Repository front page / Главная страница
 
