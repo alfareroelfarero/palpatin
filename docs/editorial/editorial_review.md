@@ -28,3 +28,10 @@ python3 scripts/test-international-readme.py
 Check the output, including the shared link targets and exact old anchors. Regenerate the release lock last with the previous exact manifest held separately. The [unified local suite](../repo-engineering/README.md) runs the new deterministic checks as well as previous research validations. No public update is made in this stage. Citation must name the exact published revision actually consulted; the local candidate's last verified public baseline is separately stated.
 
 [Current EN](../../README.md) · [Current RU](../../README.ru.md) · [Reader levels](../reader-paths/reader_journeys.md)
+
+
+## 1.17 entry-page redesign
+
+Compared public READMEs for [Dyadelta](https://github.com/alfareroelfarero/dyadelta), [Marquez](https://github.com/MarquezProject/marquez), [Temporal](https://github.com/temporalio/temporal) and [GraphRAG](https://github.com/microsoft/graphrag) on 2026-12-29 as documentation patterns, not performance or capability comparisons. Their stronger common patterns are a specific purpose, runnable entry point near the top, clear implementation boundary and direct reference to results. The previous PALPATINE entry buried the demonstration at the end and showed a historical maintenance diagram instead of the current scenario.
+
+The new root pages keep all twenty stable B sections and the full eighteen-step trace, but put the demonstration and actual architecture before evidence restrictions. Three explanatory figures are checked against the canonical scenario and source registers; the quickstart invokes the existing simulator instead of a fabricated sample. No new vendor mechanism, independent scientific comparison, or production-readiness claim follows from the presentation. The 1.14 review above is historical; the revised plates and text require their own local checks and are not represented as a new independent human study.

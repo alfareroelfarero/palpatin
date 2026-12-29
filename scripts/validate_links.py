@@ -250,6 +250,7 @@ class Audit:
             for l in self.read_md(p).links:
                 s=l.target
                 if s.startswith('#') or s in ('README.md','README.ru.md'):continue
+                s=re.sub(r'^(docs/editorial/figures/(?:architecture|decision|evidence))-ru(?=-dark\.svg$|\.svg$)',r'\1',s)
                 a.add(re.sub(r'(cover|map|retraction)-ru(?=-dark|\.svg)',r'\1',s))
             return a
         if targets(en)!=targets(ru):self.fail(en,1,'root-parity-targets',json.dumps({'en_only':sorted(targets(en)-targets(ru)),'ru_only':sorted(targets(ru)-targets(en))},ensure_ascii=False))

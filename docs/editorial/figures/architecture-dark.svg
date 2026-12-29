@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title description"><title id="title">PALPATINE / Agent architecture</title><desc id="description">A single scoped 18-step synthetic decision loop: input, context, proposal, authority, receipt and local feedback.</desc>
+<rect x="1" y="1" width="1198" height="673" rx="16" fill="#0C121A" stroke="#394857"/>
+<text x="42" y="43" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#77BEFF" font-weight="700" text-anchor="start">01 / SYSTEM AT A GLANCE</text>
+<text x="42" y="91" font-family="Arial, Liberation Sans, sans-serif" font-size="37" fill="#F3F6FB" font-weight="700" text-anchor="start">Data → decision → verified result</text>
+<text x="42" y="127" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Our conceptual design; not a map of vendor services.</text>
+<rect x="42" y="164" width="352" height="166" rx="8" fill="#14202C" stroke="#394857"/>
+<rect x="43" y="165" width="6" height="164" rx="2" fill="#77BEFF" stroke="#77BEFF"/>
+<text x="64" y="195" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">T01–T05</text>
+<text x="64" y="234" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Input &amp; access</text>
+<text x="64" y="265" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Intent, scoped read</text>
+<text x="64" y="294" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Records, versions, checks</text>
+<rect x="424" y="164" width="352" height="166" rx="8" fill="#14202C" stroke="#394857"/>
+<rect x="425" y="165" width="6" height="164" rx="2" fill="#77BEFF" stroke="#77BEFF"/>
+<text x="446" y="195" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">T06–T09</text>
+<text x="446" y="234" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Operational context</text>
+<text x="446" y="265" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Link objects, query</text>
+<text x="446" y="294" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Compile a scoped view</text>
+<rect x="806" y="164" width="352" height="166" rx="8" fill="#14202C" stroke="#394857"/>
+<rect x="807" y="165" width="6" height="164" rx="2" fill="#FFBF70" stroke="#FFBF70"/>
+<text x="828" y="195" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#FFBF70" font-weight="700" text-anchor="start">T10–T13</text>
+<text x="828" y="234" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Decision</text>
+<text x="828" y="265" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Forecast, test options</text>
+<text x="828" y="294" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Propose; do not act</text>
+<rect x="806" y="363" width="352" height="166" rx="8" fill="#14202C" stroke="#394857"/>
+<rect x="807" y="364" width="6" height="164" rx="2" fill="#FFBF70" stroke="#FFBF70"/>
+<text x="828" y="394" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#FFBF70" font-weight="700" text-anchor="start">T14–T15</text>
+<text x="828" y="433" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Independent review</text>
+<text x="828" y="464" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Check exact inputs</text>
+<text x="828" y="493" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Record mock intent</text>
+<rect x="424" y="363" width="352" height="166" rx="8" fill="#14202C" stroke="#394857"/>
+<rect x="425" y="364" width="6" height="164" rx="2" fill="#71DDBF" stroke="#71DDBF"/>
+<text x="446" y="394" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#71DDBF" font-weight="700" text-anchor="start">T16</text>
+<text x="446" y="433" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Mock receipt</text>
+<text x="446" y="464" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Confirm or reconcile</text>
+<text x="446" y="493" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Unknown → stop</text>
+<rect x="42" y="363" width="352" height="166" rx="8" fill="#14202C" stroke="#394857"/>
+<rect x="43" y="364" width="6" height="164" rx="2" fill="#71DDBF" stroke="#71DDBF"/>
+<text x="64" y="394" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#71DDBF" font-weight="700" text-anchor="start">T17–T18</text>
+<text x="64" y="433" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Evaluate &amp; retain</text>
+<text x="64" y="464" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Compare with forecast</text>
+<text x="64" y="493" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Branch-local knowledge</text>
+<path d="M394 247L422 247" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M411.6 253.0L422 247L411.6 241.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M776 247L804 247" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M793.6 253.0L804 247L793.6 241.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M982 330L982 361" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M976.0 350.6L982 361L988.0 350.6" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M806 446L778 446" fill="none" stroke="#71DDBF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M788.4 440.0L778 446L788.4 452.0" fill="none" stroke="#71DDBF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M424 446L396 446" fill="none" stroke="#71DDBF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M406.4 440.0L396 446L406.4 452.0" fill="none" stroke="#71DDBF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M218 529V552H24V247H40" fill="none" stroke="#71DDBF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<rect x="42" y="570" width="1116" height="64" rx="8" fill="#14202C" stroke="#394857"/>
+<text x="62" y="598" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">SEPARATE SOFTWARE DELIVERY LOOP</text>
+<text x="62" y="622" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#ACBCCC" font-weight="400" text-anchor="start">Apollo public contract: plans, constraints, reported state; no hidden topology assumed.</text>
+</svg>

@@ -39,6 +39,8 @@ def metrics(root):
  for k,q in [('benchmark_correct','correct'),('benchmark_known','N'),('benchmark_abstained','abstained'),('benchmark_unresolved','key_unresolved')]:add(k,bm['baseline']['mechanism'][q],bp,'/OSS/baseline/mechanism/'+q,'both arms equal; exploratory packet constrained NOT_BLIND; no superiority or equivalence')
  for k,q in [('model_graphs','graphs'),('model_retractions','retractions'),('model_unsupported','cyclicFalseSupport'),('model_basecases','baseCases')]:add(k,ep[q],rp,'/results[name=epistemic]/output/'+q,'finite stated graph domain; not actual platform rate')
  add('model_comparisons',ep['baseCases']+ep['retractions'],rp,'/results[name=epistemic]/output/baseCases+retractions','finite stated graph domain')
+ add('stock_wait_h72',wh[72]['stock_after_receipt'],fp,'/checkpoint_results/WAIT hour 72','synthetic stock after receipts')
+ add('stock_wait_h96',wh[96]['stock_after_receipt'],fp,'/checkpoint_results/WAIT hour 96','synthetic stock after receipts')
  return rows
 PAT=re.compile(r'\{\{([a-z0-9_]+)\}\}')
 def subst(text,m):
@@ -68,10 +70,18 @@ def render(root,c):
   ru=lang=='ru';heading='heading_'+lang
   out=pic('cover',lang,'PALPATINE — независимое исследование публичных сведений о Foundry, AIP и Apollo.' if ru else 'PALPATINE — independent research into public descriptions of Foundry, AIP and Apollo.')
   out+='\n<p align="center">\n  <a href="'+('README.md"'+'>English' if ru else 'README.ru.md"'+'>Русский')+'</a> · <a href="docs/visual-atlas/README.md">'+('Научный атлас' if ru else 'Scientific atlas')+'</a> · <a href="docs/EVIDENCE_MAP.md">'+('Свидетельства' if ru else 'Evidence')+'</a>\n</p>\n'
-  route_labels=('Исследование','Пример','Архитектура','Агент','EWTAR','Математика','Проверка','Цитирование') if ru else ('Research','Example','Architecture','Agent','EWTAR','Math','Reproduce','Citation')
-  route='\n'+('**Маршрут:** ' if ru else '**Reading route:** ')+' · '.join(f'[{label}](#{anchor(blocks[i-1][heading])})' for i,label in zip((2,4,5,6,14,18,19,20),route_labels))+'\n'
-  for row in blocks:
-   out+=f'\n<a id="{row["id"].lower()}"></a>\n\n## {row[heading]}\n\n'+subst(row[lang],m).strip()+'\n'
+  route_labels=('Быстрый старт','Архитектура','Пример','Агент','EWTAR','Математика','Данные') if ru else ('Quickstart','Architecture','Example','Agent','EWTAR','Math','Evidence')
+  route='\n'+('**Навигация:** ' if ru else '**Explore:** ')+' · '.join(f'[{label}](#{anchor(blocks[i-1][heading])})' for i,label in zip((19,5,4,6,14,18,2),route_labels))+'\n'
+  order=[1,19,3,5,4,6,7,8,9,10,11,12,13,14,2,15,16,17,18,20]
+  for i in order:
+   row=blocks[i-1]
+   if i==7:out+='\n## '+('Внутренние механизмы нашего проекта' if ru else 'Inside the proposed system')+'\n'
+   level='###' if 7<=i<=13 or i in (15,16,17) else '##'
+   out+=f'\n<a id="{row["id"].lower()}"></a>\n\n{level} {row[heading]}\n\n'+subst(row[lang],m).strip()+'\n'
+   if i in (5,4,14):
+    key,alt_en,alt_ru={5:('architecture','Six phases of the 18-step synthetic architecture, separate software delivery loop.','Шесть фаз условной архитектуры из 18 шагов, отдельно цикл поставки ПО.'),4:('decision','Stock curves for WAIT and SPLIT; 240 unmet versus zero at h96.','Кривые запасов: дефицит 240 против нуля к часу 96.'),14:('evidence','Public contract, alternatives, unconfirmed hypothesis, separate own design.','Публичный контракт, альтернативы, неподтверждённая гипотеза и отдельный собственный проект.')}[i]
+    suffix='-ru' if ru else ''
+    out+=f'\n<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/{key}{suffix}-dark.svg">\n  <img src="docs/editorial/figures/{key}{suffix}.svg" width="100%" alt="{alt_ru if ru else alt_en}">\n</picture>\n'
    if row['id']=='B05':
     out+='\n<details>\n<summary>'+('Историческая иллюстрация обслуживания — не текущий сценарий' if ru else 'Historical maintenance illustration — not the current case')+'</summary>\n\n'+pic('map',lang,'Прежняя условная схема обслуживания; не реальный рабочий процесс Palantir.' if ru else 'Historic illustrative maintenance schematic; not an actual Palantir workflow.')+'\n</details>\n'
    if row['id']=='B16':
@@ -79,7 +89,10 @@ def render(root,c):
    if row['id']=='B18':
     out+='\n'+pic('retraction',lang,'Конечный эксперимент с удалением основания, ложная поддержка только в заданном пространстве.' if ru else 'Finite seed-retraction experiment; unsupported warm results apply only to the enumerated domain.')
    if row['id']=='B19':
-    out+='\n```sh\npython3 scripts/validate_all.py --log /tmp/palpatine-test-log.json\nnode research/unified-core-run-suite.mjs\n```\n'
+    out+='\n```sh\ngit clone https://github.com/alfareroelfarero/palpatin.git\ncd palpatin\npython3 scripts/quickstart.py'+(' --lang ru' if ru else '')+'\n```\n\n'
+    out+=('**Результат:**' if ru else '**Output:**')+'\n\n```text\nWAIT  | h72:   0 | h96: 960 | '+('дефицит: 240' if ru else 'unmet: 240')+'\nSPLIT | h72: 480 | h96: 720 | '+('дефицит: 0' if ru else 'unmet: 0')+'\n```\n'
+    out+='\n['+('Открыть офлайн-экспозицию (скачать HTML)' if ru else 'Open the offline exhibition (download HTML)')+'](docs/exhibition/index.html) · ['+('Полная проверка' if ru else 'Full verification')+'](docs/repo-engineering/README.md)\n'
+    out+='\n<details>\n<summary>'+('Команды полной проверки' if ru else 'Full reproducibility commands')+'</summary>\n\n```sh\npython3 scripts/validate_all.py --log /tmp/palpatine-test-log.json\nnode research/unified-core-run-suite.mjs\n```\n\n</details>\n'
    if row['links']:
     out+='\n'+('Подробнее: ' if ru else 'Explore: ')+' · '.join(f'[{x[lang]}]({x["path"]})' for x in row['links'])+'\n'
    if row['id']=='B01':out+=route

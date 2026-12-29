@@ -682,9 +682,9 @@
 <path d="M898 104.88l28 -12.88v21l-28 12.88Z" fill="#153e8b" stroke="#8edbff" stroke-width="0.55" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M870 92l28 -12.88l28 12.88l-28 12.88Z" fill="url(#flare)" stroke="#c3eeff" stroke-width="0.88" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M54 85L110 85" stroke="#075eaf" stroke-width="6" opacity="1" stroke-dasharray="none"/>
-<text x="52" y="190" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="95" font-weight="700" fill="#101e30" text-anchor="start" letter-spacing="-4">Palpatine</text>
-<text x="56" y="247" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="30" font-weight="500" fill="#101e30" text-anchor="start" letter-spacing="-0.75">Reconstructing Palantir’s architecture</text>
-<text x="56" y="295" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="25" font-weight="400" fill="#465b71" text-anchor="start" letter-spacing="0">Foundry, AIP and Apollo</text>
+<text x="52" y="190" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="81" font-weight="700" fill="#101e30" text-anchor="start" letter-spacing="-3">PALPATINE</text>
+<text x="56" y="247" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="29" font-weight="500" fill="#101e30" text-anchor="start" letter-spacing="-0.75">From data to accountable decisions</text>
+<text x="56" y="295" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" fill="#465b71" text-anchor="start" letter-spacing="0">Foundry · AIP · Apollo  /  research</text>
 <path d="M56 343L497 343" stroke="#c8d4e0" stroke-width="1.5" opacity="1" stroke-dasharray="none"/>
 <text x="56" y="389" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#075eaf" text-anchor="start" letter-spacing="1.2">EWTAR  /  ARCHITECTURE ATLAS</text>
 </g>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title description"><title id="title">PALPATINE / Архитектура агента</title><desc id="description">Один условный цикл из 18 шагов: вход, контекст, предложение, полномочие, получение и локальная обратная связь.</desc>
+<rect x="1" y="1" width="1198" height="673" rx="16" fill="#F8FAFC" stroke="#B8C6D3"/>
+<text x="42" y="43" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#075EAF" font-weight="700" text-anchor="start">01 / ОБЩАЯ СХЕМА</text>
+<text x="42" y="91" font-family="Arial, Liberation Sans, sans-serif" font-size="37" fill="#101E30" font-weight="700" text-anchor="start">Данные → решение → подтверждённый результат</text>
+<text x="42" y="127" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Наш концептуальный проект, не схема сервисов Palantir.</text>
+<rect x="42" y="164" width="352" height="166" rx="8" fill="#FFFFFF" stroke="#B8C6D3"/>
+<rect x="43" y="165" width="6" height="164" rx="2" fill="#075EAF" stroke="#075EAF"/>
+<text x="64" y="195" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#075EAF" font-weight="700" text-anchor="start">T01–T05</text>
+<text x="64" y="234" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Вход и доступ</text>
+<text x="64" y="265" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Задача, права чтения</text>
+<text x="64" y="294" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Записи, версии, проверки</text>
+<rect x="424" y="164" width="352" height="166" rx="8" fill="#FFFFFF" stroke="#B8C6D3"/>
+<rect x="425" y="165" width="6" height="164" rx="2" fill="#075EAF" stroke="#075EAF"/>
+<text x="446" y="195" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#075EAF" font-weight="700" text-anchor="start">T06–T09</text>
+<text x="446" y="234" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Контекст</text>
+<text x="446" y="265" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Связи объектов, запрос</text>
+<text x="446" y="294" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Ограниченный контекст</text>
+<rect x="806" y="164" width="352" height="166" rx="8" fill="#FFFFFF" stroke="#B8C6D3"/>
+<rect x="807" y="165" width="6" height="164" rx="2" fill="#9D4B0D" stroke="#9D4B0D"/>
+<text x="828" y="195" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#9D4B0D" font-weight="700" text-anchor="start">T10–T13</text>
+<text x="828" y="234" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Решение</text>
+<text x="828" y="265" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Прогноз, проверка вариантов</text>
+<text x="828" y="294" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Предложить, не исполнить</text>
+<rect x="806" y="363" width="352" height="166" rx="8" fill="#FFFFFF" stroke="#B8C6D3"/>
+<rect x="807" y="364" width="6" height="164" rx="2" fill="#9D4B0D" stroke="#9D4B0D"/>
+<text x="828" y="394" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#9D4B0D" font-weight="700" text-anchor="start">T14–T15</text>
+<text x="828" y="433" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Согласование</text>
+<text x="828" y="464" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Проверка точных входов</text>
+<text x="828" y="493" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Условное намерение</text>
+<rect x="424" y="363" width="352" height="166" rx="8" fill="#FFFFFF" stroke="#B8C6D3"/>
+<rect x="425" y="364" width="6" height="164" rx="2" fill="#00735C" stroke="#00735C"/>
+<text x="446" y="394" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#00735C" font-weight="700" text-anchor="start">T16</text>
+<text x="446" y="433" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Условное получение</text>
+<text x="446" y="464" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Подтвердить или сверить</text>
+<text x="446" y="493" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Неизвестно → стоп</text>
+<rect x="42" y="363" width="352" height="166" rx="8" fill="#FFFFFF" stroke="#B8C6D3"/>
+<rect x="43" y="364" width="6" height="164" rx="2" fill="#00735C" stroke="#00735C"/>
+<text x="64" y="394" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#00735C" font-weight="700" text-anchor="start">T17–T18</text>
+<text x="64" y="433" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Оценка и вывод</text>
+<text x="64" y="464" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Сравнить с прогнозом</text>
+<text x="64" y="493" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">Локальный вывод ветки</text>
+<path d="M394 247L422 247" fill="none" stroke="#075EAF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M411.6 253.0L422 247L411.6 241.0" fill="none" stroke="#075EAF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M776 247L804 247" fill="none" stroke="#075EAF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M793.6 253.0L804 247L793.6 241.0" fill="none" stroke="#075EAF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M982 330L982 361" fill="none" stroke="#9D4B0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M976.0 350.6L982 361L988.0 350.6" fill="none" stroke="#9D4B0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M806 446L778 446" fill="none" stroke="#00735C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M788.4 440.0L778 446L788.4 452.0" fill="none" stroke="#00735C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M424 446L396 446" fill="none" stroke="#00735C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M406.4 440.0L396 446L406.4 452.0" fill="none" stroke="#00735C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M218 529V552H24V247H40" fill="none" stroke="#00735C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<rect x="42" y="570" width="1116" height="64" rx="8" fill="#FFFFFF" stroke="#B8C6D3"/>
+<text x="62" y="598" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#075EAF" font-weight="700" text-anchor="start">ОТДЕЛЬНЫЙ ЦИКЛ ПОСТАВКИ ПО</text>
+<text x="62" y="622" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#465B71" font-weight="400" text-anchor="start">Публичный контракт Apollo: планы, ограничения, заявленное состояние; топология неизвестна.</text>
+</svg>

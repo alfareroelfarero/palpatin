@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.17 — 2026-12-29 — Research at a glance
+
+- Reorganized both entry pages around quickstart, architecture, example, complete agent lifecycle, evidence and results. Added deterministic explanatory graphics and a human-readable wrapper for the existing simulated scenario. No claim promotions or scientific data changes.
+
 ## 1.16.1 — 2026-12-29 — Clean repository
 
 - Removed seven superseded archive snapshots from the active tree (preserved in pinned 1.16 Git history) and two redundant G01 SVG aliases. Updated links, deterministic generators, and narrow release manifest migration guard.

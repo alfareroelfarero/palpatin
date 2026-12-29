@@ -1,6 +1,10 @@
-# PALPATINE — Public Research Edition 1.16.1 / Clean repository
+# PALPATINE — Public Research Edition 1.17 / Research at a glance
 
 **Clean source edition prepared 2026-12-29 from verified GitHub main 1.16 (17b2b22f21099f2b7150dbc08284edc71f0a4942).** Repository distribution is not an external journal publication or DOI deposit. Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
+
+## Repository front page / Главная страница
+
+The 1.17 presentation starts from verified public revision 1.16.1 (5fa62126db3c875c1c64bb069811a461e4e2c232). Both README files lead with one clear purpose, a runnable quickstart, a visual architecture, a numerical decision comparison, the full 18-step chain and a compact account of evidence versus own design. Three new explanatory diagrams have paired English/Russian and light/dark variants. All earlier evidence, models, claims and technical documentation remain; the stage-16 independent scientific audit has not been performed.
 
 ## Cleanup / Очистка
 

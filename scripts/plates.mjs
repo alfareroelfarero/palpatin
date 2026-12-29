@@ -94,9 +94,9 @@ function hero(ru){
   if(k>0){line(cx,Y-15,cx,Y-75,'#20b4ff',6,.35);line(cx,Y-15,cx,Y-75,'#b3f4ff',1.8)}
  }
  line(54,85,110,85,blue,6);
- text(52,190,'Palpatine',95,ink,700,'start',-4);
- text(56,247,ru?'Исследование архитектуры Palantir':'Reconstructing Palantir’s architecture',ru?29:30,ink,500,'start',-.75);
- text(56,295,ru?'Foundry, AIP и Apollo':'Foundry, AIP and Apollo',25,muted);
+ text(52,190,'PALPATINE',81,ink,700,'start',-3);
+ text(56,247,ru?'От данных к проверяемым решениям':'From data to accountable decisions',ru?26:29,ink,500,'start',-.75);
+ text(56,295,ru?'Foundry · AIP · Apollo  /  исследование':'Foundry · AIP · Apollo  /  research',23,muted);
  line(56,343,497,343,rule,1.5);
  label(56,389,ru?'EWTAR  /  АТЛАС АРХИТЕКТУРЫ':'EWTAR  /  ARCHITECTURE ATLAS',blue);
  save('plates/'+(ru?'cover-ru':'cover')+'.svg');

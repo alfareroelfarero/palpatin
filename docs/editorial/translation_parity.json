@@ -265,6 +265,18 @@
       "path": "evidence/model-replay-local.json",
       "locator": "/results[name=epistemic]/output/baseCases+retractions",
       "scope": "finite stated graph domain"
+    },
+    "stock_wait_h72": {
+      "value": 0,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/checkpoint_results/WAIT hour 72",
+      "scope": "synthetic stock after receipts"
+    },
+    "stock_wait_h96": {
+      "value": 960,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/checkpoint_results/WAIT hour 96",
+      "scope": "synthetic stock after receipts"
     }
   },
   "blocks": [
@@ -272,12 +284,16 @@
       "id": "B01",
       "heading_en": "PALPATINE — architecture research",
       "heading_ru": "PALPATINE — исследование архитектуры",
-      "metric_ids": {},
+      "metric_ids": {
+        "sources": 1,
+        "components": 1,
+        "models": 1,
+        "trace_steps": 1
+      },
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "RELEASE.md",
-        "docs/REPOSITORY_MAP.md",
-        "docs/visual-atlas/general.md#g01"
+        "docs/REPOSITORY_MAP.md"
       ],
       "scientific_fact_ids": [
         "F13-01",
@@ -292,10 +308,10 @@
       "heading_ru": "Границы исследования",
       "metric_ids": {
         "sources": 1,
-        "baseline_sources": 1,
         "observations": 1,
         "reviewed": 1,
         "proposed": 1,
+        "baseline_sources": 1,
         "cutoff": 1,
         "review_date": 1,
         "reader_levels": 1
@@ -304,14 +320,7 @@
       "shared_link_targets": [
         "methodology/PROTOCOL.md",
         "reconstruction/provenance/README.md",
-        "docs/READING_GUIDE.md",
-        "docs/reader-paths/reader_journeys.md#l0",
-        "docs/reader-paths/reader_journeys.md#l1",
-        "docs/reader-paths/reader_journeys.md#l2",
-        "docs/reader-paths/reader_journeys.md#l3",
-        "docs/reader-paths/reader_journeys.md#l4",
-        "docs/reader-paths/reader_journeys.md#l5",
-        "docs/reader-paths/reader_journeys.md#l6"
+        "docs/READING_GUIDE.md"
       ],
       "scientific_fact_ids": [
         "F13-01",
@@ -330,8 +339,7 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "docs/EVIDENCE_MAP.md#public-observations",
-        "docs/ATLAS.md#01--system-map",
-        "docs/visual-atlas/general.md#g02"
+        "docs/ATLAS.md#01--system-map"
       ],
       "scientific_fact_ids": [
         "F13-02",
@@ -350,12 +358,14 @@
       "heading_en": "One example: a workshop running out of cardboard",
       "heading_ru": "Один пример: в мастерской заканчивается картон",
       "metric_ids": {
+        "risk_h": 2,
         "initial_stock": 1,
         "rate": 1,
         "order_qty": 1,
         "original_h": 1,
-        "delay_h": 1,
-        "risk_h": 2,
+        "delay_h": 2,
+        "stock_wait_h72": 1,
+        "stock_wait_h96": 1,
         "unmet_wait": 1,
         "split_qty": 1,
         "stock_split_h72": 1,
@@ -365,8 +375,7 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "docs/reader-paths/scenario.md",
-        "docs/reader-paths/scenario_fixtures.json",
-        "docs/visual-atlas/planning.md#p02"
+        "docs/reader-paths/scenario_fixtures.json"
       ],
       "scientific_fact_ids": [
         "F13-10",
@@ -426,8 +435,7 @@
       },
       "shared_link_targets": [
         "docs/agent-lifecycle/agent_lifecycle.md",
-        "docs/reader-paths/scenario_trace.json",
-        "docs/visual-atlas/agent.md#a01"
+        "docs/reader-paths/scenario_trace.json"
       ],
       "scientific_fact_ids": [
         "F13-10",
@@ -444,8 +452,7 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "docs/visual-atlas/memory.md#m01",
-        "architecture/data/execution-procedural-memory.md",
-        "specs/README.md"
+        "architecture/data/execution-procedural-memory.md"
       ],
       "scientific_fact_ids": [
         "F13-06",
@@ -463,7 +470,6 @@
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
-        "docs/visual-atlas/ontology.md#o01",
         "architecture/semantic/ontology-engine.md",
         "docs/EVIDENCE_MAP.md#o-001"
       ],
@@ -482,7 +488,6 @@
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
-        "docs/visual-atlas/planning.md",
         "architecture/intelligence/agent-runtime.md",
         "architecture/intelligence/active-intelligence-planner.md"
       ],
@@ -502,8 +507,7 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "docs/visual-atlas/agent.md#a05",
-        "docs/agent-lifecycle/tool_contracts.json",
-        "docs/agent-lifecycle/executable_subset.json"
+        "docs/agent-lifecycle/tool_contracts.json"
       ],
       "scientific_fact_ids": [
         "F13-10",
@@ -521,7 +525,6 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "architecture/assurance/feedback-loops.md",
-        "docs/visual-atlas/agent.md#a07",
         "docs/visual-atlas/memory.md#m03"
       ],
       "scientific_fact_ids": [
@@ -540,7 +543,6 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "docs/visual-atlas/infrastructure.md#i01",
-        "architecture/control/deployment-topology.md",
         "docs/EVIDENCE_MAP.md#o-004"
       ],
       "scientific_fact_ids": [
@@ -561,8 +563,7 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "docs/visual-atlas/security.md",
-        "architecture/core/trust-boundaries.md",
-        "SECURITY.md"
+        "architecture/core/trust-boundaries.md"
       ],
       "scientific_fact_ids": [
         "F13-07",
@@ -579,17 +580,16 @@
       "heading_en": "EWTAR: an evidence-aware reconstruction method",
       "heading_ru": "EWTAR: метод реконструкции с учётом свидетельств",
       "metric_ids": {
+        "graph_nodes": 1,
+        "graph_edges": 1,
         "benchmark_correct": 1,
         "benchmark_known": 1,
         "benchmark_abstained": 1,
-        "benchmark_unresolved": 1,
-        "graph_nodes": 1,
-        "graph_edges": 1
+        "benchmark_unresolved": 1
       },
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "methodology/EWTAR_SPEC.md",
-        "docs/visual-atlas/ewtar.md",
         "methodology/benchmark-control/README.md"
       ],
       "scientific_fact_ids": [
@@ -616,12 +616,7 @@
       "shared_link_targets": [
         "docs/EVIDENCE_MAP.md#public-observations",
         "evidence/source-index.json",
-        "evidence/observations.json",
-        "docs/EVIDENCE_MAP.md#o-001",
-        "docs/EVIDENCE_MAP.md#o-002",
-        "docs/EVIDENCE_MAP.md#o-003",
-        "docs/EVIDENCE_MAP.md#o-004",
-        "docs/EVIDENCE_MAP.md#o-005"
+        "evidence/observations.json"
       ],
       "scientific_fact_ids": [
         "F13-02",
@@ -649,9 +644,7 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "reconstruction/CLAIMS.json",
-        "reconstruction/falsification/README.md",
-        "reconstruction/falsification/hypothesis_cards/C-009.md",
-        "docs/EVIDENCE_MAP.md#c-009"
+        "reconstruction/falsification/hypothesis_cards/C-009.md"
       ],
       "scientific_fact_ids": [
         "F13-15",
@@ -670,8 +663,7 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "reconstruction/UNKNOWNS.md",
-        "reconstruction/falsification/unknowns_workbook.json",
-        "docs/visual-atlas/ontology.md#o02"
+        "reconstruction/falsification/unknowns_workbook.json"
       ],
       "scientific_fact_ids": [
         "F13-13",
@@ -690,8 +682,8 @@
         "models": 1,
         "exhibits": 1,
         "legacy_exhibits": 1,
-        "model_comparisons": 1,
         "model_graphs": 1,
+        "model_comparisons": 1,
         "model_basecases": 1,
         "model_retractions": 1,
         "model_unsupported": 1
@@ -699,8 +691,7 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "research/formal-audit/README.md",
-        "docs/RESEARCH_RESULTS.md",
-        "docs/visual-atlas/mathematics.md#q01"
+        "docs/RESEARCH_RESULTS.md"
       ],
       "scientific_fact_ids": [
         "F13-17",
@@ -717,8 +708,7 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "docs/repo-engineering/README.md",
-        "research/REPRODUCTION.md",
-        "CONTRIBUTING.md"
+        "research/REPRODUCTION.md"
       ],
       "scientific_fact_ids": [
         "F13-14",
@@ -741,9 +731,7 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "RELEASE.md",
-        "docs/GLOSSARY.md",
         "evidence/README.md",
-        "docs/editorial/editorial_review.md",
         "docs/monograph/README.md",
         "docs/exhibition/README.md"
       ],
@@ -775,9 +763,7 @@
     ]
   },
   "semantic_review": {
-    "state": "PASS_LOCAL_EDITORIAL_REVIEW",
-    "reviewed_blocks": 20,
-    "method": "Independent bilingual clause review of final paired text against frozen source facts; 44 metric keys, 20/20 metric and explicit ID parity; no claim of human comprehension or external validation.",
-    "notes": "Glossary RECONSTRUCTION definition clarified after review; no canonical epistemic promotion."
+    "state": "REVISED_LOCAL_PRESENTATION",
+    "method": "2026-12-29 editorial restructuring of the 20 canonical block IDs; structural parity, pinned evidence, local output and visual checks. Prior stage-13 independent review is historical, not a review of this edition."
   }
 }
