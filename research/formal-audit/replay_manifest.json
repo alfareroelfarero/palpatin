@@ -1,0 +1,457 @@
+{
+  "baseline_commit": "c731ce012bbe3bcaf55b54811ecd8d944d0eeae8",
+  "scope": "independent rerun of local bounded mathematical models only",
+  "actual_runtime": {
+    "node": "v24.24.0",
+    "pinned_prior_node": "v24.24.0",
+    "node_version_match": true,
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "os": "Linux",
+    "machine": "x86_64",
+    "kernel": "6.18.64"
+  },
+  "source_integrity": [
+    {
+      "path": "research/unified-core-authority-model.mjs",
+      "expected": "b28d4c36e7cb9b896db1c1feaf65dda4aff79d5a3387b908d848673caf5f5475",
+      "actual": "b28d4c36e7cb9b896db1c1feaf65dda4aff79d5a3387b908d848673caf5f5475"
+    },
+    {
+      "path": "research/unified-core-bounded-model.mjs",
+      "expected": "cd3d69647922d7eeffc3f21bf002a220c648feb47189482a0cb483dd1dd089d9",
+      "actual": "cd3d69647922d7eeffc3f21bf002a220c648feb47189482a0cb483dd1dd089d9"
+    },
+    {
+      "path": "research/unified-core-composition-model.mjs",
+      "expected": "35dda01a7a1188c54d032a7afe563e0f79e9cc203e83650df679081c4d0b22b4",
+      "actual": "35dda01a7a1188c54d032a7afe563e0f79e9cc203e83650df679081c4d0b22b4"
+    },
+    {
+      "path": "research/unified-core-contract-model.mjs",
+      "expected": "5b2feae31c1ab3ce01d27276c2fa989b1906bb9050abf2ca5068bcd7b99dae87",
+      "actual": "5b2feae31c1ab3ce01d27276c2fa989b1906bb9050abf2ca5068bcd7b99dae87"
+    },
+    {
+      "path": "research/unified-core-epistemic-model.mjs",
+      "expected": "ba620980ff6c93cfa47ee11dc1972a54ea01d6a32050c31745ac25cf7894cd62",
+      "actual": "ba620980ff6c93cfa47ee11dc1972a54ea01d6a32050c31745ac25cf7894cd62"
+    },
+    {
+      "path": "research/unified-core-evolution-model.mjs",
+      "expected": "84fc77fadff9b098f53369f695304efd552624d9f3fe6430ab9d1175833262bc",
+      "actual": "84fc77fadff9b098f53369f695304efd552624d9f3fe6430ab9d1175833262bc"
+    },
+    {
+      "path": "research/unified-core-geometry-model.mjs",
+      "expected": "b49058d9445d47e8672d1c8e6715e595798d4508a7b938534396622ff44c4bf0",
+      "actual": "b49058d9445d47e8672d1c8e6715e595798d4508a7b938534396622ff44c4bf0"
+    },
+    {
+      "path": "research/unified-core-independence-model.mjs",
+      "expected": "a609a906d82188c9862cdb0142f57fc2392abd7059416d8d03dcc46c0edc28b1",
+      "actual": "a609a906d82188c9862cdb0142f57fc2392abd7059416d8d03dcc46c0edc28b1"
+    },
+    {
+      "path": "research/unified-core-intelligence-model.mjs",
+      "expected": "8c11236880f23172253c18dbe1df2f4eb3bd2ce049419c5731e32d8fc4b67be3",
+      "actual": "8c11236880f23172253c18dbe1df2f4eb3bd2ce049419c5731e32d8fc4b67be3"
+    },
+    {
+      "path": "research/unified-core-joint-model.mjs",
+      "expected": "1452798c2bd452a5fb0621963fa40d08394df65e098852cfa38260a78fa2bf97",
+      "actual": "1452798c2bd452a5fb0621963fa40d08394df65e098852cfa38260a78fa2bf97"
+    },
+    {
+      "path": "research/unified-core-liveness-model.mjs",
+      "expected": "7e2b74afae83698a640ed57be18cfa806c7bbc1d954f6bd91ca1509abdc0554e",
+      "actual": "7e2b74afae83698a640ed57be18cfa806c7bbc1d954f6bd91ca1509abdc0554e"
+    },
+    {
+      "path": "research/unified-core-normalization-model.mjs",
+      "expected": "b8ca3bdbae153ef0cc0310669981079f4aaff960834ef67d85ef799390a834e6",
+      "actual": "b8ca3bdbae153ef0cc0310669981079f4aaff960834ef67d85ef799390a834e6"
+    },
+    {
+      "path": "research/unified-core-optimization-model.mjs",
+      "expected": "336773ffa76d39926b21809c4dff46d6ee01a1c88a4b6567533dfc403cdd7cd0",
+      "actual": "336773ffa76d39926b21809c4dff46d6ee01a1c88a4b6567533dfc403cdd7cd0"
+    },
+    {
+      "path": "research/unified-core-physical-model.mjs",
+      "expected": "7f512f7d23f583e2f001cda96613b713a5d78aa7c37b93485f3842e872a1104c",
+      "actual": "7f512f7d23f583e2f001cda96613b713a5d78aa7c37b93485f3842e872a1104c"
+    },
+    {
+      "path": "research/unified-core-privacy-model.mjs",
+      "expected": "76a83ec284ae648c9fe7a36d8a1fcb23c2aad43b212ba962d1c0ca91a005ebd5",
+      "actual": "76a83ec284ae648c9fe7a36d8a1fcb23c2aad43b212ba962d1c0ca91a005ebd5"
+    },
+    {
+      "path": "research/unified-core-readset-model.mjs",
+      "expected": "c95f3320396bf4ab6144fde1b70e7a75fd38ccd7b0ac199e7aa0011476d29296",
+      "actual": "c95f3320396bf4ab6144fde1b70e7a75fd38ccd7b0ac199e7aa0011476d29296"
+    },
+    {
+      "path": "research/unified-core-resource-model.mjs",
+      "expected": "23fc478ef613b4f1a60aa05e4271f57c2ad4509510ebb053798479dd993abfb7",
+      "actual": "23fc478ef613b4f1a60aa05e4271f57c2ad4509510ebb053798479dd993abfb7"
+    },
+    {
+      "path": "research/unified-core-run-suite.mjs",
+      "expected": "c6755a48c21475473d2d3bbe0ff789e0f98161e111bfb84f6e4bb6aa188c5a16",
+      "actual": "c6755a48c21475473d2d3bbe0ff789e0f98161e111bfb84f6e4bb6aa188c5a16"
+    },
+    {
+      "path": "evidence/model-replay-local.json",
+      "expected": "09f83000ef33049dc194010c41b7ef45cdf8a3c8ee4f13ba7e5b22559f0a6904",
+      "actual": "09f83000ef33049dc194010c41b7ef45cdf8a3c8ee4f13ba7e5b22559f0a6904"
+    }
+  ],
+  "suite": {
+    "name": "suite",
+    "command": [
+      "node",
+      "research/unified-core-run-suite.mjs"
+    ],
+    "duration_seconds": 3.0814395,
+    "exit_code": 0,
+    "stdout_sha256": "09f83000ef33049dc194010c41b7ef45cdf8a3c8ee4f13ba7e5b22559f0a6904",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_file": "suite.stdout.json",
+    "stderr_file": "suite.stderr.txt",
+    "prior_parsed_output_equal": true,
+    "status": "RUN_PASS",
+    "seed": "deterministic enumeration, no PRNG observed"
+  },
+  "models": [
+    {
+      "name": "bounded",
+      "command": [
+        "node",
+        "research/unified-core-bounded-model.mjs"
+      ],
+      "duration_seconds": 0.221497051,
+      "exit_code": 0,
+      "stdout_sha256": "321a42c8aca3d256387b5b906d2bee3e30a2961a4c6157dcabc8955d15bfa431",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "bounded.stdout.json",
+      "stderr_file": "bounded.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-bounded-model.mjs",
+      "source_sha256": "cd3d69647922d7eeffc3f21bf002a220c648feb47189482a0cb483dd1dd089d9"
+    },
+    {
+      "name": "composition",
+      "command": [
+        "node",
+        "research/unified-core-composition-model.mjs"
+      ],
+      "duration_seconds": 0.108912669,
+      "exit_code": 0,
+      "stdout_sha256": "0539dfab41b9cf1d943722e941e7a30008b63ca6a08c73bbd1946a52de62d6a7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "composition.stdout.json",
+      "stderr_file": "composition.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-composition-model.mjs",
+      "source_sha256": "35dda01a7a1188c54d032a7afe563e0f79e9cc203e83650df679081c4d0b22b4"
+    },
+    {
+      "name": "joint",
+      "command": [
+        "node",
+        "research/unified-core-joint-model.mjs"
+      ],
+      "duration_seconds": 0.165328687,
+      "exit_code": 0,
+      "stdout_sha256": "a19d30ef66aa54a85e5bb68e062590f08be28678c3033411165c223507b22b56",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "joint.stdout.json",
+      "stderr_file": "joint.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-joint-model.mjs",
+      "source_sha256": "1452798c2bd452a5fb0621963fa40d08394df65e098852cfa38260a78fa2bf97"
+    },
+    {
+      "name": "independence",
+      "command": [
+        "node",
+        "research/unified-core-independence-model.mjs"
+      ],
+      "duration_seconds": 0.435870393,
+      "exit_code": 0,
+      "stdout_sha256": "13f0faf0c0f598a151d208a40f63de9660f39c8474ecbcd64f9f455be9f5900f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "independence.stdout.json",
+      "stderr_file": "independence.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-independence-model.mjs",
+      "source_sha256": "a609a906d82188c9862cdb0142f57fc2392abd7059416d8d03dcc46c0edc28b1"
+    },
+    {
+      "name": "readset",
+      "command": [
+        "node",
+        "research/unified-core-readset-model.mjs"
+      ],
+      "duration_seconds": 0.063557127,
+      "exit_code": 0,
+      "stdout_sha256": "bb02ee971ea1afef4bb50cc032aa60a072609fa5351e5e2a42765bacb05958cd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "readset.stdout.json",
+      "stderr_file": "readset.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-readset-model.mjs",
+      "source_sha256": "c95f3320396bf4ab6144fde1b70e7a75fd38ccd7b0ac199e7aa0011476d29296"
+    },
+    {
+      "name": "geometry",
+      "command": [
+        "node",
+        "research/unified-core-geometry-model.mjs"
+      ],
+      "duration_seconds": 0.133241137,
+      "exit_code": 0,
+      "stdout_sha256": "686c4e53090595a659f547b1b4ed6e293f7001e1d53e05130113b2906b5baaf8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "geometry.stdout.json",
+      "stderr_file": "geometry.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-geometry-model.mjs",
+      "source_sha256": "b49058d9445d47e8672d1c8e6715e595798d4508a7b938534396622ff44c4bf0"
+    },
+    {
+      "name": "intelligence",
+      "command": [
+        "node",
+        "research/unified-core-intelligence-model.mjs"
+      ],
+      "duration_seconds": 0.155507456,
+      "exit_code": 0,
+      "stdout_sha256": "85d9c67f496c2b31bf63259a5ff131903c0ce2c9873d5a5e75f6495699ef9250",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "intelligence.stdout.json",
+      "stderr_file": "intelligence.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-intelligence-model.mjs",
+      "source_sha256": "8c11236880f23172253c18dbe1df2f4eb3bd2ce049419c5731e32d8fc4b67be3"
+    },
+    {
+      "name": "optimization",
+      "command": [
+        "node",
+        "research/unified-core-optimization-model.mjs"
+      ],
+      "duration_seconds": 0.467142525,
+      "exit_code": 0,
+      "stdout_sha256": "e0386c9655979c54f13947db7fda589f4a6c9dad49c7d0769e43ebe4e7349564",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "optimization.stdout.json",
+      "stderr_file": "optimization.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-optimization-model.mjs",
+      "source_sha256": "336773ffa76d39926b21809c4dff46d6ee01a1c88a4b6567533dfc403cdd7cd0"
+    },
+    {
+      "name": "privacy",
+      "command": [
+        "node",
+        "research/unified-core-privacy-model.mjs"
+      ],
+      "duration_seconds": 0.110756743,
+      "exit_code": 0,
+      "stdout_sha256": "ab606a674f4c81bd8d463beb69844a82c3c469d70bce2f013079c76e1d014655",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "privacy.stdout.json",
+      "stderr_file": "privacy.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-privacy-model.mjs",
+      "source_sha256": "76a83ec284ae648c9fe7a36d8a1fcb23c2aad43b212ba962d1c0ca91a005ebd5"
+    },
+    {
+      "name": "liveness",
+      "command": [
+        "node",
+        "research/unified-core-liveness-model.mjs"
+      ],
+      "duration_seconds": 0.096110848,
+      "exit_code": 0,
+      "stdout_sha256": "eacb6bbd13b5b81d3b5001aa1b8c08a196c4623a4d8f7adf725455e1d0e4ce35",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "liveness.stdout.json",
+      "stderr_file": "liveness.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-liveness-model.mjs",
+      "source_sha256": "7e2b74afae83698a640ed57be18cfa806c7bbc1d954f6bd91ca1509abdc0554e"
+    },
+    {
+      "name": "normalization",
+      "command": [
+        "node",
+        "research/unified-core-normalization-model.mjs"
+      ],
+      "duration_seconds": 0.104309321,
+      "exit_code": 0,
+      "stdout_sha256": "e60e3e530a6db7a5c954576709cd93a3dbde678f0c611dafb16736155421af85",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "normalization.stdout.json",
+      "stderr_file": "normalization.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-normalization-model.mjs",
+      "source_sha256": "b8ca3bdbae153ef0cc0310669981079f4aaff960834ef67d85ef799390a834e6"
+    },
+    {
+      "name": "contract",
+      "command": [
+        "node",
+        "research/unified-core-contract-model.mjs"
+      ],
+      "duration_seconds": 0.10410656,
+      "exit_code": 0,
+      "stdout_sha256": "8c3e709b60021fe14acb266085cb8fa5b912e5e37f4d69656142166520081398",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "contract.stdout.json",
+      "stderr_file": "contract.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-contract-model.mjs",
+      "source_sha256": "5b2feae31c1ab3ce01d27276c2fa989b1906bb9050abf2ca5068bcd7b99dae87"
+    },
+    {
+      "name": "epistemic",
+      "command": [
+        "node",
+        "research/unified-core-epistemic-model.mjs"
+      ],
+      "duration_seconds": 0.157496512,
+      "exit_code": 0,
+      "stdout_sha256": "1d07b4adaaabc570895ec6f8c2a125b67b174a77ae558e5f7e20f2b1eaf30a7a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "epistemic.stdout.json",
+      "stderr_file": "epistemic.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-epistemic-model.mjs",
+      "source_sha256": "ba620980ff6c93cfa47ee11dc1972a54ea01d6a32050c31745ac25cf7894cd62"
+    },
+    {
+      "name": "authority",
+      "command": [
+        "node",
+        "research/unified-core-authority-model.mjs"
+      ],
+      "duration_seconds": 0.22857174,
+      "exit_code": 0,
+      "stdout_sha256": "c51ffc65ca068c4db105dd6728af5c24328f207a6e3e47e8334034015d1946d3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "authority.stdout.json",
+      "stderr_file": "authority.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-authority-model.mjs",
+      "source_sha256": "b28d4c36e7cb9b896db1c1feaf65dda4aff79d5a3387b908d848673caf5f5475"
+    },
+    {
+      "name": "resource",
+      "command": [
+        "node",
+        "research/unified-core-resource-model.mjs"
+      ],
+      "duration_seconds": 0.078551983,
+      "exit_code": 0,
+      "stdout_sha256": "b623de7da6c480a6a97acee920bebadd81df7ba2f0d1e446185a067acbe32668",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "resource.stdout.json",
+      "stderr_file": "resource.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-resource-model.mjs",
+      "source_sha256": "23fc478ef613b4f1a60aa05e4271f57c2ad4509510ebb053798479dd993abfb7"
+    },
+    {
+      "name": "evolution",
+      "command": [
+        "node",
+        "research/unified-core-evolution-model.mjs"
+      ],
+      "duration_seconds": 0.066611104,
+      "exit_code": 0,
+      "stdout_sha256": "c471ede57ccb06e9c211c19732782ca5ae5595c7b4dc165e279a14447d4e7a4b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "evolution.stdout.json",
+      "stderr_file": "evolution.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-evolution-model.mjs",
+      "source_sha256": "84fc77fadff9b098f53369f695304efd552624d9f3fe6430ab9d1175833262bc"
+    },
+    {
+      "name": "physical",
+      "command": [
+        "node",
+        "research/unified-core-physical-model.mjs"
+      ],
+      "duration_seconds": 0.074095699,
+      "exit_code": 0,
+      "stdout_sha256": "7515f4d3014fb58b4e871bdffe0c052991f5e1a644eb25309708ed1e295df7b0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_file": "physical.stdout.json",
+      "stderr_file": "physical.stderr.txt",
+      "prior_parsed_output_equal": true,
+      "status": "RUN_PASS",
+      "seed": "deterministic enumeration, no PRNG observed",
+      "source_path": "research/unified-core-physical-model.mjs",
+      "source_sha256": "7f512f7d23f583e2f001cda96613b713a5d78aa7c37b93485f3842e872a1104c"
+    }
+  ],
+  "validator": {
+    "name": "validate-investigation",
+    "command": [
+      "python3",
+      "scripts/validate-investigation.py"
+    ],
+    "duration_seconds": 0.060166922,
+    "exit_code": 0,
+    "stdout_sha256": "6a392469c37a251ac53c53f4f093703a75e872b1015cc60d26fb0f927b8bc27c",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_file": "validate-investigation.stdout.json",
+    "stderr_file": "validate-investigation.stderr.txt",
+    "prior_parsed_output_equal": null,
+    "status": "RUN_PASS",
+    "seed": "deterministic enumeration, no PRNG observed"
+  },
+  "raw_suite_byte_equal": true,
+  "all_models_pass": true,
+  "totals": {
+    "models": 17,
+    "successful": 17
+  },
+  "timing": "Wall time per subprocess, sequential under shared environment; not a benchmark."
+}

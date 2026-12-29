@@ -1,0 +1,39 @@
+{
+  "scope": "OWN_DESIGN finite fair bit; differing terminal loss despite identical observation and current action set",
+  "cases": [
+    {
+      "wrong_loss": 1,
+      "prior": [
+        "1/2",
+        "1/2"
+      ],
+      "current_tied_optimal_actions": [
+        0,
+        1
+      ],
+      "acquisition_cost": "1",
+      "acquisition_kernel": "perfect observation",
+      "stop_loss": "1/2",
+      "acquire_loss": "1",
+      "optimal": "STOP",
+      "optimal_loss": "1/2"
+    },
+    {
+      "wrong_loss": 10,
+      "prior": [
+        "1/2",
+        "1/2"
+      ],
+      "current_tied_optimal_actions": [
+        0,
+        1
+      ],
+      "acquisition_cost": "1",
+      "acquisition_kernel": "perfect observation",
+      "stop_loss": "5",
+      "acquire_loss": "1",
+      "optimal": "ACQUIRE",
+      "optimal_loss": "1"
+    }
+  ]
+}

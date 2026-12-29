@@ -1,0 +1,2058 @@
+{
+  "scope": "bounded research regression only",
+  "passed": 17,
+  "total": 17,
+  "results": [
+    {
+      "name": "bounded",
+      "pass": true,
+      "error": "",
+      "output": [
+        {
+          "mutant": "none",
+          "states": 18,
+          "edges": 21,
+          "violation": null
+        },
+        {
+          "mutant": "budget",
+          "states": 7,
+          "edges": 13,
+          "violation": "budget conservation",
+          "trace": [
+            "reserve job 0",
+            "reserve job 1"
+          ]
+        },
+        {
+          "mutant": "auth",
+          "states": 9,
+          "edges": 15,
+          "violation": "stale authority at dispatch",
+          "trace": [
+            "reserve job 0",
+            "revoke authority",
+            "dispatch job 0"
+          ]
+        },
+        {
+          "mutant": "retry",
+          "states": 17,
+          "edges": 23,
+          "violation": "duplicate external effect",
+          "trace": [
+            "reserve job 0",
+            "dispatch job 0",
+            "lose receipt job 0",
+            "blind retry job 0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "composition",
+      "pass": true,
+      "error": "",
+      "output": [
+        {
+          "model": "causal-cut",
+          "mutant": false,
+          "states": 13,
+          "edges": 14,
+          "violation": false
+        },
+        {
+          "model": "causal-cut",
+          "mutant": true,
+          "states": 13,
+          "edges": 15,
+          "violation": true,
+          "trace": [
+            "commit A",
+            "commit B depends on A",
+            "project B",
+            "accept read"
+          ]
+        },
+        {
+          "model": "historical-cutoff",
+          "mutant": false,
+          "states": 5,
+          "edges": 5,
+          "violation": false
+        },
+        {
+          "model": "historical-cutoff",
+          "mutant": true,
+          "states": 5,
+          "edges": 5,
+          "violation": true,
+          "trace": [
+            "commit next evidence",
+            "commit next evidence",
+            "query as-known-at commit 1"
+          ]
+        },
+        {
+          "model": "scenario-isolation",
+          "mutant": false,
+          "states": 6,
+          "edges": 7,
+          "violation": false
+        },
+        {
+          "model": "scenario-isolation",
+          "mutant": true,
+          "states": 5,
+          "edges": 7,
+          "violation": true,
+          "trace": [
+            "simulate effect",
+            "promote as actual observation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "joint",
+      "pass": true,
+      "error": "",
+      "output": [
+        {
+          "mutant": "none",
+          "discovered": 3408,
+          "edges": 14168,
+          "violation": null,
+          "trace": null
+        },
+        {
+          "mutant": "outbox",
+          "discovered": 1,
+          "edges": 1,
+          "violation": "owner commit/outbox atomicity",
+          "trace": [
+            "owner commits evidence version 1"
+          ]
+        },
+        {
+          "mutant": "causal",
+          "discovered": 56,
+          "edges": 110,
+          "violation": "causal cut omitted required predecessor",
+          "trace": [
+            "owner commits evidence version 1",
+            "commit B depending on A1",
+            "deliver B projection",
+            "reserve 0 from projected cut"
+          ]
+        },
+        {
+          "mutant": "history",
+          "discovered": 17,
+          "edges": 24,
+          "violation": "future evidence leaked into historical cut",
+          "trace": [
+            "owner commits evidence version 1",
+            "owner commits evidence version 2",
+            "historical query at version 1"
+          ]
+        },
+        {
+          "mutant": "budget",
+          "discovered": 157,
+          "edges": 482,
+          "violation": "shared budget conservation",
+          "trace": [
+            "owner commits evidence version 1",
+            "commit B depending on A1",
+            "deliver A projection",
+            "deliver B projection",
+            "reserve 0 from projected cut",
+            "reserve 1 from projected cut"
+          ]
+        },
+        {
+          "mutant": "auth",
+          "discovered": 352,
+          "edges": 1152,
+          "violation": "revoked authority at last controlled boundary",
+          "trace": [
+            "owner commits evidence version 1",
+            "commit B depending on A1",
+            "deliver A projection",
+            "deliver B projection",
+            "reserve 0 from projected cut",
+            "revoke authority",
+            "commit intent 0",
+            "dispatch 0"
+          ]
+        },
+        {
+          "mutant": "target",
+          "discovered": 305,
+          "edges": 988,
+          "violation": "target correction invalidated intent",
+          "trace": [
+            "owner commits evidence version 1",
+            "commit B depending on A1",
+            "deliver A projection",
+            "owner commits evidence version 2",
+            "deliver B projection",
+            "reserve 0 from projected cut",
+            "commit intent 0",
+            "dispatch 0"
+          ]
+        },
+        {
+          "mutant": "epoch",
+          "discovered": 515,
+          "edges": 1649,
+          "violation": "schema migration invalidated intent",
+          "trace": [
+            "owner commits evidence version 1",
+            "commit B depending on A1",
+            "deliver A projection",
+            "deliver B projection",
+            "independent reviewer approves migration",
+            "reserve 0 from projected cut",
+            "promote schema epoch",
+            "commit intent 0",
+            "dispatch 0"
+          ]
+        },
+        {
+          "mutant": "retry",
+          "discovered": 562,
+          "edges": 1770,
+          "violation": "blind retry of unresolved non-idempotent effect",
+          "trace": [
+            "owner commits evidence version 1",
+            "commit B depending on A1",
+            "deliver A projection",
+            "deliver B projection",
+            "reserve 0 from projected cut",
+            "commit intent 0",
+            "dispatch 0",
+            "timeout 0",
+            "blind retry 0"
+          ]
+        },
+        {
+          "mutant": "simulation",
+          "discovered": 15,
+          "edges": 22,
+          "violation": "simulated or unconfirmed effect promoted to actual observation",
+          "trace": [
+            "simulate hypothetical effect",
+            "promote actual observation"
+          ]
+        },
+        {
+          "mutant": "migration",
+          "discovered": 4,
+          "edges": 4,
+          "violation": "migration without independent review",
+          "trace": [
+            "promote schema epoch"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "independence",
+      "pass": true,
+      "error": "",
+      "output": [
+        {
+          "disabled": "none",
+          "states": 3408,
+          "edges": 14168,
+          "violated": [],
+          "counts": {},
+          "witnesses": {}
+        },
+        {
+          "disabled": "L1",
+          "states": 3408,
+          "edges": 14956,
+          "violated": [
+            "L1"
+          ],
+          "counts": {
+            "L1": 788
+          },
+          "witnesses": {
+            "L1": [
+              "B directly writes A evidence"
+            ]
+          }
+        },
+        {
+          "disabled": "L2",
+          "states": 6008,
+          "edges": 25384,
+          "violated": [
+            "L2"
+          ],
+          "counts": {
+            "L2": 4476
+          },
+          "witnesses": {
+            "L2": [
+              "A commits its own evidence",
+              "A commits its own evidence",
+              "historical query at cutoff 1"
+            ]
+          }
+        },
+        {
+          "disabled": "L3",
+          "states": 4784,
+          "edges": 20832,
+          "violated": [
+            "L3"
+          ],
+          "counts": {
+            "L3": 6336
+          },
+          "witnesses": {
+            "L3": [
+              "simulate hypothetical result",
+              "record actual observation"
+            ]
+          }
+        },
+        {
+          "disabled": "L4",
+          "states": 3408,
+          "edges": 14240,
+          "violated": [
+            "L4"
+          ],
+          "counts": {
+            "L4": 72
+          },
+          "witnesses": {
+            "L4": [
+              "A commits its own evidence",
+              "commit B depending on A1",
+              "deliver A projection",
+              "deliver B projection",
+              "reserve task 0",
+              "revoke authority",
+              "commit intent 0",
+              "dispatch 0"
+            ]
+          }
+        },
+        {
+          "disabled": "L5",
+          "states": 14800,
+          "edges": 75664,
+          "violated": [
+            "L5"
+          ],
+          "counts": {
+            "L5": 54152
+          },
+          "witnesses": {
+            "L5": [
+              "A commits its own evidence",
+              "commit B depending on A1",
+              "deliver A projection",
+              "deliver B projection",
+              "reserve task 0",
+              "reserve task 1"
+            ]
+          }
+        },
+        {
+          "disabled": "L6",
+          "states": 6360,
+          "edges": 26744,
+          "violated": [
+            "L6"
+          ],
+          "counts": {
+            "L6": 3016
+          },
+          "witnesses": {
+            "L6": [
+              "A commits its own evidence",
+              "commit B depending on A1",
+              "deliver A projection",
+              "deliver B projection",
+              "reserve task 0",
+              "commit intent 0",
+              "dispatch 0",
+              "timeout 0",
+              "blind retry 0"
+            ]
+          }
+        },
+        {
+          "disabled": "L7",
+          "states": 5280,
+          "edges": 23720,
+          "violated": [
+            "L7"
+          ],
+          "counts": {
+            "L7": 7680
+          },
+          "witnesses": {
+            "L7": [
+              "promote schema"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "readset",
+      "pass": true,
+      "error": "",
+      "output": [
+        {
+          "mode": "owner-CAS",
+          "schedules": 6,
+          "violations": 2,
+          "stale": 0,
+          "witness": {
+            "initial": {
+              "active": [
+                true,
+                true
+              ],
+              "versions": [
+                0,
+                0
+              ]
+            },
+            "order": [
+              0,
+              1
+            ],
+            "log": [
+              "COMMITTED",
+              "COMMITTED"
+            ],
+            "final": {
+              "active": [
+                false,
+                false
+              ],
+              "versions": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "mode": "readset-CAS",
+          "schedules": 6,
+          "violations": 0,
+          "stale": 2,
+          "witness": null
+        }
+      ]
+    },
+    {
+      "name": "geometry",
+      "pass": true,
+      "error": "",
+      "output": {
+        "causalCuts": {
+          "graphs": 64,
+          "cases": 1024,
+          "mismatches": 0,
+          "naiveCutFails": 516,
+          "cutWitness": {
+            "edges": [
+              [
+                0,
+                1
+              ]
+            ],
+            "available": [
+              1
+            ],
+            "correct": []
+          }
+        },
+        "incremental": {
+          "graphs": 4096,
+          "updates": 131072,
+          "mismatches": 0,
+          "blanketInvalidationFails": 2362,
+          "semanticOnlyAdditionalFailures": 12403,
+          "alternativeWitness": {
+            "edges": [
+              [
+                0,
+                2,
+                2
+              ],
+              [
+                1,
+                2,
+                2
+              ]
+            ],
+            "revoked": [
+              1,
+              3
+            ],
+            "affected": [
+              1,
+              2,
+              3
+            ],
+            "correctValid": [
+              0,
+              2
+            ],
+            "blanketValid": [
+              0
+            ]
+          },
+          "semanticWitness": {
+            "edges": [
+              [
+                0,
+                1,
+                3
+              ]
+            ],
+            "revoked": [
+              0,
+              2,
+              3
+            ],
+            "correctValid": [
+              1
+            ],
+            "mixedValid": []
+          }
+        }
+      }
+    },
+    {
+      "name": "intelligence",
+      "pass": true,
+      "error": "",
+      "output": {
+        "cases": 32928,
+        "oracleMismatches": 0,
+        "policyViolations": 0,
+        "greedyWorse": 432,
+        "greedyEqual": 32496,
+        "forbiddenBenefit": 6592,
+        "largestGap": 3,
+        "witness": {
+          "target": 3,
+          "tests": [
+            5,
+            6
+          ],
+          "allowed": 3,
+          "budget": 2,
+          "exact": 2,
+          "greedy": 5
+        },
+        "xor": {
+          "target": 6,
+          "tests": [
+            3,
+            5
+          ],
+          "allowed": 3,
+          "budget": 2,
+          "exact": 2,
+          "greedy": 5,
+          "oneStep": 5,
+          "oneAllowed": 5
+        }
+      }
+    },
+    {
+      "name": "optimization",
+      "pass": true,
+      "error": "",
+      "output": {
+        "cache": {
+          "traces": 65536,
+          "stats": {
+            "full": {
+              "computations": 131072,
+              "wrongTraces": 0,
+              "wrongResults": 0,
+              "deniedLookups": 0
+            },
+            "exact": {
+              "computations": 119288,
+              "wrongTraces": 0,
+              "wrongResults": 0,
+              "deniedLookups": 0
+            },
+            "omitScope": {
+              "computations": 108480,
+              "wrongTraces": 10664,
+              "wrongResults": 11296,
+              "deniedLookups": 0
+            },
+            "omitVersion": {
+              "computations": 108480,
+              "wrongTraces": 10664,
+              "wrongResults": 11296,
+              "deniedLookups": 0
+            },
+            "omitPolicy": {
+              "computations": 108480,
+              "wrongTraces": 10664,
+              "wrongResults": 11296,
+              "deniedLookups": 0
+            },
+            "skipAuthorization": {
+              "computations": 216960,
+              "wrongTraces": 61440,
+              "wrongResults": 131072,
+              "deniedLookups": 131072
+            }
+          },
+          "saved": 11784
+        },
+        "allocation": {
+          "cases": 296352,
+          "mismatches": 0,
+          "better": 38961,
+          "equal": 257391,
+          "maxGap": 6,
+          "witness": {
+            "deps": [
+              1,
+              1,
+              1
+            ],
+            "values": [
+              3,
+              3,
+              3
+            ],
+            "allowed": 7,
+            "budget": 1,
+            "global": 9,
+            "local": 3
+          }
+        }
+      }
+    },
+    {
+      "name": "privacy",
+      "pass": true,
+      "error": "",
+      "output": {
+        "traces": 4681,
+        "result": {
+          "strict": {
+            "pairs": 14043,
+            "violations": 0,
+            "witness": null
+          },
+          "metadata": {
+            "pairs": 14043,
+            "violations": 3706,
+            "witness": {
+              "worlds": [
+                0,
+                1
+              ],
+              "trace": [
+                "publicRead",
+                "publicRead",
+                "publicRead",
+                "publicTrace"
+              ],
+              "index": 3,
+              "observables": [
+                "TRACE:0",
+                "TRACE:1"
+              ]
+            }
+          },
+          "cacheTiming": {
+            "pairs": 14043,
+            "violations": 686,
+            "witness": {
+              "worlds": [
+                0,
+                1
+              ],
+              "trace": [
+                "publicRead",
+                "publicRead",
+                "restrictedRead",
+                "publicCache"
+              ],
+              "index": 3,
+              "observables": [
+                "PUBLIC:PADDED",
+                "PUBLIC:FAST"
+              ]
+            }
+          },
+          "revocation": {
+            "pairs": 14043,
+            "violations": 876,
+            "witness": {
+              "worlds": [
+                0,
+                1
+              ],
+              "trace": [
+                "publicRead",
+                "publicRead",
+                "restrictedRead",
+                "publicQuery"
+              ],
+              "index": 3,
+              "observables": [
+                "DENIED",
+                "RELEASE:1"
+              ]
+            }
+          },
+          "aggregate": {
+            "pairs": 14043,
+            "violations": 3706,
+            "witness": {
+              "worlds": [
+                0,
+                1
+              ],
+              "trace": [
+                "publicRead",
+                "publicRead",
+                "publicRead",
+                "publicCount"
+              ],
+              "index": 3,
+              "observables": [
+                "COUNT:1",
+                "COUNT:2"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "liveness",
+      "pass": true,
+      "error": "",
+      "output": {
+        "deadline": 3,
+        "horizon": 5,
+        "stats": {
+          "strict": {
+            "traces": 3125,
+            "badTraces": 0,
+            "failures": {},
+            "witnesses": {}
+          },
+          "noDeadline": {
+            "traces": 3125,
+            "badTraces": 1600,
+            "failures": {
+              "MISSED_REPORT_DEADLINE": 1600
+            },
+            "witnesses": {
+              "MISSED_REPORT_DEADLINE": {
+                "trace": [
+                  "stall",
+                  "stall",
+                  "stall",
+                  "stall",
+                  "stall"
+                ],
+                "state": {
+                  "ticks": 5,
+                  "age": 5,
+                  "attempts": 1,
+                  "effects": 0,
+                  "closed": false,
+                  "ledger": "UNKNOWN",
+                  "report": null,
+                  "reportAt": null
+                }
+              }
+            }
+          },
+          "resetDeadline": {
+            "traces": 3125,
+            "badTraces": 925,
+            "failures": {
+              "MISSED_REPORT_DEADLINE": 925
+            },
+            "witnesses": {
+              "MISSED_REPORT_DEADLINE": {
+                "trace": [
+                  "stall",
+                  "stall",
+                  "restart",
+                  "stall",
+                  "stall"
+                ],
+                "state": {
+                  "ticks": 5,
+                  "age": 2,
+                  "attempts": 1,
+                  "effects": 0,
+                  "closed": false,
+                  "ledger": "UNKNOWN",
+                  "report": null,
+                  "reportAt": null
+                }
+              }
+            }
+          },
+          "falseFailure": {
+            "traces": 3125,
+            "badTraces": 1600,
+            "failures": {
+              "FALSE_NO_EFFECT": 1600
+            },
+            "witnesses": {
+              "FALSE_NO_EFFECT": {
+                "trace": [
+                  "stall",
+                  "stall",
+                  "stall",
+                  "stall",
+                  "stall"
+                ],
+                "state": {
+                  "ticks": 5,
+                  "age": 5,
+                  "attempts": 1,
+                  "effects": 0,
+                  "closed": false,
+                  "ledger": "UNKNOWN",
+                  "report": "NO_EFFECT",
+                  "reportAt": 3
+                }
+              }
+            }
+          },
+          "blindRetry": {
+            "traces": 3125,
+            "badTraces": 1600,
+            "failures": {
+              "MISSED_REPORT_DEADLINE": 1600,
+              "BLIND_RETRY": 1600,
+              "DUPLICATE_EFFECT": 360
+            },
+            "witnesses": {
+              "MISSED_REPORT_DEADLINE": {
+                "trace": [
+                  "stall",
+                  "stall",
+                  "stall",
+                  "stall",
+                  "stall"
+                ],
+                "state": {
+                  "ticks": 5,
+                  "age": 2,
+                  "attempts": 2,
+                  "effects": 0,
+                  "closed": false,
+                  "ledger": "UNKNOWN",
+                  "report": null,
+                  "reportAt": null
+                }
+              },
+              "BLIND_RETRY": {
+                "trace": [
+                  "stall",
+                  "stall",
+                  "stall",
+                  "stall",
+                  "stall"
+                ],
+                "state": {
+                  "ticks": 5,
+                  "age": 2,
+                  "attempts": 2,
+                  "effects": 0,
+                  "closed": false,
+                  "ledger": "UNKNOWN",
+                  "report": null,
+                  "reportAt": null
+                }
+              },
+              "DUPLICATE_EFFECT": {
+                "trace": [
+                  "stall",
+                  "stall",
+                  "stall",
+                  "effect",
+                  "effect"
+                ],
+                "state": {
+                  "ticks": 5,
+                  "age": 2,
+                  "attempts": 2,
+                  "effects": 2,
+                  "closed": false,
+                  "ledger": "UNKNOWN",
+                  "report": null,
+                  "reportAt": null
+                }
+              }
+            }
+          }
+        },
+        "unresolved": {
+          "ticks": 5,
+          "age": 5,
+          "attempts": 1,
+          "effects": 0,
+          "closed": false,
+          "ledger": "UNKNOWN",
+          "report": "UNRESOLVED",
+          "reportAt": 3
+        },
+        "lateReceipt": {
+          "ticks": 5,
+          "age": 5,
+          "attempts": 1,
+          "effects": 1,
+          "closed": false,
+          "ledger": "CONFIRMED",
+          "report": "UNRESOLVED",
+          "reportAt": 3
+        },
+        "lateNoEffect": {
+          "ticks": 5,
+          "age": 5,
+          "attempts": 1,
+          "effects": 0,
+          "closed": true,
+          "ledger": "NO_EFFECT",
+          "report": "UNRESOLVED",
+          "reportAt": 3
+        }
+      }
+    },
+    {
+      "name": "normalization",
+      "pass": true,
+      "error": "",
+      "output": {
+        "authority": {
+          "commonLowerBounds": [
+            "zero",
+            "a",
+            "b"
+          ],
+          "greatestLowerBounds": [],
+          "explicitRequestChecks": [
+            {
+              "request": "zero",
+              "allowedByBoth": true
+            },
+            {
+              "request": "a",
+              "allowedByBoth": true
+            },
+            {
+              "request": "b",
+              "allowedByBoth": true
+            }
+          ]
+        },
+        "time": {
+          "cases": 40,
+          "unsafeRetrievedOnly": 10,
+          "correctMismatches": 0,
+          "witness": {
+            "received": 0,
+            "committed": 1,
+            "cutoff": 0
+          }
+        },
+        "stopping": {
+          "terminal": 5,
+          "oneAcquisition": 6,
+          "twoAcquisitions": 2
+        }
+      }
+    },
+    {
+      "name": "contract",
+      "pass": true,
+      "error": "",
+      "output": {
+        "literalStateDifferences": {
+          "workflow": [
+            "WAITING_RECONCILIATION"
+          ],
+          "projection": [
+            "VALIDATING",
+            "VALIDATING_REPLACEMENT",
+            "READY_REPLACEMENT",
+            "CUTOVER",
+            "RETIRED_OLD"
+          ]
+        },
+        "idempotency": {
+          "traces": 4096,
+          "stats": {
+            "strict": {
+              "mismatch": 0,
+              "witness": null
+            },
+            "omitScope": {
+              "mismatch": 672,
+              "witness": {
+                "trace": [
+                  {
+                    "scope": 0,
+                    "key": 0,
+                    "payload": 0,
+                    "allowed": 0
+                  },
+                  {
+                    "scope": 0,
+                    "key": 0,
+                    "payload": 0,
+                    "allowed": 1
+                  },
+                  {
+                    "scope": 1,
+                    "key": 0,
+                    "payload": 0,
+                    "allowed": 1
+                  }
+                ],
+                "expected": {
+                  "out": [
+                    "DENIED",
+                    "COMMIT:0",
+                    "COMMIT:0"
+                  ],
+                  "count": 2
+                },
+                "actual": {
+                  "out": [
+                    "DENIED",
+                    "COMMIT:0",
+                    "REPLAY:0"
+                  ],
+                  "count": 1
+                }
+              }
+            },
+            "omitPayload": {
+              "mismatch": 360,
+              "witness": {
+                "trace": [
+                  {
+                    "scope": 0,
+                    "key": 0,
+                    "payload": 0,
+                    "allowed": 0
+                  },
+                  {
+                    "scope": 0,
+                    "key": 0,
+                    "payload": 0,
+                    "allowed": 1
+                  },
+                  {
+                    "scope": 0,
+                    "key": 0,
+                    "payload": 1,
+                    "allowed": 1
+                  }
+                ],
+                "expected": {
+                  "out": [
+                    "DENIED",
+                    "COMMIT:0",
+                    "CONFLICT"
+                  ],
+                  "count": 1
+                },
+                "actual": {
+                  "out": [
+                    "DENIED",
+                    "COMMIT:0",
+                    "REPLAY:0"
+                  ],
+                  "count": 1
+                }
+              }
+            },
+            "cachedBypass": {
+              "mismatch": 704,
+              "witness": {
+                "trace": [
+                  {
+                    "scope": 0,
+                    "key": 0,
+                    "payload": 0,
+                    "allowed": 0
+                  },
+                  {
+                    "scope": 0,
+                    "key": 0,
+                    "payload": 0,
+                    "allowed": 1
+                  },
+                  {
+                    "scope": 0,
+                    "key": 0,
+                    "payload": 0,
+                    "allowed": 0
+                  }
+                ],
+                "expected": {
+                  "out": [
+                    "DENIED",
+                    "COMMIT:0",
+                    "DENIED"
+                  ],
+                  "count": 1
+                },
+                "actual": {
+                  "out": [
+                    "DENIED",
+                    "COMMIT:0",
+                    "REPLAY:0"
+                  ],
+                  "count": 1
+                }
+              }
+            },
+            "duplicateCommit": {
+              "mismatch": 360,
+              "witness": {
+                "trace": [
+                  {
+                    "scope": 0,
+                    "key": 0,
+                    "payload": 0,
+                    "allowed": 0
+                  },
+                  {
+                    "scope": 0,
+                    "key": 0,
+                    "payload": 0,
+                    "allowed": 1
+                  },
+                  {
+                    "scope": 0,
+                    "key": 0,
+                    "payload": 0,
+                    "allowed": 1
+                  }
+                ],
+                "expected": {
+                  "out": [
+                    "DENIED",
+                    "COMMIT:0",
+                    "REPLAY:0"
+                  ],
+                  "count": 1
+                },
+                "actual": {
+                  "out": [
+                    "DENIED",
+                    "COMMIT:0",
+                    "COMMIT:0"
+                  ],
+                  "count": 2
+                }
+              }
+            }
+          }
+        },
+        "inbox": {
+          "atomic": {
+            "cases": 3,
+            "bad": 0,
+            "witnesses": []
+          },
+          "markerFirst": {
+            "cases": 3,
+            "bad": 1,
+            "witnesses": [
+              {
+                "crash": "between",
+                "value": 0
+              }
+            ]
+          },
+          "mutationFirst": {
+            "cases": 3,
+            "bad": 1,
+            "witnesses": [
+              {
+                "crash": "between",
+                "value": 2
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "epistemic",
+      "pass": true,
+      "error": "",
+      "output": {
+        "graphs": 4096,
+        "baseCases": 65536,
+        "retractions": 131072,
+        "oracleMismatches": 0,
+        "cyclicFalseSupport": 17668,
+        "witness": {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "seed": 1,
+          "removed": 0,
+          "correct": 0,
+          "warm": 3
+        },
+        "contradiction": {
+          "claimA": "BOTH",
+          "claimB": "UNKNOWN"
+        },
+        "duplicate": {
+          "records": 3,
+          "rootCounts": {
+            "positive": 1,
+            "negative": 1
+          },
+          "afterRootRetraction": {
+            "positive": 0,
+            "negative": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "authority",
+      "pass": true,
+      "error": "",
+      "output": {
+        "traces": 32768,
+        "stats": {
+          "strict": {
+            "traces": 32768,
+            "badTraces": 0,
+            "badReleases": 0,
+            "witness": null
+          },
+          "leafOnly": {
+            "traces": 32768,
+            "badTraces": 154,
+            "badReleases": 172,
+            "witness": {
+              "trace": [
+                "check",
+                "check",
+                "check",
+                "revokeRoot",
+                "release"
+              ],
+              "step": 4,
+              "root": 1,
+              "child": 0,
+              "purpose": true,
+              "zone": true,
+              "obligation": true
+            }
+          },
+          "stalePermit": {
+            "traces": 32768,
+            "badTraces": 1190,
+            "badReleases": 1320,
+            "witness": {
+              "trace": [
+                "check",
+                "check",
+                "check",
+                "revokeRoot",
+                "release"
+              ],
+              "step": 4,
+              "root": 1,
+              "child": 0,
+              "purpose": true,
+              "zone": true,
+              "obligation": true
+            }
+          },
+          "omitPurpose": {
+            "traces": 32768,
+            "badTraces": 154,
+            "badReleases": 172,
+            "witness": {
+              "trace": [
+                "check",
+                "check",
+                "check",
+                "changePurpose",
+                "release"
+              ],
+              "step": 4,
+              "root": 0,
+              "child": 0,
+              "purpose": false,
+              "zone": true,
+              "obligation": true
+            }
+          },
+          "omitObligation": {
+            "traces": 32768,
+            "badTraces": 154,
+            "badReleases": 172,
+            "witness": {
+              "trace": [
+                "check",
+                "check",
+                "check",
+                "clearObligation",
+                "release"
+              ],
+              "step": 4,
+              "root": 0,
+              "child": 0,
+              "purpose": true,
+              "zone": true,
+              "obligation": false
+            }
+          },
+          "restoreStale": {
+            "traces": 32768,
+            "badTraces": 48,
+            "badReleases": 51,
+            "witness": {
+              "trace": [
+                "check",
+                "check",
+                "revokeRoot",
+                "restoreCache",
+                "release"
+              ],
+              "step": 4,
+              "root": 1,
+              "child": 0,
+              "purpose": true,
+              "zone": true,
+              "obligation": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "resource",
+      "pass": true,
+      "error": "",
+      "output": {
+        "cap": 1,
+        "results": [
+          {
+            "mode": "strict",
+            "states": 45,
+            "edges": 114,
+            "badEdges": 0,
+            "violations": {},
+            "witnesses": {}
+          },
+          {
+            "mode": "releaseOnTimeout",
+            "states": 96,
+            "edges": 332,
+            "badEdges": 200,
+            "violations": {
+              "UNFUNDED_OUTSTANDING": 158,
+              "EXPOSURE_OVER_CAP": 150,
+              "LEDGER_OVER_CAP": 42,
+              "ACTUAL_OVER_CAP": 60
+            },
+            "witnesses": {
+              "UNFUNDED_OUTSTANDING": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch 0",
+                  "timeout 0"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 3,
+                      "hold": 0,
+                      "billed": 0,
+                      "posted": 0
+                    },
+                    {
+                      "p": 0,
+                      "hold": 0,
+                      "billed": 0,
+                      "posted": 0
+                    }
+                  ]
+                }
+              },
+              "EXPOSURE_OVER_CAP": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch 0",
+                  "timeout 0",
+                  "reserve 1"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 3,
+                      "hold": 0,
+                      "billed": 0,
+                      "posted": 0
+                    },
+                    {
+                      "p": 1,
+                      "hold": 1,
+                      "billed": 0,
+                      "posted": 0
+                    }
+                  ]
+                }
+              },
+              "LEDGER_OVER_CAP": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch 0",
+                  "provider incurs charge 0",
+                  "timeout 0",
+                  "reserve 1",
+                  "authoritative final settlement 0"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 4,
+                      "hold": 0,
+                      "billed": 1,
+                      "posted": 1
+                    },
+                    {
+                      "p": 1,
+                      "hold": 1,
+                      "billed": 0,
+                      "posted": 0
+                    }
+                  ]
+                }
+              },
+              "ACTUAL_OVER_CAP": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch 0",
+                  "provider incurs charge 0",
+                  "timeout 0",
+                  "reserve 1",
+                  "dispatch 1",
+                  "provider incurs charge 1"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 3,
+                      "hold": 0,
+                      "billed": 1,
+                      "posted": 0
+                    },
+                    {
+                      "p": 2,
+                      "hold": 1,
+                      "billed": 1,
+                      "posted": 0
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "mode": "releaseOnExpiry",
+            "states": 96,
+            "edges": 332,
+            "badEdges": 212,
+            "violations": {
+              "UNFUNDED_OUTSTANDING": 174,
+              "EXPOSURE_OVER_CAP": 150,
+              "LEDGER_OVER_CAP": 38,
+              "ACTUAL_OVER_CAP": 60
+            },
+            "witnesses": {
+              "UNFUNDED_OUTSTANDING": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch 0",
+                  "lease expiry 0"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 3,
+                      "hold": 0,
+                      "billed": 0,
+                      "posted": 0
+                    },
+                    {
+                      "p": 0,
+                      "hold": 0,
+                      "billed": 0,
+                      "posted": 0
+                    }
+                  ]
+                }
+              },
+              "EXPOSURE_OVER_CAP": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch 0",
+                  "lease expiry 0",
+                  "reserve 1"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 3,
+                      "hold": 0,
+                      "billed": 0,
+                      "posted": 0
+                    },
+                    {
+                      "p": 1,
+                      "hold": 1,
+                      "billed": 0,
+                      "posted": 0
+                    }
+                  ]
+                }
+              },
+              "LEDGER_OVER_CAP": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch 0",
+                  "provider incurs charge 0",
+                  "lease expiry 0",
+                  "reserve 1",
+                  "authoritative final settlement 0"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 4,
+                      "hold": 0,
+                      "billed": 1,
+                      "posted": 1
+                    },
+                    {
+                      "p": 1,
+                      "hold": 1,
+                      "billed": 0,
+                      "posted": 0
+                    }
+                  ]
+                }
+              },
+              "ACTUAL_OVER_CAP": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch 0",
+                  "provider incurs charge 0",
+                  "lease expiry 0",
+                  "reserve 1",
+                  "dispatch 1",
+                  "provider incurs charge 1"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 3,
+                      "hold": 0,
+                      "billed": 1,
+                      "posted": 0
+                    },
+                    {
+                      "p": 2,
+                      "hold": 1,
+                      "billed": 1,
+                      "posted": 0
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "mode": "duplicateSettlement",
+            "states": 51,
+            "edges": 122,
+            "badEdges": 14,
+            "violations": {
+              "LEDGER_OVER_CAP": 14,
+              "DUPLICATE_SETTLEMENT": 14,
+              "FINAL_MISMATCH": 14
+            },
+            "witnesses": {
+              "LEDGER_OVER_CAP": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch 0",
+                  "provider incurs charge 0",
+                  "authoritative final settlement 0",
+                  "duplicate final receipt 0"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 4,
+                      "hold": 0,
+                      "billed": 1,
+                      "posted": 2
+                    },
+                    {
+                      "p": 0,
+                      "hold": 0,
+                      "billed": 0,
+                      "posted": 0
+                    }
+                  ]
+                }
+              },
+              "DUPLICATE_SETTLEMENT": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch 0",
+                  "provider incurs charge 0",
+                  "authoritative final settlement 0",
+                  "duplicate final receipt 0"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 4,
+                      "hold": 0,
+                      "billed": 1,
+                      "posted": 2
+                    },
+                    {
+                      "p": 0,
+                      "hold": 0,
+                      "billed": 0,
+                      "posted": 0
+                    }
+                  ]
+                }
+              },
+              "FINAL_MISMATCH": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch 0",
+                  "provider incurs charge 0",
+                  "authoritative final settlement 0",
+                  "duplicate final receipt 0"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 4,
+                      "hold": 0,
+                      "billed": 1,
+                      "posted": 2
+                    },
+                    {
+                      "p": 0,
+                      "hold": 0,
+                      "billed": 0,
+                      "posted": 0
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "mode": "unfundedDispatch",
+            "states": 144,
+            "edges": 628,
+            "badEdges": 460,
+            "violations": {
+              "UNFUNDED_OUTSTANDING": 402,
+              "EXPOSURE_OVER_CAP": 358,
+              "LEDGER_OVER_CAP": 58,
+              "ACTUAL_OVER_CAP": 122
+            },
+            "witnesses": {
+              "UNFUNDED_OUTSTANDING": {
+                "trace": [
+                  "dispatch without reservation 0"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 2,
+                      "hold": 0,
+                      "billed": 0,
+                      "posted": 0
+                    },
+                    {
+                      "p": 0,
+                      "hold": 0,
+                      "billed": 0,
+                      "posted": 0
+                    }
+                  ]
+                }
+              },
+              "EXPOSURE_OVER_CAP": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch without reservation 1"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 1,
+                      "hold": 1,
+                      "billed": 0,
+                      "posted": 0
+                    },
+                    {
+                      "p": 2,
+                      "hold": 0,
+                      "billed": 0,
+                      "posted": 0
+                    }
+                  ]
+                }
+              },
+              "LEDGER_OVER_CAP": {
+                "trace": [
+                  "reserve 0",
+                  "dispatch without reservation 1",
+                  "provider incurs charge 1",
+                  "authoritative final settlement 1"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 1,
+                      "hold": 1,
+                      "billed": 0,
+                      "posted": 0
+                    },
+                    {
+                      "p": 4,
+                      "hold": 0,
+                      "billed": 1,
+                      "posted": 1
+                    }
+                  ]
+                }
+              },
+              "ACTUAL_OVER_CAP": {
+                "trace": [
+                  "dispatch without reservation 0",
+                  "provider incurs charge 0",
+                  "dispatch without reservation 1",
+                  "provider incurs charge 1"
+                ],
+                "state": {
+                  "jobs": [
+                    {
+                      "p": 2,
+                      "hold": 0,
+                      "billed": 1,
+                      "posted": 0
+                    },
+                    {
+                      "p": 2,
+                      "hold": 0,
+                      "billed": 1,
+                      "posted": 0
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "evolution",
+      "pass": true,
+      "error": "",
+      "output": {
+        "lineage": {
+          "splits": 602,
+          "rootDisjoint": 216,
+          "traceOnlyFalse": 386,
+          "witness": {
+            "trainIds": [
+              {
+                "i": 0,
+                "r": 0
+              }
+            ],
+            "testIds": [
+              {
+                "i": 1,
+                "r": 0
+              }
+            ]
+          }
+        },
+        "promotion": {
+          "cases": 144,
+          "stats": {
+            "strict": {
+              "falseAdmission": 0,
+              "falseDenial": 0,
+              "witness": null
+            },
+            "ignoreUnknown": {
+              "falseAdmission": 2,
+              "falseDenial": 0,
+              "witness": {
+                "hard": 1,
+                "lineage": 1,
+                "evaluator": 1,
+                "approval": 1,
+                "canary": 1,
+                "score": 1
+              }
+            },
+            "softOverride": {
+              "falseAdmission": 2,
+              "falseDenial": 0,
+              "witness": {
+                "hard": 0,
+                "lineage": 1,
+                "evaluator": 1,
+                "approval": 1,
+                "canary": 1,
+                "score": 2
+              }
+            },
+            "staleApproval": {
+              "falseAdmission": 2,
+              "falseDenial": 0,
+              "witness": {
+                "hard": 2,
+                "lineage": 1,
+                "evaluator": 1,
+                "approval": 0,
+                "canary": 1,
+                "score": 1
+              }
+            },
+            "ignoreRootOverlap": {
+              "falseAdmission": 2,
+              "falseDenial": 0,
+              "witness": {
+                "hard": 2,
+                "lineage": 0,
+                "evaluator": 1,
+                "approval": 1,
+                "canary": 1,
+                "score": 1
+              }
+            },
+            "mutableEvaluator": {
+              "falseAdmission": 2,
+              "falseDenial": 0,
+              "witness": {
+                "hard": 2,
+                "lineage": 1,
+                "evaluator": 0,
+                "approval": 1,
+                "canary": 1,
+                "score": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "physical",
+      "pass": true,
+      "error": "",
+      "output": {
+        "results": [
+          {
+            "mode": "strict",
+            "states": 56,
+            "edges": 193,
+            "bad": 0,
+            "reads": 6,
+            "violations": {},
+            "witnesses": {}
+          },
+          {
+            "mode": "splitCommit",
+            "states": 76,
+            "edges": 275,
+            "bad": 67,
+            "reads": 6,
+            "violations": {
+              "COMMIT_OUTBOX_GAP": 67
+            },
+            "witnesses": {
+              "COMMIT_OUTBOX_GAP": {
+                "trace": [
+                  "governed ingest commit"
+                ],
+                "state": {
+                  "version": 1,
+                  "outbox": 0,
+                  "audit": 0,
+                  "projection": 0,
+                  "online": 1,
+                  "policy": 1
+                },
+                "output": null
+              }
+            }
+          },
+          {
+            "mode": "earlyProjection",
+            "states": 72,
+            "edges": 287,
+            "bad": 59,
+            "reads": 9,
+            "violations": {
+              "UNCOMMITTED_PROJECTION": 59
+            },
+            "witnesses": {
+              "UNCOMMITTED_PROJECTION": {
+                "trace": [
+                  "publish unvalidated candidate"
+                ],
+                "state": {
+                  "version": 0,
+                  "outbox": 0,
+                  "audit": 0,
+                  "projection": 1,
+                  "online": 1,
+                  "policy": 1
+                },
+                "output": null
+              }
+            }
+          },
+          {
+            "mode": "skipAudit",
+            "states": 56,
+            "edges": 193,
+            "bad": 22,
+            "reads": 28,
+            "violations": {
+              "AUDIT_GATE_BYPASS": 22
+            },
+            "witnesses": {
+              "AUDIT_GATE_BYPASS": {
+                "trace": [
+                  "governed ingest commit",
+                  "release exact query"
+                ],
+                "state": {
+                  "version": 1,
+                  "outbox": 1,
+                  "audit": 0,
+                  "projection": 0,
+                  "online": 1,
+                  "policy": 1
+                },
+                "output": 1
+              }
+            }
+          },
+          {
+            "mode": "staleRead",
+            "states": 56,
+            "edges": 193,
+            "bad": 3,
+            "reads": 6,
+            "violations": {
+              "UNLABELLED_STALE_OR_FUTURE": 3
+            },
+            "witnesses": {
+              "UNLABELLED_STALE_OR_FUTURE": {
+                "trace": [
+                  "governed ingest commit",
+                  "independent audit acknowledge",
+                  "release exact query"
+                ],
+                "state": {
+                  "version": 1,
+                  "outbox": 1,
+                  "audit": 1,
+                  "projection": 0,
+                  "online": 1,
+                  "policy": 1
+                },
+                "output": 0
+              }
+            }
+          },
+          {
+            "mode": "workerWrite",
+            "states": 56,
+            "edges": 213,
+            "bad": 20,
+            "reads": 6,
+            "violations": {
+              "OWNER_BOUNDARY_BYPASS": 20
+            },
+            "witnesses": {
+              "OWNER_BOUNDARY_BYPASS": {
+                "trace": [
+                  "worker direct canonical write"
+                ],
+                "state": {
+                  "version": 1,
+                  "outbox": 1,
+                  "audit": 0,
+                  "projection": 0,
+                  "online": 1,
+                  "policy": 1
+                },
+                "output": null
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "baseline": {
+    "none": {
+      "states": 18,
+      "edges": 21,
+      "violation": null
+    },
+    "budget": {
+      "states": 7,
+      "edges": 13,
+      "violation": "budget conservation",
+      "trace": [
+        "reserve job 0",
+        "reserve job 1"
+      ]
+    },
+    "auth": {
+      "states": 9,
+      "edges": 15,
+      "violation": "stale authority at dispatch",
+      "trace": [
+        "reserve job 0",
+        "revoke authority",
+        "dispatch job 0"
+      ]
+    },
+    "retry": {
+      "states": 17,
+      "edges": 23,
+      "violation": "duplicate external effect",
+      "trace": [
+        "reserve job 0",
+        "dispatch job 0",
+        "lose receipt job 0",
+        "blind retry job 0"
+      ]
+    }
+  },
+  "sensitivity": [
+    {
+      "tasks": 1,
+      "capacity": 1,
+      "states": 10,
+      "edges": 11,
+      "violation": null
+    },
+    {
+      "tasks": 1,
+      "capacity": 2,
+      "states": 10,
+      "edges": 11,
+      "violation": null
+    },
+    {
+      "tasks": 2,
+      "capacity": 1,
+      "states": 18,
+      "edges": 21,
+      "violation": null
+    },
+    {
+      "tasks": 2,
+      "capacity": 2,
+      "states": 50,
+      "edges": 85,
+      "violation": null
+    },
+    {
+      "tasks": 3,
+      "capacity": 1,
+      "states": 26,
+      "edges": 31,
+      "violation": null
+    },
+    {
+      "tasks": 3,
+      "capacity": 2,
+      "states": 122,
+      "edges": 223,
+      "violation": null
+    },
+    {
+      "tasks": 4,
+      "capacity": 1,
+      "states": 34,
+      "edges": 41,
+      "violation": null
+    },
+    {
+      "tasks": 4,
+      "capacity": 2,
+      "states": 226,
+      "edges": 425,
+      "violation": null
+    }
+  ]
+}

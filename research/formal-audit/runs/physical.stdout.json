@@ -1,0 +1,146 @@
+{
+  "results": [
+    {
+      "mode": "strict",
+      "states": 56,
+      "edges": 193,
+      "bad": 0,
+      "reads": 6,
+      "violations": {},
+      "witnesses": {}
+    },
+    {
+      "mode": "splitCommit",
+      "states": 76,
+      "edges": 275,
+      "bad": 67,
+      "reads": 6,
+      "violations": {
+        "COMMIT_OUTBOX_GAP": 67
+      },
+      "witnesses": {
+        "COMMIT_OUTBOX_GAP": {
+          "trace": [
+            "governed ingest commit"
+          ],
+          "state": {
+            "version": 1,
+            "outbox": 0,
+            "audit": 0,
+            "projection": 0,
+            "online": 1,
+            "policy": 1
+          },
+          "output": null
+        }
+      }
+    },
+    {
+      "mode": "earlyProjection",
+      "states": 72,
+      "edges": 287,
+      "bad": 59,
+      "reads": 9,
+      "violations": {
+        "UNCOMMITTED_PROJECTION": 59
+      },
+      "witnesses": {
+        "UNCOMMITTED_PROJECTION": {
+          "trace": [
+            "publish unvalidated candidate"
+          ],
+          "state": {
+            "version": 0,
+            "outbox": 0,
+            "audit": 0,
+            "projection": 1,
+            "online": 1,
+            "policy": 1
+          },
+          "output": null
+        }
+      }
+    },
+    {
+      "mode": "skipAudit",
+      "states": 56,
+      "edges": 193,
+      "bad": 22,
+      "reads": 28,
+      "violations": {
+        "AUDIT_GATE_BYPASS": 22
+      },
+      "witnesses": {
+        "AUDIT_GATE_BYPASS": {
+          "trace": [
+            "governed ingest commit",
+            "release exact query"
+          ],
+          "state": {
+            "version": 1,
+            "outbox": 1,
+            "audit": 0,
+            "projection": 0,
+            "online": 1,
+            "policy": 1
+          },
+          "output": 1
+        }
+      }
+    },
+    {
+      "mode": "staleRead",
+      "states": 56,
+      "edges": 193,
+      "bad": 3,
+      "reads": 6,
+      "violations": {
+        "UNLABELLED_STALE_OR_FUTURE": 3
+      },
+      "witnesses": {
+        "UNLABELLED_STALE_OR_FUTURE": {
+          "trace": [
+            "governed ingest commit",
+            "independent audit acknowledge",
+            "release exact query"
+          ],
+          "state": {
+            "version": 1,
+            "outbox": 1,
+            "audit": 1,
+            "projection": 0,
+            "online": 1,
+            "policy": 1
+          },
+          "output": 0
+        }
+      }
+    },
+    {
+      "mode": "workerWrite",
+      "states": 56,
+      "edges": 213,
+      "bad": 20,
+      "reads": 6,
+      "violations": {
+        "OWNER_BOUNDARY_BYPASS": 20
+      },
+      "witnesses": {
+        "OWNER_BOUNDARY_BYPASS": {
+          "trace": [
+            "worker direct canonical write"
+          ],
+          "state": {
+            "version": 1,
+            "outbox": 1,
+            "audit": 0,
+            "projection": 0,
+            "online": 1,
+            "policy": 1
+          },
+          "output": null
+        }
+      }
+    }
+  ]
+}

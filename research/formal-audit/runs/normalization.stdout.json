@@ -1,0 +1,39 @@
+{
+  "authority": {
+    "commonLowerBounds": [
+      "zero",
+      "a",
+      "b"
+    ],
+    "greatestLowerBounds": [],
+    "explicitRequestChecks": [
+      {
+        "request": "zero",
+        "allowedByBoth": true
+      },
+      {
+        "request": "a",
+        "allowedByBoth": true
+      },
+      {
+        "request": "b",
+        "allowedByBoth": true
+      }
+    ]
+  },
+  "time": {
+    "cases": 40,
+    "unsafeRetrievedOnly": 10,
+    "correctMismatches": 0,
+    "witness": {
+      "received": 0,
+      "committed": 1,
+      "cutoff": 0
+    }
+  },
+  "stopping": {
+    "terminal": 5,
+    "oneAcquisition": 6,
+    "twoAcquisitions": 2
+  }
+}

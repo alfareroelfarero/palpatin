@@ -1,0 +1,91 @@
+{
+  "lineage": {
+    "splits": 602,
+    "rootDisjoint": 216,
+    "traceOnlyFalse": 386,
+    "witness": {
+      "trainIds": [
+        {
+          "i": 0,
+          "r": 0
+        }
+      ],
+      "testIds": [
+        {
+          "i": 1,
+          "r": 0
+        }
+      ]
+    }
+  },
+  "promotion": {
+    "cases": 144,
+    "stats": {
+      "strict": {
+        "falseAdmission": 0,
+        "falseDenial": 0,
+        "witness": null
+      },
+      "ignoreUnknown": {
+        "falseAdmission": 2,
+        "falseDenial": 0,
+        "witness": {
+          "hard": 1,
+          "lineage": 1,
+          "evaluator": 1,
+          "approval": 1,
+          "canary": 1,
+          "score": 1
+        }
+      },
+      "softOverride": {
+        "falseAdmission": 2,
+        "falseDenial": 0,
+        "witness": {
+          "hard": 0,
+          "lineage": 1,
+          "evaluator": 1,
+          "approval": 1,
+          "canary": 1,
+          "score": 2
+        }
+      },
+      "staleApproval": {
+        "falseAdmission": 2,
+        "falseDenial": 0,
+        "witness": {
+          "hard": 2,
+          "lineage": 1,
+          "evaluator": 1,
+          "approval": 0,
+          "canary": 1,
+          "score": 1
+        }
+      },
+      "ignoreRootOverlap": {
+        "falseAdmission": 2,
+        "falseDenial": 0,
+        "witness": {
+          "hard": 2,
+          "lineage": 0,
+          "evaluator": 1,
+          "approval": 1,
+          "canary": 1,
+          "score": 1
+        }
+      },
+      "mutableEvaluator": {
+        "falseAdmission": 2,
+        "falseDenial": 0,
+        "witness": {
+          "hard": 2,
+          "lineage": 1,
+          "evaluator": 0,
+          "approval": 1,
+          "canary": 1,
+          "score": 1
+        }
+      }
+    }
+  }
+}

@@ -16,6 +16,8 @@
 
 [Falsification workbook and negative documentary results](../reconstruction/falsification/README.md) (1.7).
 
+[Formal mathematical audit and fresh reproduction](../research/formal-audit/README.md) (1.8).
+
 ## Independent reference design: deep reading
 
 The architecture index is the comprehensive map of the legacy normative design corpus. Its owner/contract terminology is internal to that proposed design. For public statements about Palantir, prefer the observation and claim registers.

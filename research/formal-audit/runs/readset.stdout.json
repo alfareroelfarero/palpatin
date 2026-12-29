@@ -1,0 +1,45 @@
+[
+  {
+    "mode": "owner-CAS",
+    "schedules": 6,
+    "violations": 2,
+    "stale": 0,
+    "witness": {
+      "initial": {
+        "active": [
+          true,
+          true
+        ],
+        "versions": [
+          0,
+          0
+        ]
+      },
+      "order": [
+        0,
+        1
+      ],
+      "log": [
+        "COMMITTED",
+        "COMMITTED"
+      ],
+      "final": {
+        "active": [
+          false,
+          false
+        ],
+        "versions": [
+          1,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "mode": "readset-CAS",
+    "schedules": 6,
+    "violations": 0,
+    "stale": 2,
+    "witness": null
+  }
+]

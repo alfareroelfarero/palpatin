@@ -1,0 +1,145 @@
+[
+  {
+    "disabled": "none",
+    "states": 3408,
+    "edges": 14168,
+    "violated": [],
+    "counts": {},
+    "witnesses": {}
+  },
+  {
+    "disabled": "L1",
+    "states": 3408,
+    "edges": 14956,
+    "violated": [
+      "L1"
+    ],
+    "counts": {
+      "L1": 788
+    },
+    "witnesses": {
+      "L1": [
+        "B directly writes A evidence"
+      ]
+    }
+  },
+  {
+    "disabled": "L2",
+    "states": 6008,
+    "edges": 25384,
+    "violated": [
+      "L2"
+    ],
+    "counts": {
+      "L2": 4476
+    },
+    "witnesses": {
+      "L2": [
+        "A commits its own evidence",
+        "A commits its own evidence",
+        "historical query at cutoff 1"
+      ]
+    }
+  },
+  {
+    "disabled": "L3",
+    "states": 4784,
+    "edges": 20832,
+    "violated": [
+      "L3"
+    ],
+    "counts": {
+      "L3": 6336
+    },
+    "witnesses": {
+      "L3": [
+        "simulate hypothetical result",
+        "record actual observation"
+      ]
+    }
+  },
+  {
+    "disabled": "L4",
+    "states": 3408,
+    "edges": 14240,
+    "violated": [
+      "L4"
+    ],
+    "counts": {
+      "L4": 72
+    },
+    "witnesses": {
+      "L4": [
+        "A commits its own evidence",
+        "commit B depending on A1",
+        "deliver A projection",
+        "deliver B projection",
+        "reserve task 0",
+        "revoke authority",
+        "commit intent 0",
+        "dispatch 0"
+      ]
+    }
+  },
+  {
+    "disabled": "L5",
+    "states": 14800,
+    "edges": 75664,
+    "violated": [
+      "L5"
+    ],
+    "counts": {
+      "L5": 54152
+    },
+    "witnesses": {
+      "L5": [
+        "A commits its own evidence",
+        "commit B depending on A1",
+        "deliver A projection",
+        "deliver B projection",
+        "reserve task 0",
+        "reserve task 1"
+      ]
+    }
+  },
+  {
+    "disabled": "L6",
+    "states": 6360,
+    "edges": 26744,
+    "violated": [
+      "L6"
+    ],
+    "counts": {
+      "L6": 3016
+    },
+    "witnesses": {
+      "L6": [
+        "A commits its own evidence",
+        "commit B depending on A1",
+        "deliver A projection",
+        "deliver B projection",
+        "reserve task 0",
+        "commit intent 0",
+        "dispatch 0",
+        "timeout 0",
+        "blind retry 0"
+      ]
+    }
+  },
+  {
+    "disabled": "L7",
+    "states": 5280,
+    "edges": 23720,
+    "violated": [
+      "L7"
+    ],
+    "counts": {
+      "L7": 7680
+    },
+    "witnesses": {
+      "L7": [
+        "promote schema"
+      ]
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "scope": "generic fictional finite models",
+  "least_fixed_point_cases": 512,
+  "terminal_loss_alias_counterexample": [
+    {
+      "wrong_terminal_loss": 1,
+      "acquisition_cost": 1,
+      "stop_loss": 0.5,
+      "acquire_loss": 1,
+      "optimum": 0.5,
+      "policy": "stop"
+    },
+    {
+      "wrong_terminal_loss": 10,
+      "acquisition_cost": 1,
+      "stop_loss": 5.0,
+      "acquire_loss": 1,
+      "optimum": 1,
+      "policy": "acquire"
+    }
+  ]
+}

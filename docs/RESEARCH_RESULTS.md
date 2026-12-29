@@ -27,7 +27,7 @@ The finite rule profile permits unary positive rules on signed literals. The can
 | [Typed dependency updates](../research/unified-core-geometry-model.mjs) | 131,072 revoke/restore updates on finite typed DAGs | 0 mismatches against full recomputation; shared local rule semantics |
 | [Scoped command replay](../research/unified-core-contract-model.mjs) | 4,096 length-three request sequences per variant | 0 reference mismatches in strict variant |
 | [Joint safety invariants](../research/unified-core-joint-model.mjs) | 3,408 reachable states; 14,168 transitions in guarded variant | No monitored violation; weakened guards produce counterexamples |
-| [Dependency-aware allocation](../research/unified-core-optimization-model.mjs) | 296,352 finite configurations | 0 oracle mismatches; 38,961 better, 257,391 equal relative to local greedy baseline |
+| [Dependency-aware allocation](../research/unified-core-optimization-model.mjs) | 296,352 finite configurations | 0 oracle mismatches; 38,961 better, 257,391 equal for shared exact allocation versus isolated local greedy (combined comparison) |
 | [Adaptive acquisition](../research/unified-core-intelligence-model.mjs) | 32,928 finite configurations | 0 oracle mismatches; greedy worse in 432 configurations |
 | [Observational privacy](../research/unified-core-privacy-model.mjs) | 14,043 secret-world/trace pairs per variant | 0 monitored violations in strict model, defined low-observable boundary only |
 | [Resource liabilities](../research/unified-core-resource-model.mjs) | 45 states, 114 transitions in strict two-job model | 0 monitored violations; assumes enforceable maximum charge |
@@ -42,7 +42,7 @@ node research/unified-core-run-suite.mjs
 node scripts/generate-readme-figures.mjs
 ```
 
-The saved replay was performed in a JavaScript research isolate. The Node process launcher and CI remain to be qualified in a target environment. A fresh run is a research regression, not product certification.
+The historical Replay 016 was recorded in a JavaScript research isolate. The Stage 07 local Node v24.24.0 suite and all 17 individually invoked model scripts were executed, with byte-identical suite output and matching parsed standalone outputs. [Fresh recorded runs and independent checks](../research/formal-audit/README.md). Target CI and deployment qualification remain unverified. A fresh run is a research regression, not product certification.
 
 [Model index](../research/README.md) · [Source-anchored obligations](../research/unified-core-obligations-009.json) · [Mathematical justification](../research/FOUNDATIONS.md)
 

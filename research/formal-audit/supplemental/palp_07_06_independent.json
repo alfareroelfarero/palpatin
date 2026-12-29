@@ -1,0 +1,106 @@
+{
+  "scope": "finite abstract literal support, not runtime",
+  "algorithm": "Warshall, iterative DFS, cycle-descendant characterization, reverse-degree peeling",
+  "python": "3.12.16",
+  "runs": [
+    {
+      "graphs": 4,
+      "baseCases": 16,
+      "retractions": 16,
+      "oracleMismatches": 0,
+      "cyclicFalseSupport": 2,
+      "warmOracleMismatches": 0,
+      "acyclicFalseSupport": 0,
+      "n": 2,
+      "comparisons": 32,
+      "warmFalseRate": 0.125,
+      "witness": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "seed": 1,
+        "removed": 0,
+        "correct": 0,
+        "warm": 3
+      }
+    },
+    {
+      "graphs": 64,
+      "baseCases": 512,
+      "retractions": 768,
+      "oracleMismatches": 0,
+      "cyclicFalseSupport": 129,
+      "warmOracleMismatches": 0,
+      "acyclicFalseSupport": 0,
+      "n": 3,
+      "comparisons": 1280,
+      "warmFalseRate": 0.16796875,
+      "witness": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "seed": 1,
+        "removed": 0,
+        "correct": 0,
+        "warm": 3
+      }
+    },
+    {
+      "graphs": 4096,
+      "baseCases": 65536,
+      "retractions": 131072,
+      "oracleMismatches": 0,
+      "cyclicFalseSupport": 17668,
+      "warmOracleMismatches": 0,
+      "acyclicFalseSupport": 0,
+      "n": 4,
+      "comparisons": 196608,
+      "warmFalseRate": 0.134796142578125,
+      "witness": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "seed": 1,
+        "removed": 0,
+        "correct": 0,
+        "warm": 3
+      }
+    }
+  ],
+  "contradiction": {
+    "claimA": "BOTH",
+    "claimB": "UNKNOWN"
+  },
+  "duplicate": {
+    "counts": {
+      "+": 1,
+      "-": 1
+    },
+    "afterRootRetraction": {
+      "+": 0,
+      "-": 1
+    }
+  },
+  "duration_s": 1.261662
+}

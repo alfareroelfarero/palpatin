@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="581" viewBox="0 0 1200 581" role="img" aria-labelledby="title description"><title id="title">Palpatine / Source retraction</title><desc id="description">Removing the only source leaves a cycle with no base support. Starting from the previous result can retain that cycle.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="579" rx="16"/></clipPath>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="581" viewBox="0 0 1200 581" role="img" aria-labelledby="title description"><title id="title">Palpatine / Seed retraction</title><desc id="description">Removing the only eligible literal seed leaves a cycle with no grounded support. Starting from the previous result can retain that cycle.</desc><defs><clipPath id="frame"><rect x="1" y="1" width="1198" height="579" rx="16"/></clipPath>
 <linearGradient id="glass" x2="90%" y2="70%"><stop offset="0" stop-color="#516883"/><stop offset="0.25" stop-color="#0a1525"/><stop offset="0.5" stop-color="#375c7d"/><stop offset="0.75" stop-color="#0c192c"/><stop offset="1" stop-color="#4f708e"/></linearGradient>
 <linearGradient id="edge" x2="100%" y2="0%"><stop offset="0" stop-color="#122334"/><stop offset="0.25" stop-color="#96c4e6"/><stop offset="0.5" stop-color="#1b2b3c"/><stop offset="0.75" stop-color="#67829c"/><stop offset="1" stop-color="#243a53"/></linearGradient>
 <linearGradient id="flare" x2="80%" y2="70%"><stop offset="0" stop-color="#0389ff"/><stop offset="0.3333333333333333" stop-color="#66e4ff"/><stop offset="0.6666666666666666" stop-color="#c9fbff"/><stop offset="1" stop-color="#207cff"/></linearGradient>
 <linearGradient id="fade" x2="100%" y2="0%"><stop offset="0" stop-color="#0c121a"/><stop offset="0.5" stop-color="#0c121a"/><stop offset="1" stop-color="#11263d"/></linearGradient>
 <radialGradient id="halo"><stop stop-color="#20baff" stop-opacity=".85"/><stop offset="1" stop-color="#1388ff" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#frame)">
 <rect x="0" y="0" width="1200" height="581" rx="0" fill="#0c121a" stroke="none" opacity="1"/>
-<text x="44" y="49" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#71ddbf" text-anchor="start" letter-spacing="1.2">FINITE EXPERIMENT  /  SUPPORT RETRACTION</text>
-<text x="43" y="109" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="38" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="-0.7">Can a cycle survive the loss of its source?</text>
+<text x="44" y="49" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-size="17" font-weight="600" fill="#71ddbf" text-anchor="start" letter-spacing="1.2">FINITE EXPERIMENT  /  SEED RETRACTION</text>
+<text x="43" y="109" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="38" font-weight="700" fill="#f3f6fb" text-anchor="start" letter-spacing="-0.7">Can a cycle survive the loss of its seed?</text>
 <path d="M42 141L1158 141" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
 <text x="220" y="198" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Before removal</text>
 <rect x="96" y="280" width="28" height="28" rx="4" fill="#77beff" stroke="#77beff" opacity="1"/>
@@ -26,7 +26,7 @@
 <g transform="translate(238 305) rotate(180)">
 <path d="M-10 -6L0 0L-10 6" fill="none" stroke="#77beff" stroke-width="2" opacity="1" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<text x="220" y="379" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="600" fill="#77beff" text-anchor="middle" letter-spacing="0">Source supports A</text>
+<text x="220" y="379" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="22" font-weight="600" fill="#77beff" text-anchor="middle" letter-spacing="0">Seed supports A</text>
 <text x="600" y="198" font-family="-apple-system,BlinkMacSystemFont,Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" fill="#f3f6fb" text-anchor="middle" letter-spacing="0">Warm restart</text>
 <path d="M410 169L410 415" stroke="#344351" stroke-width="1" opacity="1" stroke-dasharray="none"/>
 <rect x="476" y="280" width="28" height="28" rx="4" fill="#0c121a" stroke="#ffbf70" opacity="1"/>

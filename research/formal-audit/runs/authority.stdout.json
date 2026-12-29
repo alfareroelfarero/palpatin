@@ -1,0 +1,111 @@
+{
+  "traces": 32768,
+  "stats": {
+    "strict": {
+      "traces": 32768,
+      "badTraces": 0,
+      "badReleases": 0,
+      "witness": null
+    },
+    "leafOnly": {
+      "traces": 32768,
+      "badTraces": 154,
+      "badReleases": 172,
+      "witness": {
+        "trace": [
+          "check",
+          "check",
+          "check",
+          "revokeRoot",
+          "release"
+        ],
+        "step": 4,
+        "root": 1,
+        "child": 0,
+        "purpose": true,
+        "zone": true,
+        "obligation": true
+      }
+    },
+    "stalePermit": {
+      "traces": 32768,
+      "badTraces": 1190,
+      "badReleases": 1320,
+      "witness": {
+        "trace": [
+          "check",
+          "check",
+          "check",
+          "revokeRoot",
+          "release"
+        ],
+        "step": 4,
+        "root": 1,
+        "child": 0,
+        "purpose": true,
+        "zone": true,
+        "obligation": true
+      }
+    },
+    "omitPurpose": {
+      "traces": 32768,
+      "badTraces": 154,
+      "badReleases": 172,
+      "witness": {
+        "trace": [
+          "check",
+          "check",
+          "check",
+          "changePurpose",
+          "release"
+        ],
+        "step": 4,
+        "root": 0,
+        "child": 0,
+        "purpose": false,
+        "zone": true,
+        "obligation": true
+      }
+    },
+    "omitObligation": {
+      "traces": 32768,
+      "badTraces": 154,
+      "badReleases": 172,
+      "witness": {
+        "trace": [
+          "check",
+          "check",
+          "check",
+          "clearObligation",
+          "release"
+        ],
+        "step": 4,
+        "root": 0,
+        "child": 0,
+        "purpose": true,
+        "zone": true,
+        "obligation": false
+      }
+    },
+    "restoreStale": {
+      "traces": 32768,
+      "badTraces": 48,
+      "badReleases": 51,
+      "witness": {
+        "trace": [
+          "check",
+          "check",
+          "revokeRoot",
+          "restoreCache",
+          "release"
+        ],
+        "step": 4,
+        "root": 1,
+        "child": 0,
+        "purpose": true,
+        "zone": true,
+        "obligation": true
+      }
+    }
+  }
+}

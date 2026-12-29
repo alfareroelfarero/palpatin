@@ -327,9 +327,9 @@ for(const ru of [false,true]){
  rect(692,581,250,57,face);mid(817,610,t('Plans','Планы'),19,blue);mid(817,634,t('Reported state','Состояние среды'),19,blue);
  mid(1080,620,'Spoke',23);
  save('plates/map'+(ru?'-ru':'')+'.svg');
- begin('Palpatine / '+t('Source retraction','Отзыв свидетельства'),t('Removing the only source leaves a cycle with no base support. Starting from the previous result can retain that cycle.','Если отозвать единственный источник, пересчёт от старого состояния может оставить цикл без основания.'),581);
- label(44,49,t('FINITE EXPERIMENT  /  SUPPORT RETRACTION','КОНЕЧНЫЙ ЭКСПЕРИМЕНТ  /  ОТЗЫВ СВИДЕТЕЛЬСТВА'),green);
- text(43,109,t('Can a cycle survive the loss of its source?','Что останется после отзыва источника?'),38,ink,700,'start',-.7);
+ begin('Palpatine / '+t('Seed retraction','Удаление основания'),t('Removing the only eligible literal seed leaves a cycle with no grounded support. Starting from the previous result can retain that cycle.','При удалении единственного активного литерала пересчёт от старого состояния может оставить цикл без основания.'),581);
+ label(44,49,t('FINITE EXPERIMENT  /  SEED RETRACTION','КОНЕЧНЫЙ ЭКСПЕРИМЕНТ  /  УДАЛЕНИЕ ОСНОВАНИЯ'),green);
+ text(43,109,t('Can a cycle survive the loss of its seed?','Что останется без основания?'),38,ink,700,'start',-.7);
  line(42,141,1158,141);
  [t('Before removal','До отзыва'),t('Warm restart','Со старым состоянием'),t('Fresh calculation','Пересчёт с нуля')].forEach((title,i)=>{
    let x=220+380*i,c=[blue,amber,muted][i];
@@ -341,7 +341,7 @@ for(const ru of [false,true]){
    arrow(p+24,294,x-45,294,i===0?c:rule,i>0);
    for(let j=0;j<2;j++){let X=x-16+j*118;dot(X,294,24,i===2?face:c,c,2);mid(X,301,j?'B':'A',21,i===2?muted:paper,700)}
    arrow(x+18,283,x+69,283,c);arrow(x+69,305,x+18,305,c);
-   mid(x,379,[t('Source supports A','Есть основание для A'),t('A and B persist','A и B сохраняются'),t('Neither survives','Оба теряют опору')][i],22,c,600);
+   mid(x,379,[t('Seed supports A','Есть основание для A'),t('A and B persist','A и B сохраняются'),t('Neither survives','Оба теряют опору')][i],22,c,600);
  });
  line(42,433,1158,433);
  const ratio=(100*replay.cyclicFalseSupport/replay.retractions).toFixed(2);

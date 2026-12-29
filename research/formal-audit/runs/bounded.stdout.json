@@ -1,0 +1,41 @@
+[
+  {
+    "mutant": "none",
+    "states": 18,
+    "edges": 21,
+    "violation": null
+  },
+  {
+    "mutant": "budget",
+    "states": 7,
+    "edges": 13,
+    "violation": "budget conservation",
+    "trace": [
+      "reserve job 0",
+      "reserve job 1"
+    ]
+  },
+  {
+    "mutant": "auth",
+    "states": 9,
+    "edges": 15,
+    "violation": "stale authority at dispatch",
+    "trace": [
+      "reserve job 0",
+      "revoke authority",
+      "dispatch job 0"
+    ]
+  },
+  {
+    "mutant": "retry",
+    "states": 17,
+    "edges": 23,
+    "violation": "duplicate external effect",
+    "trace": [
+      "reserve job 0",
+      "dispatch job 0",
+      "lose receipt job 0",
+      "blind retry job 0"
+    ]
+  }
+]

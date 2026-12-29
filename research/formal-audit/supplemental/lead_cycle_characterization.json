@@ -1,0 +1,89 @@
+{
+  "scope": "OWN_DESIGN finite positive unary graph, no self edges, full enumeration; not vendor/runtime inference",
+  "results": [
+    {
+      "n": 2,
+      "graphs": 4,
+      "base_cases": 16,
+      "retractions": 16,
+      "greatest_fixed_mismatch": 0,
+      "unsupported_warm_cases": 2,
+      "extra_literal_count": 4,
+      "cyclic_graphs": 1,
+      "comparisons": 32,
+      "minimal_first_enumerated_witness": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "seed": 1,
+        "removed": 0,
+        "remaining": 0,
+        "grounded": 0,
+        "greatest_fixed": 3
+      }
+    },
+    {
+      "n": 3,
+      "graphs": 64,
+      "base_cases": 512,
+      "retractions": 768,
+      "greatest_fixed_mismatch": 0,
+      "unsupported_warm_cases": 129,
+      "extra_literal_count": 330,
+      "cyclic_graphs": 39,
+      "comparisons": 1280,
+      "minimal_first_enumerated_witness": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "seed": 1,
+        "removed": 0,
+        "remaining": 0,
+        "grounded": 0,
+        "greatest_fixed": 3
+      }
+    },
+    {
+      "n": 4,
+      "graphs": 4096,
+      "base_cases": 65536,
+      "retractions": 131072,
+      "greatest_fixed_mismatch": 0,
+      "unsupported_warm_cases": 17668,
+      "extra_literal_count": 57688,
+      "cyclic_graphs": 3553,
+      "comparisons": 196608,
+      "minimal_first_enumerated_witness": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "seed": 1,
+        "removed": 0,
+        "remaining": 0,
+        "grounded": 0,
+        "greatest_fixed": 3
+      }
+    }
+  ]
+}

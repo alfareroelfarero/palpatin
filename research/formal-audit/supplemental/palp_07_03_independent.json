@@ -1,0 +1,55 @@
+{
+  "scope": "fictional document catalogue; finite schedules only",
+  "split_schedules": 6,
+  "split_violations": 4,
+  "minimal_witness": {
+    "order": [
+      [
+        "check",
+        0
+      ],
+      [
+        "check",
+        1
+      ],
+      [
+        "write",
+        0
+      ],
+      [
+        "write",
+        1
+      ]
+    ],
+    "final_active": [
+      false,
+      false
+    ],
+    "invariant": false
+  },
+  "atomic_schedules": 2,
+  "atomic_violations": 0,
+  "cut": {
+    "available": [
+      0
+    ],
+    "greatest": [
+      0
+    ],
+    "requested": [
+      1
+    ],
+    "freshness_satisfied": false
+  },
+  "receipt_worlds": [
+    {
+      "effect": false,
+      "receipt": false
+    },
+    {
+      "effect": true,
+      "receipt": false
+    }
+  ],
+  "warranted_outcome": "UNKNOWN"
+}

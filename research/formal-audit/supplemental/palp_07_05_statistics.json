@@ -1,0 +1,109 @@
+{
+  "method": "Warshall positive-length transitive closure; warm fixed point from grounded plus cyclic literals in old reachable set",
+  "graphs": 4096,
+  "baseCases": 65536,
+  "comparisons": 196608,
+  "graphs_with_any_failure": 3553,
+  "partitions": {
+    "edge_count_0": {
+      "n": 32,
+      "failures": 0,
+      "fraction": 0.0
+    },
+    "edge_count_1": {
+      "n": 384,
+      "failures": 0,
+      "fraction": 0.0
+    },
+    "edge_count_10": {
+      "n": 2112,
+      "failures": 264,
+      "fraction": 0.125
+    },
+    "edge_count_11": {
+      "n": 384,
+      "failures": 48,
+      "fraction": 0.125
+    },
+    "edge_count_12": {
+      "n": 32,
+      "failures": 4,
+      "fraction": 0.125
+    },
+    "edge_count_2": {
+      "n": 2112,
+      "failures": 48,
+      "fraction": 0.022727272727272728
+    },
+    "edge_count_3": {
+      "n": 7040,
+      "failures": 480,
+      "fraction": 0.06818181818181818
+    },
+    "edge_count_4": {
+      "n": 15840,
+      "failures": 1896,
+      "fraction": 0.11969696969696969
+    },
+    "edge_count_5": {
+      "n": 25344,
+      "failures": 3792,
+      "fraction": 0.14962121212121213
+    },
+    "edge_count_6": {
+      "n": 29568,
+      "failures": 4536,
+      "fraction": 0.1534090909090909
+    },
+    "edge_count_7": {
+      "n": 25344,
+      "failures": 3624,
+      "fraction": 0.14299242424242425
+    },
+    "edge_count_8": {
+      "n": 15840,
+      "failures": 2088,
+      "fraction": 0.1318181818181818
+    },
+    "edge_count_9": {
+      "n": 7040,
+      "failures": 888,
+      "fraction": 0.12613636363636363
+    },
+    "has_cycle_False": {
+      "n": 17376,
+      "failures": 0,
+      "fraction": 0.0
+    },
+    "has_cycle_True": {
+      "n": 113696,
+      "failures": 17668,
+      "fraction": 0.15539684773430903
+    },
+    "seed_count_1": {
+      "n": 16384,
+      "failures": 12772,
+      "fraction": 0.779541015625
+    },
+    "seed_count_2": {
+      "n": 49152,
+      "failures": 4128,
+      "fraction": 0.083984375
+    },
+    "seed_count_3": {
+      "n": 49152,
+      "failures": 768,
+      "fraction": 0.015625
+    },
+    "seed_count_4": {
+      "n": 16384,
+      "failures": 0,
+      "fraction": 0.0
+    },
+    "total": {
+      "n": 131072,
+      "failures": 17668,
+      "fraction": 0.134796142578125
+    }
+  }
+}

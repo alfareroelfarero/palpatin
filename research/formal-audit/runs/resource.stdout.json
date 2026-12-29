@@ -1,0 +1,434 @@
+{
+  "cap": 1,
+  "results": [
+    {
+      "mode": "strict",
+      "states": 45,
+      "edges": 114,
+      "badEdges": 0,
+      "violations": {},
+      "witnesses": {}
+    },
+    {
+      "mode": "releaseOnTimeout",
+      "states": 96,
+      "edges": 332,
+      "badEdges": 200,
+      "violations": {
+        "UNFUNDED_OUTSTANDING": 158,
+        "EXPOSURE_OVER_CAP": 150,
+        "LEDGER_OVER_CAP": 42,
+        "ACTUAL_OVER_CAP": 60
+      },
+      "witnesses": {
+        "UNFUNDED_OUTSTANDING": {
+          "trace": [
+            "reserve 0",
+            "dispatch 0",
+            "timeout 0"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 3,
+                "hold": 0,
+                "billed": 0,
+                "posted": 0
+              },
+              {
+                "p": 0,
+                "hold": 0,
+                "billed": 0,
+                "posted": 0
+              }
+            ]
+          }
+        },
+        "EXPOSURE_OVER_CAP": {
+          "trace": [
+            "reserve 0",
+            "dispatch 0",
+            "timeout 0",
+            "reserve 1"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 3,
+                "hold": 0,
+                "billed": 0,
+                "posted": 0
+              },
+              {
+                "p": 1,
+                "hold": 1,
+                "billed": 0,
+                "posted": 0
+              }
+            ]
+          }
+        },
+        "LEDGER_OVER_CAP": {
+          "trace": [
+            "reserve 0",
+            "dispatch 0",
+            "provider incurs charge 0",
+            "timeout 0",
+            "reserve 1",
+            "authoritative final settlement 0"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 4,
+                "hold": 0,
+                "billed": 1,
+                "posted": 1
+              },
+              {
+                "p": 1,
+                "hold": 1,
+                "billed": 0,
+                "posted": 0
+              }
+            ]
+          }
+        },
+        "ACTUAL_OVER_CAP": {
+          "trace": [
+            "reserve 0",
+            "dispatch 0",
+            "provider incurs charge 0",
+            "timeout 0",
+            "reserve 1",
+            "dispatch 1",
+            "provider incurs charge 1"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 3,
+                "hold": 0,
+                "billed": 1,
+                "posted": 0
+              },
+              {
+                "p": 2,
+                "hold": 1,
+                "billed": 1,
+                "posted": 0
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mode": "releaseOnExpiry",
+      "states": 96,
+      "edges": 332,
+      "badEdges": 212,
+      "violations": {
+        "UNFUNDED_OUTSTANDING": 174,
+        "EXPOSURE_OVER_CAP": 150,
+        "LEDGER_OVER_CAP": 38,
+        "ACTUAL_OVER_CAP": 60
+      },
+      "witnesses": {
+        "UNFUNDED_OUTSTANDING": {
+          "trace": [
+            "reserve 0",
+            "dispatch 0",
+            "lease expiry 0"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 3,
+                "hold": 0,
+                "billed": 0,
+                "posted": 0
+              },
+              {
+                "p": 0,
+                "hold": 0,
+                "billed": 0,
+                "posted": 0
+              }
+            ]
+          }
+        },
+        "EXPOSURE_OVER_CAP": {
+          "trace": [
+            "reserve 0",
+            "dispatch 0",
+            "lease expiry 0",
+            "reserve 1"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 3,
+                "hold": 0,
+                "billed": 0,
+                "posted": 0
+              },
+              {
+                "p": 1,
+                "hold": 1,
+                "billed": 0,
+                "posted": 0
+              }
+            ]
+          }
+        },
+        "LEDGER_OVER_CAP": {
+          "trace": [
+            "reserve 0",
+            "dispatch 0",
+            "provider incurs charge 0",
+            "lease expiry 0",
+            "reserve 1",
+            "authoritative final settlement 0"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 4,
+                "hold": 0,
+                "billed": 1,
+                "posted": 1
+              },
+              {
+                "p": 1,
+                "hold": 1,
+                "billed": 0,
+                "posted": 0
+              }
+            ]
+          }
+        },
+        "ACTUAL_OVER_CAP": {
+          "trace": [
+            "reserve 0",
+            "dispatch 0",
+            "provider incurs charge 0",
+            "lease expiry 0",
+            "reserve 1",
+            "dispatch 1",
+            "provider incurs charge 1"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 3,
+                "hold": 0,
+                "billed": 1,
+                "posted": 0
+              },
+              {
+                "p": 2,
+                "hold": 1,
+                "billed": 1,
+                "posted": 0
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mode": "duplicateSettlement",
+      "states": 51,
+      "edges": 122,
+      "badEdges": 14,
+      "violations": {
+        "LEDGER_OVER_CAP": 14,
+        "DUPLICATE_SETTLEMENT": 14,
+        "FINAL_MISMATCH": 14
+      },
+      "witnesses": {
+        "LEDGER_OVER_CAP": {
+          "trace": [
+            "reserve 0",
+            "dispatch 0",
+            "provider incurs charge 0",
+            "authoritative final settlement 0",
+            "duplicate final receipt 0"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 4,
+                "hold": 0,
+                "billed": 1,
+                "posted": 2
+              },
+              {
+                "p": 0,
+                "hold": 0,
+                "billed": 0,
+                "posted": 0
+              }
+            ]
+          }
+        },
+        "DUPLICATE_SETTLEMENT": {
+          "trace": [
+            "reserve 0",
+            "dispatch 0",
+            "provider incurs charge 0",
+            "authoritative final settlement 0",
+            "duplicate final receipt 0"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 4,
+                "hold": 0,
+                "billed": 1,
+                "posted": 2
+              },
+              {
+                "p": 0,
+                "hold": 0,
+                "billed": 0,
+                "posted": 0
+              }
+            ]
+          }
+        },
+        "FINAL_MISMATCH": {
+          "trace": [
+            "reserve 0",
+            "dispatch 0",
+            "provider incurs charge 0",
+            "authoritative final settlement 0",
+            "duplicate final receipt 0"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 4,
+                "hold": 0,
+                "billed": 1,
+                "posted": 2
+              },
+              {
+                "p": 0,
+                "hold": 0,
+                "billed": 0,
+                "posted": 0
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mode": "unfundedDispatch",
+      "states": 144,
+      "edges": 628,
+      "badEdges": 460,
+      "violations": {
+        "UNFUNDED_OUTSTANDING": 402,
+        "EXPOSURE_OVER_CAP": 358,
+        "LEDGER_OVER_CAP": 58,
+        "ACTUAL_OVER_CAP": 122
+      },
+      "witnesses": {
+        "UNFUNDED_OUTSTANDING": {
+          "trace": [
+            "dispatch without reservation 0"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 2,
+                "hold": 0,
+                "billed": 0,
+                "posted": 0
+              },
+              {
+                "p": 0,
+                "hold": 0,
+                "billed": 0,
+                "posted": 0
+              }
+            ]
+          }
+        },
+        "EXPOSURE_OVER_CAP": {
+          "trace": [
+            "reserve 0",
+            "dispatch without reservation 1"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 1,
+                "hold": 1,
+                "billed": 0,
+                "posted": 0
+              },
+              {
+                "p": 2,
+                "hold": 0,
+                "billed": 0,
+                "posted": 0
+              }
+            ]
+          }
+        },
+        "LEDGER_OVER_CAP": {
+          "trace": [
+            "reserve 0",
+            "dispatch without reservation 1",
+            "provider incurs charge 1",
+            "authoritative final settlement 1"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 1,
+                "hold": 1,
+                "billed": 0,
+                "posted": 0
+              },
+              {
+                "p": 4,
+                "hold": 0,
+                "billed": 1,
+                "posted": 1
+              }
+            ]
+          }
+        },
+        "ACTUAL_OVER_CAP": {
+          "trace": [
+            "dispatch without reservation 0",
+            "provider incurs charge 0",
+            "dispatch without reservation 1",
+            "provider incurs charge 1"
+          ],
+          "state": {
+            "jobs": [
+              {
+                "p": 2,
+                "hold": 0,
+                "billed": 1,
+                "posted": 0
+              },
+              {
+                "p": 2,
+                "hold": 0,
+                "billed": 1,
+                "posted": 0
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

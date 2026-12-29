@@ -1,0 +1,38 @@
+{
+  "graphs": 4096,
+  "baseCases": 65536,
+  "retractions": 131072,
+  "oracleMismatches": 0,
+  "cyclicFalseSupport": 17668,
+  "witness": {
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "seed": 1,
+    "removed": 0,
+    "correct": 0,
+    "warm": 3
+  },
+  "contradiction": {
+    "claimA": "BOTH",
+    "claimB": "UNKNOWN"
+  },
+  "duplicate": {
+    "records": 3,
+    "rootCounts": {
+      "positive": 1,
+      "negative": 1
+    },
+    "afterRootRetraction": {
+      "positive": 0,
+      "negative": 1
+    }
+  }
+}

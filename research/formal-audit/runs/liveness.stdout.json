@@ -1,0 +1,194 @@
+{
+  "deadline": 3,
+  "horizon": 5,
+  "stats": {
+    "strict": {
+      "traces": 3125,
+      "badTraces": 0,
+      "failures": {},
+      "witnesses": {}
+    },
+    "noDeadline": {
+      "traces": 3125,
+      "badTraces": 1600,
+      "failures": {
+        "MISSED_REPORT_DEADLINE": 1600
+      },
+      "witnesses": {
+        "MISSED_REPORT_DEADLINE": {
+          "trace": [
+            "stall",
+            "stall",
+            "stall",
+            "stall",
+            "stall"
+          ],
+          "state": {
+            "ticks": 5,
+            "age": 5,
+            "attempts": 1,
+            "effects": 0,
+            "closed": false,
+            "ledger": "UNKNOWN",
+            "report": null,
+            "reportAt": null
+          }
+        }
+      }
+    },
+    "resetDeadline": {
+      "traces": 3125,
+      "badTraces": 925,
+      "failures": {
+        "MISSED_REPORT_DEADLINE": 925
+      },
+      "witnesses": {
+        "MISSED_REPORT_DEADLINE": {
+          "trace": [
+            "stall",
+            "stall",
+            "restart",
+            "stall",
+            "stall"
+          ],
+          "state": {
+            "ticks": 5,
+            "age": 2,
+            "attempts": 1,
+            "effects": 0,
+            "closed": false,
+            "ledger": "UNKNOWN",
+            "report": null,
+            "reportAt": null
+          }
+        }
+      }
+    },
+    "falseFailure": {
+      "traces": 3125,
+      "badTraces": 1600,
+      "failures": {
+        "FALSE_NO_EFFECT": 1600
+      },
+      "witnesses": {
+        "FALSE_NO_EFFECT": {
+          "trace": [
+            "stall",
+            "stall",
+            "stall",
+            "stall",
+            "stall"
+          ],
+          "state": {
+            "ticks": 5,
+            "age": 5,
+            "attempts": 1,
+            "effects": 0,
+            "closed": false,
+            "ledger": "UNKNOWN",
+            "report": "NO_EFFECT",
+            "reportAt": 3
+          }
+        }
+      }
+    },
+    "blindRetry": {
+      "traces": 3125,
+      "badTraces": 1600,
+      "failures": {
+        "MISSED_REPORT_DEADLINE": 1600,
+        "BLIND_RETRY": 1600,
+        "DUPLICATE_EFFECT": 360
+      },
+      "witnesses": {
+        "MISSED_REPORT_DEADLINE": {
+          "trace": [
+            "stall",
+            "stall",
+            "stall",
+            "stall",
+            "stall"
+          ],
+          "state": {
+            "ticks": 5,
+            "age": 2,
+            "attempts": 2,
+            "effects": 0,
+            "closed": false,
+            "ledger": "UNKNOWN",
+            "report": null,
+            "reportAt": null
+          }
+        },
+        "BLIND_RETRY": {
+          "trace": [
+            "stall",
+            "stall",
+            "stall",
+            "stall",
+            "stall"
+          ],
+          "state": {
+            "ticks": 5,
+            "age": 2,
+            "attempts": 2,
+            "effects": 0,
+            "closed": false,
+            "ledger": "UNKNOWN",
+            "report": null,
+            "reportAt": null
+          }
+        },
+        "DUPLICATE_EFFECT": {
+          "trace": [
+            "stall",
+            "stall",
+            "stall",
+            "effect",
+            "effect"
+          ],
+          "state": {
+            "ticks": 5,
+            "age": 2,
+            "attempts": 2,
+            "effects": 2,
+            "closed": false,
+            "ledger": "UNKNOWN",
+            "report": null,
+            "reportAt": null
+          }
+        }
+      }
+    }
+  },
+  "unresolved": {
+    "ticks": 5,
+    "age": 5,
+    "attempts": 1,
+    "effects": 0,
+    "closed": false,
+    "ledger": "UNKNOWN",
+    "report": "UNRESOLVED",
+    "reportAt": 3
+  },
+  "lateReceipt": {
+    "ticks": 5,
+    "age": 5,
+    "attempts": 1,
+    "effects": 1,
+    "closed": false,
+    "ledger": "CONFIRMED",
+    "report": "UNRESOLVED",
+    "reportAt": 3
+  },
+  "lateNoEffect": {
+    "ticks": 5,
+    "age": 5,
+    "attempts": 1,
+    "effects": 0,
+    "closed": true,
+    "ledger": "NO_EFFECT",
+    "report": "UNRESOLVED",
+    "reportAt": 3
+  }
+}

@@ -48,16 +48,18 @@ This fictional example separates the operational loop from the software delivery
 
 ## Experiment
 
-**What if the original source disappears?** Suppose one source supports A, A supports B and B supports A. A calculation that starts from its previous answer can keep both conclusions alive after their only source is withdrawn.
+**What if grounded support disappears?** In a toy example, one eligible seed supports A, A supports B and B supports A. Starting from the previous answer can keep both conclusions alive after their only seed is removed. This illustrates a support-cycle problem; the experiment removes literals, not source documents.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/plates/retraction-dark.svg">
   <img src="docs/plates/retraction.svg" width="100%" alt="Warm restart retained false support in 13.48 percent of the finite retraction cases. Recomputing from scratch matched traversal.">
 </picture>
 
-The [four-literal model](research/unified-core-epistemic-model.mjs) enumerates 4,096 directed graphs. The deliberately weakened warm restart retained false support in **17,668 of 131,072** single-source retractions. Recomputing from empty support matched independent graph traversal in all 196,608 comparisons, including 65,536 baseline cases. The rate applies only to this finite test space.
+The [four-literal model](research/unified-core-epistemic-model.mjs) enumerates 4,096 directed graphs. The deliberately weakened warm restart retained false support in **17,668 of 131,072** single-seed retractions (one eligible literal removed). Recomputing from empty support matched independent graph traversal in all 196,608 comparisons, including 65,536 baseline cases. The rate applies only to this finite test space.
 
 [Recorded output](evidence/model-replay-local.json) · [Mathematical assumptions](research/FOUNDATIONS.md) · [All 17 models](research/README.md)
+
+[**17-model mathematical audit and independent checks**](research/formal-audit/README.md)
 
 ## Reproduce
 

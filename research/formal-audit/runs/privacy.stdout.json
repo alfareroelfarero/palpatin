@@ -1,0 +1,94 @@
+{
+  "traces": 4681,
+  "result": {
+    "strict": {
+      "pairs": 14043,
+      "violations": 0,
+      "witness": null
+    },
+    "metadata": {
+      "pairs": 14043,
+      "violations": 3706,
+      "witness": {
+        "worlds": [
+          0,
+          1
+        ],
+        "trace": [
+          "publicRead",
+          "publicRead",
+          "publicRead",
+          "publicTrace"
+        ],
+        "index": 3,
+        "observables": [
+          "TRACE:0",
+          "TRACE:1"
+        ]
+      }
+    },
+    "cacheTiming": {
+      "pairs": 14043,
+      "violations": 686,
+      "witness": {
+        "worlds": [
+          0,
+          1
+        ],
+        "trace": [
+          "publicRead",
+          "publicRead",
+          "restrictedRead",
+          "publicCache"
+        ],
+        "index": 3,
+        "observables": [
+          "PUBLIC:PADDED",
+          "PUBLIC:FAST"
+        ]
+      }
+    },
+    "revocation": {
+      "pairs": 14043,
+      "violations": 876,
+      "witness": {
+        "worlds": [
+          0,
+          1
+        ],
+        "trace": [
+          "publicRead",
+          "publicRead",
+          "restrictedRead",
+          "publicQuery"
+        ],
+        "index": 3,
+        "observables": [
+          "DENIED",
+          "RELEASE:1"
+        ]
+      }
+    },
+    "aggregate": {
+      "pairs": 14043,
+      "violations": 3706,
+      "witness": {
+        "worlds": [
+          0,
+          1
+        ],
+        "trace": [
+          "publicRead",
+          "publicRead",
+          "publicRead",
+          "publicCount"
+        ],
+        "index": 3,
+        "observables": [
+          "COUNT:1",
+          "COUNT:2"
+        ]
+      }
+    }
+  }
+}

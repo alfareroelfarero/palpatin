@@ -1,0 +1,59 @@
+[
+  {
+    "model": "causal-cut",
+    "mutant": false,
+    "states": 13,
+    "edges": 14,
+    "violation": false
+  },
+  {
+    "model": "causal-cut",
+    "mutant": true,
+    "states": 13,
+    "edges": 15,
+    "violation": true,
+    "trace": [
+      "commit A",
+      "commit B depends on A",
+      "project B",
+      "accept read"
+    ]
+  },
+  {
+    "model": "historical-cutoff",
+    "mutant": false,
+    "states": 5,
+    "edges": 5,
+    "violation": false
+  },
+  {
+    "model": "historical-cutoff",
+    "mutant": true,
+    "states": 5,
+    "edges": 5,
+    "violation": true,
+    "trace": [
+      "commit next evidence",
+      "commit next evidence",
+      "query as-known-at commit 1"
+    ]
+  },
+  {
+    "model": "scenario-isolation",
+    "mutant": false,
+    "states": 6,
+    "edges": 7,
+    "violation": false
+  },
+  {
+    "model": "scenario-isolation",
+    "mutant": true,
+    "states": 5,
+    "edges": 7,
+    "violation": true,
+    "trace": [
+      "simulate effect",
+      "promote as actual observation"
+    ]
+  }
+]

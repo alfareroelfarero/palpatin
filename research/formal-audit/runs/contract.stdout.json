@@ -1,0 +1,214 @@
+{
+  "literalStateDifferences": {
+    "workflow": [
+      "WAITING_RECONCILIATION"
+    ],
+    "projection": [
+      "VALIDATING",
+      "VALIDATING_REPLACEMENT",
+      "READY_REPLACEMENT",
+      "CUTOVER",
+      "RETIRED_OLD"
+    ]
+  },
+  "idempotency": {
+    "traces": 4096,
+    "stats": {
+      "strict": {
+        "mismatch": 0,
+        "witness": null
+      },
+      "omitScope": {
+        "mismatch": 672,
+        "witness": {
+          "trace": [
+            {
+              "scope": 0,
+              "key": 0,
+              "payload": 0,
+              "allowed": 0
+            },
+            {
+              "scope": 0,
+              "key": 0,
+              "payload": 0,
+              "allowed": 1
+            },
+            {
+              "scope": 1,
+              "key": 0,
+              "payload": 0,
+              "allowed": 1
+            }
+          ],
+          "expected": {
+            "out": [
+              "DENIED",
+              "COMMIT:0",
+              "COMMIT:0"
+            ],
+            "count": 2
+          },
+          "actual": {
+            "out": [
+              "DENIED",
+              "COMMIT:0",
+              "REPLAY:0"
+            ],
+            "count": 1
+          }
+        }
+      },
+      "omitPayload": {
+        "mismatch": 360,
+        "witness": {
+          "trace": [
+            {
+              "scope": 0,
+              "key": 0,
+              "payload": 0,
+              "allowed": 0
+            },
+            {
+              "scope": 0,
+              "key": 0,
+              "payload": 0,
+              "allowed": 1
+            },
+            {
+              "scope": 0,
+              "key": 0,
+              "payload": 1,
+              "allowed": 1
+            }
+          ],
+          "expected": {
+            "out": [
+              "DENIED",
+              "COMMIT:0",
+              "CONFLICT"
+            ],
+            "count": 1
+          },
+          "actual": {
+            "out": [
+              "DENIED",
+              "COMMIT:0",
+              "REPLAY:0"
+            ],
+            "count": 1
+          }
+        }
+      },
+      "cachedBypass": {
+        "mismatch": 704,
+        "witness": {
+          "trace": [
+            {
+              "scope": 0,
+              "key": 0,
+              "payload": 0,
+              "allowed": 0
+            },
+            {
+              "scope": 0,
+              "key": 0,
+              "payload": 0,
+              "allowed": 1
+            },
+            {
+              "scope": 0,
+              "key": 0,
+              "payload": 0,
+              "allowed": 0
+            }
+          ],
+          "expected": {
+            "out": [
+              "DENIED",
+              "COMMIT:0",
+              "DENIED"
+            ],
+            "count": 1
+          },
+          "actual": {
+            "out": [
+              "DENIED",
+              "COMMIT:0",
+              "REPLAY:0"
+            ],
+            "count": 1
+          }
+        }
+      },
+      "duplicateCommit": {
+        "mismatch": 360,
+        "witness": {
+          "trace": [
+            {
+              "scope": 0,
+              "key": 0,
+              "payload": 0,
+              "allowed": 0
+            },
+            {
+              "scope": 0,
+              "key": 0,
+              "payload": 0,
+              "allowed": 1
+            },
+            {
+              "scope": 0,
+              "key": 0,
+              "payload": 0,
+              "allowed": 1
+            }
+          ],
+          "expected": {
+            "out": [
+              "DENIED",
+              "COMMIT:0",
+              "REPLAY:0"
+            ],
+            "count": 1
+          },
+          "actual": {
+            "out": [
+              "DENIED",
+              "COMMIT:0",
+              "COMMIT:0"
+            ],
+            "count": 2
+          }
+        }
+      }
+    }
+  },
+  "inbox": {
+    "atomic": {
+      "cases": 3,
+      "bad": 0,
+      "witnesses": []
+    },
+    "markerFirst": {
+      "cases": 3,
+      "bad": 1,
+      "witnesses": [
+        {
+          "crash": "between",
+          "value": 0
+        }
+      ]
+    },
+    "mutationFirst": {
+      "cases": 3,
+      "bad": 1,
+      "witnesses": [
+        {
+          "crash": "between",
+          "value": 2
+        }
+      ]
+    }
+  }
+}

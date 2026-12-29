@@ -16,3 +16,6 @@ Selected bounded results reported by the suite:
 These results depend on the encoded domains and oracle; they are neither proof of unbounded correctness nor performance benchmarks, evidence of deployed algorithms, or proof of the actual target architecture. The inherited selected obligations and proposed refinements support independent reference design; completeness and minimality remain unestablished. Review model code, assumptions and counterexamples before generalizing.
 
 The public manifest records SHA-256 fingerprints of all 17 model scripts plus the runner and local replay. The integrity script does not check the withheld private corpus.
+
+
+[Stage 07 formal audit](formal-audit/README.md) records the dated fresh run, per-model durations and source/output hashes, independent graph oracles, and separately versioned counterexample and factor-separation results. See the exact assumptions before generalizing.

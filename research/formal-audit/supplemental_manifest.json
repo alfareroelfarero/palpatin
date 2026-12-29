@@ -1,0 +1,103 @@
+[
+  {
+    "id": "F07-S01",
+    "version": "1",
+    "origin": "MODEL_RESULT",
+    "scope": "OWN_DESIGN finite generic information model; vendor evidence NONE",
+    "source": "supplemental/lead_cycle_characterization.py",
+    "result": "supplemental/lead_cycle_characterization.json",
+    "source_sha256": "007f734d453907e14fce01bbe77b8c81ca86d2d8263953dcd0b175c96ddf2990",
+    "result_sha256": "c16ff1c578fdd5457343fe60d05e8816c64762c5c3a1cb88fb20865fa105d58a",
+    "nondeterministic_fields": []
+  },
+  {
+    "id": "F07-S02",
+    "version": "1",
+    "origin": "MODEL_RESULT",
+    "scope": "OWN_DESIGN finite generic information model; vendor evidence NONE",
+    "source": "supplemental/lead_context_counterexample.py",
+    "result": "supplemental/lead_context_counterexample.json",
+    "source_sha256": "2ec6820df7508dd264a2c2c89b24b5f3df753ea4acc8701646d7da21c532f07d",
+    "result_sha256": "1fcc9292b73b79f8f84724f6deae0500049113a9dd1704457d296e951c41a264",
+    "nondeterministic_fields": []
+  },
+  {
+    "id": "F07-S03",
+    "version": "1",
+    "origin": "MODEL_RESULT",
+    "scope": "OWN_DESIGN finite generic information model; vendor evidence NONE",
+    "source": "supplemental/bounded_oracle.py",
+    "result": "supplemental/bounded_oracle.json",
+    "source_sha256": "8973feb7115336a549101271d1305cabe8f6e4222023eba18d0996e32afdee56",
+    "result_sha256": "805eb2098cffef91ef4275596bdd8b5b44b20c26ea52f9e97f8637c29003a9bf",
+    "nondeterministic_fields": []
+  },
+  {
+    "id": "F07-S04",
+    "version": "1",
+    "origin": "MODEL_RESULT",
+    "scope": "OWN_DESIGN finite generic information model; vendor evidence NONE",
+    "source": "supplemental/history_scope_probe.py",
+    "result": "supplemental/history-lower-bound.json",
+    "source_sha256": "944377579ce4d374118f63f5769499a7c43fe42f381f3f842c922bd195ffd0c6",
+    "result_sha256": "a19d30ef66aa54a85e5bb68e062590f08be28678c3033411165c223507b22b56",
+    "nondeterministic_fields": []
+  },
+  {
+    "id": "F07-S05",
+    "version": "1",
+    "origin": "MODEL_RESULT",
+    "scope": "OWN_DESIGN finite generic information model; vendor evidence NONE",
+    "source": "supplemental/palp_07_03_independent.py",
+    "result": "supplemental/palp_07_03_independent.json",
+    "source_sha256": "2ef3bb913449ae649fa11d74fc46851700c29ce4de198822f24b5fcb5e0a7caf",
+    "result_sha256": "d118cbbd7ecd600161e135a4adfb87f266dc8d765b8b1a8b1e8d48379fc6ed2b",
+    "nondeterministic_fields": []
+  },
+  {
+    "id": "F07-S06",
+    "version": "1",
+    "origin": "MODEL_RESULT",
+    "scope": "OWN_DESIGN finite generic information model; vendor evidence NONE",
+    "source": "supplemental/palp_07_05_statistics.py",
+    "result": "supplemental/palp_07_05_statistics.json",
+    "source_sha256": "84ccae3cb217163cbb392312a9ea82ad99ee94393a1b5000c2d18a8e045048ba",
+    "result_sha256": "915361240dac736ed1b3784771769a31c259a9971d3ef70532d9913c89507b74",
+    "nondeterministic_fields": []
+  },
+  {
+    "id": "F07-S07",
+    "version": "1",
+    "origin": "MODEL_RESULT",
+    "scope": "OWN_DESIGN finite generic information model; vendor evidence NONE",
+    "source": "supplemental/palp_07_05_allocation.py",
+    "result": "supplemental/palp_07_05_allocation.json",
+    "source_sha256": "45e7c19a8691edc4c99982ea79624d921b1958bcf5dfdae9501a42867a8c7259",
+    "result_sha256": "4db9c981c6a2114d2a0f52ab96288e43c70177b7bdd80a0947dc27a3f08cd0db",
+    "nondeterministic_fields": []
+  },
+  {
+    "id": "F07-S08",
+    "version": "1",
+    "origin": "MODEL_RESULT",
+    "scope": "OWN_DESIGN finite generic information model; vendor evidence NONE",
+    "source": "supplemental/palp_07_06_independent.py",
+    "result": "supplemental/palp_07_06_independent.json",
+    "source_sha256": "a68cead1c49812becd8addc8b4f0e0fb276e23d907f622a34b8860f170d68168",
+    "result_sha256": "f868bf099eef20e8173415fffa36f53f44cc4e3ca0af887c2e6eb878b15533af",
+    "nondeterministic_fields": [
+      "duration_s"
+    ]
+  },
+  {
+    "id": "F07-S09",
+    "version": "1",
+    "origin": "MODEL_RESULT",
+    "scope": "OWN_DESIGN finite generic information model; vendor evidence NONE",
+    "source": "supplemental/palp_07_01_controls.py",
+    "result": "supplemental/palp_07_01_controls.json",
+    "source_sha256": "a5637a3cf373f30aac65d2f32855d036f5d69edeb6f030a099c96033d0ee80cf",
+    "result_sha256": "b09d80176f836d763ae4037b53368079799c7b6778318525a3d9b0725849ca37",
+    "nondeterministic_fields": []
+  }
+]

@@ -1,4 +1,4 @@
-# PALPATINE — Public Research Edition 1.7 / Scoped falsification
+# PALPATINE — Public Research Edition 1.8 / Formal model audit
 
 **Release dated 2026-12-29.** Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
 
@@ -11,6 +11,12 @@ The [evidence map](docs/EVIDENCE_MAP.md) links five reviewed and 107 proposed so
 - Public evidence and reconstruction are clearly separated from our independent mathematical reference design.
 - 129 public source pointers (126 original classified, three new); five reviewed and 107 proposed scoped observations; 24 registered hypotheses/unknowns; 12 open architectural questions.
 - 17 bounded models, original model sources and replay retained.
+
+## Mathematical audit and reproduction
+- [Formal audit](research/formal-audit/README.md): all 17 inherited models executed individually and via the suite with pinned Node v24.24.0; fresh suite byte-identical to previous replay, 19/19 source/runner/replay hashes matched.
+- Independent finite graph enumeration and conditional positive-unary-rule characterization; exact 17,668 unsupported warm results, sensitivity by seed/graph size; no empirical deployment inference.
+- Separate model results: terminal-loss alias witness, history bound vs exact snapshot, finite schedule/cut/receipt witnesses, allocation factor separation. Original model files unchanged.
+- Clarified terminal-loss and conditional-kernel assumptions for finite exact policy transfer; corrected literal-seed denominator, historical local runner description and allocation comparison attribution.
 
 ## Hypotheses and falsification
 - [37 subject cards](reconstruction/falsification/README.md): 24 claims, 12 canonical unknowns, additional X13 gap; 74 new comparison alternatives plus 37 H0 entries. Original alternatives retained, not an exhaustive partition.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8 — 2026-12-29 — Formal model audit
+
+- Added 17-model execution inventory, raw outputs, pinned runtime and exact replay verification.
+- Independently checked finite unary graph support, conditional cycle characterization and denominator sensitivity.
+- Clarified the finite context-transfer assumptions, exact snapshot versus no-future guard, and shared versus isolated allocation comparison; no changes to 17 inherited model sources or replay.
+
 ## 1.7 — 2026-12-29 — Scoped falsification
 
 - Added 37 subject cards, 74 comparison alternatives and explicit H0, negative results, leads and deterministic validation.

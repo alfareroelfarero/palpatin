@@ -1,0 +1,10 @@
+{
+  "cases": 296352,
+  "shared_vs_greedy": 38961,
+  "isolated_exact_vs_greedy": 4227,
+  "shared_vs_isolated_exact": 38259,
+  "both": 3525,
+  "greedy_only": 702,
+  "sharing_only": 34734,
+  "neither": 257391
+}

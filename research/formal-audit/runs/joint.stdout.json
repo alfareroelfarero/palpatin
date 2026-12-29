@@ -1,0 +1,140 @@
+[
+  {
+    "mutant": "none",
+    "discovered": 3408,
+    "edges": 14168,
+    "violation": null,
+    "trace": null
+  },
+  {
+    "mutant": "outbox",
+    "discovered": 1,
+    "edges": 1,
+    "violation": "owner commit/outbox atomicity",
+    "trace": [
+      "owner commits evidence version 1"
+    ]
+  },
+  {
+    "mutant": "causal",
+    "discovered": 56,
+    "edges": 110,
+    "violation": "causal cut omitted required predecessor",
+    "trace": [
+      "owner commits evidence version 1",
+      "commit B depending on A1",
+      "deliver B projection",
+      "reserve 0 from projected cut"
+    ]
+  },
+  {
+    "mutant": "history",
+    "discovered": 17,
+    "edges": 24,
+    "violation": "future evidence leaked into historical cut",
+    "trace": [
+      "owner commits evidence version 1",
+      "owner commits evidence version 2",
+      "historical query at version 1"
+    ]
+  },
+  {
+    "mutant": "budget",
+    "discovered": 157,
+    "edges": 482,
+    "violation": "shared budget conservation",
+    "trace": [
+      "owner commits evidence version 1",
+      "commit B depending on A1",
+      "deliver A projection",
+      "deliver B projection",
+      "reserve 0 from projected cut",
+      "reserve 1 from projected cut"
+    ]
+  },
+  {
+    "mutant": "auth",
+    "discovered": 352,
+    "edges": 1152,
+    "violation": "revoked authority at last controlled boundary",
+    "trace": [
+      "owner commits evidence version 1",
+      "commit B depending on A1",
+      "deliver A projection",
+      "deliver B projection",
+      "reserve 0 from projected cut",
+      "revoke authority",
+      "commit intent 0",
+      "dispatch 0"
+    ]
+  },
+  {
+    "mutant": "target",
+    "discovered": 305,
+    "edges": 988,
+    "violation": "target correction invalidated intent",
+    "trace": [
+      "owner commits evidence version 1",
+      "commit B depending on A1",
+      "deliver A projection",
+      "owner commits evidence version 2",
+      "deliver B projection",
+      "reserve 0 from projected cut",
+      "commit intent 0",
+      "dispatch 0"
+    ]
+  },
+  {
+    "mutant": "epoch",
+    "discovered": 515,
+    "edges": 1649,
+    "violation": "schema migration invalidated intent",
+    "trace": [
+      "owner commits evidence version 1",
+      "commit B depending on A1",
+      "deliver A projection",
+      "deliver B projection",
+      "independent reviewer approves migration",
+      "reserve 0 from projected cut",
+      "promote schema epoch",
+      "commit intent 0",
+      "dispatch 0"
+    ]
+  },
+  {
+    "mutant": "retry",
+    "discovered": 562,
+    "edges": 1770,
+    "violation": "blind retry of unresolved non-idempotent effect",
+    "trace": [
+      "owner commits evidence version 1",
+      "commit B depending on A1",
+      "deliver A projection",
+      "deliver B projection",
+      "reserve 0 from projected cut",
+      "commit intent 0",
+      "dispatch 0",
+      "timeout 0",
+      "blind retry 0"
+    ]
+  },
+  {
+    "mutant": "simulation",
+    "discovered": 15,
+    "edges": 22,
+    "violation": "simulated or unconfirmed effect promoted to actual observation",
+    "trace": [
+      "simulate hypothetical effect",
+      "promote actual observation"
+    ]
+  },
+  {
+    "mutant": "migration",
+    "discovered": 4,
+    "edges": 4,
+    "violation": "migration without independent review",
+    "trace": [
+      "promote schema epoch"
+    ]
+  }
+]

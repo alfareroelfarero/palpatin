@@ -1,0 +1,67 @@
+{
+  "cache": {
+    "traces": 65536,
+    "stats": {
+      "full": {
+        "computations": 131072,
+        "wrongTraces": 0,
+        "wrongResults": 0,
+        "deniedLookups": 0
+      },
+      "exact": {
+        "computations": 119288,
+        "wrongTraces": 0,
+        "wrongResults": 0,
+        "deniedLookups": 0
+      },
+      "omitScope": {
+        "computations": 108480,
+        "wrongTraces": 10664,
+        "wrongResults": 11296,
+        "deniedLookups": 0
+      },
+      "omitVersion": {
+        "computations": 108480,
+        "wrongTraces": 10664,
+        "wrongResults": 11296,
+        "deniedLookups": 0
+      },
+      "omitPolicy": {
+        "computations": 108480,
+        "wrongTraces": 10664,
+        "wrongResults": 11296,
+        "deniedLookups": 0
+      },
+      "skipAuthorization": {
+        "computations": 216960,
+        "wrongTraces": 61440,
+        "wrongResults": 131072,
+        "deniedLookups": 131072
+      }
+    },
+    "saved": 11784
+  },
+  "allocation": {
+    "cases": 296352,
+    "mismatches": 0,
+    "better": 38961,
+    "equal": 257391,
+    "maxGap": 6,
+    "witness": {
+      "deps": [
+        1,
+        1,
+        1
+      ],
+      "values": [
+        3,
+        3,
+        3
+      ],
+      "allowed": 7,
+      "budget": 1,
+      "global": 9,
+      "local": 3
+    }
+  }
+}
