@@ -1,0 +1,6 @@
+G01|Connectivity, data and computation|Foundry|O-046,O-047,O-070,O-048
+G02|Ontology and object interfaces|Foundry|O-001,O-002,O-085
+G03|AI and configured workflows|AIP/Foundry|O-003,O-045,O-048
+G04|Identity, governance and observability|Cross-cutting|O-041,O-072,O-106,O-048
+G05|Software and resource delivery|Foundry/Apollo|O-004,O-048,O-074
+G06|Sharing and disconnected views|Foundry|O-005,O-073

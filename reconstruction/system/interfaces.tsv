@@ -1,0 +1,37 @@
+id|from|to|type|obs|claims|unknowns|payload|scope|failure
+I01|A01|V01|ILLUSTRATIVE|O-070|C-001||Fictional stock record|Sample business workflow; no deployed connection|Missing input
+I02|V01|V02|BOUNDED_RECONSTRUCTION|O-069,O-070|C-001||Ingested record represented by dataset|Logical composition not universal invocation|Partial state unknown
+I03|V02|V03|DOCUMENTED_CONTRACT|O-070,O-080|C-010||Dataset input and derived data requirements|Configured transform only|Configured validation can abort build
+I04|V03|V05|BOUNDED_RECONSTRUCTION|O-002,O-087|C-006||Derived datasource|Possible sample composition not mandatory|Index readiness unknown
+I05|V04|V05|BOUNDED_RECONSTRUCTION|O-001,O-085,O-087|C-004,C-009|U-02|Schema and indexing configuration|Logical relationship not a protocol|Replacement internals unknown
+I06|V05|V22|DOCUMENTED_CONTRACT|O-002,O-085,O-087|C-006,C-007|U-02|Indexed representation|Documented batch pipeline scope, not global switch|Retry/terminal state scoped
+I07|V22|V06|DOCUMENTED_CONTRACT|O-085,O-091|C-007,C-010|U-03|Object query representation|Functional relationship not physical call|Limits and paging
+I08|V06|V10|BOUNDED_RECONSTRUCTION|O-003,O-063|C-015|U-05|Configured query context|Possible assistant workflow only|Missing context
+I09|V10|V11|BOUNDED_RECONSTRUCTION|O-061,O-112|C-015,C-016|U-07|Session and retrieval context|Separate documented product surfaces, no generic store|Unknown retrieval completeness
+I10|V10|V12|DOCUMENTED_CONTRACT|O-003,O-063|C-015|U-05|Configured tool inputs/results|Supported tool configuration|Tool failure
+I11|V12|V07|DOCUMENTED_CONTRACT|O-093,O-094|C-017|U-04|Preconfigured allowed action|Ontology MCP interface only|Unauthorized action or failure
+I12|V07|V05|DOCUMENTED_CONTRACT|O-084,O-087|C-006,C-023|U-04|User edits in indexed view|Documented batch scope, no global transaction|Cross-store effect unknown
+I13|V08|V05|DOCUMENTED_CONTRACT|O-002,O-088|C-013|U-08|Configured stream updates|Arrival ordering scoped, not global|Out-of-order source events
+I14|V09|V03|DOCUMENTED_CONTRACT|O-102,O-103|C-010|U-03|Eligible project compute usage|Queues non-universal, not spending cap|Concurrency limit
+I15|V14|V15|DOCUMENTED_CONTRACT|O-051,O-106,O-107|C-017||Identity/group information|Authorization model not exact enforcement path|Denied or missing identity
+I16|V15|V06|BOUNDED_RECONSTRUCTION|O-001,O-106|C-017||Logical authorization scope|Not a literal middleware call|Access behavior scoped
+I17|V15|V07|BOUNDED_RECONSTRUCTION|O-001,O-106|C-017||Permission scope|Not a single IAM server|Action rejected
+I18|V13|V07|DOCUMENTED_CONTRACT|O-053,O-054,O-055|C-003,C-023|U-04|Configured effect/action request|Partial effects on timeout possible|Retry scope, no global rollback
+I19|V03|V16|DOCUMENTED_CONTRACT|O-072,O-080,O-090|C-002||Build check and lineage metadata|Visible resource-level scope|Missing telemetry
+I20|V02|V17|DOCUMENTED_CONTRACT|O-071,O-104|C-021|U-04|Dataset retention policy|Policy statement not measured deletion|Acknowledgement completeness unknown
+I21|A02|V18|ILLUSTRATIVE|O-074|C-018,C-019|U-10|Fictional configuration revision|Software loop distinct from operations|Review incomplete
+I22|V18|V19|UNKNOWN|O-004,O-074|C-019|U-10|Cross-product bridge unidentified|Context only; no proven direct API/transaction|Unknown
+I23|V19|A03|ILLUSTRATIVE|O-004|C-019|U-10|Fictional plan/report status|Scoped software-release example no actual execution|Unknown convergence
+I24|V20|A04|DOCUMENTED_CONTRACT|O-005,O-098|C-020,C-023|U-09|Mapped source data|Source data one direction; support conditions apply|Sync failure, guarantee limited
+I25|V20|A04|DOCUMENTED_CONTRACT|O-005,O-098|C-020,C-023|U-09|Configured action-data synchronization|Potential bidirectional exchange; eventual consistency scoped to action data|Retry until acknowledgement per doc, conflict rule unknown
+I26|A04|V20|DOCUMENTED_CONTRACT|O-005|C-020,C-023|U-09|Configured incoming action data|Only where bidirectional action peering configured|Same scoped limits
+I27|V21|V04|BOUNDED_RECONSTRUCTION|O-073|C-020|U-09|Local object subset on reconnect|Not equivalent to cross-enrollment peer interface|Merge rule unknown
+I28|V24|V06|DOCUMENTED_CONTRACT|O-095|C-012|U-08|Object set subscription/update|Subscription contract only, not durable global log|Refresh/partial notifications possible
+I29|V23|V10|BOUNDED_RECONSTRUCTION|O-044,O-096|C-015||Evaluation or hypothetical context|Configured assessment, not proven production evaluator|Coverage and accuracy unknown
+I30|V06|A01|ILLUSTRATIVE|O-091|C-001||Fictional inventory query result|Sample only|Missing data shown unknown
+I31|A01|V07|ILLUSTRATIVE|O-001,O-084|C-001,C-017||Human reviewed sample stock request|No external effect or production action|Not approved; no request
+I32|V20|V13|BOUNDED_RECONSTRUCTION|O-005,O-053|C-020,C-023|U-04|Possible configured update-driven automation|Not universal; duplicates possible|Unintended effects can occur
+I33|V25|V04|BOUNDED_RECONSTRUCTION|O-009,O-005|C-005|U-11|Typed identifier or mapped reference|No real-world identity matching guarantee|Ambiguous or unmatched reference
+I34|V26|V10|BOUNDED_RECONSTRUCTION|O-083,O-060|C-024|U-06|Candidate configured model asset|No proven universal route or fallback|Model availability unknown
+I35|V27|V18|DOCUMENTED_CONTRACT|O-064,O-075|C-018|U-12|Versioned resource packaging|Supported Foundry tooling only|Unsupported resource
+I36|V28|V15|DOCUMENTED_CONTRACT|O-077,O-106|C-017||Project access boundary|Discretionary grants and mandatory controls distinct|Role not sufficient for access

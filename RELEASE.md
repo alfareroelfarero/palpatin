@@ -1,6 +1,6 @@
-# PALPATINE — Public Research Edition 1.5 / Provenance and timeline
+# PALPATINE — Public Research Edition 1.6 / System decomposition
 
-**Release 2026-12-27.** Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
+**Release dated 2026-12-29.** Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
 
 ## Presentation
 
@@ -11,6 +11,12 @@ The [evidence map](docs/EVIDENCE_MAP.md) links five reviewed and 107 proposed so
 - Public evidence and reconstruction are clearly separated from our independent mathematical reference design.
 - 129 public source pointers (126 original classified, three new); five reviewed and 107 proposed scoped observations; 24 registered hypotheses/unknowns; 12 open architectural questions.
 - 17 bounded models, original model sources and replay retained.
+
+## System decomposition
+- [Logical system catalog](reconstruction/system/README.md): 28 public-description capability cards, six groups, 13 opaque boundaries and 36 typed interface entries; all 24 claim records cross-referenced as context, not support.
+- Six C4-equivalent logical views; documentary, reconstructive, illustrative and unknown relations distinguished. Independent reference-design obligations remain separate.
+- Three fresh document scope cross-checks, dated 29 December 2026; no new canonical observations or claim promotion. No vendor runtime or empirical accuracy test.
+- Deterministic generation and 15 targeted negative representation controls; all original evidence and model sources preserved.
 
 ## Provenance and chronology
 

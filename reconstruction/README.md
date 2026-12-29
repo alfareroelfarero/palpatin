@@ -4,6 +4,8 @@
 
 This is a research abstraction, not an independently verified production topology. Read the [public evidence](../evidence/README.md) and [claim register](CLAIMS.json). The original private corpus is withheld.
 
+[Stage 05: scoped logical capability catalog and interface views](system/README.md). Historical claims below are unchanged.
+
 ## A coupled operational system
 
 ```mermaid

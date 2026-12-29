@@ -13,6 +13,8 @@
 
 [**Provenance graph and timeline**](reconstruction/provenance/README.md)
 
+[**System decomposition and interface matrix**](reconstruction/system/README.md)
+
 ## Architecture
 
 A pump starts running hot. Which sensor reported the change? Which pump does it belong to? Who can open a work order? Each question calls for a different view of the same event.

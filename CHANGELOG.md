@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6 — 2026-12-29 — System decomposition
+
+- Added a typed logical capability catalog, interface map and C4-equivalent views, including all 12 inherited unknowns and an extra audit coverage gap.
+- Scoped descriptions, contextual hypotheses, illustrative relations and independent design remain distinct; no source or claim promoted.
+- Added deterministic generation, semantic/provenance validation and negative controls.
+
 ## 1.5 — 2026-12-27 — Provenance and timeline
 
 - Added typed provenance graph and claim lineage with explicit missing assumptions, retained leads and no hidden-mechanism proof claims.

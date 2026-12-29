@@ -1,0 +1,3130 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha": "2971c0444929fdd96028a2a341fa81e3a8462f69",
+  "interfaces": [
+    {
+      "id": "I01",
+      "source": "A01",
+      "target": "V01",
+      "type": "ILLUSTRATIVE",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "ILLUSTRATIVE",
+      "status": "ILLUSTRATIVE_ONLY",
+      "payload": "Fictional stock record",
+      "scope": "Sample business workflow; no deployed connection",
+      "failure": "Missing input",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-070",
+          "source_id": "S-084",
+          "provenance_edge_id": "E-0070",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/69",
+            "section": "Connecting data; Data transformation; Pipeline management"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/data-integration/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:04:50.251734+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-001",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I02",
+      "source": "V01",
+      "target": "V02",
+      "type": "BOUNDED_RECONSTRUCTION",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "HYPOTHESIS",
+      "payload": "Ingested record represented by dataset",
+      "scope": "Logical composition not universal invocation",
+      "failure": "Partial state unknown",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-069",
+          "source_id": "S-083",
+          "provenance_edge_id": "E-0069",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/68",
+            "section": "Transaction types; Branches; Dataset views; Backing filesystem"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/data-integration/datasets",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:04:49.584468+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-070",
+          "source_id": "S-084",
+          "provenance_edge_id": "E-0070",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/69",
+            "section": "Connecting data; Data transformation; Pipeline management"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/data-integration/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:04:50.251734+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-001",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I03",
+      "source": "V02",
+      "target": "V03",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Dataset input and derived data requirements",
+      "scope": "Configured transform only",
+      "failure": "Configured validation can abort build",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-070",
+          "source_id": "S-084",
+          "provenance_edge_id": "E-0070",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/69",
+            "section": "Connecting data; Data transformation; Pipeline management"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/data-integration/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:04:50.251734+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-080",
+          "source_id": "S-094",
+          "provenance_edge_id": "E-0080",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/79",
+            "section": "Define data expectations; Run; Monitor"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/maintaining-pipelines/define-data-expectations",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:05:10.090437+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-010",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I04",
+      "source": "V03",
+      "target": "V05",
+      "type": "BOUNDED_RECONSTRUCTION",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "HYPOTHESIS",
+      "payload": "Derived datasource",
+      "scope": "Possible sample composition not mandatory",
+      "failure": "Index readiness unknown",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-002",
+          "source_id": "S-103",
+          "provenance_edge_id": "E-0002",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/1",
+            "section": "Indexing"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-indexing/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:28.417963+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Establishes documented indexing interfaces only; does not establish Highbury internals, crash recovery or exact cutover implementation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-087",
+          "source_id": "S-101",
+          "provenance_edge_id": "E-0087",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/86",
+            "section": "Components of a Funnel batch pipeline; Changelog; Merge changes; Indexing; Hydration; Live and replacement Funnel pipelines"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-indexing/funnel-batch-pipelines",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:28.350897+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-006",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I05",
+      "source": "V04",
+      "target": "V05",
+      "type": "BOUNDED_RECONSTRUCTION",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "HYPOTHESIS",
+      "payload": "Schema and indexing configuration",
+      "scope": "Logical relationship not a protocol",
+      "failure": "Replacement internals unknown",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-001",
+          "source_id": "S-061",
+          "provenance_edge_id": "E-0001",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Civilian Ontology model",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/0",
+            "section": "How the Ontology models decisions; The Ontology Language, Ontology Engine, and Ontology Toolchain"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/architecture-center/ontology-system",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:23 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:43.211072+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Describes published architecture concepts, not private component topology or proof of a universal transaction domain.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-085",
+          "source_id": "S-099",
+          "provenance_edge_id": "E-0085",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/84",
+            "section": "Functional components and architecture; Ontology Metadata Service (OMS); Object Set Service (OSS); Actions; Object Data Funnel; Evolution of the Ontology backend"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-backend/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:22.554738+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-087",
+          "source_id": "S-101",
+          "provenance_edge_id": "E-0087",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/86",
+            "section": "Components of a Funnel batch pipeline; Changelog; Merge changes; Indexing; Hydration; Live and replacement Funnel pipelines"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-indexing/funnel-batch-pipelines",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:28.350897+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-004",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        },
+        {
+          "id": "C-009",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-02"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I06",
+      "source": "V05",
+      "target": "V22",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Indexed representation",
+      "scope": "Documented batch pipeline scope, not global switch",
+      "failure": "Retry/terminal state scoped",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-002",
+          "source_id": "S-103",
+          "provenance_edge_id": "E-0002",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/1",
+            "section": "Indexing"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-indexing/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:28.417963+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Establishes documented indexing interfaces only; does not establish Highbury internals, crash recovery or exact cutover implementation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-085",
+          "source_id": "S-099",
+          "provenance_edge_id": "E-0085",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/84",
+            "section": "Functional components and architecture; Ontology Metadata Service (OMS); Object Set Service (OSS); Actions; Object Data Funnel; Evolution of the Ontology backend"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-backend/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:22.554738+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-087",
+          "source_id": "S-101",
+          "provenance_edge_id": "E-0087",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/86",
+            "section": "Components of a Funnel batch pipeline; Changelog; Merge changes; Indexing; Hydration; Live and replacement Funnel pipelines"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-indexing/funnel-batch-pipelines",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:28.350897+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-006",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        },
+        {
+          "id": "C-007",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-02"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I07",
+      "source": "V22",
+      "target": "V06",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Object query representation",
+      "scope": "Functional relationship not physical call",
+      "failure": "Limits and paging",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-085",
+          "source_id": "S-099",
+          "provenance_edge_id": "E-0085",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/84",
+            "section": "Functional components and architecture; Ontology Metadata Service (OMS); Object Set Service (OSS); Actions; Object Data Funnel; Evolution of the Ontology backend"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-backend/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:22.554738+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-091",
+          "source_id": "S-106",
+          "provenance_edge_id": "E-0091",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/90",
+            "section": "Query execution strategies; Execution strategy comparison; Pagination and memory limits"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/ontologies/oss-limitations",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:37.657307+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-007",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        },
+        {
+          "id": "C-010",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-03"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I08",
+      "source": "V06",
+      "target": "V10",
+      "type": "BOUNDED_RECONSTRUCTION",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "HYPOTHESIS",
+      "payload": "Configured query context",
+      "scope": "Possible assistant workflow only",
+      "failure": "Missing context",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-003",
+          "source_id": "S-054",
+          "provenance_edge_id": "E-0003",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Pro-code agents",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/2",
+            "section": "How pro-code agents work; Key capabilities"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/agents/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:19 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:17.856779+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Does not establish generic production memory, model-routing or hidden context construction.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-063",
+          "source_id": "S-077",
+          "provenance_edge_id": "E-0063",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Chatbot tool contract",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/62",
+            "section": "Types of tools; Tool mode"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/chatbot-studio/tools",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:24 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:14.334635+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Documented tool capabilities are not proof of all backend orchestration details. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-015",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-05"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I09",
+      "source": "V10",
+      "target": "V11",
+      "type": "BOUNDED_RECONSTRUCTION",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "HYPOTHESIS",
+      "payload": "Session and retrieval context",
+      "scope": "Separate documented product surfaces, no generic store",
+      "failure": "Unknown retrieval completeness",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-061",
+          "source_id": "S-075",
+          "provenance_edge_id": "E-0061",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Chatbot retrieval contract",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/60",
+            "section": "Retrieval context; Ontology context; Document context; Function-backed context"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/chatbot-studio/retrieval-context",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:24 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:08.477364+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Documentation gives interfaces, not private ANN algorithms or internal prompt serialization. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-112",
+          "source_id": "S-129",
+          "provenance_edge_id": "E-0112",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Current vendor-declared public functionality; no version/publication timestamp exposed; cannot date this contract to historical cutoff",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/111",
+            "section": "Core concepts → Sessions, Context items, Events and state transitions (rendered L182–204)"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/aip/agent-stack",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:04Z",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Search-rendered page not raw HTTP; no body hash. Session persistence is not proof of a universal long-term memory mechanism, hidden implementation, exact storage backend, or dynamic model routing. Features labeled coming soon are not present-tense availability evidence.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-015",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        },
+        {
+          "id": "C-016",
+          "status": "UNKNOWN",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-07"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I10",
+      "source": "V10",
+      "target": "V12",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Configured tool inputs/results",
+      "scope": "Supported tool configuration",
+      "failure": "Tool failure",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-003",
+          "source_id": "S-054",
+          "provenance_edge_id": "E-0003",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Pro-code agents",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/2",
+            "section": "How pro-code agents work; Key capabilities"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/agents/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:19 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:17.856779+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Does not establish generic production memory, model-routing or hidden context construction.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-063",
+          "source_id": "S-077",
+          "provenance_edge_id": "E-0063",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Chatbot tool contract",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/62",
+            "section": "Types of tools; Tool mode"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/chatbot-studio/tools",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:24 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:14.334635+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Documented tool capabilities are not proof of all backend orchestration details. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-015",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-05"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I11",
+      "source": "V12",
+      "target": "V07",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Preconfigured allowed action",
+      "scope": "Ontology MCP interface only",
+      "failure": "Unauthorized action or failure",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-093",
+          "source_id": "S-108",
+          "provenance_edge_id": "E-0093",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian MCP API boundary",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/92",
+            "section": "What is Ontology MCP?; Ontology MCP vs. Palantir MCP"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/ontology-mcp",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:27 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:24.388328+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Documented distinction is interface-level only; no actual endpoint access or private server inference. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-094",
+          "source_id": "S-109",
+          "provenance_edge_id": "E-0094",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Illustrative civilian integration pattern",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/93",
+            "section": "Agents consuming the ontology; Tools exposed through Ontology MCP; Agents as tools"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/ontology-mcp/sample-architecture",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:27 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:24.266622+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Example architecture is not evidence that the depicted agents or topology run in production. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-017",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-04"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I12",
+      "source": "V07",
+      "target": "V05",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "User edits in indexed view",
+      "scope": "Documented batch scope, no global transaction",
+      "failure": "Cross-store effect unknown",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-084",
+          "source_id": "S-098",
+          "provenance_edge_id": "E-0084",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/83",
+            "section": "Permanent breaking changes; Actions and edits; Changelog and incremental updates"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-backend/object-storage-v2-breaking-changes",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv1/OSv2 comparison; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:22.552132+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-087",
+          "source_id": "S-101",
+          "provenance_edge_id": "E-0087",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/86",
+            "section": "Components of a Funnel batch pipeline; Changelog; Merge changes; Indexing; Hydration; Live and replacement Funnel pipelines"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-indexing/funnel-batch-pipelines",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:28.350897+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-006",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        },
+        {
+          "id": "C-023",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-04"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I13",
+      "source": "V08",
+      "target": "V05",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Configured stream updates",
+      "scope": "Arrival ordering scoped, not global",
+      "failure": "Out-of-order source events",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-002",
+          "source_id": "S-103",
+          "provenance_edge_id": "E-0002",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/1",
+            "section": "Indexing"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-indexing/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:28.417963+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Establishes documented indexing interfaces only; does not establish Highbury internals, crash recovery or exact cutover implementation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-088",
+          "source_id": "S-102",
+          "provenance_edge_id": "E-0088",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/87",
+            "section": "Current product limitations of streaming object types; Debugging streaming pipelines"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-indexing/funnel-streaming-pipelines",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:28.416240+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-013",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-08"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I14",
+      "source": "V09",
+      "target": "V03",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Eligible project compute usage",
+      "scope": "Queues non-universal, not spending cap",
+      "failure": "Concurrency limit",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-102",
+          "source_id": "S-118",
+          "provenance_edge_id": "E-0102",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/101",
+            "section": "Resource Management; Usage visibility"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/resource-management/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:05:50.270767+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-103",
+          "source_id": "S-119",
+          "provenance_edge_id": "E-0103",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/102",
+            "section": "Resource queues; Enrollment details; Resource queue types; Compute types"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/resource-management/resource-queues",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:05:50.403384+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-010",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-03"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I15",
+      "source": "V14",
+      "target": "V15",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Identity/group information",
+      "scope": "Authorization model not exact enforcement path",
+      "failure": "Denied or missing identity",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-051",
+          "source_id": "S-065",
+          "provenance_edge_id": "E-0051",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "External authentication contract",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/50",
+            "section": "Authentication"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/authentication/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:23 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:46.217229+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "No claim about internal credential infrastructure or live identity checks. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-106",
+          "source_id": "S-122",
+          "provenance_edge_id": "E-0106",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/105",
+            "section": "Projects and roles; Projects and resources; Roles"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/security/projects-and-roles",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:05:55.540070+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-107",
+          "source_id": "S-123",
+          "provenance_edge_id": "E-0107",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/106",
+            "section": "Users; Groups"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/security/users-and-groups",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:06:06.056092+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-017",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I16",
+      "source": "V15",
+      "target": "V06",
+      "type": "BOUNDED_RECONSTRUCTION",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "HYPOTHESIS",
+      "payload": "Logical authorization scope",
+      "scope": "Not a literal middleware call",
+      "failure": "Access behavior scoped",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-001",
+          "source_id": "S-061",
+          "provenance_edge_id": "E-0001",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Civilian Ontology model",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/0",
+            "section": "How the Ontology models decisions; The Ontology Language, Ontology Engine, and Ontology Toolchain"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/architecture-center/ontology-system",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:23 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:43.211072+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Describes published architecture concepts, not private component topology or proof of a universal transaction domain.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-106",
+          "source_id": "S-122",
+          "provenance_edge_id": "E-0106",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/105",
+            "section": "Projects and roles; Projects and resources; Roles"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/security/projects-and-roles",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:05:55.540070+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-017",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I17",
+      "source": "V15",
+      "target": "V07",
+      "type": "BOUNDED_RECONSTRUCTION",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "HYPOTHESIS",
+      "payload": "Permission scope",
+      "scope": "Not a single IAM server",
+      "failure": "Action rejected",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-001",
+          "source_id": "S-061",
+          "provenance_edge_id": "E-0001",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Civilian Ontology model",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/0",
+            "section": "How the Ontology models decisions; The Ontology Language, Ontology Engine, and Ontology Toolchain"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/architecture-center/ontology-system",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:23 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:43.211072+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Describes published architecture concepts, not private component topology or proof of a universal transaction domain.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-106",
+          "source_id": "S-122",
+          "provenance_edge_id": "E-0106",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/105",
+            "section": "Projects and roles; Projects and resources; Roles"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/security/projects-and-roles",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:05:55.540070+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-017",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I18",
+      "source": "V13",
+      "target": "V07",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Configured effect/action request",
+      "scope": "Partial effects on timeout possible",
+      "failure": "Retry scope, no global rollback",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-053",
+          "source_id": "S-067",
+          "provenance_edge_id": "E-0053",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Automation effects",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/52",
+            "section": "Logic function; Execution mode"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/automate/effect-logic",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:23 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:54.673250+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "No evidence of hidden commit protocol or atomicity across arbitrary effects. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-054",
+          "source_id": "S-068",
+          "provenance_edge_id": "E-0054",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Automation limits",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/53",
+            "section": "Automation runtime limits; Automation scale limits"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/automate/limits",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:23 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:54.662575+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Public per-automation constraints, not evidence of universal rollback or capacity benchmark. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-055",
+          "source_id": "S-069",
+          "provenance_edge_id": "E-0055",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Automation failure handling",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/54",
+            "section": "Configure per-effect automatic retries; Event retries"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/automate/retries",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:23 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:54.638775+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "No undocumented deduplication, exactly-once or retry algorithm claimed. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-003",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        },
+        {
+          "id": "C-023",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-04"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I19",
+      "source": "V03",
+      "target": "V16",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Build check and lineage metadata",
+      "scope": "Visible resource-level scope",
+      "failure": "Missing telemetry",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-072",
+          "source_id": "S-086",
+          "provenance_edge_id": "E-0072",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/71",
+            "section": "Data Lineage"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/data-lineage/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:04:57.909543+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-080",
+          "source_id": "S-094",
+          "provenance_edge_id": "E-0080",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/79",
+            "section": "Define data expectations; Run; Monitor"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/maintaining-pipelines/define-data-expectations",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:05:10.090437+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-090",
+          "source_id": "S-105",
+          "provenance_edge_id": "E-0090",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/89",
+            "section": "Observability; Monitoring; Metrics; Debugging; Ontology and AIP observability"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/observability/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:05:37.577774+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-002",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I20",
+      "source": "V02",
+      "target": "V17",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Dataset retention policy",
+      "scope": "Policy statement not measured deletion",
+      "failure": "Acknowledgement completeness unknown",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-071",
+          "source_id": "S-085",
+          "provenance_edge_id": "E-0071",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/70",
+            "section": "Data Lifetime"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/data-lifetime/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:04:50.427827+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-104",
+          "source_id": "S-120",
+          "provenance_edge_id": "E-0104",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/103",
+            "section": "Retention; Policy execution; Manage retention policies"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/retention/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:06:24Z",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Initial connection timeout; one normal GET retry returned HTTP 200.; Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-021",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-04"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I21",
+      "source": "A02",
+      "target": "V18",
+      "type": "ILLUSTRATIVE",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "ILLUSTRATIVE",
+      "status": "ILLUSTRATIVE_ONLY",
+      "payload": "Fictional configuration revision",
+      "scope": "Software loop distinct from operations",
+      "failure": "Review incomplete",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-074",
+          "source_id": "S-088",
+          "provenance_edge_id": "E-0074",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/73",
+            "section": "Release management; Environment separation in DevOps and Marketplace; Global Branching vs. release management"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/devops-release-management/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:04:58.134001+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-018",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        },
+        {
+          "id": "C-019",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-10"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I22",
+      "source": "V18",
+      "target": "V19",
+      "type": "UNKNOWN",
+      "epistemic_kind": "UNKNOWN",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "UNKNOWN",
+      "payload": "Cross-product bridge unidentified",
+      "scope": "Context only; no proven direct API/transaction",
+      "failure": "Unknown",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-004",
+          "source_id": "S-052",
+          "provenance_edge_id": "E-0004",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Deployment architecture",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/3",
+            "section": "Technical overview; Hubs; Spokes"
+          },
+          "source_url": "https://www.palantir.com/docs/apollo/core/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:17 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:18.431672+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "The document explicitly describes constraint-based choices rather than one target version; exact deployment internals and rollback transaction semantics remain unknown.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-074",
+          "source_id": "S-088",
+          "provenance_edge_id": "E-0074",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/73",
+            "section": "Release management; Environment separation in DevOps and Marketplace; Global Branching vs. release management"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/devops-release-management/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:04:58.134001+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-019",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-10"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I23",
+      "source": "V19",
+      "target": "A03",
+      "type": "ILLUSTRATIVE",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "ILLUSTRATIVE",
+      "status": "ILLUSTRATIVE_ONLY",
+      "payload": "Fictional plan/report status",
+      "scope": "Scoped software-release example no actual execution",
+      "failure": "Unknown convergence",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-004",
+          "source_id": "S-052",
+          "provenance_edge_id": "E-0004",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Deployment architecture",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/3",
+            "section": "Technical overview; Hubs; Spokes"
+          },
+          "source_url": "https://www.palantir.com/docs/apollo/core/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:17 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:18.431672+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "The document explicitly describes constraint-based choices rather than one target version; exact deployment internals and rollback transaction semantics remain unknown.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-019",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-10"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I24",
+      "source": "V20",
+      "target": "A04",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Mapped source data",
+      "scope": "Source data one direction; support conditions apply",
+      "failure": "Sync failure, guarantee limited",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-005",
+          "source_id": "S-113",
+          "provenance_edge_id": "E-0005",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Civilian data interoperability",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/4",
+            "section": "Ontology peering; Object references and mappings"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/peer-manager/ontology-peering-overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:29 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:36.272550+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Does not establish offline local storage, conflict resolution or convergence algorithms.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-098",
+          "source_id": "S-114",
+          "provenance_edge_id": "E-0098",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Authorized data-sharing configuration beta",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/97",
+            "section": "Use peer profiles to streamline authorized data sharing across peer connections; Key concepts"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/peer-manager/peer-profiles",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "beta",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:29 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:36.161089+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Public configuration abstraction, not proof of actual private deployment or network architecture. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-020",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        },
+        {
+          "id": "C-023",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-09"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I25",
+      "source": "V20",
+      "target": "A04",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Configured action-data synchronization",
+      "scope": "Potential bidirectional exchange; eventual consistency scoped to action data",
+      "failure": "Retry until acknowledgement per doc, conflict rule unknown",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-005",
+          "source_id": "S-113",
+          "provenance_edge_id": "E-0005",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Civilian data interoperability",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/4",
+            "section": "Ontology peering; Object references and mappings"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/peer-manager/ontology-peering-overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:29 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:36.272550+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Does not establish offline local storage, conflict resolution or convergence algorithms.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-098",
+          "source_id": "S-114",
+          "provenance_edge_id": "E-0098",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Authorized data-sharing configuration beta",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/97",
+            "section": "Use peer profiles to streamline authorized data sharing across peer connections; Key concepts"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/peer-manager/peer-profiles",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "beta",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:29 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:36.161089+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Public configuration abstraction, not proof of actual private deployment or network architecture. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-020",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        },
+        {
+          "id": "C-023",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-09"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I26",
+      "source": "A04",
+      "target": "V20",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Configured incoming action data",
+      "scope": "Only where bidirectional action peering configured",
+      "failure": "Same scoped limits",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-005",
+          "source_id": "S-113",
+          "provenance_edge_id": "E-0005",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Civilian data interoperability",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/4",
+            "section": "Ontology peering; Object references and mappings"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/peer-manager/ontology-peering-overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:29 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:36.272550+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Does not establish offline local storage, conflict resolution or convergence algorithms.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-020",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        },
+        {
+          "id": "C-023",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-09"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I27",
+      "source": "V21",
+      "target": "V04",
+      "type": "BOUNDED_RECONSTRUCTION",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "HYPOTHESIS",
+      "payload": "Local object subset on reconnect",
+      "scope": "Not equivalent to cross-enrollment peer interface",
+      "failure": "Merge rule unknown",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-073",
+          "source_id": "S-087",
+          "provenance_edge_id": "E-0073",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/72",
+            "section": "Create an offline-capable application with the embedded Ontology; Use the application offline; Enable peering (optional)"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/developer-console/create-embedded-ontology-application",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:04:58.107229+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-020",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-09"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I28",
+      "source": "V24",
+      "target": "V06",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Object set subscription/update",
+      "scope": "Subscription contract only, not durable global log",
+      "failure": "Refresh/partial notifications possible",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-095",
+          "source_id": "S-110",
+          "provenance_edge_id": "E-0095",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "SDK/API version 2 object-set subscriptions",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/94",
+            "section": "Endpoint; Message format; Managing subscriptions; Object set updates"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/ontology-sdk/websocket-subscriptions",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "v2 WebSocket API",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:28 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:27.490611+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "No connected instance, live WebSocket test or hidden delivery guarantee. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-012",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-08"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I29",
+      "source": "V23",
+      "target": "V10",
+      "type": "BOUNDED_RECONSTRUCTION",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "HYPOTHESIS",
+      "payload": "Evaluation or hypothetical context",
+      "scope": "Configured assessment, not proven production evaluator",
+      "failure": "Coverage and accuracy unknown",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-044",
+          "source_id": "S-057",
+          "provenance_edge_id": "E-0044",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "AIP Evals",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/43",
+            "section": "Core concepts"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/aip-evals/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:19 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:29.176741+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "The documentation describes tooling, not independently measured evaluation accuracy. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-096",
+          "source_id": "S-111",
+          "provenance_edge_id": "E-0096",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Scenario API beta",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/95",
+            "section": "Common use cases; Time to live; Auto-rebasing; Global Branching vs. Ontology scenarios"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/ontology/overview-ontology-scenario",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "beta",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:28 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:27.610821+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Explicitly not evidence of MVCC snapshots or a historical time-travel facility. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-015",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I30",
+      "source": "V06",
+      "target": "A01",
+      "type": "ILLUSTRATIVE",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "ILLUSTRATIVE",
+      "status": "ILLUSTRATIVE_ONLY",
+      "payload": "Fictional inventory query result",
+      "scope": "Sample only",
+      "failure": "Missing data shown unknown",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-091",
+          "source_id": "S-106",
+          "provenance_edge_id": "E-0091",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/90",
+            "section": "Query execution strategies; Execution strategy comparison; Pagination and memory limits"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/ontologies/oss-limitations",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv2 and/or explicitly scoped legacy OSv1 discussion; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:37.657307+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-001",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I31",
+      "source": "A01",
+      "target": "V07",
+      "type": "ILLUSTRATIVE",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "ILLUSTRATIVE",
+      "status": "ILLUSTRATIVE_ONLY",
+      "payload": "Human reviewed sample stock request",
+      "scope": "No external effect or production action",
+      "failure": "Not approved; no request",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-001",
+          "source_id": "S-061",
+          "provenance_edge_id": "E-0001",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Civilian Ontology model",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/0",
+            "section": "How the Ontology models decisions; The Ontology Language, Ontology Engine, and Ontology Toolchain"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/architecture-center/ontology-system",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:23 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:43.211072+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Describes published architecture concepts, not private component topology or proof of a universal transaction domain.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-084",
+          "source_id": "S-098",
+          "provenance_edge_id": "E-0084",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/83",
+            "section": "Permanent breaking changes; Actions and edits; Changelog and incremental updates"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/object-backend/object-storage-v2-breaking-changes",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "OSv1/OSv2 comparison; page date not stated.",
+            "retrieved_at": "2026-12-27T14:05:22.552132+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-001",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        },
+        {
+          "id": "C-017",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I32",
+      "source": "V20",
+      "target": "V13",
+      "type": "BOUNDED_RECONSTRUCTION",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "HYPOTHESIS",
+      "payload": "Possible configured update-driven automation",
+      "scope": "Not universal; duplicates possible",
+      "failure": "Unintended effects can occur",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-005",
+          "source_id": "S-113",
+          "provenance_edge_id": "E-0005",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Civilian data interoperability",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/4",
+            "section": "Ontology peering; Object references and mappings"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/peer-manager/ontology-peering-overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:29 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:36.272550+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Does not establish offline local storage, conflict resolution or convergence algorithms.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-053",
+          "source_id": "S-067",
+          "provenance_edge_id": "E-0053",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Automation effects",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/52",
+            "section": "Logic function; Execution mode"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/automate/effect-logic",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:23 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:04:54.673250+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "No evidence of hidden commit protocol or atomicity across arbitrary effects. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-020",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        },
+        {
+          "id": "C-023",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-04"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I33",
+      "source": "V25",
+      "target": "V04",
+      "type": "BOUNDED_RECONSTRUCTION",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "HYPOTHESIS",
+      "payload": "Typed identifier or mapped reference",
+      "scope": "No real-world identity matching guarantee",
+      "failure": "Ambiguous or unmatched reference",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-009",
+          "source_id": "S-014",
+          "provenance_edge_id": "E-0009",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Public TypeScript client contract and added tests; tests were not run.",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/8",
+            "section": "packages/api/src/aggregate/WhereClause.ts: WhereClause; packages/client/src/objectSet/ObjectSet.test.ts: new interface test"
+          },
+          "source_url": "https://github.com/palantir/osdk-ts/commit/1aff7f421d982948f08eb265462b4b4cd8ce3cd4",
+          "time": {
+            "date_publication": null,
+            "published_or_version": "2026-08-18T20:46:12Z",
+            "retrieved_at": "2026-12-27T14:05:13.309Z",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "PRE_CUTOFF_PUBLICATION_OR_GIT_REVISION"
+          },
+          "source_limit": "Connector does not expose raw HTTP status or byte-identical raw body. Commit SHA is an immutable locator, not a SHA256 of normalized connector result. Public artifact only; no live deployment validation.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-005",
+          "source_id": "S-113",
+          "provenance_edge_id": "E-0005",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PUBLISHED_CONTRACT_OBSERVED",
+          "scope": "Civilian data interoperability",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/4",
+            "section": "Ontology peering; Object references and mappings"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/peer-manager/ontology-peering-overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:29 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:36.272550+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Does not establish offline local storage, conflict resolution or convergence algorithms.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-005",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-11"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I34",
+      "source": "V26",
+      "target": "V10",
+      "type": "BOUNDED_RECONSTRUCTION",
+      "epistemic_kind": "RECONSTRUCTION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "status": "HYPOTHESIS",
+      "payload": "Candidate configured model asset",
+      "scope": "No proven universal route or fallback",
+      "failure": "Model availability unknown",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-083",
+          "source_id": "S-097",
+          "provenance_edge_id": "E-0083",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/82",
+            "section": "Model Studio; Features; Workflow"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/model-studio",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:05:14.911298+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-060",
+          "source_id": "S-074",
+          "provenance_edge_id": "E-0060",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Chatbot product naming",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/59",
+            "section": "AIP Chatbot Studio"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/chatbot-studio/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:24 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:08.414435+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current nomenclature may postdate the historical cutoff; no historical rename date stated. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-024",
+          "status": "UNKNOWN",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-06"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I35",
+      "source": "V27",
+      "target": "V18",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Versioned resource packaging",
+      "scope": "Supported Foundry tooling only",
+      "failure": "Unsupported resource",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-064",
+          "source_id": "S-078",
+          "provenance_edge_id": "E-0064",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Development workspaces",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/63",
+            "section": "Key features"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/code-workspaces",
+          "time": {
+            "date_publication": null,
+            "published_or_version": {
+              "publication_date": null,
+              "version": "not stated",
+              "response_last_modified": "Thu, 17 Dec 2026 19:24:24 GMT",
+              "date_limitation": "HTTP Last-Modified is delivery metadata, not publication date or historical version."
+            },
+            "retrieved_at": "2026-12-27T14:05:14.470309+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Product capabilities only, not a private infrastructure map. Current snapshot observed 2026-12-27; applicability before 2026-08-23 not established.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-075",
+          "source_id": "S-089",
+          "provenance_edge_id": "E-0075",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/74",
+            "section": "Foundry DevOps; Marketplace"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/devops/overview",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:05:01.699865+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-018",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [
+        "U-12"
+      ],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    },
+    {
+      "id": "I36",
+      "source": "V28",
+      "target": "V15",
+      "type": "DOCUMENTED_CONTRACT",
+      "epistemic_kind": "FACT",
+      "origin": "VENDOR_PUBLIC",
+      "status": "DOCUMENT_DESCRIPTION_ONLY",
+      "payload": "Project access boundary",
+      "scope": "Discretionary grants and mandatory controls distinct",
+      "failure": "Role not sufficient for access",
+      "transaction_boundary": "UNKNOWN",
+      "evidence": [
+        {
+          "observation_id": "O-077",
+          "source_id": "S-091",
+          "provenance_edge_id": "E-0077",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/76",
+            "section": "Resources; Projects"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/getting-started/projects-and-resources",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:05:02.012064+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        },
+        {
+          "observation_id": "O-106",
+          "source_id": "S-122",
+          "provenance_edge_id": "E-0106",
+          "root_id": "ROOT-PALANTIR",
+          "review_state": "PROPOSED_SOURCE_OBSERVATION",
+          "scope": "Civilian/general enterprise data systems; published contract only",
+          "locator": {
+            "path": "evidence/observations.json",
+            "json_pointer": "/observations/105",
+            "section": "Projects and roles; Projects and resources; Roles"
+          },
+          "source_url": "https://www.palantir.com/docs/foundry/security/projects-and-roles",
+          "time": {
+            "date_publication": null,
+            "published_or_version": null,
+            "retrieved_at": "2026-12-27T14:05:55.540070+00:00",
+            "date_retrieved": "2026-12-27",
+            "valid_from": null,
+            "valid_to": null,
+            "historical_relation": "NOT_PINNED_TO_HISTORICAL_CUTOFF"
+          },
+          "source_limit": "Current retrieved documentation; absent dated archival snapshot does not establish content as of 2026-08-23.; Vendor-authored evidence shares the same root; no independent implementation validation.; No publication/update date found in inspected metadata or documentation body; not inferred from retrieval.",
+          "relation": "DOCUMENT_DESCRIPTION_ONLY"
+        }
+      ],
+      "claim_refs": [
+        {
+          "id": "C-017",
+          "status": "HYPOTHESIS",
+          "association": "CONTEXT_ONLY"
+        }
+      ],
+      "unknown_refs": [],
+      "source_snapshot_date": "2026-12-27",
+      "historical_cutoff": "2026-08-23",
+      "deployment_valid_from": null,
+      "deployment_valid_to": null,
+      "deployment_version": null,
+      "physical_topology": "UNKNOWN",
+      "vendor_implementation_status": "UNKNOWN",
+      "evidence_effect": "NONE_AUTOMATIC"
+    }
+  ]
+}

@@ -12,6 +12,8 @@
 | research | Mathematical justification, model source, prior replay, scope limits | [Research index](../research/README.md), [foundations](../research/FOUNDATIONS.md), [reproduction](../research/REPRODUCTION.md) |
 | scripts | Reproducible validation and diagram generation | [Investigation validator](../scripts/validate-investigation.py), [Atlas generator](../scripts/generate-atlas.py), [Atlas validator](../scripts/validate-atlas.py) |
 
+[System decomposition, typed interface matrix and opaque boundaries](../reconstruction/system/README.md) (1.6).
+
 ## Independent reference design: deep reading
 
 The architecture index is the comprehensive map of the legacy normative design corpus. Its owner/contract terminology is internal to that proposed design. For public statements about Palantir, prefer the observation and claim registers.
