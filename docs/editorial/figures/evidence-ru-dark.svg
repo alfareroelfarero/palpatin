@@ -1,33 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="597" viewBox="0 0 1200 597" role="img" aria-labelledby="title description"><title id="title">EWTAR / Границы свидетельств</title><desc id="description">Публичные источники устанавливают контракты; механизмы остаются гипотезами при отсутствии различающих данных. Собственный проект — отдельная ветвь.</desc>
-<rect x="1" y="1" width="1198" height="595" rx="16" fill="#0C121A" stroke="#394857"/>
-<text x="42" y="43" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#77BEFF" font-weight="700" text-anchor="start">03 / EWTAR</text>
-<text x="42" y="91" font-family="Arial, Liberation Sans, sans-serif" font-size="37" fill="#F3F6FB" font-weight="700" text-anchor="start">Как мы реконструируем без выдумок</text>
-<text x="42" y="127" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Пример: C-009, смена индекса.</text>
-<rect x="42" y="166" width="520" height="148" rx="8" fill="#14202C" stroke="#394857"/>
-<rect x="43" y="167" width="6" height="146" rx="2" fill="#77BEFF" stroke="#77BEFF"/>
-<text x="64" y="197" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">01 / ИСТОЧНИК</text>
-<text x="64" y="236" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Публичный контракт</text>
-<text x="64" y="267" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">O-002: координация индексации</text>
-<rect x="638" y="166" width="520" height="148" rx="8" fill="#14202C" stroke="#394857"/>
-<rect x="639" y="167" width="6" height="146" rx="2" fill="#FFBF70" stroke="#FFBF70"/>
-<text x="660" y="197" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#FFBF70" font-weight="700" text-anchor="start">02 / АЛЬТЕРНАТИВЫ</text>
-<text x="660" y="236" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Конкурирующие механизмы</text>
-<text x="660" y="267" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Атомарная, двойная, поэтапная</text>
-<path d="M562 240L636 240" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M625.6 246.0L636 240L625.6 234.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="638" y="350" width="520" height="148" rx="8" fill="#14202C" stroke="#394857"/>
-<rect x="639" y="351" width="6" height="146" rx="2" fill="#FFBF70" stroke="#FFBF70"/>
-<text x="660" y="381" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#FFBF70" font-weight="700" text-anchor="start">03 / ОБОСНОВАНИЕ</text>
-<text x="660" y="420" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Неподтверждённая гипотеза</text>
-<text x="660" y="451" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Нет различающих свидетельств</text>
-<path d="M898 314L898 348" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M892.0 337.6L898 348L904.0 337.6" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="42" y="350" width="520" height="148" rx="8" fill="#14202C" stroke="#394857"/>
-<rect x="43" y="351" width="6" height="146" rx="2" fill="#71DDBF" stroke="#71DDBF"/>
-<text x="64" y="381" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#71DDBF" font-weight="700" text-anchor="start">04 / СВОЙ ПРОЕКТ</text>
-<text x="64" y="420" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Проверить свою модель</text>
-<text x="64" y="451" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Явные допущения и повтор расчёта</text>
-<path d="M638 424L564 424" fill="none" stroke="#71DDBF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M574.4 418.0L564 424L574.4 430.0" fill="none" stroke="#71DDBF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="42" y="548" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#ACBCCC" font-weight="700" text-anchor="start">Совместимость ≠ подтверждение. Результат модели ≠ реализация вендора.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="858" viewBox="0 0 1200 858" role="img" aria-labelledby="title description"><title id="title">EWTAR / Две независимые линии работы</title><desc id="description">Публичные источники и гипотезы на одной линии; собственные допущения и локальные модели на другой. Модели не доказывают механизм вендора.</desc>
+<rect x="1" y="1" width="1198" height="856" rx="16" fill="#0C121A" stroke="#394857"/>
+<text x="42" y="43" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#77BEFF" font-weight="700" text-anchor="start">05 / EWTAR</text>
+<text x="42" y="91" font-family="Arial, Liberation Sans, sans-serif" font-size="37" fill="#F3F6FB" font-weight="700" text-anchor="start">От свидетельств к результатам</text>
+<text x="42" y="127" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Публичная реконструкция и собственная разработка разделены; доказательной стрелки между ними нет.</text>
+<rect x="42" y="158" width="1116" height="56" rx="8" fill="#14202C" stroke="#394857"/>
+<text x="62" y="194" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#77BEFF" font-weight="700" text-anchor="start">ПУБЛИЧНЫЕ СВИДЕТЕЛЬСТВА И РЕКОНСТРУКЦИЯ</text>
+<rect x="42" y="240" width="348" height="155" rx="8" fill="#14202C" stroke="#394857"/>
+<rect x="43" y="241" width="6" height="153" rx="2" fill="#77BEFF" stroke="#77BEFF"/>
+<text x="64" y="271" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">129 / УКАЗАТЕЛЕЙ</text>
+<text x="64" y="310" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Источники</text>
+<text x="64" y="341" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Происхождение, дата, рамки</text>
+<rect x="426" y="240" width="348" height="155" rx="8" fill="#14202C" stroke="#394857"/>
+<rect x="427" y="241" width="6" height="153" rx="2" fill="#77BEFF" stroke="#77BEFF"/>
+<text x="448" y="271" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">112 / НАБЛЮДЕНИЙ</text>
+<text x="448" y="310" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Статусы проверки</text>
+<text x="448" y="341" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">5 проверено, 107 предложено</text>
+<rect x="810" y="240" width="348" height="155" rx="8" fill="#14202C" stroke="#394857"/>
+<rect x="811" y="241" width="6" height="153" rx="2" fill="#FFBF70" stroke="#FFBF70"/>
+<text x="832" y="271" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#FFBF70" font-weight="700" text-anchor="start">24 / УТВЕРЖДЕНИЯ</text>
+<text x="832" y="310" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Утверждения</text>
+<text x="832" y="341" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">22 гипотезы, 2 неизвестных</text>
+<path d="M390 315L424 315" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M413.6 321.0L424 315L413.6 309.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M774 315H808" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="42" y="435" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="400" text-anchor="start">120/129 указателей имеют общий корень; скрытые механизмы не подтверждены.</text>
+<rect x="42" y="465" width="1116" height="56" rx="8" fill="#14202C" stroke="#394857"/>
+<text x="62" y="501" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#71DDBF" font-weight="700" text-anchor="start">НЕЗАВИСИМЫЙ СОБСТВЕННЫЙ ПРОЕКТ И ЛОКАЛЬНЫЕ МОДЕЛИ</text>
+<rect x="42" y="548" width="348" height="155" rx="8" fill="#14202C" stroke="#394857"/>
+<rect x="43" y="549" width="6" height="153" rx="2" fill="#71DDBF" stroke="#71DDBF"/>
+<text x="64" y="579" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#71DDBF" font-weight="700" text-anchor="start">OWN DESIGN / SPEC</text>
+<text x="64" y="618" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Правила проекта</text>
+<text x="64" y="649" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Явные допущения</text>
+<rect x="426" y="548" width="348" height="155" rx="8" fill="#14202C" stroke="#394857"/>
+<rect x="427" y="549" width="6" height="153" rx="2" fill="#71DDBF" stroke="#71DDBF"/>
+<text x="448" y="579" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#71DDBF" font-weight="700" text-anchor="start">17 / МОДЕЛЕЙ</text>
+<text x="448" y="618" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Повтор расчёта</text>
+<text x="448" y="649" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Ограниченные тесты</text>
+<rect x="810" y="548" width="348" height="155" rx="8" fill="#14202C" stroke="#394857"/>
+<rect x="811" y="549" width="6" height="153" rx="2" fill="#71DDBF" stroke="#71DDBF"/>
+<text x="832" y="579" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#71DDBF" font-weight="700" text-anchor="start">LOCAL / 18</text>
+<text x="832" y="618" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="start">Условная трасса</text>
+<text x="832" y="649" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Нет внешних записей</text>
+<path d="M390 623L424 623" fill="none" stroke="#71DDBF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M413.6 629.0L424 623L413.6 617.0" fill="none" stroke="#71DDBF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="792" y="628" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#71DDBF" font-weight="700" text-anchor="middle">+</text>
+<text x="42" y="748" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#F3F6FB" font-weight="700" text-anchor="start">Пять видов знания (не лестница доказательств):</text>
+<rect x="42" y="773" width="207" height="54" rx="6" fill="#14202C" stroke="#394857"/>
+<text x="146" y="807" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="700" text-anchor="middle">Факт</text>
+<rect x="265" y="773" width="207" height="54" rx="6" fill="#14202C" stroke="#394857"/>
+<text x="369" y="807" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="700" text-anchor="middle">След</text>
+<rect x="488" y="773" width="207" height="54" rx="6" fill="#14202C" stroke="#394857"/>
+<text x="592" y="807" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="700" text-anchor="middle">Реконструкция</text>
+<rect x="711" y="773" width="207" height="54" rx="6" fill="#14202C" stroke="#394857"/>
+<text x="815" y="807" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="700" text-anchor="middle">Гипотеза</text>
+<rect x="934" y="773" width="207" height="54" rx="6" fill="#14202C" stroke="#394857"/>
+<text x="1038" y="807" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="700" text-anchor="middle">Неизвестно</text>
 </svg>

@@ -22,18 +22,18 @@
       "id": "B01",
       "heading_en": "PALPATINE — architecture research",
       "heading_ru": "PALPATINE — исследование архитектуры",
-      "en": "**An independent research project on turning data into accountable decisions.** We investigate the documented architecture of Foundry, AIP and Apollo, then build our own explicit reference design for a system that connects data, reasoning, authorization, execution and feedback.\n\nIt delivers three things: a source-linked reconstruction, a mathematical method for testing explanations (EWTAR), and executable local models. It is not a Palantir clone or production platform.\n\n**{{sources}} public pointers · {{components}} logical capabilities · {{models}} replayable models · {{trace_steps}} agent steps**",
-      "ru": "**Независимое исследование того, как данные превращаются в проверяемые решения.** Мы изучаем публично описанную архитектуру Foundry, AIP и Apollo, а затем строим собственную явно описанную архитектуру, связывающую данные, рассуждение, полномочия, исполнение и обратную связь.\n\nТри результата: реконструкция со ссылками на источники, математический метод проверки объяснений (EWTAR) и исполняемые локальные модели. Это не копия Palantir и не готовая промышленная платформа.\n\n**{{sources}} указателей на источники · {{components}} логических возможностей · {{models}} воспроизводимых моделей · {{trace_steps}} шагов агента**",
+      "en": "**What can we legitimately learn about a closed architecture from public contracts?** PALPATINE is an independent investigation of Foundry, AIP and Apollo, with a separate technology-neutral reference design and bounded executable models.\n\n- **Investigated:** {{sources}} public-source references; {{components}} described logical capabilities.\n- **Designed:** our own five-block reference architecture and proposed contracts.\n- **Executed:** {{models}} bounded mathematical models and an {{trace_steps}}-transition normal local simulation.\n\nThe three maps below separate these results. No proprietary implementation, production platform, or vendor performance is claimed.",
+      "ru": "**Что можно обоснованно узнать о закрытой архитектуре из публичных контрактов?** PALPATINE — независимое исследование Foundry, AIP и Apollo, отдельный технологически нейтральный проект и ограниченные исполняемые модели.\n\n- **Исследовали:** {{sources}} указателей на публичные источники, {{components}} описанных логических возможностей.\n- **Спроектировали:** собственную пятиблочную архитектуру и предложенные контракты.\n- **Выполнили:** {{models}} конечных математических моделей и {{trace_steps}} переходов штатной локальной симуляции.\n\nСледующие карты разделяют эти результаты. Реализация закрытой системы, промышленная платформа и производительность вендора не заявлены.",
       "links": [
         {
           "path": "RELEASE.md",
-          "en": "Release and scope",
+          "en": "Edition & scope",
           "ru": "Версия и границы"
         },
         {
-          "path": "docs/REPOSITORY_MAP.md",
-          "en": "Repository map",
-          "ru": "Карта репозитория"
+          "path": "docs/monograph/README.md",
+          "en": "Scientific manuscript",
+          "ru": "Научная рукопись"
         }
       ],
       "fact_ids": [
@@ -46,8 +46,8 @@
       "id": "B02",
       "heading_en": "Research scope",
       "heading_ru": "Границы исследования",
-      "en": "**{{sources}} source pointers · {{observations}} scoped observations · {{reviewed}} reviewed · {{proposed}} proposed.** The original index contained {{baseline_sources}} pointers. The historical cutoff is {{cutoff}}; the later public review is dated {{review_date}}. A publication date is not a deployment date.\n\nFive kinds of knowledge: **fact / indirect trace / reconstruction / hypothesis / unknown**. Source origin, review status and independent design are recorded separately. The deep documentation offers {{reader_levels}} reader levels.",
-      "ru": "**{{sources}} указателей на источники · {{observations}} наблюдений · {{reviewed}} проверенных · {{proposed}} предложенных.** Исходный индекс включал {{baseline_sources}} указателей. Исторический срез: {{cutoff}}, более поздняя проверка: {{review_date}}. Дата публикации не доказывает дату развёртывания.\n\nПять видов знания: **факт / косвенный след / реконструкция / гипотеза / неизвестное**. Происхождение, статус проверки и собственная разработка учитываются отдельно. Подробная документация содержит {{reader_levels}} уровней чтения.",
+      "en": "**{{sources}} source pointers · {{observations}} scoped observations · {{reviewed}} reviewed · {{proposed}} proposed.** The original index contained {{baseline_sources}} pointers. 120 of 129 share a conservative vendor root; reviewed descriptions are not independent confirmations of mechanisms.\n\nThe historical cutoff is {{cutoff}}; the later public review is dated {{review_date}}, not proof of deployment at the cutoff. Five epistemic kinds are distinct from origin and review status. The deep documentation offers {{reader_levels}} reader levels.",
+      "ru": "**{{sources}} указателей на источники · {{observations}} наблюдений · {{reviewed}} проверенных · {{proposed}} предложенных.** Исходный индекс включал {{baseline_sources}} указателей. 120 из 129 имеют общий консервативный корень вендора; проверенные описания не являются независимыми подтверждениями механизмов.\n\nИсторический срез: {{cutoff}}, более поздняя проверка: {{review_date}}; это не доказательство развёртывания на дату среза. Пять видов знания отличаются от происхождения и статуса проверки. Подробная документация содержит {{reader_levels}} уровней чтения.",
       "links": [
         {
           "path": "methodology/PROTOCOL.md",
@@ -77,18 +77,23 @@
       "id": "B03",
       "heading_en": "What system are we studying?",
       "heading_ru": "Какую систему мы изучаем?",
-      "en": "| Public capability | What it does |\n|---|---|\n| Foundry + Ontology | Connects data to operational objects, relations and action contracts. |\n| AIP | Describes configured agents and tools acting on scoped context. |\n| Apollo | Describes software delivery through plans, constraints and reported state. |\n\nThese are public interface descriptions. Their private implementations remain inaccessible.",
-      "ru": "| Публично описанная возможность | Что она делает |\n|---|---|\n| Foundry + Ontology | Связывает данные с операционными объектами, отношениями и контрактами действий. |\n| AIP | Описывает настроенных агентов и инструменты, работающие с разрешённым контекстом. |\n| Apollo | Описывает поставку ПО через планы, ограничения и заявленное состояние. |\n\nЭто описания публичных интерфейсов. Их закрытая реализация нам недоступна.",
+      "en": "### Public capability reconstruction, not physical topology\n\nFoundry documents data, transformation, Ontology objects and actions; AIP describes configured agents and tools; Apollo documents software delivery with plans, constraints and reported state. The map shows a possible composition of **selected exact catalogue relations**, not an observed internal sequence. The next plate shows every capability in the six reconstructed groups.\n\n**{{components}} logical capability cards · {{interfaces}} typed relations · {{groups}} groups · {{opaque}} opaque boundaries.** Blue D = documented description only; amber H = bounded reconstruction/hypothesis; green I = illustrative; U = unknown. Public descriptions do not establish deployment or hidden implementation.",
+      "ru": "### Реконструкция публичных возможностей, не физическая топология\n\nFoundry документирует данные, преобразования, объекты и действия онтологии; AIP описывает настроенных агентов и инструменты; Apollo — поставку ПО через планы, ограничения и заявленное состояние. На схеме — возможная композиция **точных выбранных связей каталога**, а не перехваченная внутренняя последовательность. Вторая карта показывает все возможности в шести реконструированных группах.\n\n**{{components}} карточек логических возможностей · {{interfaces}} типизированных связей · {{groups}} групп · {{opaque}} непрозрачных границ.** Синий D — только описание контракта; янтарный H — ограниченная реконструкция/гипотеза; зелёный I — иллюстрация; U — неизвестно. Публичное описание не доказывает развёртывание или скрытую реализацию.",
       "links": [
         {
-          "path": "docs/EVIDENCE_MAP.md#public-observations",
-          "en": "Reviewed public observations",
-          "ru": "Проверенные публичные наблюдения"
+          "path": "reconstruction/system/component_catalog.md",
+          "en": "All 28 capability cards",
+          "ru": "Все 28 карточек возможностей"
         },
         {
-          "path": "docs/ATLAS.md#01--system-map",
-          "en": "Publicly grounded system map",
-          "ru": "Карта системы по публичным данным"
+          "path": "reconstruction/system/interface_matrix.md",
+          "en": "Payload and scope of all 36 interfaces",
+          "ru": "Данные и границы всех 36 связей"
+        },
+        {
+          "path": "reconstruction/system/reference_design_boundary.md",
+          "en": "Boundary of own design",
+          "ru": "Граница нашего проекта"
         }
       ],
       "fact_ids": [
@@ -129,23 +134,23 @@
       "id": "B05",
       "heading_en": "Architecture",
       "heading_ru": "Архитектура",
-      "en": "The proposed system has four views over shared information: **ownership → objects/actions → dependencies → execution/outcomes**. Each view answers a different question: who controls the record, what it means, what depends on it, and whether an action changed anything.\n\nThe research catalogue describes {{components}} logical capabilities, {{interfaces}} typed interfaces, {{groups}} groups and {{opaque}} opaque boundaries. Those are analytical components, not deployed services.\n\n| Recovered functional group | What it covers |\n|---|---|\n| G01 · Connectivity & computation | Connectors, datasets, pipelines, streams, resource allocation, transport interfaces |\n| G02 · Ontology | Metadata, index coordination, objects/queries, actions, backend generation, identity mapping |\n| G03 · AI & workflows | Configured assistants, retrieval/context, tools, automation, evaluation, model development |\n| G04 · Governance | Federation, authorization, lineage, retention/recovery, resource catalog |\n| G05 · Delivery | Release workflow, Apollo Hub/Spoke, developer tooling |\n| G06 · Sharing | Ontology peering and embedded/offline views |\n\n**What we actually authored:** a technology-neutral reference design and contracts, executable finite models, a deterministic agent simulator and evidence-validation tools. The complete system is a design, not an installed service.",
-      "ru": "У предлагаемой системы четыре представления общей информации: **владение → объекты и действия → зависимости → исполнение и результаты**. Они отвечают на разные вопросы: кто управляет записью, что она означает, что от неё зависит и изменило ли действие что-либо.\n\nКаталог исследования содержит {{components}} логических возможностей, {{interfaces}} типизированных интерфейсов, {{groups}} групп и {{opaque}} непрозрачных границ. Это аналитические компоненты, а не развёрнутые сервисы.\n\n| Реконструированная функциональная группа | Что охватывает |\n|---|---|\n| G01 · Данные и вычисления | Подключения, наборы данных, конвейеры, потоки, выделение ресурсов, транспортные интерфейсы |\n| G02 · Онтология | Метаданные, координация индексации, объекты и запросы, действия, генерации backend, идентичность объектов |\n| G03 · ИИ и процессы | Настроенные ассистенты, поиск и контекст, инструменты, автоматизация, оценка, разработка моделей |\n| G04 · Управление | Федерация идентичности, авторизация, происхождение данных, хранение и восстановление, каталог ресурсов |\n| G05 · Поставка | Выпуск ресурсов, Apollo Hub/Spoke, инструменты разработчика |\n| G06 · Обмен | Связь онтологий, встроенные и офлайн-представления |\n\n**Что мы действительно создали:** технологически нейтральную референсную архитектуру с контрактами, исполняемые конечные модели, детерминированный симулятор агента и инструменты проверки свидетельств. Полная система пока является проектом, а не установленным сервисом.",
+      "en": "**Our design is separate from the public reconstruction.** Five logical blocks (Interface/Product, Knowledge, Intelligence, Execution, Control/Assurance) organize 14 design planes. A model provider receives scoped context and returns a candidate; it cannot grant authority or write canonical state. Control, evidence and ownership apply across the blocks.\n\nFour logical read perspectives over related information are **parallel**, not four databases: resources/ownership, objects/actions, dependencies/lineage, execution/outcomes.\n\n| Status | What exists |\n|---|---|\n| SPECIFIED | Independent reference design, logical APIs, 67 proposed subject contracts and seven obligation families. |\n| EXECUTED LOCALLY | Finite model checks and a fixed synthetic scenario with arithmetic and a mock ledger. |\n| NOT IMPLEMENTED | Full platform, LLM runtime, production storage/security, proposed V0 advisory slice. |\n\nThe five-block map is a normative design, not the physical topology of Palantir or a deployed service.",
+      "ru": "**Собственный проект отделён от публичной реконструкции.** Пять логических блоков (интерфейс и продукт, знание, интеллект, исполнение, контроль и проверка) организуют 14 проектных плоскостей. Внешняя модель получает разрешённый контекст и возвращает возможный ответ; она не выдаёт полномочия и не пишет в каноническое состояние. Контроль, свидетельства и владение действуют сквозным образом.\n\nЧетыре логических представления общей информации **параллельны**, это не четыре базы: ресурсы/владение, объекты/действия, зависимости/происхождение, исполнение/исходы.\n\n| Статус | Что существует |\n|---|---|\n| СПЕЦИФИЦИРОВАНО | Независимый проект, логические API, 67 предложенных предметных контрактов и семь семейств обязательств. |\n| ВЫПОЛНЕНО ЛОКАЛЬНО | Конечные проверки моделей и фиксированный условный сценарий с арифметикой и условным журналом. |\n| НЕ РЕАЛИЗОВАНО | Полная платформа, LLM-runtime, промышленное хранилище/безопасность, предложенный консультативный срез V0. |\n\nПятиблочная карта — нормативный проект, не физическая топология Palantir и не развёрнутый сервис.",
       "links": [
         {
-          "path": "reconstruction/system/README.md",
-          "en": "Logical system decomposition",
-          "ru": "Логическая декомпозиция системы"
-        },
-        {
           "path": "ARCHITECTURE.md",
-          "en": "Independent reference architecture",
-          "ru": "Собственная референсная архитектура"
+          "en": "Five blocks and 14 planes",
+          "ru": "Пять блоков и 14 плоскостей"
         },
         {
-          "path": "docs/visual-atlas/README.md",
-          "en": "Scientific visual atlas",
-          "ru": "Научный визуальный атлас"
+          "path": "specs/README.md",
+          "en": "Proposed contracts",
+          "ru": "Предложенные контракты"
+        },
+        {
+          "path": "architecture/implementation/v0-profile.md",
+          "en": "V0 profile (not implemented)",
+          "ru": "Профиль V0 (не реализован)"
         }
       ],
       "fact_ids": [
@@ -158,18 +163,23 @@
       "id": "B06",
       "heading_en": "The complete agent lifecycle",
       "heading_ru": "Полный жизненный цикл агента",
-      "en": "The entire local chain has {{trace_steps}} steps. Each entry below is a real state in the **fictional simulator**, not a traced Palantir call.\n\n| Phase | From input to result |\n|---|---|\n| Read | T01 Receive intent → T02 check purpose/access → T03 read fixtures → T04 retain versions → T05 validate units and completeness. |\n| Understand | T06 link objects → T07 derive a view → T08 query → T09 compile scoped context. |\n| Decide | T10 forecast → T11 enumerate options → T12 simulate → T13 propose. |\n| Authorize | T14 separate simulated review → T15 record mock intent. |\n| Verify | T16 confirm matching mock receipt or stop with unknown → T17 evaluate → T18 retain a synthetic branch-local conclusion only. |\n\nNo real supplier, LLM invocation or canonical memory write.",
-      "ru": "В локальной цепочке {{trace_steps}} шагов. Каждый из них соответствует состоянию **условного симулятора**, а не перехваченному вызову Palantir.\n\n| Фаза | От входа к результату |\n|---|---|\n| Чтение | T01 принять задачу → T02 проверить цель и доступ → T03 прочитать входы → T04 сохранить версии → T05 проверить единицы и полноту. |\n| Понимание | T06 связать объекты → T07 построить представление → T08 запросить → T09 собрать ограниченный контекст. |\n| Решение | T10 спрогнозировать → T11 перечислить варианты → T12 смоделировать → T13 предложить. |\n| Полномочие | T14 отдельное условное согласование → T15 записать условное намерение. |\n| Проверка | T16 подтвердить совпавшее условное получение или остановиться с неизвестным результатом → T17 оценить → T18 сохранить только синтетический вывод внутри ветки. |\n\nБез реального поставщика, вызова LLM и записи в каноническую память.",
+      "en": "This is the **normal {{trace_steps}}-transition trace of the fixed local simulation**, not an implemented general agent lifecycle. Transitions 6–9 are trace labels; no ontology engine/context compiler is running.\n\n| Phase | From input to result |\n|---|---|\n| Read | T01 Receive intent → T02 check purpose/access → T03 read fixtures → T04 retain versions → T05 validate units and completeness. |\n| Trace | T06 link objects (label) → T07 view label → T08 query label → T09 local context label. |\n| Compare | T10 calculate → T11 fixed alternatives → T12 simulate → T13 propose a conditional variant. |\n| Authorize | T14 separate fictional reviewer → T15 record mock intent. |\n| Verify | T16 mock matching receipt or bounded authorized reconciliation; unresolved UNKNOWN stops → T17 evaluation trace label → T18 branch-local synthetic conclusion only. |\n\nNo real supplier, LLM invocation or canonical memory write. Missing or denied receipts may stop a run before the normal 18 transitions.",
+      "ru": "Это **{{trace_steps}} переходов штатной трассы фиксированной локальной симуляции**, а не реализация общего жизненного цикла агента. Переходы 6–9 — метки трассы; движок онтологии и контекстный компилятор не запускаются.\n\n| Фаза | От входа к результату |\n|---|---|\n| Чтение | T01 принять задачу → T02 проверить цель и доступ → T03 прочитать входы → T04 сохранить версии → T05 проверить единицы и полноту. |\n| Трасса | T06 связь объектов (метка) → T07 представление (метка) → T08 запрос (метка) → T09 локальный контекст (метка). |\n| Сравнение | T10 рассчитать → T11 фиксированные варианты → T12 смоделировать → T13 предложить условный вариант. |\n| Полномочие | T14 отдельный условный согласующий → T15 запись условного намерения. |\n| Проверка | T16 совпавшее условное подтверждение или ограниченная разрешённая сверка; неизвестный итог останавливает цепь → T17 метка оценки → T18 только синтетический вывод внутри ветки. |\n\nБез реального поставщика, LLM и записи в каноническую память. Пропущенное или запрещённое подтверждение может остановить запуск до 18 штатных переходов.",
       "links": [
         {
-          "path": "docs/agent-lifecycle/agent_lifecycle.md",
-          "en": "Full local agent lifecycle",
-          "ru": "Полный локальный цикл агента"
+          "path": "docs/agent-lifecycle/executable_subset.json",
+          "en": "Exact executable subset",
+          "ru": "Точный исполняемый срез"
         },
         {
-          "path": "docs/reader-paths/scenario_trace.json",
-          "en": "T01–T18 machine-readable trace",
-          "ru": "Машиночитаемая цепочка T01–T18"
+          "path": "docs/agent-lifecycle/agent_lifecycle.md",
+          "en": "Full trace and negative paths",
+          "ru": "Трасса и отрицательные ветви"
+        },
+        {
+          "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "en": "Recorded mock acceptance cases",
+          "ru": "Записанные проверки условного сценария"
         }
       ],
       "fact_ids": [
@@ -208,8 +218,8 @@
       "id": "B08",
       "heading_en": "Ontology: giving data meaning",
       "heading_ru": "Онтология: придание смысла данным",
-      "en": "A stock item, supplier and order become related objects with actions. The query view is not the source of truth; private storage and global transaction guarantees remain unestablished.",
-      "ru": "Товар, поставщик и заказ становятся связанными объектами с действиями. Представление для запросов не является источником истины; закрытое хранилище и глобальные транзакционные гарантии не установлены.",
+      "en": "In the synthetic fixture the plant, stock, order, demand and branch are related objects. Their links in the local trace illustrate the proposed ontology. The query view is not the source of truth; private storage and global transaction guarantees remain unestablished.",
+      "ru": "В условной фикстуре цех, запас, заказ, спрос и ветка — связанные объекты. Их связи в локальной трассе иллюстрируют проект онтологии. Представление для запросов не является источником истины; закрытое хранилище и глобальные транзакционные гарантии не установлены.",
       "links": [
         {
           "path": "architecture/semantic/ontology-engine.md",
@@ -258,8 +268,8 @@
       "id": "B10",
       "heading_en": "Execution: from proposal to receipt",
       "heading_ru": "Исполнение: от предложения до подтверждения",
-      "en": "Proposal, permission, mock intent and receipt are separate records. An unresolved receipt stops the local chain without repeating a possibly completed effect; no external exactly-once guarantee.",
-      "ru": "Предложение, разрешение, условное намерение и подтверждение — отдельные записи. Неустановленное подтверждение останавливает цепочку без повтора возможно совершённого действия; внешняя гарантия exactly-once не заявляется.",
+      "en": "Proposal, permission, mock intent and receipt are separate records. Missing receipts allow at most two scoped local status probes, not a repeat dispatch. If unresolved, stop; no external exactly-once guarantee.",
+      "ru": "Предложение, разрешение, условное намерение и подтверждение — отдельные записи. При пропаже подтверждения разрешены не более двух локальных проверок статуса, но не повтор действия. Неизвестный результат останавливает цепочку; внешняя гарантия exactly-once не заявляется.",
       "links": [
         {
           "path": "docs/visual-atlas/agent.md#a05",
@@ -332,8 +342,8 @@
       "id": "B13",
       "heading_en": "Safety and authority",
       "heading_ru": "Безопасность и полномочия",
-      "en": "The agent cannot authorize itself. Denial, stale approval and uncertain receipt stop the chain. **{{mock_passed}}/{{mock_cases}} local mock cases passed**; this is not production security certification.",
-      "ru": "Агент не может сам себе выдать полномочия. Запрет, устаревшее согласование и неопределённое подтверждение останавливают цепочку. **{{mock_passed}}/{{mock_cases}} локальных условных проверок пройдены**; это не сертификация промышленной безопасности.",
+      "en": "In the proposed design the agent cannot authorize itself; the mock uses a separate fictional reviewer. Denial, stale approval and uncertain receipt stop the chain. **{{mock_passed}}/{{mock_cases}} local mock cases passed**; this is not production security certification.",
+      "ru": "В собственном проекте агент не может сам себе выдать полномочия; в симуляции используется отдельный условный согласующий. Запрет, устаревшее согласование и неопределённое подтверждение останавливают цепочку. **{{mock_passed}}/{{mock_cases}} локальных условных проверок пройдены**; это не сертификация промышленной безопасности.",
       "links": [
         {
           "path": "docs/visual-atlas/security.md",
@@ -359,18 +369,18 @@
       "id": "B14",
       "heading_en": "EWTAR: an evidence-aware reconstruction method",
       "heading_ru": "EWTAR: метод реконструкции с учётом свидетельств",
-      "en": "EWTAR starts with a public record and its scope, separates correlated sources, constructs competing explanations and asks which observation could distinguish them. Its graph contains {{graph_nodes}} records and {{graph_edges}} directed provenance relations, not runtime network calls.\n\n**Measured control:** a packet-constrained, non-blind Marquez experiment scored {{benchmark_correct}}/{{benchmark_known}} correct in each arm, {{benchmark_abstained}} known-key abstentions per arm and {{benchmark_unresolved}} unresolved key outside correctness scoring. No measured advantage, statistical equivalence or hidden-system validation.",
-      "ru": "EWTAR начинает с публичной записи и её границ, разделяет зависимые источники, формирует конкурирующие объяснения и спрашивает, какое наблюдение могло бы их различить. В графе {{graph_nodes}} записей и {{graph_edges}} направленных связей происхождения, а не сетевых вызовов.\n\n**Результат контрольного опыта:** ограниченное пакетами данных, неслепое сравнение на Marquez дало {{benchmark_correct}}/{{benchmark_known}} правильных ответов в каждой группе, {{benchmark_abstained}} воздержаний при известном ключе и {{benchmark_unresolved}} неразрешённый ключ вне подсчёта правильности. Измеренного преимущества, статистической эквивалентности или проверки скрытой системы нет.",
+      "en": "**EWTAR — Evidence-Weighted Temporal Architectural Reconstruction.** A proposed formal protocol: record the public statement, scope, source root and time; distinguish competing explanations; ask which observation would discriminate between them. Weight is qualitative and scoped, not a probability or a percentage of confidence.\n\n{{graph_nodes}} provenance records and {{graph_edges}} directed relations track the research, not a runtime network. A model result is an independent artefact, not evidence of a vendor mechanism.\n\n| Exploratory Marquez control | Ordinary reading | EWTAR |\n|---|---:|---:|\n| Correct on {{benchmark_known}} known-key items | {{benchmark_correct}} | {{benchmark_correct}} |\n| Wrong | 0 | 0 |\n| Abstained on known keys | {{benchmark_abstained}} | {{benchmark_abstained}} |\n| Unresolved key outside correctness | {{benchmark_unresolved}} | {{benchmark_unresolved}} |\n\nThe two approaches gave identical answers. The test was packet-constrained and not blind, no live OSS runtime trial, no measured advantage or statistical equivalence.",
+      "ru": "**EWTAR — Evidence-Weighted Temporal Architectural Reconstruction:** предложенный формальный протокол реконструкции с учётом свидетельств и времени. Записать публичное утверждение, его рамки, источник и время; различить конкурирующие объяснения; спросить, какое наблюдение могло бы их различить. Вес качественный и ограниченный рамками, не вероятность или процент уверенности.\n\n{{graph_nodes}} записей происхождения и {{graph_edges}} направленных связей отслеживают исследование, а не работающую сеть. Результат собственной модели не доказывает скрытый механизм вендора.\n\n| Разведочный контроль на Marquez | Обычное чтение | EWTAR |\n|---|---:|---:|\n| Правильно из {{benchmark_known}} с известным ключом | {{benchmark_correct}} | {{benchmark_correct}} |\n| Ошибок | 0 | 0 |\n| Воздержались при известном ключе | {{benchmark_abstained}} | {{benchmark_abstained}} |\n| Неразрешённый ключ вне подсчёта правильности | {{benchmark_unresolved}} | {{benchmark_unresolved}} |\n\nОба подхода дали одинаковые ответы. Тест был ограничен пакетами сведений и неслепым, без испытания живого OSS-runtime; измеренного выигрыша или статистической эквивалентности нет.",
       "links": [
         {
           "path": "methodology/EWTAR_SPEC.md",
-          "en": "Formal EWTAR specification",
-          "ru": "Формальная спецификация EWTAR"
+          "en": "Formal specification",
+          "ru": "Формальная спецификация"
         },
         {
-          "path": "methodology/benchmark-control/README.md",
-          "en": "Exploratory external control",
-          "ru": "Разведочный внешний контроль"
+          "path": "methodology/benchmark-control/benchmark_report.md",
+          "en": "Control report",
+          "ru": "Отчёт контроля"
         }
       ],
       "fact_ids": [
@@ -421,8 +431,8 @@
       "id": "B16",
       "heading_en": "Where the evidence ends",
       "heading_ru": "Где заканчиваются свидетельства",
-      "en": "{{claims}} registered entries: {{hypotheses}} hypotheses and {{claim_unknowns}} unknown claims. For index replacement, an atomic switch, scoped dual routing and phased cutover are competing possible mechanisms, not established internals. What observation would rule each out?",
-      "ru": "{{claims}} записи: {{hypotheses}} гипотезы и {{claim_unknowns}} неизвестных утверждения. Для смены индекса атомарное переключение, ограниченная двойная маршрутизация и поэтапный переход — конкурирующие возможные механизмы, а не установленные внутренности. Какое наблюдение исключило бы каждый?",
+      "en": "{{claims}} registered entries: {{hypotheses}} hypotheses and {{claim_unknowns}} unknown claims. Example C-009: S-103 / O-002 describes coordination of indexing; atomic visibility, reader-dependent dual routing and phased cutover are possible overlapping explanations. Coexistence alone does not distinguish them. A version-scoped reader-visibility and failure contract could discriminate. The current hypothesis remains unconfirmed.",
+      "ru": "{{claims}} записи: {{hypotheses}} гипотезы и {{claim_unknowns}} утверждения со статусом UNKNOWN. Пример C-009: S-103 / O-002 описывает координацию индексации; атомарная видимость, двойная маршрутизация в зависимости от читателя и поэтапный переход — возможные пересекающиеся объяснения. Само сосуществование их не различает. Различить мог бы версионный контракт видимости для читателя и поведения при отказе. Гипотеза не подтверждена.",
       "links": [
         {
           "path": "reconstruction/CLAIMS.json",
@@ -560,7 +570,7 @@
     }
   ],
   "semantic_review": {
-    "state": "REVISED_LOCAL_PRESENTATION",
-    "method": "2026-12-29 editorial restructuring of the 20 canonical block IDs; structural parity, pinned evidence, local output and visual checks. Prior stage-13 independent review is historical, not a review of this edition."
+    "state": "REVISED_VISUAL_ARCHITECTURE_LOCAL",
+    "method": "2026-12-29 separation of public catalogue, independent own-design specification and fixed local trace; exact registry links and deterministic plates. Not independent human translation or scientific peer review."
   }
 }

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.18 — 2026-12-29 — Visual architecture atlas
+
+- Visual-first EN/RU entry: selected public logical route, 28 capabilities in six groups, 36 typed relations and separate own-design map. Four new deterministic plates in each theme/language; revised evidence and synthetic-trace plates. No canonical claim/model promotion or vendor runtime inference.
+
 ## 1.17.1 — 2026-12-29 — Editorial banner
 
 - Replaced four superseded SVG cover illustrations with two shared light/dark WebP artworks. The sculptural decision throne is a visual metaphor, not a depiction of proprietary runtime topology. Native README title; no research results or implementation claims changed.

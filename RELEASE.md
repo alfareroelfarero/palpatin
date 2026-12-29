@@ -1,6 +1,10 @@
-# PALPATINE — Public Research Edition 1.17.1 / Editorial banner
+# PALPATINE — Public Research Edition 1.18 / Visual architecture atlas
 
 **Clean source edition prepared 2026-12-29 from verified GitHub main 1.16 (17b2b22f21099f2b7150dbc08284edc71f0a4942).** Repository distribution is not an external journal publication or DOI deposit. Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
+
+## Reconstruction atlas / Визуальная реконструкция
+
+The 1.18 entry page starts from verified public source revision 1.17.1 (854f8574e74dc5ef03fb40e60b2cd489fdc3a9d5). The new four plates show the exact selected public capability relations, all 28 capability cards in six research groups, all 36 typed relations and our separately specified five-block architecture. Evidence and model tracks are separate; the local scenario is a fixed synthetic trace. All labels and counts are research scope, not production topology. No claim promotions or changes to the frozen registries/models. Stage 16 independent final scientific audit remains pending.
 
 ## Editorial banner / Шапка репозитория
 

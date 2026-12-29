@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100" role="img" aria-labelledby="title description"><title id="title">Public capability landscape</title><desc id="description">All 28 logical capabilities in six research groups, selected typed relationships. Not deployed services.</desc>
+<rect x="1" y="1" width="1198" height="1098" rx="16" fill="#F8FAFC" stroke="#B8C6D3"/>
+<text x="42" y="43" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#075EAF" font-weight="700" text-anchor="start">02 / PUBLIC RECONSTRUCTION</text>
+<text x="42" y="91" font-family="Arial, Liberation Sans, sans-serif" font-size="37" fill="#101E30" font-weight="700" text-anchor="start">What the investigation found</text>
+<text x="42" y="127" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#465B71" font-weight="400" text-anchor="start">28 capabilities · 6 groups · 36 relations · 13 opaque boundaries</text>
+<text x="42" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#075EAF" font-weight="700" text-anchor="start">D</text>
+<text x="72" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#465B71" font-weight="400" text-anchor="start">Description</text>
+<text x="324" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#9D4B0D" font-weight="700" text-anchor="start">H</text>
+<text x="354" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#465B71" font-weight="400" text-anchor="start">Hypothesis</text>
+<text x="606" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#00735C" font-weight="700" text-anchor="start">I</text>
+<text x="636" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#465B71" font-weight="400" text-anchor="start">Illustration</text>
+<text x="888" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#465B71" font-weight="700" text-anchor="start">U</text>
+<text x="918" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#465B71" font-weight="400" text-anchor="start">Unknown</text>
+<rect x="42" y="192" width="348" height="312" rx="10" fill="#FFFFFF" stroke="#B8C6D3"/>
+<text x="62" y="220" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">G01  /  Foundry</text>
+<text x="62" y="256" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Data &amp; computation</text>
+<path d="M62 272H370" fill="none" stroke="#B8C6D3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="301" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V01</text>
+<text x="107" y="301" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Connectors</text>
+<text x="62" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V02</text>
+<text x="107" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Datasets</text>
+<text x="62" y="367" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V03</text>
+<text x="107" y="367" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Pipelines</text>
+<text x="62" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V08</text>
+<text x="107" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Stream contracts</text>
+<text x="62" y="433" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V09</text>
+<text x="107" y="433" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Compute allocation</text>
+<text x="62" y="466" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V24</text>
+<text x="107" y="466" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Transport interfaces</text>
+<rect x="426" y="192" width="348" height="312" rx="10" fill="#FFFFFF" stroke="#B8C6D3"/>
+<text x="446" y="220" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">G02  /  Foundry</text>
+<text x="446" y="256" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Ontology</text>
+<path d="M446 272H754" fill="none" stroke="#B8C6D3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="446" y="301" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V04</text>
+<text x="491" y="301" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Schema &amp; metadata</text>
+<text x="446" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V05</text>
+<text x="491" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Index coordination</text>
+<text x="446" y="367" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V06</text>
+<text x="491" y="367" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Object queries</text>
+<text x="446" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V07</text>
+<text x="491" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Object actions</text>
+<text x="446" y="433" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V22</text>
+<text x="491" y="433" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Backend generation</text>
+<text x="446" y="466" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V25</text>
+<text x="491" y="466" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Object identity</text>
+<rect x="810" y="192" width="348" height="312" rx="10" fill="#FFFFFF" stroke="#B8C6D3"/>
+<text x="830" y="220" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">G03  /  AIP/Foundry</text>
+<text x="830" y="256" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">AI &amp; workflows</text>
+<path d="M830 272H1138" fill="none" stroke="#B8C6D3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="830" y="301" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V10</text>
+<text x="875" y="301" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Configured assistant</text>
+<text x="830" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V11</text>
+<text x="875" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Retrieval &amp; context</text>
+<text x="830" y="367" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V12</text>
+<text x="875" y="367" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Tools &amp; functions</text>
+<text x="830" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V13</text>
+<text x="875" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Automation effects</text>
+<text x="830" y="433" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V23</text>
+<text x="875" y="433" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Evaluation surfaces</text>
+<text x="830" y="466" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V26</text>
+<text x="875" y="466" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Model development</text>
+<path d="M390 285L426 285" fill="none" stroke="#9D4B0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M417.3 290.0L426 285L417.3 280.0" fill="none" stroke="#9D4B0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="408.0" y="273.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#9D4B0D" font-weight="700" text-anchor="middle">I04 H</text>
+<path d="M774 285L810 285" fill="none" stroke="#9D4B0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M801.3 290.0L810 285L801.3 280.0" fill="none" stroke="#9D4B0D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="792.0" y="273.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#9D4B0D" font-weight="700" text-anchor="middle">I08 H</text>
+<path d="M810 390L774 390" fill="none" stroke="#075EAF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M782.7 385.0L774 390L782.7 395.0" fill="none" stroke="#075EAF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="792.0" y="378.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#075EAF" font-weight="700" text-anchor="middle">I11 D</text>
+<text x="42" y="540" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#101E30" font-weight="700" text-anchor="start">Selected links</text>
+<text x="42" y="574" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#9D4B0D" font-weight="700" text-anchor="start">I04 H</text>
+<text x="42" y="602" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#465B71" font-weight="400" text-anchor="start">V03→V05 · possible derived data</text>
+<text x="426" y="574" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#9D4B0D" font-weight="700" text-anchor="start">I08 H</text>
+<text x="426" y="602" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#465B71" font-weight="400" text-anchor="start">V06→V10 · possible query context</text>
+<text x="810" y="574" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#075EAF" font-weight="700" text-anchor="start">I11 D</text>
+<text x="810" y="602" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#465B71" font-weight="400" text-anchor="start">V12→V07 · configured action</text>
+<path d="M42 620H1158" fill="none" stroke="#B8C6D3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="42" y="640" width="1116" height="176" rx="10" fill="#FFFFFF" stroke="#B8C6D3"/>
+<text x="62" y="672" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#075EAF" font-weight="700" text-anchor="start">G04 / CROSS-CUTTING</text>
+<text x="62" y="709" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Governance</text>
+<text x="62" y="750" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#101E30" font-weight="400" text-anchor="start">V14  Identity federation</text>
+<text x="428" y="750" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#101E30" font-weight="400" text-anchor="start">V15  Authorization</text>
+<text x="794" y="750" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#101E30" font-weight="400" text-anchor="start">V16  Lineage &amp; telemetry</text>
+<text x="62" y="787" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#101E30" font-weight="400" text-anchor="start">V17  Retention &amp; recovery</text>
+<text x="428" y="787" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#101E30" font-weight="400" text-anchor="start">V28  Resource catalog</text>
+<text x="62" y="843" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#465B71" font-weight="400" text-anchor="start">I16 H: V15→V06 authorization scope   ·   I19 D: V03→V16 lineage metadata</text>
+<rect x="42" y="861" width="540" height="184" rx="10" fill="#FFFFFF" stroke="#B8C6D3"/>
+<text x="62" y="889" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">G05  /  Foundry/Apollo</text>
+<text x="62" y="925" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Software delivery</text>
+<path d="M62 941H562" fill="none" stroke="#B8C6D3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="970" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V18</text>
+<text x="107" y="970" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Release workflow</text>
+<text x="62" y="1003" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V19</text>
+<text x="107" y="1003" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Apollo Hub–Spoke</text>
+<text x="62" y="1036" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V27</text>
+<text x="107" y="1036" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Developer tooling</text>
+<rect x="618" y="861" width="540" height="184" rx="10" fill="#FFFFFF" stroke="#B8C6D3"/>
+<text x="638" y="889" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">G06  /  Foundry</text>
+<text x="638" y="925" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Sharing &amp; offline</text>
+<path d="M638 941H1138" fill="none" stroke="#B8C6D3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="638" y="970" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V20</text>
+<text x="683" y="970" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Ontology peering</text>
+<text x="638" y="1003" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#075EAF" font-weight="700" text-anchor="start">V21</text>
+<text x="683" y="1003" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#101E30" font-weight="400" text-anchor="start">Embedded/offline</text>
+<text x="62" y="1073" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#465B71" font-weight="400" text-anchor="start">I22 U: V18→V19 bridge unknown  ·  I27 H: V21→V04 possible reconnect</text>
+</svg>

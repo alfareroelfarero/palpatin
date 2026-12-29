@@ -38,14 +38,14 @@ class SVG:
 def flow(ru,dark):
  tr=lambda en,rus:rus if ru else en
  s=SVG(675,dark,'PALPATINE / '+tr('Agent architecture','Архитектура агента'),tr('A single scoped 18-step synthetic decision loop: input, context, proposal, authority, receipt and local feedback.','Один условный цикл из 18 шагов: вход, контекст, предложение, полномочие, получение и локальная обратная связь.'))
- s.head('01 / '+tr('SYSTEM AT A GLANCE','ОБЩАЯ СХЕМА'),tr('Data → decision → verified result','Данные → решение → подтверждённый результат'),tr('Our conceptual design; not a map of vendor services.','Наш концептуальный проект, не схема сервисов Palantir.'))
+ s.head('01 / '+tr('SYNTHETIC TRACE','УСЛОВНАЯ ТРАССА'),tr('Data → decision → verified result','Данные → решение → подтверждённый результат'),tr('18 normal local transitions; no autonomous agent or vendor service.','18 штатных локальных переходов; не автономный агент и не сервисы Palantir.'))
  w=352; xs=[42,424,806]; y=164; y2=363;h=166
  s.box(xs[0],y,w,h,'T01–T05',tr('Input & access','Вход и доступ'),[tr('Intent, scoped read','Задача, права чтения'),tr('Records, versions, checks','Записи, версии, проверки')],s.blue)
- s.box(xs[1],y,w,h,'T06–T09',tr('Operational context','Контекст'),[tr('Link objects, query','Связи объектов, запрос'),tr('Compile a scoped view','Ограниченный контекст')],s.blue)
+ s.box(xs[1],y,w,h,'T06–T09',tr('Context labels','Метки контекста'),[tr('Link objects, query','Связи объектов, запрос'),tr('Trace only, not a compiler','Трасса, не компилятор')],s.blue)
  s.box(xs[2],y,w,h,'T10–T13',tr('Decision','Решение'),[tr('Forecast, test options','Прогноз, проверка вариантов'),tr('Propose; do not act','Предложить, не исполнить')],s.amber)
- s.box(xs[2],y2,w,h,'T14–T15',tr('Independent review','Согласование'),[tr('Check exact inputs','Проверка точных входов'),tr('Record mock intent','Условное намерение')],s.amber)
- s.box(xs[1],y2,w,h,'T16',tr('Mock receipt','Условное получение'),[tr('Confirm or reconcile','Подтвердить или сверить'),tr('Unknown → stop','Неизвестно → стоп')],s.green)
- s.box(xs[0],y2,w,h,'T17–T18',tr('Evaluate & retain','Оценка и вывод'),[tr('Compare with forecast','Сравнить с прогнозом'),tr('Branch-local knowledge','Локальный вывод ветки')],s.green)
+ s.box(xs[2],y2,w,h,'T14–T15',tr('Mock review','Условная проверка'),[tr('Check exact inputs','Проверка точных входов'),tr('Record mock intent','Условное намерение')],s.amber)
+ s.box(xs[1],y2,w,h,'T16',tr('Mock receipt','Условное получение'),[tr('Confirm or reconcile','Подтвердить или сверить'),tr('Reconcile or UNKNOWN','Сверка или UNKNOWN')],s.green)
+ s.box(xs[0],y2,w,h,'T17–T18',tr('Evaluate & retain','Оценка и вывод'),[tr('Recorded trace label','Метка трассы'),tr('Branch-local knowledge','Локальный вывод ветки')],s.green)
  s.arrow(394,247,422,247,s.blue);s.arrow(776,247,804,247,s.blue);s.arrow(982,330,982,361,s.amber);s.arrow(806,446,778,446,s.green);s.arrow(424,446,396,446,s.green)
  s.path('M218 529V552H24V247H40',s.green,2,'6 7')
  s.rect(42,570,1116,64,s.panel,s.rule,8)
@@ -86,16 +86,32 @@ def chart(ru,dark):
  return s.finish()
 def evidence(ru,dark):
  tr=lambda en,rus:rus if ru else en
- s=SVG(597,dark,'EWTAR / '+tr('Evidence boundaries','Границы свидетельств'),tr('Public sources establish contracts; candidate mechanisms remain hypotheses when evidence cannot select between them. Independent design is a separate branch.','Публичные источники устанавливают контракты; механизмы остаются гипотезами при отсутствии различающих данных. Собственный проект — отдельная ветвь.'))
- s.head('03 / EWTAR',tr('How we reconstruct without inventing','Как мы реконструируем без выдумок'),tr('Example: C-009, index replacement.','Пример: C-009, смена индекса.'))
- s.box(42,166,520,148,'01 / '+tr('SOURCE','ИСТОЧНИК'),tr('Public contract','Публичный контракт'),[tr('O-002: indexing coordination','O-002: координация индексации')],s.blue)
- s.box(638,166,520,148,'02 / '+tr('ALTERNATIVES','АЛЬТЕРНАТИВЫ'),tr('Competing mechanisms','Конкурирующие механизмы'),[tr('Atomic, dual route, phased','Атомарная, двойная, поэтапная')],s.amber)
- s.arrow(562,240,636,240,s.blue)
- s.box(638,350,520,148,'03 / '+tr('WARRANT','ОБОСНОВАНИЕ'),tr('Unconfirmed hypothesis','Неподтверждённая гипотеза'),[tr('No discriminating evidence','Нет различающих свидетельств')],s.amber)
- s.arrow(898,314,898,348,s.amber)
- s.box(42,350,520,148,'04 / '+tr('OWN DESIGN','СВОЙ ПРОЕКТ'),tr('Test a proposed model','Проверить свою модель'),[tr('Explicit assumptions and replay','Явные допущения и повтор расчёта')],s.green)
- s.arrow(638,424,564,424,s.green)
- s.text(42,548,tr('Compatible ≠ confirmed. A model result ≠ a vendor implementation.','Совместимость ≠ подтверждение. Результат модели ≠ реализация вендора.'),26,s.muted,700)
+ S=load('evidence/source-index.json')['sources'];O=load('evidence/observations.json')['observations'];C=load('reconstruction/CLAIMS.json')['claims']
+ reviewed=sum(x['status']=='PUBLISHED_CONTRACT_OBSERVED' for x in O);hyp=sum(x['status']=='HYPOTHESIS' for x in C)
+ G=load('reconstruction/provenance/evidence_graph.json');model=load('evidence/model-replay-local.json')
+ assert (len(S),len(O),reviewed,len(C),hyp,model['passed'])==(129,112,5,24,22,17)
+ assert len(G['nodes'])==519 and len(G['edges'])==526
+ assert sum(v['root_id']=='ROOT-PALANTIR' for v in S)==120
+ s=SVG(858,dark,'EWTAR / '+tr('Two separate research tracks','Две независимые линии работы'),tr('Public sources and conditional claims on one track, independently authored assumptions and local models on another. No vendor mechanism is confirmed by own-design models.','Публичные источники и гипотезы на одной линии; собственные допущения и локальные модели на другой. Модели не доказывают механизм вендора.'))
+ s.head('05 / EWTAR',tr('From evidence to research results','От свидетельств к результатам'),tr('Public reconstruction and own design are separate; no proof arrow between them.','Публичная реконструкция и собственная разработка разделены; доказательной стрелки между ними нет.'))
+ s.rect(42,158,1116,56,s.panel,s.rule,8)
+ s.text(62,194,tr('PUBLIC EVIDENCE AND LOGICAL RECONSTRUCTION','ПУБЛИЧНЫЕ СВИДЕТЕЛЬСТВА И РЕКОНСТРУКЦИЯ'),23,s.blue,700)
+ w=348;xs=(42,426,810);yy=240
+ s.box(xs[0],yy,w,155,str(len(S))+' / '+tr('POINTERS','УКАЗАТЕЛЕЙ'),tr('Public sources','Источники'),[tr('Origin + date + scope','Происхождение, дата, рамки')],s.blue)
+ s.box(xs[1],yy,w,155,str(len(O))+' / '+tr('OBSERVATIONS','НАБЛЮДЕНИЙ'),tr('Review states','Статусы проверки'),[tr('5 reviewed, 107 proposed','5 проверено, 107 предложено')],s.blue)
+ s.box(xs[2],yy,w,155,str(len(C))+' / '+tr('CLAIMS','УТВЕРЖДЕНИЯ'),tr('Revisable claims','Утверждения'),[tr('22 hypotheses, 2 unknown','22 гипотезы, 2 неизвестных')],s.amber)
+ s.arrow(390,315,424,315,s.blue);s.path('M774 315H808',s.amber,3,'6 5')
+ s.text(42,435,tr('120/129 pointers share one vendor root; no admitted hidden-mechanism support.','120/129 указателей имеют общий корень; скрытые механизмы не подтверждены.'),22,s.muted)
+ s.rect(42,465,1116,56,s.panel,s.rule,8)
+ s.text(62,501,tr('INDEPENDENT OWN DESIGN AND LOCAL MODEL RESULTS','НЕЗАВИСИМЫЙ СОБСТВЕННЫЙ ПРОЕКТ И ЛОКАЛЬНЫЕ МОДЕЛИ'),23,s.green,700)
+ yy=548
+ s.box(xs[0],yy,w,155,'OWN DESIGN / SPEC',tr('Design rules','Правила проекта'),[tr('Explicit assumptions','Явные допущения')],s.green)
+ s.box(xs[1],yy,w,155,str(model['passed'])+' / '+tr('FINITE MODELS','МОДЕЛЕЙ'),tr('Model replay','Повтор расчёта'),[tr('Bounded executable tests','Ограниченные тесты')],s.green)
+ s.box(xs[2],yy,w,155,'LOCAL / 18',tr('Synthetic trace','Условная трасса'),[tr('No external writes','Нет внешних записей')],s.green)
+ s.arrow(390,623,424,623,s.green);s.text(792,628,'+',26,s.green,700,'middle')
+ s.text(42,748,tr('Five knowledge kinds (not a ladder):','Пять видов знания (не лестница доказательств):'),24,s.fg,700)
+ for j,(en,ru2) in enumerate([('Fact','Факт'),('Trace','След'),('Reconstruction','Реконструкция'),('Hypothesis','Гипотеза'),('Unknown','Неизвестно')]):
+  x=42+j*223;s.rect(x,773,207,54,s.panel,s.rule,6);s.text(x+104,807,tr(en,ru2),22,s.muted,700,'middle')
  return s.finish()
 def main():
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--write',action='store_true');a=ap.parse_args()

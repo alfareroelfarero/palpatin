@@ -214,6 +214,7 @@ def specs(extra: list[str], baseline_only: bool=False, release_content_digest=No
         p("international-readme-projection","scripts/generate-international-readme.py",result="json_pass"),
         p("international-readme-guards","scripts/test-international-readme.py",result="json_pass"),
         p("readme-explainer-figures","scripts/generate_readme_explainer.py",result="json_pass"),
+        p("readme-architecture-plates","scripts/generate_readme_architecture.py",result="json_pass"),
         p("readme-quickstart","scripts/quickstart.py"),
         p("monograph-source-citation-lock","scripts/validate-monograph.py",result="json_pass"),
         p("monograph-negative-guards","scripts/validate-monograph.py","--self-test",result="json_pass"),

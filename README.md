@@ -11,15 +11,181 @@
 
 # PALPATINE — architecture research
 
-**An independent research project on turning data into accountable decisions.** We investigate the documented architecture of Foundry, AIP and Apollo, then build our own explicit reference design for a system that connects data, reasoning, authorization, execution and feedback.
+**What can we legitimately learn about a closed architecture from public contracts?** PALPATINE is an independent investigation of Foundry, AIP and Apollo, with a separate technology-neutral reference design and bounded executable models.
 
-It delivers three things: a source-linked reconstruction, a mathematical method for testing explanations (EWTAR), and executable local models. It is not a Palantir clone or production platform.
+- **Investigated:** 129 public-source references; 28 described logical capabilities.
+- **Designed:** our own five-block reference architecture and proposed contracts.
+- **Executed:** 17 bounded mathematical models and an 18-transition normal local simulation.
 
-**129 public pointers · 28 logical capabilities · 17 replayable models · 18 agent steps**
+The three maps below separate these results. No proprietary implementation, production platform, or vendor performance is claimed.
 
-Explore: [Release and scope](RELEASE.md) · [Repository map](docs/REPOSITORY_MAP.md)
+Explore: [Edition & scope](RELEASE.md) · [Scientific manuscript](docs/monograph/README.md)
 
-**Explore:** [Quickstart](#reproduce) · [Architecture](#architecture) · [Example](#one-example-a-workshop-running-out-of-cardboard) · [Agent](#the-complete-agent-lifecycle) · [EWTAR](#ewtar-an-evidence-aware-reconstruction-method) · [Math](#experiment) · [Evidence](#research-scope)
+**Explore:** [Public map](#what-system-are-we-studying) · [Own design](#architecture) · [EWTAR](#ewtar-an-evidence-aware-reconstruction-method) · [Math](#experiment) · [Example](#one-example-a-workshop-running-out-of-cardboard) · [Run](#reproduce) · [Trace](#the-complete-agent-lifecycle)
+
+<a id="b03"></a>
+
+## What system are we studying?
+
+### Public capability reconstruction, not physical topology
+
+Foundry documents data, transformation, Ontology objects and actions; AIP describes configured agents and tools; Apollo documents software delivery with plans, constraints and reported state. The map shows a possible composition of **selected exact catalogue relations**, not an observed internal sequence. The next plate shows every capability in the six reconstructed groups.
+
+**28 logical capability cards · 36 typed relations · 6 groups · 13 opaque boundaries.** Blue D = documented description only; amber H = bounded reconstruction/hypothesis; green I = illustrative; U = unknown. Public descriptions do not establish deployment or hidden implementation.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/public-flow-dark.svg">
+  <img src="docs/editorial/architecture/public-flow.svg" width="100%" alt="Selected typed public relations, not observed runtime.">
+</picture>
+
+[Full-size diagram](docs/editorial/architecture/public-flow.svg)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/public-landscape-dark.svg">
+  <img src="docs/editorial/architecture/public-landscape.svg" width="100%" alt="All 28 capabilities in six reconstructed functional groups.">
+</picture>
+
+[Full-size diagram](docs/editorial/architecture/public-landscape.svg)
+
+<details>
+<summary>All 36 typed relations (full visual register)</summary>
+
+<picture>
+ <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/interface-index-dark.svg">
+ <img src="docs/editorial/architecture/interface-index.svg" width="100%" alt="Complete register of 36 relations with IDs, statuses and payload descriptions">
+</picture>
+
+[Full-size register](docs/editorial/architecture/interface-index.svg)
+
+</details>
+
+Explore: [All 28 capability cards](reconstruction/system/component_catalog.md) · [Payload and scope of all 36 interfaces](reconstruction/system/interface_matrix.md) · [Boundary of own design](reconstruction/system/reference_design_boundary.md)
+
+<a id="b05"></a>
+
+## Architecture
+
+**Our design is separate from the public reconstruction.** Five logical blocks (Interface/Product, Knowledge, Intelligence, Execution, Control/Assurance) organize 14 design planes. A model provider receives scoped context and returns a candidate; it cannot grant authority or write canonical state. Control, evidence and ownership apply across the blocks.
+
+Four logical read perspectives over related information are **parallel**, not four databases: resources/ownership, objects/actions, dependencies/lineage, execution/outcomes.
+
+| Status | What exists |
+|---|---|
+| SPECIFIED | Independent reference design, logical APIs, 67 proposed subject contracts and seven obligation families. |
+| EXECUTED LOCALLY | Finite model checks and a fixed synthetic scenario with arithmetic and a mock ledger. |
+| NOT IMPLEMENTED | Full platform, LLM runtime, production storage/security, proposed V0 advisory slice. |
+
+The five-block map is a normative design, not the physical topology of Palantir or a deployed service.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/reference-design-dark.svg">
+  <img src="docs/editorial/architecture/reference-design.svg" width="100%" alt="Independent reference architecture: five blocks, control and external boundaries.">
+</picture>
+
+[Full-size diagram](docs/editorial/architecture/reference-design.svg)
+
+Explore: [Five blocks and 14 planes](ARCHITECTURE.md) · [Proposed contracts](specs/README.md) · [V0 profile (not implemented)](architecture/implementation/v0-profile.md)
+
+<a id="b14"></a>
+
+## EWTAR: an evidence-aware reconstruction method
+
+**EWTAR — Evidence-Weighted Temporal Architectural Reconstruction.** A proposed formal protocol: record the public statement, scope, source root and time; distinguish competing explanations; ask which observation would discriminate between them. Weight is qualitative and scoped, not a probability or a percentage of confidence.
+
+519 provenance records and 526 directed relations track the research, not a runtime network. A model result is an independent artefact, not evidence of a vendor mechanism.
+
+| Exploratory Marquez control | Ordinary reading | EWTAR |
+|---|---:|---:|
+| Correct on 20 known-key items | 14 | 14 |
+| Wrong | 0 | 0 |
+| Abstained on known keys | 6 | 6 |
+| Unresolved key outside correctness | 1 | 1 |
+
+The two approaches gave identical answers. The test was packet-constrained and not blind, no live OSS runtime trial, no measured advantage or statistical equivalence.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/evidence-dark.svg">
+  <img src="docs/editorial/figures/evidence.svg" width="100%" alt="Separate evidence and own-design model tracks, five epistemic kinds.">
+</picture>
+
+Explore: [Formal specification](methodology/EWTAR_SPEC.md) · [Control report](methodology/benchmark-control/benchmark_report.md)
+
+<a id="b02"></a>
+
+## Research scope
+
+**129 source pointers · 112 scoped observations · 5 reviewed · 107 proposed.** The original index contained 126 pointers. 120 of 129 share a conservative vendor root; reviewed descriptions are not independent confirmations of mechanisms.
+
+The historical cutoff is 2026-08-23; the later public review is dated 2026-12-27, not proof of deployment at the cutoff. Five epistemic kinds are distinct from origin and review status. The deep documentation offers 7 reader levels.
+
+Explore: [Research protocol](methodology/PROTOCOL.md) · [Provenance and timeline](reconstruction/provenance/README.md) · [Reading guide](docs/READING_GUIDE.md)
+
+<a id="b15"></a>
+
+### What is established
+
+Reviewed public contracts: ontology integration (O-001), index coordination (O-002), scoped configured agents (O-003), software delivery plans (O-004), ontology peering (O-005). Proposed observations are available but not automatically admitted.
+
+Explore: [Reviewed observations](docs/EVIDENCE_MAP.md#public-observations) · [Canonical public source register](evidence/source-index.json) · [Observation register with review status](evidence/observations.json)
+
+<a id="b16"></a>
+
+### Where the evidence ends
+
+24 registered entries: 22 hypotheses and 2 unknown claims. Example C-009: S-103 / O-002 describes coordination of indexing; atomic visibility, reader-dependent dual routing and phased cutover are possible overlapping explanations. Coexistence alone does not distinguish them. A version-scoped reader-visibility and failure contract could discriminate. The current hypothesis remains unconfirmed.
+
+Explore: [Canonical claim registry](reconstruction/CLAIMS.json) · [Worked hypothesis C-009](reconstruction/falsification/hypothesis_cards/C-009.md)
+
+<a id="b17"></a>
+
+### What remains unknown
+
+12 canonical open questions include index cutover, crash recovery, private context and agent memory, routing and conflict handling. Unknown does not mean absent or zero.
+
+Explore: [Open questions](reconstruction/UNKNOWNS.md) · [Unknowns register and investigation leads](reconstruction/falsification/unknowns_workbook.json)
+
+<a id="b18"></a>
+
+## Experiment
+
+17 replayable finite mathematical models; 40 new scientific exhibits and 13 historical figures. One original result concerns cycles of logical support after a seed is removed.
+
+| Finite enumeration | Result |
+|---|---:|
+| Directed graphs | 4096 |
+| Fresh + retraction comparisons | 196608 |
+| Base cases | 65536 |
+| Single-seed retractions | 131072 |
+| Unsupported results of deliberately weakened warm restart | 17668 |
+
+Fresh recomputation matched independent graph traversal in every enumerated comparison. These are bounded model counts, not vendor incident rates.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/retraction-dark.svg">
+  <img src="docs/plates/retraction.svg" width="100%" alt="Finite seed-retraction experiment; unsupported warm results apply only to the enumerated domain.">
+</picture>
+
+Explore: [Independent model audit](research/formal-audit/README.md) · [Finite-model research results](docs/RESEARCH_RESULTS.md)
+
+<a id="b04"></a>
+
+## One example: a workshop running out of cardboard
+
+**Question:** Can a workshop keep running for 72 hours? It starts with 720 sheets, uses 10 per hour, and an order of 960 moves from h48 to h96.
+
+| Conditional schedule | Stock at h72 | Stock after h96 | Cumulative unmet demand |
+|---|---:|---:|---:|
+| WAIT | 0 | 960 | **240** |
+| SPLIT (two receipts of 480) | 480 | 720 | **0** |
+
+These are two hypothetical schedules of the same order, not actual purchasing or proof of supplier feasibility.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/decision-dark.svg">
+  <img src="docs/editorial/figures/decision.svg" width="100%" alt="Stock curves for WAIT and SPLIT; 240 unmet versus zero at h96.">
+</picture>
+
+Explore: [Entire fictional case](docs/reader-paths/scenario.md) · [Synthetic input data](docs/reader-paths/scenario_fixtures.json)
 
 <a id="b19"></a>
 
@@ -54,42 +220,25 @@ node research/unified-core-run-suite.mjs
 
 Explore: [Repository validation guide](docs/repo-engineering/README.md) · [Reproduction instructions](research/REPRODUCTION.md)
 
-<a id="b03"></a>
+<a id="b06"></a>
 
-## What system are we studying?
+## The complete agent lifecycle
 
-| Public capability | What it does |
+This is the **normal 18-transition trace of the fixed local simulation**, not an implemented general agent lifecycle. Transitions 6–9 are trace labels; no ontology engine/context compiler is running.
+
+| Phase | From input to result |
 |---|---|
-| Foundry + Ontology | Connects data to operational objects, relations and action contracts. |
-| AIP | Describes configured agents and tools acting on scoped context. |
-| Apollo | Describes software delivery through plans, constraints and reported state. |
+| Read | T01 Receive intent → T02 check purpose/access → T03 read fixtures → T04 retain versions → T05 validate units and completeness. |
+| Trace | T06 link objects (label) → T07 view label → T08 query label → T09 local context label. |
+| Compare | T10 calculate → T11 fixed alternatives → T12 simulate → T13 propose a conditional variant. |
+| Authorize | T14 separate fictional reviewer → T15 record mock intent. |
+| Verify | T16 mock matching receipt or bounded authorized reconciliation; unresolved UNKNOWN stops → T17 evaluation trace label → T18 branch-local synthetic conclusion only. |
 
-These are public interface descriptions. Their private implementations remain inaccessible.
-
-Explore: [Reviewed public observations](docs/EVIDENCE_MAP.md#public-observations) · [Publicly grounded system map](docs/ATLAS.md#01--system-map)
-
-<a id="b05"></a>
-
-## Architecture
-
-The proposed system has four views over shared information: **ownership → objects/actions → dependencies → execution/outcomes**. Each view answers a different question: who controls the record, what it means, what depends on it, and whether an action changed anything.
-
-The research catalogue describes 28 logical capabilities, 36 typed interfaces, 6 groups and 13 opaque boundaries. Those are analytical components, not deployed services.
-
-| Recovered functional group | What it covers |
-|---|---|
-| G01 · Connectivity & computation | Connectors, datasets, pipelines, streams, resource allocation, transport interfaces |
-| G02 · Ontology | Metadata, index coordination, objects/queries, actions, backend generation, identity mapping |
-| G03 · AI & workflows | Configured assistants, retrieval/context, tools, automation, evaluation, model development |
-| G04 · Governance | Federation, authorization, lineage, retention/recovery, resource catalog |
-| G05 · Delivery | Release workflow, Apollo Hub/Spoke, developer tooling |
-| G06 · Sharing | Ontology peering and embedded/offline views |
-
-**What we actually authored:** a technology-neutral reference design and contracts, executable finite models, a deterministic agent simulator and evidence-validation tools. The complete system is a design, not an installed service.
+No real supplier, LLM invocation or canonical memory write. Missing or denied receipts may stop a run before the normal 18 transitions.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/architecture-dark.svg">
-  <img src="docs/editorial/figures/architecture.svg" width="100%" alt="Six phases of the 18-step synthetic architecture, separate software delivery loop.">
+  <img src="docs/editorial/figures/architecture.svg" width="100%" alt="Six phases of the normal 18-transition synthetic trace, separate software delivery loop.">
 </picture>
 
 <details>
@@ -102,47 +251,9 @@ The research catalogue describes 28 logical capabilities, 36 typed interfaces, 6
 
 </details>
 
-Explore: [Logical system decomposition](reconstruction/system/README.md) · [Independent reference architecture](ARCHITECTURE.md) · [Scientific visual atlas](docs/visual-atlas/README.md)
+Explore: [Exact executable subset](docs/agent-lifecycle/executable_subset.json) · [Full trace and negative paths](docs/agent-lifecycle/agent_lifecycle.md) · [Recorded mock acceptance cases](docs/agent-lifecycle/scenario_tests/acceptance_result.json)
 
-<a id="b04"></a>
-
-## One example: a workshop running out of cardboard
-
-**Question:** Can a workshop keep running for 72 hours? It starts with 720 sheets, uses 10 per hour, and an order of 960 moves from h48 to h96.
-
-| Conditional schedule | Stock at h72 | Stock after h96 | Cumulative unmet demand |
-|---|---:|---:|---:|
-| WAIT | 0 | 960 | **240** |
-| SPLIT (two receipts of 480) | 480 | 720 | **0** |
-
-These are two hypothetical schedules of the same order, not actual purchasing or proof of supplier feasibility.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/decision-dark.svg">
-  <img src="docs/editorial/figures/decision.svg" width="100%" alt="Stock curves for WAIT and SPLIT; 240 unmet versus zero at h96.">
-</picture>
-
-Explore: [Entire fictional case](docs/reader-paths/scenario.md) · [Synthetic input data](docs/reader-paths/scenario_fixtures.json)
-
-<a id="b06"></a>
-
-## The complete agent lifecycle
-
-The entire local chain has 18 steps. Each entry below is a real state in the **fictional simulator**, not a traced Palantir call.
-
-| Phase | From input to result |
-|---|---|
-| Read | T01 Receive intent → T02 check purpose/access → T03 read fixtures → T04 retain versions → T05 validate units and completeness. |
-| Understand | T06 link objects → T07 derive a view → T08 query → T09 compile scoped context. |
-| Decide | T10 forecast → T11 enumerate options → T12 simulate → T13 propose. |
-| Authorize | T14 separate simulated review → T15 record mock intent. |
-| Verify | T16 confirm matching mock receipt or stop with unknown → T17 evaluate → T18 retain a synthetic branch-local conclusion only. |
-
-No real supplier, LLM invocation or canonical memory write.
-
-Explore: [Full local agent lifecycle](docs/agent-lifecycle/agent_lifecycle.md) · [T01–T18 machine-readable trace](docs/reader-paths/scenario_trace.json)
-
-## Inside the proposed system
+## Own-design contracts (specifications)
 
 <a id="b07"></a>
 
@@ -156,7 +267,7 @@ Explore: [What memory remains unknown](docs/visual-atlas/memory.md#m01) · [Own 
 
 ### Ontology: giving data meaning
 
-A stock item, supplier and order become related objects with actions. The query view is not the source of truth; private storage and global transaction guarantees remain unestablished.
+In the synthetic fixture the plant, stock, order, demand and branch are related objects. Their links in the local trace illustrate the proposed ontology. The query view is not the source of truth; private storage and global transaction guarantees remain unestablished.
 
 Explore: [Own ontology engine design](architecture/semantic/ontology-engine.md) · [Reviewed ontology observation](docs/EVIDENCE_MAP.md#o-001)
 
@@ -172,7 +283,7 @@ Explore: [Own agent runtime design](architecture/intelligence/agent-runtime.md) 
 
 ### Execution: from proposal to receipt
 
-Proposal, permission, mock intent and receipt are separate records. An unresolved receipt stops the local chain without repeating a possibly completed effect; no external exactly-once guarantee.
+Proposal, permission, mock intent and receipt are separate records. Missing receipts allow at most two scoped local status probes, not a repeat dispatch. If unresolved, stop; no external exactly-once guarantee.
 
 Explore: [Unknown receipt is not failure](docs/visual-atlas/agent.md#a05) · [Local mock tool contracts](docs/agent-lifecycle/tool_contracts.json)
 
@@ -196,86 +307,9 @@ Explore: [Software delivery versus business action](docs/visual-atlas/infrastruc
 
 ### Safety and authority
 
-The agent cannot authorize itself. Denial, stale approval and uncertain receipt stop the chain. **31/31 local mock cases passed**; this is not production security certification.
+In the proposed design the agent cannot authorize itself; the mock uses a separate fictional reviewer. Denial, stale approval and uncertain receipt stop the chain. **31/31 local mock cases passed**; this is not production security certification.
 
 Explore: [Security and policy boundaries](docs/visual-atlas/security.md) · [Own trust boundaries](architecture/core/trust-boundaries.md)
-
-<a id="b14"></a>
-
-## EWTAR: an evidence-aware reconstruction method
-
-EWTAR starts with a public record and its scope, separates correlated sources, constructs competing explanations and asks which observation could distinguish them. Its graph contains 519 records and 526 directed provenance relations, not runtime network calls.
-
-**Measured control:** a packet-constrained, non-blind Marquez experiment scored 14/20 correct in each arm, 6 known-key abstentions per arm and 1 unresolved key outside correctness scoring. No measured advantage, statistical equivalence or hidden-system validation.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/evidence-dark.svg">
-  <img src="docs/editorial/figures/evidence.svg" width="100%" alt="Public contract, alternatives, unconfirmed hypothesis, separate own design.">
-</picture>
-
-Explore: [Formal EWTAR specification](methodology/EWTAR_SPEC.md) · [Exploratory external control](methodology/benchmark-control/README.md)
-
-<a id="b02"></a>
-
-## Research scope
-
-**129 source pointers · 112 scoped observations · 5 reviewed · 107 proposed.** The original index contained 126 pointers. The historical cutoff is 2026-08-23; the later public review is dated 2026-12-27. A publication date is not a deployment date.
-
-Five kinds of knowledge: **fact / indirect trace / reconstruction / hypothesis / unknown**. Source origin, review status and independent design are recorded separately. The deep documentation offers 7 reader levels.
-
-Explore: [Research protocol](methodology/PROTOCOL.md) · [Provenance and timeline](reconstruction/provenance/README.md) · [Reading guide](docs/READING_GUIDE.md)
-
-<a id="b15"></a>
-
-### What is established
-
-Reviewed public contracts: ontology integration (O-001), index coordination (O-002), scoped configured agents (O-003), software delivery plans (O-004), ontology peering (O-005). Proposed observations are available but not automatically admitted.
-
-Explore: [Reviewed observations](docs/EVIDENCE_MAP.md#public-observations) · [Canonical public source register](evidence/source-index.json) · [Observation register with review status](evidence/observations.json)
-
-<a id="b16"></a>
-
-### Where the evidence ends
-
-24 registered entries: 22 hypotheses and 2 unknown claims. For index replacement, an atomic switch, scoped dual routing and phased cutover are competing possible mechanisms, not established internals. What observation would rule each out?
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas/11-worked-hypothesis-dark.svg">
-  <img src="docs/atlas/11-worked-hypothesis.svg" width="100%" alt="Three candidate index cutovers; none established as the private implementation.">
-</picture>
-
-Explore: [Canonical claim registry](reconstruction/CLAIMS.json) · [Worked hypothesis C-009](reconstruction/falsification/hypothesis_cards/C-009.md)
-
-<a id="b17"></a>
-
-### What remains unknown
-
-12 canonical open questions include index cutover, crash recovery, private context and agent memory, routing and conflict handling. Unknown does not mean absent or zero.
-
-Explore: [Open questions](reconstruction/UNKNOWNS.md) · [Unknowns register and investigation leads](reconstruction/falsification/unknowns_workbook.json)
-
-<a id="b18"></a>
-
-## Experiment
-
-17 replayable finite mathematical models; 40 new scientific exhibits and 13 historical figures. One original result concerns cycles of logical support after a seed is removed.
-
-| Finite enumeration | Result |
-|---|---:|
-| Directed graphs | 4096 |
-| Fresh + retraction comparisons | 196608 |
-| Base cases | 65536 |
-| Single-seed retractions | 131072 |
-| Unsupported results of deliberately weakened warm restart | 17668 |
-
-Fresh recomputation matched independent graph traversal in every enumerated comparison. These are bounded model counts, not vendor incident rates.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/retraction-dark.svg">
-  <img src="docs/plates/retraction.svg" width="100%" alt="Finite seed-retraction experiment; unsupported warm results apply only to the enumerated domain.">
-</picture>
-
-Explore: [Independent model audit](research/formal-audit/README.md) · [Finite-model research results](docs/RESEARCH_RESULTS.md)
 
 <a id="b20"></a>
 

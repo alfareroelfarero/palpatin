@@ -72,22 +72,30 @@ def render(root,c):
   ru=lang=='ru';heading='heading_'+lang
   out=pic('cover',lang,'PALPATINE — скульптурный трон решений, художественная метафора управления и связей, не техническая схема.' if ru else 'PALPATINE — sculptural decision throne, a visual metaphor for control and relationships, not a technical diagram.')
   out+='\n<p align="center">\n  <a href="'+('README.md"'+'>English' if ru else 'README.ru.md"'+'>Русский')+'</a> · <a href="docs/visual-atlas/README.md">'+('Научный атлас' if ru else 'Scientific atlas')+'</a> · <a href="docs/EVIDENCE_MAP.md">'+('Свидетельства' if ru else 'Evidence')+'</a>\n</p>\n'
-  route_labels=('Быстрый старт','Архитектура','Пример','Агент','EWTAR','Математика','Данные') if ru else ('Quickstart','Architecture','Example','Agent','EWTAR','Math','Evidence')
-  route='\n'+('**Навигация:** ' if ru else '**Explore:** ')+' · '.join(f'[{label}](#{anchor(blocks[i-1][heading])})' for i,label in zip((19,5,4,6,14,18,2),route_labels))+'\n'
-  order=[1,19,3,5,4,6,7,8,9,10,11,12,13,14,2,15,16,17,18,20]
+  route_labels=('Публичная карта','Наш проект','EWTAR','Математика','Пример','Запуск','Трасса') if ru else ('Public map','Own design','EWTAR','Math','Example','Run','Trace')
+  route='\n'+('**Навигация:** ' if ru else '**Explore:** ')+' · '.join(f'[{label}](#{anchor(blocks[i-1][heading])})' for i,label in zip((3,5,14,18,4,19,6),route_labels))+'\n'
+  order=[1,3,5,14,2,15,16,17,18,4,19,6,7,8,9,10,11,12,13,20]
   for i in order:
    row=blocks[i-1]
-   if i==7:out+='\n## '+('Внутренние механизмы нашего проекта' if ru else 'Inside the proposed system')+'\n'
+   if i==7:out+='\n## '+('Контракты собственного проекта (спецификации)' if ru else 'Own-design contracts (specifications)')+'\n'
    level='#' if i==1 else ('###' if 7<=i<=13 or i in (15,16,17) else '##')
    out+=f'\n<a id="{row["id"].lower()}"></a>\n\n{level} {row[heading]}\n\n'+subst(row[lang],m).strip()+'\n'
-   if i in (5,4,14):
-    key,alt_en,alt_ru={5:('architecture','Six phases of the 18-step synthetic architecture, separate software delivery loop.','Шесть фаз условной архитектуры из 18 шагов, отдельно цикл поставки ПО.'),4:('decision','Stock curves for WAIT and SPLIT; 240 unmet versus zero at h96.','Кривые запасов: дефицит 240 против нуля к часу 96.'),14:('evidence','Public contract, alternatives, unconfirmed hypothesis, separate own design.','Публичный контракт, альтернативы, неподтверждённая гипотеза и отдельный собственный проект.')}[i]
+   if i in (3,5):
+    charts=[('public-flow','Selected typed public relations, not observed runtime.','Выбранные типизированные публичные связи, не наблюдённая трасса.'),('public-landscape','All 28 capabilities in six reconstructed functional groups.','Все 28 возможностей в шести реконструированных функциональных группах.')] if i==3 else [('reference-design','Independent reference architecture: five blocks, control and external boundaries.','Собственный проект: пять блоков, контроль и внешние границы.')]
+    suffix='-ru' if ru else ''
+    for key,en_alt,ru_alt in charts:
+     target=f'docs/editorial/architecture/{key}{suffix}'
+     out+=f'\n<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{target}-dark.svg">\n  <img src="{target}.svg" width="100%" alt="{ru_alt if ru else en_alt}">\n</picture>\n\n[{("Полноразмерная схема" if ru else "Full-size diagram")}]({target}.svg)\n'
+    if i==3:
+     target=f'docs/editorial/architecture/interface-index{suffix}'
+     out+='\n<details>\n<summary>'+('Все 36 типизированных связей (полный визуальный реестр)' if ru else 'All 36 typed relations (full visual register)')+'</summary>\n\n'
+     out+=f'<picture>\n <source media="(prefers-color-scheme: dark)" srcset="{target}-dark.svg">\n <img src="{target}.svg" width="100%" alt="{("Полный реестр 36 связей с ID, статусами и данными" if ru else "Complete register of 36 relations with IDs, statuses and payload descriptions")}">\n</picture>\n\n[{("Полноразмерный реестр" if ru else "Full-size register")}]({target}.svg)\n\n</details>\n'
+   if i in (6,4,14):
+    key,alt_en,alt_ru={6:('architecture','Six phases of the normal 18-transition synthetic trace, separate software delivery loop.','Шесть фаз штатной условной трассы из 18 переходов, отдельно цикл поставки ПО.'),4:('decision','Stock curves for WAIT and SPLIT; 240 unmet versus zero at h96.','Кривые запасов: дефицит 240 против нуля к часу 96.'),14:('evidence','Separate evidence and own-design model tracks, five epistemic kinds.','Раздельные линии публичных свидетельств и собственных моделей, пять видов знания.')}[i]
     suffix='-ru' if ru else ''
     out+=f'\n<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/{key}{suffix}-dark.svg">\n  <img src="docs/editorial/figures/{key}{suffix}.svg" width="100%" alt="{alt_ru if ru else alt_en}">\n</picture>\n'
-   if row['id']=='B05':
+   if row['id']=='B06':
     out+='\n<details>\n<summary>'+('Историческая иллюстрация обслуживания — не текущий сценарий' if ru else 'Historical maintenance illustration — not the current case')+'</summary>\n\n'+pic('map',lang,'Прежняя условная схема обслуживания; не реальный рабочий процесс Palantir.' if ru else 'Historic illustrative maintenance schematic; not an actual Palantir workflow.')+'\n</details>\n'
-   if row['id']=='B16':
-    out+='\n<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas/11-worked-hypothesis-dark.svg">\n  <img src="docs/atlas/11-worked-hypothesis.svg" width="100%" alt="'+('Три гипотетических механизма смены индекса; ни один не подтверждён как закрытая реализация.' if ru else 'Three candidate index cutovers; none established as the private implementation.')+'">\n</picture>\n'
    if row['id']=='B18':
     out+='\n'+pic('retraction',lang,'Конечный эксперимент с удалением основания, ложная поддержка только в заданном пространстве.' if ru else 'Finite seed-retraction experiment; unsupported warm results apply only to the enumerated domain.')
    if row['id']=='B19':
