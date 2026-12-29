@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.18.1 — 2026-12-29 — Decision walkthrough
+
+- Lead both READMEs with the offline demo, contrast three receipt outcomes, and trace the evidence behind I08, I10 and C-009. The new bilingual figure uses the existing acceptance records. Research data and runtime behavior are unchanged.
+
 ## 1.18 — 2026-12-29 — Visual architecture atlas
 
 - Visual-first EN/RU entry: selected public logical route, 28 capabilities in six groups, 36 typed relations and separate own-design map. Four new deterministic plates in each theme/language; revised evidence and synthetic-trace plates. No canonical claim/model promotion or vendor runtime inference.

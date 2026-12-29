@@ -9,6 +9,28 @@ c=r.load(ROOT,'docs/editorial/readme_content.json')
 out=r.render(ROOT,c)
 for path,data in out.items():assert (ROOT/path).read_bytes()==data
 assert r.render(ROOT,c)==out
+def check_walkthrough():
+ """Compare the published examples with the CLI and the frozen case records."""
+ import subprocess
+ def run(*args):
+  return subprocess.check_output([sys.executable,*args],cwd=ROOT,text=True)
+ simulator='docs/agent-lifecycle/scenario_simulator/simulate.py'
+ cases=r.load(ROOT,'docs/agent-lifecycle/scenario_tests/acceptance_result.json')['results']
+ published=[out[path].decode() for path in ('README.md','README.ru.md')]
+ for lang,page in zip(('en','ru'),published):
+  lines=run('scripts/quickstart.py','--lang',lang).splitlines()
+  assert '\n'.join(lines[2:4]) in page
+  assert page.index('python3 scripts/quickstart.py')<page.index('docs/editorial/architecture/public-flow')
+ for fault in ('deny_review','lost_receipt','abort_after_commit'):
+  assert all(f'python3 {simulator} --fault {fault}' in page for page in published)
+  case=next(x for x in cases if x['fault']=={fault:True})
+  result=json.loads(run(simulator,'--fault',fault))
+  assert result['state']==case['terminal']
+  assert len(result['local_knowledge'])==case['knowledge_count']
+  for key in ('mock_tool_attempts','mock_effect_count','reconcile_probes'):
+   assert result[key]==case[key]
+check_walkthrough()
+
 cases=[]
 def reject(name,mutate):
  x=copy.deepcopy(c);mutate(x)
@@ -19,6 +41,7 @@ reject('missing block',lambda x:x['blocks'].pop())
 reject('duplicate block',lambda x:x['blocks'][0].update(id='B02'))
 reject('unmapped metric',lambda x:x['blocks'][1].update(en=x['blocks'][1]['en']+' {{unknown_metric}}',ru=x['blocks'][1]['ru']+' {{unknown_metric}}'))
 reject('metric parity mismatch',lambda x:x['blocks'][1].update(ru=x['blocks'][1]['ru'].replace('{{sources}}','129',1)))
+reject('interface ID drift',lambda x:x['blocks'][2].update(ru=x['blocks'][2]['ru'].replace('I08','I09',1)))
 reject('explicit ID drift',lambda x:x['blocks'][5].update(ru=x['blocks'][5]['ru'].replace('T16','T99',1)))
 reject('shared target missing',lambda x:x['blocks'][0]['links'][0].update(path='does-not-exist.md'))
 reject('unsafe external path',lambda x:x['blocks'][0]['links'][0].update(path='../README.md'))

@@ -41,6 +41,7 @@ def metrics(root):
  add('model_comparisons',ep['baseCases']+ep['retractions'],rp,'/results[name=epistemic]/output/baseCases+retractions','finite stated graph domain')
  add('stock_wait_h72',wh[72]['stock_after_receipt'],fp,'/checkpoint_results/WAIT hour 72','synthetic stock after receipts')
  add('stock_wait_h96',wh[96]['stock_after_receipt'],fp,'/checkpoint_results/WAIT hour 96','synthetic stock after receipts')
+ add('vendor_sources',sum(x['root_id']=='ROOT-PALANTIR' for x in sc),'evidence/source-index.json','/sources filter root_id ROOT-PALANTIR','shared publisher')
  return rows
 PAT=re.compile(r'\{\{([a-z0-9_]+)\}\}')
 def subst(text,m):
@@ -61,7 +62,7 @@ def render(root,c):
   need(l==r,'metric placeholder parity '+row['id']+str((l,r)))
   for k in l:need(k in m,'unknown metric '+k)
   # Explicit registered evidence IDs and step IDs, not matching translated prose alone.
-  p=r'\b(?:[SOCU]-\d{2,3}|T\d{2})\b'
+  p=r'\b(?:[SOCU]-\d{2,3}|[TI]\d{2})\b'
   a=collections.Counter(re.findall(p,row['en']));b=collections.Counter(re.findall(p,row['ru']))
   need(a==b,'reference ID parity '+row['id'])
   refs=row['links']
@@ -69,43 +70,90 @@ def render(root,c):
    path=x['path'].split('#')[0];rp=Path(path);need(not rp.is_absolute() and '..' not in rp.parts and (root/rp).resolve().is_relative_to(root.resolve()),'unsafe section link '+path);need((root/rp).exists(),'missing section link '+path)
   parity.append({'id':row['id'],'heading_en':row['heading_en'],'heading_ru':row['heading_ru'],'metric_ids':dict(l),'evidence_and_trace_id_occurrences':dict(a),'shared_link_targets':[x['path'] for x in refs],'scientific_fact_ids':row.get('fact_ids',[]),'status':'STRUCTURAL_PARITY'})
  for lang in ('en','ru'):
-  ru=lang=='ru';heading='heading_'+lang
-  out=pic('cover',lang,'PALPATINE — скульптурный трон решений, художественная метафора управления и связей, не техническая схема.' if ru else 'PALPATINE — sculptural decision throne, a visual metaphor for control and relationships, not a technical diagram.')
-  out+='\n<p align="center">\n  <a href="'+('README.md"'+'>English' if ru else 'README.ru.md"'+'>Русский')+'</a> · <a href="docs/visual-atlas/README.md">'+('Научный атлас' if ru else 'Scientific atlas')+'</a> · <a href="docs/EVIDENCE_MAP.md">'+('Свидетельства' if ru else 'Evidence')+'</a>\n</p>\n'
-  route_labels=('Публичная карта','Наш проект','EWTAR','Математика','Пример','Запуск','Трасса') if ru else ('Public map','Own design','EWTAR','Math','Example','Run','Trace')
-  route='\n'+('**Навигация:** ' if ru else '**Explore:** ')+' · '.join(f'[{label}](#{anchor(blocks[i-1][heading])})' for i,label in zip((3,5,14,18,4,19,6),route_labels))+'\n'
-  order=[1,3,5,14,2,15,16,17,18,4,19,6,7,8,9,10,11,12,13,20]
-  for i in order:
+  ru=lang=='ru'
+  heading='heading_'+lang
+  def tr(en,rus):
+   return rus if ru else en
+  def links(i):
+   return ' · '.join(f'[{x[lang]}]({x["path"]})' for x in blocks[i-1]['links'])
+  def fold(title,content):
+   return f'<details>\n<summary>{title}</summary>\n\n{content.strip()}\n\n</details>'
+  def figure(key,en,rus):
+   folder='architecture' if key in ('public-flow','public-landscape','reference-design','interface-index') else 'figures'
+   src=f'docs/editorial/{folder}/{key}'+tr('','-ru')
+   alt=html.escape(tr(en,rus),quote=True)
+   return (f'<a href="{src}.svg"><picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{src}-dark.svg">\n'
+           f'  <img src="{src}.svg" width="100%" alt="{alt}">\n</picture></a>')
+  def code(body,kind='sh'):
+   return f'```{kind}\n{body}\n```'
+  def val(key):
+   return m[key]['value']
+  sections=[]
+  def add(item):
+   sections.append(item.strip())
+  add(pic('cover',lang,tr('PALPATINE. A sculptural throne framed by radial passages.','PALPATINE. Скульптурный трон в окружении радиальных галерей.')))
+  nav=[tr('<a href="README.ru.md">Русский</a>','<a href="README.md">English</a>')]
+  for i,label in [(19,tr('Run demo','Запуск')),(3,tr('Palantir map','Карта Palantir')),(5,tr('Architecture','Архитектура')),(18,tr('Experiment','Эксперимент')),(2,tr('Evidence','Источники'))]:
+   nav.append(f'<a href="#{anchor(blocks[i-1][heading])}">{label}</a>')
+  add('<p align="center">\n  '+' · '.join(nav)+'\n</p>')
+  def section(i,level=2):
    row=blocks[i-1]
-   if i==7:out+='\n## '+('Контракты собственного проекта (спецификации)' if ru else 'Own-design contracts (specifications)')+'\n'
-   level='#' if i==1 else ('###' if 7<=i<=13 or i in (15,16,17) else '##')
-   out+=f'\n<a id="{row["id"].lower()}"></a>\n\n{level} {row[heading]}\n\n'+subst(row[lang],m).strip()+'\n'
-   if i in (3,5):
-    charts=[('public-flow','Selected typed public relations, not observed runtime.','Выбранные типизированные публичные связи, не наблюдённая трасса.'),('public-landscape','All 28 capabilities in six reconstructed functional groups.','Все 28 возможностей в шести реконструированных функциональных группах.')] if i==3 else [('reference-design','Independent reference architecture: five blocks, control and external boundaries.','Собственный проект: пять блоков, контроль и внешние границы.')]
-    suffix='-ru' if ru else ''
-    for key,en_alt,ru_alt in charts:
-     target=f'docs/editorial/architecture/{key}{suffix}'
-     out+=f'\n<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{target}-dark.svg">\n  <img src="{target}.svg" width="100%" alt="{ru_alt if ru else en_alt}">\n</picture>\n\n[{("Полноразмерная схема" if ru else "Full-size diagram")}]({target}.svg)\n'
-    if i==3:
-     target=f'docs/editorial/architecture/interface-index{suffix}'
-     out+='\n<details>\n<summary>'+('Все 36 типизированных связей (полный визуальный реестр)' if ru else 'All 36 typed relations (full visual register)')+'</summary>\n\n'
-     out+=f'<picture>\n <source media="(prefers-color-scheme: dark)" srcset="{target}-dark.svg">\n <img src="{target}.svg" width="100%" alt="{("Полный реестр 36 связей с ID, статусами и данными" if ru else "Complete register of 36 relations with IDs, statuses and payload descriptions")}">\n</picture>\n\n[{("Полноразмерный реестр" if ru else "Full-size register")}]({target}.svg)\n\n</details>\n'
-   if i in (6,4,14):
-    key,alt_en,alt_ru={6:('architecture','Six phases of the normal 18-transition synthetic trace, separate software delivery loop.','Шесть фаз штатной условной трассы из 18 переходов, отдельно цикл поставки ПО.'),4:('decision','Stock curves for WAIT and SPLIT; 240 unmet versus zero at h96.','Кривые запасов: дефицит 240 против нуля к часу 96.'),14:('evidence','Separate evidence and own-design model tracks, five epistemic kinds.','Раздельные линии публичных свидетельств и собственных моделей, пять видов знания.')}[i]
-    suffix='-ru' if ru else ''
-    out+=f'\n<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/{key}{suffix}-dark.svg">\n  <img src="docs/editorial/figures/{key}{suffix}.svg" width="100%" alt="{alt_ru if ru else alt_en}">\n</picture>\n'
-   if row['id']=='B06':
-    out+='\n<details>\n<summary>'+('Историческая иллюстрация обслуживания — не текущий сценарий' if ru else 'Historical maintenance illustration — not the current case')+'</summary>\n\n'+pic('map',lang,'Прежняя условная схема обслуживания; не реальный рабочий процесс Palantir.' if ru else 'Historic illustrative maintenance schematic; not an actual Palantir workflow.')+'\n</details>\n'
-   if row['id']=='B18':
-    out+='\n'+pic('retraction',lang,'Конечный эксперимент с удалением основания, ложная поддержка только в заданном пространстве.' if ru else 'Finite seed-retraction experiment; unsupported warm results apply only to the enumerated domain.')
-   if row['id']=='B19':
-    out+='\n```sh\ngit clone https://github.com/alfareroelfarero/palpatin.git\ncd palpatin\npython3 scripts/quickstart.py'+(' --lang ru' if ru else '')+'\n```\n\n'
-    out+=('**Результат:**' if ru else '**Output:**')+'\n\n```text\nWAIT  | h72:   0 | h96: 960 | '+('дефицит: 240' if ru else 'unmet: 240')+'\nSPLIT | h72: 480 | h96: 720 | '+('дефицит: 0' if ru else 'unmet: 0')+'\n```\n'
-    out+='\n['+('Открыть офлайн-экспозицию (скачать HTML)' if ru else 'Open the offline exhibition (download HTML)')+'](docs/exhibition/index.html) · ['+('Полная проверка' if ru else 'Full verification')+'](docs/repo-engineering/README.md)\n'
-    out+='\n<details>\n<summary>'+('Команды полной проверки' if ru else 'Full reproducibility commands')+'</summary>\n\n```sh\npython3 scripts/validate_all.py --log /tmp/palpatine-test-log.json\nnode research/unified-core-run-suite.mjs\n```\n\n</details>\n'
-   if row['links']:
-    out+='\n'+('Подробнее: ' if ru else 'Explore: ')+' · '.join(f'[{x[lang]}]({x["path"]})' for x in row['links'])+'\n'
-   if row['id']=='B01':out+=route
+   ids=[row['id'].lower()]
+   if 'alias_'+lang in row:
+    ids.append(row['alias_'+lang])
+   anchors='\n'.join(f'<a id="{a}"></a>' for a in ids)
+   return f'{anchors}\n\n{"#"*level} {row[heading]}\n\n'+subst(row[lang],m).strip()
+  def linked(i,level=2):
+   return section(i,level)+'\n\n'+links(i)
+
+  add(linked(1,1))
+  add(section(19))
+  add(code('git clone https://github.com/alfareroelfarero/palpatin.git\ncd palpatin\npython3 scripts/quickstart.py'+tr('',' --lang ru')))
+  label=tr('unmet','дефицит')
+  rows=[f"{name.upper():5} | h72: {val('stock_'+name+'_h72'):>3} | h96: {val('stock_'+name+'_h96'):>3} | {label}: {val('unmet_'+name)}" for name in ('wait','split')]
+  add(code('\n'.join(rows),'text'))
+  add(tr('The two result rows show stock at hours 72 and 96 and cumulative unmet demand. For an interactive walkthrough, open `docs/exhibition/index.html` locally.',
+         'Две строки результата показывают остаток на 72-м и 96-м часах и накопленный дефицит. Чтобы пройти сценарий в браузере, откройте локальный файл `docs/exhibition/index.html`.'))
+  add(links(19))
+  add(section(4,3))
+  add(fold(tr('Compare inventory over time','Сравнить запас по часам'),figure('decision','WAIT runs out at hour 72. SPLIT has 480 sheets left at that point.','На 72-м часу у WAIT пустой склад, а у SPLIT остаётся 480 листов.')+'\n\n'+links(4)))
+  lead,steps=section(6,3).split('\n\n|',1)
+  add(lead)
+  add(figure('receipts','Review denied, zero calls. Lost receipt, one call and one lookup. Interrupted after commit, one call and no confirmed outcome.',
+             'Отказ до вызова. При потере подтверждения один вызов и одна проверка статуса. При остановке после записи один вызов и неизвестный результат.'))
+  fault_commands=code('python3 scripts/quickstart.py --json\n'+'\n'.join('python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault '+f for f in ('deny_review','lost_receipt','abort_after_commit')))
+  add(fold(tr('Replay the normal run and three failure cases','Повторить штатный запуск и три сбоя'),fault_commands+'\n\n'+tr(
+   'Compare `state`, `mock_tool_attempts` and `reconcile_probes`. With `lost_receipt` the run ends in `COMPLETED` after one lookup. With `abort_after_commit` the mock records one effect, but the caller sees `UNKNOWN_RECEIPT` and `local_knowledge` stays empty.',
+   'Сравните `state`, `mock_tool_attempts` и `reconcile_probes`. В случае `lost_receipt` одна проверка возвращает подтверждение, итог — `COMPLETED`. В случае `abort_after_commit` инструмент уже выполнил действие, но вызывающая сторона видит `UNKNOWN_RECEIPT`, а список `local_knowledge` остаётся пустым.')))
+  add(fold(tr(f"Follow all {val('trace_steps')} steps of the normal run",f"Разобрать все {val('trace_steps')} шагов штатного сценария"),'|'+steps+'\n\n'+figure('architecture','The normal simulated path from request to verified local result.','Штатный путь симуляции от запроса до проверки результата.')+'\n\n'+links(6)))
+
+  add(section(3))
+  add(figure('public-flow','A possible path from data ingestion through object queries to tools and actions. Apollo delivery is separate.','Возможный путь от загрузки данных через запросы к инструментам и действиям. Поставка ПО через Apollo показана отдельно.'))
+  add(links(3))
+  add(fold(tr('Explore all capabilities and relationships','Посмотреть все функции и связи'),figure('public-landscape','All 28 capabilities grouped by function.','Все 28 функций по группам.')+'\n\n'+figure('interface-index','The 36 relationships with identifiers, status and payload.','Все 36 связей с идентификаторами, статусом и данными.')))
+  add(section(5))
+  add(figure('reference-design','Control spans interface, knowledge, intelligence and execution. Only verified outcomes feed back into knowledge.','Контроль охватывает интерфейс, знания, интеллект и исполнение. Для обратной связи требуется проверка результата.'))
+  add(links(5))
+  add(fold(tr('Seven design decisions, from memory to permissions','Семь аспектов архитектуры от памяти до полномочий'),'\n\n'.join(linked(i,3) for i in range(7,14))))
+  add(section(18))
+  add(code('node research/unified-core-epistemic-model.mjs'))
+  add(links(18))
+  add(fold(tr('Inspect the graph and reproduce all checks','Посмотреть граф и повторить все проверки'),
+   pic('retraction',lang,tr('Finite experiment on circular support after removing a seed.','Эксперимент с циклической поддержкой после удаления основания.'))+'\n'+tr(
+    'Tested with Python 3.12.16 and Node.js 24.24.0. The suite uses Node alone. The full audit also needs jsonschema 4.26.0. In a virtual environment, choose a new log path outside the repository for each run.',
+    'Проверено на Python 3.12.16 и Node.js 24.24.0. Для моделей достаточно Node.js. Полная проверка также требует jsonschema 4.26.0. Используйте виртуальное окружение и каждый раз выбирайте новое имя журнала вне репозитория.')+'\n\n'+
+    code('node research/unified-core-run-suite.mjs\npython3 -m pip install -r methodology/validator_tests/requirements.txt\npython3 scripts/validate_all.py --log ../palpatine-check.json')+
+    '\n\n'+tr('[Verification guide](docs/repo-engineering/README.md) · [Reproduction notes](research/REPRODUCTION.md)','[Проверка репозитория](docs/repo-engineering/README.md) · [Воспроизведение моделей](research/REPRODUCTION.md)')))
+  add(linked(2))
+  add(linked(16,3))
+  add(fold(tr('Reviewed observations, open questions and the EWTAR comparison','Проверенные наблюдения, открытые вопросы и сравнение EWTAR'),'\n\n'.join(linked(i,3) for i in (15,17,14))+'\n\n'+figure('evidence','Public evidence and independent models answer different questions.','Публичные источники и собственные модели отвечают на разные вопросы.')))
+  # Keep the original maintenance plate accessible without mixing it into CARTON-DEMO.
+  prior='docs/plates/map'+tr('','-ru')
+  add(tr('Earlier maintenance example','Архивная схема обслуживания')+f' · [{tr("Light","Светлая")}]({prior}.svg) · [{tr("Dark","Тёмная")}]({prior}-dark.svg)')
+  add(linked(20))
+  out='\n\n'.join(sections)+'\n'
+  need(all(out.count(f'id="b{i:02}"')==1 for i in range(1,21)),'missing or repeated block')
+
   headings=[anchor(r[heading]) for r in blocks]
   need(len(set(headings))==20 and set(c['legacy_anchors']['RU' if ru else 'EN'])<=set(headings),'duplicate/lost compatibility heading')
   need([re.findall(r'\bT\d{2}\b',r[lang]) for r in blocks if r['id']=='B06']==[[f'T{i:02}' for i in range(1,19)]],'agent trace sequence mismatch')

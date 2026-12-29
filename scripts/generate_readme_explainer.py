@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Deterministic, local README plates from canonical scenario and registry data.
-Default check is read-only. --write explicitly refreshes the 12 directly used SVGs."""
+Default check is read-only. --write explicitly refreshes the 16 directly used SVGs."""
 from pathlib import Path
 import argparse, html, json, xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
@@ -113,10 +113,40 @@ def evidence(ru,dark):
  for j,(en,ru2) in enumerate([('Fact','Факт'),('Trace','След'),('Reconstruction','Реконструкция'),('Hypothesis','Гипотеза'),('Unknown','Неизвестно')]):
   x=42+j*223;s.rect(x,773,207,54,s.panel,s.rule,6);s.text(x+104,807,tr(en,ru2),22,s.muted,700,'middle')
  return s.finish()
+def receipts(ru,dark):
+ tr=lambda en,rus:rus if ru else en
+ records=load('docs/agent-lifecycle/scenario_tests/acceptance_result.json')
+ cases={row['case']:row for row in records['results']}
+ title=tr('One proposal, three outcomes','Одно предложение, три исхода')
+ s=SVG(510,dark,title,tr('Recorded mock calls and status checks for three fault injections.','Вызовы инструмента и проверки статуса в трёх локальных тестах.'))
+ s.text(40,47,'CARTON-DEMO    /    '+tr('SIMULATOR','СИМУЛЯТОР'),21,s.blue,700)
+ s.text(40,103,title,43,s.fg,700)
+ for x,label in [(40,tr('Event','Событие')),(497,tr('Calls','Вызовы')),(663,tr('Lookups','Проверки')),(806,tr('Caller sees','Итоговый статус'))]:
+  s.text(x,166,label,24,s.muted,700,'middle' if x in (497,663) else 'start')
+ rows=[
+  ('R06','deny_review',tr('Review denied','Отказ диспетчера'),'DENIED',0,0,s.muted),
+  ('R13','lost_receipt',tr('Receipt lost','Потеря подтверждения'),'COMPLETED',1,1,s.green),
+  ('R11','abort_after_commit',tr('Stopped after commit','Остановка после записи'),'UNKNOWN_RECEIPT',1,0,s.amber)]
+ for j,(key,fault,label,expected,calls,probes,col) in enumerate(rows):
+  row=cases[key]
+  assert row['fault']=={fault:True} and row['status']=='PASS'
+  assert (row['terminal'],row['mock_tool_attempts'],row['reconcile_probes'])==(expected,calls,probes)
+  assert row['knowledge_count']==int(expected=='COMPLETED')
+  y=189+j*86
+  s.path(f'M40 {y}H1160',s.rule,1.5)
+  s.text(40,y+54,label,29,s.fg,700)
+  for x,k in [(497,'mock_tool_attempts'),(663,'reconcile_probes')]:
+   s.text(x,y+55,row[k],35,s.fg,700,'middle')
+  s.text(806,y+54,row['terminal'],29,col,700)
+ s.path('M40 447H1160',s.rule,1.5)
+ s.text(40,485,tr('Calls apply the proposed change locally. Lookups only read its status.','Вызов меняет данные в симуляторе. Проверка только читает статус.'),24,s.muted)
+ return s.finish()
+
+
 def main():
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--write',action='store_true');a=ap.parse_args()
  out={}
- for name,fn in [('architecture',flow),('decision',chart),('evidence',evidence)]:
+ for name,fn in [('architecture',flow),('decision',chart),('evidence',evidence),('receipts',receipts)]:
   for ru in (False,True):
    for dark in (False,True):
     p=OUT/(name+('-ru' if ru else '')+('-dark' if dark else '')+'.svg');data=fn(ru,dark)
@@ -127,5 +157,5 @@ def main():
  else:
   assert set(OUT.glob('*.svg'))==set(out),'unexpected or missing SVG'
   for p,data in out.items():assert p.read_bytes()==data,p
- print(json.dumps({'status':'PASS','figures':3,'variants':len(out),'scope':'local deterministic explanatory illustrations, not observed vendor behavior'}))
+ print(json.dumps({'status':'PASS','figures':4,'variants':len(out),'scope':'local deterministic explanatory illustrations, not observed vendor behavior'}))
 if __name__=='__main__': main()

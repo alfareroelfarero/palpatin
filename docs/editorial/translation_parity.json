@@ -277,23 +277,29 @@
       "path": "docs/reader-paths/scenario_fixtures.json",
       "locator": "/checkpoint_results/WAIT hour 96",
       "scope": "synthetic stock after receipts"
+    },
+    "vendor_sources": {
+      "value": 120,
+      "path": "evidence/source-index.json",
+      "locator": "/sources filter root_id ROOT-PALANTIR",
+      "scope": "shared publisher"
     }
   },
   "blocks": [
     {
       "id": "B01",
-      "heading_en": "PALPATINE — architecture research",
-      "heading_ru": "PALPATINE — исследование архитектуры",
+      "heading_en": "From proposal to confirmed action",
+      "heading_ru": "От предложения до подтверждения",
       "metric_ids": {
-        "sources": 1,
         "components": 1,
-        "models": 1,
-        "trace_steps": 1
+        "interfaces": 1,
+        "models": 1
       },
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
-        "RELEASE.md",
-        "docs/monograph/README.md"
+        "docs/monograph/README.md",
+        "docs/visual-atlas/README.md",
+        "docs/EVIDENCE_MAP.md"
       ],
       "scientific_fact_ids": [
         "F13-01",
@@ -311,16 +317,14 @@
         "observations": 1,
         "reviewed": 1,
         "proposed": 1,
-        "baseline_sources": 1,
+        "vendor_sources": 1,
         "cutoff": 1,
-        "review_date": 1,
-        "reader_levels": 1
+        "review_date": 1
       },
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "methodology/PROTOCOL.md",
-        "reconstruction/provenance/README.md",
-        "docs/READING_GUIDE.md"
+        "reconstruction/provenance/README.md"
       ],
       "scientific_fact_ids": [
         "F13-01",
@@ -333,15 +337,13 @@
     },
     {
       "id": "B03",
-      "heading_en": "What system are we studying?",
-      "heading_ru": "Какую систему мы изучаем?",
-      "metric_ids": {
-        "components": 1,
-        "interfaces": 1,
-        "groups": 1,
-        "opaque": 1
+      "heading_en": "What the Palantir documentation establishes",
+      "heading_ru": "Что известно из документации Palantir",
+      "metric_ids": {},
+      "evidence_and_trace_id_occurrences": {
+        "I08": 1,
+        "I10": 1
       },
-      "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "reconstruction/system/component_catalog.md",
         "reconstruction/system/interface_matrix.md",
@@ -361,22 +363,18 @@
     },
     {
       "id": "B04",
-      "heading_en": "One example: a workshop running out of cardboard",
-      "heading_ru": "Один пример: в мастерской заканчивается картон",
+      "heading_en": "How can a full warehouse hide a shortage?",
+      "heading_ru": "Почему склад полон, а мастерская простаивала?",
       "metric_ids": {
-        "risk_h": 2,
         "initial_stock": 1,
         "rate": 1,
         "order_qty": 1,
         "original_h": 1,
-        "delay_h": 2,
-        "stock_wait_h72": 1,
+        "delay_h": 1,
+        "risk_h": 1,
         "stock_wait_h96": 1,
         "unmet_wait": 1,
-        "split_qty": 1,
-        "stock_split_h72": 1,
-        "stock_split_h96": 1,
-        "unmet_split": 1
+        "split_qty": 1
       },
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
@@ -409,11 +407,9 @@
     },
     {
       "id": "B06",
-      "heading_en": "The complete agent lifecycle",
-      "heading_ru": "Полный жизненный цикл агента",
-      "metric_ids": {
-        "trace_steps": 1
-      },
+      "heading_en": "What if the receipt gets lost?",
+      "heading_ru": "Что произойдёт при потере подтверждения?",
+      "metric_ids": {},
       "evidence_and_trace_id_occurrences": {
         "T01": 1,
         "T02": 1,
@@ -435,6 +431,7 @@
         "T18": 1
       },
       "shared_link_targets": [
+        "docs/agent-lifecycle/scenario_simulator/simulate.py",
         "docs/agent-lifecycle/executable_subset.json",
         "docs/agent-lifecycle/agent_lifecycle.md",
         "docs/agent-lifecycle/scenario_tests/acceptance_result.json"
@@ -448,8 +445,8 @@
     },
     {
       "id": "B07",
-      "heading_en": "Memory and context",
-      "heading_ru": "Память и контекст",
+      "heading_en": "Memory",
+      "heading_ru": "Память",
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
@@ -467,8 +464,8 @@
     },
     {
       "id": "B08",
-      "heading_en": "Ontology: giving data meaning",
-      "heading_ru": "Онтология: придание смысла данным",
+      "heading_en": "Ontology",
+      "heading_ru": "Онтология",
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
@@ -485,8 +482,8 @@
     },
     {
       "id": "B09",
-      "heading_en": "Intelligence: from context to options",
-      "heading_ru": "Интеллект: от контекста к вариантам",
+      "heading_en": "Planning",
+      "heading_ru": "Планирование",
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
@@ -503,8 +500,8 @@
     },
     {
       "id": "B10",
-      "heading_en": "Execution: from proposal to receipt",
-      "heading_ru": "Исполнение: от предложения до подтверждения",
+      "heading_en": "Execution",
+      "heading_ru": "Исполнение",
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
@@ -521,8 +518,8 @@
     },
     {
       "id": "B11",
-      "heading_en": "Feedback: outcomes become bounded knowledge",
-      "heading_ru": "Обратная связь: результаты становятся ограниченным знанием",
+      "heading_en": "Feedback",
+      "heading_ru": "Обратная связь",
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
@@ -539,8 +536,8 @@
     },
     {
       "id": "B12",
-      "heading_en": "Infrastructure: a separate delivery loop",
-      "heading_ru": "Инфраструктура: отдельный цикл поставки",
+      "heading_en": "Software delivery",
+      "heading_ru": "Поставка ПО",
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
@@ -556,8 +553,8 @@
     },
     {
       "id": "B13",
-      "heading_en": "Safety and authority",
-      "heading_ru": "Безопасность и полномочия",
+      "heading_en": "Authority",
+      "heading_ru": "Полномочия",
       "metric_ids": {
         "mock_passed": 1,
         "mock_cases": 1
@@ -579,15 +576,12 @@
     },
     {
       "id": "B14",
-      "heading_en": "EWTAR: an evidence-aware reconstruction method",
-      "heading_ru": "EWTAR: метод реконструкции с учётом свидетельств",
+      "heading_en": "How EWTAR evaluates evidence",
+      "heading_ru": "Как EWTAR оценивает свидетельства",
       "metric_ids": {
-        "graph_nodes": 1,
-        "graph_edges": 1,
+        "benchmark_correct": 1,
         "benchmark_known": 1,
-        "benchmark_correct": 2,
-        "benchmark_abstained": 2,
-        "benchmark_unresolved": 2
+        "benchmark_abstained": 1
       },
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
@@ -638,18 +632,14 @@
       "id": "B16",
       "heading_en": "Where the evidence ends",
       "heading_ru": "Где заканчиваются свидетельства",
-      "metric_ids": {
-        "claims": 1,
-        "hypotheses": 1,
-        "claim_unknowns": 1
-      },
+      "metric_ids": {},
       "evidence_and_trace_id_occurrences": {
-        "C-009": 1,
         "S-103": 1,
-        "O-002": 1
+        "O-002": 1,
+        "C-009": 1
       },
       "shared_link_targets": [
-        "reconstruction/CLAIMS.json",
+        "docs/EVIDENCE_MAP.md#o-002",
         "reconstruction/falsification/hypothesis_cards/C-009.md"
       ],
       "scientific_fact_ids": [
@@ -664,12 +654,15 @@
       "heading_en": "What remains unknown",
       "heading_ru": "Что остаётся неизвестным",
       "metric_ids": {
+        "claims": 1,
+        "hypotheses": 1,
+        "claim_unknowns": 1,
         "unknowns": 1
       },
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
-        "reconstruction/UNKNOWNS.md",
-        "reconstruction/falsification/unknowns_workbook.json"
+        "reconstruction/CLAIMS.json",
+        "reconstruction/UNKNOWNS.md"
       ],
       "scientific_fact_ids": [
         "F13-13",
@@ -685,17 +678,15 @@
       "heading_en": "Experiment",
       "heading_ru": "Эксперимент",
       "metric_ids": {
-        "models": 1,
-        "exhibits": 1,
-        "legacy_exhibits": 1,
         "model_graphs": 1,
-        "model_comparisons": 1,
-        "model_basecases": 1,
         "model_retractions": 1,
-        "model_unsupported": 1
+        "model_unsupported": 1,
+        "model_comparisons": 1,
+        "model_basecases": 1
       },
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
+        "research/unified-core-epistemic-model.mjs",
         "research/formal-audit/README.md",
         "docs/RESEARCH_RESULTS.md"
       ],
@@ -713,8 +704,8 @@
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
-        "docs/repo-engineering/README.md",
-        "research/REPRODUCTION.md"
+        "scripts/quickstart.py",
+        "docs/exhibition/index.html"
       ],
       "scientific_fact_ids": [
         "F13-14",
@@ -737,9 +728,10 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "RELEASE.md",
-        "evidence/README.md",
-        "docs/monograph/README.md",
-        "docs/exhibition/README.md"
+        "docs/READING_GUIDE.md",
+        "docs/GLOSSARY.md",
+        "CONTRIBUTING.md",
+        "SECURITY.md"
       ],
       "scientific_fact_ids": [
         "F13-01",
@@ -769,7 +761,7 @@
     ]
   },
   "semantic_review": {
-    "state": "REVISED_VISUAL_ARCHITECTURE_LOCAL",
-    "method": "2026-12-29 separation of public catalogue, independent own-design specification and fixed local trace; exact registry links and deterministic plates. Not independent human translation or scientific peer review."
+    "state": "BILINGUAL_WALKTHROUGH",
+    "method": "2026-12-29. Paired source text, catalogue IDs and local simulator cases. Structural checks do not certify translations or vendor behaviour."
   }
 }

@@ -1,4 +1,8 @@
-# PALPATINE — Public Research Edition 1.18 / Visual architecture atlas
+# PALPATINE — Public Research Edition 1.18.1 / Decision walkthrough
+
+This documentation revision builds on [1.18](https://github.com/alfareroelfarero/palpatin/commit/a192e174c59dd76b2c026f77598943957b384018). The [English](README.md) and [Russian](README.ru.md) introductions show how a lost receipt differs from an interrupted run. See the [underlying mock cases](docs/agent-lifecycle/scenario_tests/acceptance_result.json) R06, R13 and R11. No research claim, simulator logic or vendor implementation status changed.
+
+## Previous editions
 
 **Clean source edition prepared 2026-12-29 from verified GitHub main 1.16 (17b2b22f21099f2b7150dbc08284edc71f0a4942).** Repository distribution is not an external journal publication or DOI deposit. Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
 

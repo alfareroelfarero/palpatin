@@ -250,7 +250,7 @@ class Audit:
             for l in self.read_md(p).links:
                 s=l.target
                 if s.startswith('#') or s in ('README.md','README.ru.md'):continue
-                s=re.sub(r'^(docs/editorial/figures/(?:architecture|decision|evidence))-ru(?=-dark\.svg$|\.svg$)',r'\1',s)
+                s=re.sub(r'^(docs/editorial/figures/(?:architecture|decision|evidence|receipts))-ru(?=-dark\.svg$|\.svg$)',r'\1',s)
                 s=re.sub(r'^(docs/editorial/architecture/(?:public-flow|public-landscape|reference-design|interface-index))-ru(?=-dark\.svg$|\.svg$)',r'\1',s)
                 a.add(re.sub(r'(cover|map|retraction)-ru(?=-dark|\.svg)',r'\1',s))
             return a

@@ -40,3 +40,7 @@ The new root pages keep all twenty stable B sections and the full eighteen-step 
 ## 1.18 front-page architecture atlas
 
 Four new SVG plates expose the actual research catalogue before the illustrative local scenario. Public capability and interface rows come from the frozen system and interface registries. The separate own-design plate follows ARCHITECTURE.md's normative logical blocks. Full-size links and native descriptions supplement each illustration. The prior 40-figure atlas is retained; no private vendor topology, runtime test, proof relation or claim promotion is introduced. This is a local documentation/visual change, not the independent final scientific audit.
+
+## 1.18.1 decision walkthrough
+
+The bilingual entry now leads with a runnable decision and uses I08 and I10 to explain how to read the public map. The receipt figure reads R06, R13 and R11 from the [local acceptance records](../agent-lifecycle/scenario_tests/acceptance_result.json). It distinguishes calls that apply a change from read-only reconciliation. Regenerate its four variants with `python3 scripts/generate_readme_explainer.py --write` and check them without the flag. Keep the 20 block IDs and previous heading aliases when editing the paired source. The historical review results above apply only to their respective revisions.
