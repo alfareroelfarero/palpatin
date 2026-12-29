@@ -11,7 +11,7 @@
 | Статус | PRE-IMPLEMENTATION POLICY; security qualification pending |
 | Что / зачем | Определяет reporting, repository hygiene и release blockers, чтобы архитектурные claims не выдавались за доказанную безопасность. |
 | Как | Threat Model, IAM, privacy, Action, supply-chain, audit/recovery и Verification Matrix являются обязательными ссылочными нормами. |
-| Остаточный риск | Private reporting channel, secret scanning, signed releases, SBOM/provenance, drills и independent assessment ещё не реализованы. |
+| Остаточный риск | Private reporting channel, signed releases, SBOM/provenance, drills и independent assessment ещё не реализованы. Stage 12 adds a local public-candidate pattern scan only, not a production security control or comprehensive secret discovery. |
 
 PALPATINE находится на стадии **implementation-ready architecture, pre-implementation**. Репозиторий не содержит deployable production service. Security properties ниже являются обязательными контрактами будущей реализации, а не доказательством их фактического выполнения.
 

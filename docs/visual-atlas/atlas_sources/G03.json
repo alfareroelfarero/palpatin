@@ -1,0 +1,765 @@
+{
+  "figures": [
+    {
+      "id": "G03",
+      "category": "general",
+      "title_en": "Six logical capability families",
+      "title_ru": "Шесть логических групп возможностей",
+      "takeaway_en": "28 catalog cards grouped by responsibility; these counts do not count private services.",
+      "takeaway_ru": "28 карточек распределены по назначению; это не количество скрытых сервисов.",
+      "scope": "Derived catalog counts from stage05 system_map 1.6 preserved in 1.11. Public source descriptions provide context only; grouping is a research synthesis. 28 cards, 36 typed interfaces, 13 opaque boundaries.",
+      "refs": [
+        "reconstruction/system/system_map.json",
+        "reconstruction/system/component_catalog.md",
+        "reconstruction/system/interface_matrix.json",
+        "O-070",
+        "S-084",
+        "O-047",
+        "S-060",
+        "O-001",
+        "S-061",
+        "O-002",
+        "S-103",
+        "O-085",
+        "S-099",
+        "O-003",
+        "S-054",
+        "O-045",
+        "S-058",
+        "O-041",
+        "S-053",
+        "O-072",
+        "S-086",
+        "O-106",
+        "S-122",
+        "O-004",
+        "S-052",
+        "O-074",
+        "S-088",
+        "O-005",
+        "S-113",
+        "O-073",
+        "S-087"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "data",
+          "label_en": "06 · Data and compute",
+          "label_ru": "06 · Данные и вычисления",
+          "detail_en": "Connectivity, datasets, transforms, streams, resources.",
+          "detail_ru": "Подключение, наборы, преобразования, потоки, ресурсы.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "O-070",
+            "S-084",
+            "O-047",
+            "S-060",
+            "reconstruction/system/system_map.json",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-070",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/69",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-084",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-084",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/83",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-047",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/46",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-060",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-060",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/59",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/system_map.json",
+              "path": "reconstruction/system/system_map.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "onto",
+          "label_en": "06 · Ontology surfaces",
+          "label_ru": "06 · Онтология",
+          "detail_en": "Metadata, indexing, backend, query, edits, identity.",
+          "detail_ru": "Метаданные, индексация, запросы, правки, идентичность.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "O-001",
+            "S-061",
+            "O-002",
+            "S-103",
+            "O-085",
+            "S-099",
+            "reconstruction/system/system_map.json",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "MIXED_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-001",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/0",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-061",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-061",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/60",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-002",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/1",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-103",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-103",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/102",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-085",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/84",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-099",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-099",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/98",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/system_map.json",
+              "path": "reconstruction/system/system_map.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "agents",
+          "label_en": "06 · Agents and workflows",
+          "label_ru": "06 · Агенты и процессы",
+          "detail_en": "Configured assistant, tools, context, automation, evaluation.",
+          "detail_ru": "Настроенный ассистент, инструменты, контекст, оценка.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "O-003",
+            "S-054",
+            "O-045",
+            "S-058",
+            "reconstruction/system/system_map.json",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "MIXED_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-003",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/2",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-054",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-054",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/53",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-045",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/44",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-058",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-058",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/57",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/system_map.json",
+              "path": "reconstruction/system/system_map.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "gov",
+          "label_en": "05 · Governance",
+          "label_ru": "05 · Управление",
+          "detail_en": "Identity, access, lineage, retention, projects.",
+          "detail_ru": "Идентичность, доступ, происхождение, хранение, проекты.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "O-041",
+            "S-053",
+            "O-072",
+            "S-086",
+            "O-106",
+            "S-122",
+            "reconstruction/system/system_map.json",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-041",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/40",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-053",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-053",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/52",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-072",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/71",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-086",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-086",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/85",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-106",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/105",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-122",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-122",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/121",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/system_map.json",
+              "path": "reconstruction/system/system_map.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "release",
+          "label_en": "03 · Delivery",
+          "label_ru": "03 · Доставка ПО",
+          "detail_en": "Software and resource release, tooling, Apollo.",
+          "detail_ru": "Релизы ресурсов и ПО, инструменты, Apollo.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "O-004",
+            "S-052",
+            "O-074",
+            "S-088",
+            "reconstruction/system/system_map.json",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "MIXED_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-004",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/3",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-052",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-052",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/51",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-074",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/73",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-088",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-088",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/87",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/system_map.json",
+              "path": "reconstruction/system/system_map.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "share",
+          "label_en": "02 · Sharing and edge",
+          "label_ru": "02 · Обмен и edge",
+          "detail_en": "Peer sharing and disconnected views.",
+          "detail_ru": "Обмен между средами и автономные представления.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "O-005",
+            "S-113",
+            "O-073",
+            "S-087",
+            "reconstruction/system/system_map.json",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "MIXED_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-005",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/4",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-113",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-113",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/112",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-073",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/72",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-087",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-087",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/86",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/system_map.json",
+              "path": "reconstruction/system/system_map.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "reconstruction/system/system_map.json",
+          "path": "reconstruction/system/system_map.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/system/component_catalog.md",
+          "path": "reconstruction/system/component_catalog.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/system/interface_matrix.json",
+          "path": "reconstruction/system/interface_matrix.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-070",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/69",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-084",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-084",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/83",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-047",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/46",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-060",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-060",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/59",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-001",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/0",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-061",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-061",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/60",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-002",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/1",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-103",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-103",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/102",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-085",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/84",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-099",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-099",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/98",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-003",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/2",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-054",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-054",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/53",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-045",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/44",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-058",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-058",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/57",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-041",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/40",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-053",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-053",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/52",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-072",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/71",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-086",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-086",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/85",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-106",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/105",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-122",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-122",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/121",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-004",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/3",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-052",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-052",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/51",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-074",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/73",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-088",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-088",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/87",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-005",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/4",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-113",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-113",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/112",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-073",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/72",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-087",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-087",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/86",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/G03.svg",
+      "svg_dark": "atlas_light_dark/G03-dark.svg",
+      "editable_source": "atlas_sources/G03.json",
+      "alt_en": "G03. Six logical capability families. 28 catalog cards grouped by responsibility; these counts do not count private services. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "G03. Шесть логических групп возможностей. 28 карточек распределены по назначению; это не количество скрытых сервисов. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "figures": [
+    {
+      "id": "A03",
+      "category": "agent",
+      "title_en": "Context: evidence and design",
+      "title_ru": "Контекст: следы и проект",
+      "takeaway_en": "Public interface descriptions and the local snapshot model constrain questions, not private context compilation or durable memory.",
+      "takeaway_ru": "Описания публичных интерфейсов и наша модель снимка задают вопросы, но не раскрывают закрытый сбор контекста и память.",
+      "scope": "MIXED: O records describe retrieved public artifacts only (O-061 and O-112 remain PROPOSED); T09 is OWN_DESIGN. Historical hypothesis cutoff 2026-08-23; documentation accessed 2026-12-27; private mechanism unproven.",
+      "refs": [
+        "evidence/source-index.json",
+        "architecture/intelligence/context-retrieval.md",
+        "O-003",
+        "S-054",
+        "evidence/observations.json",
+        "O-061",
+        "S-075",
+        "O-112",
+        "S-129",
+        "T09",
+        "docs/reader-paths/scenario_trace.json",
+        "specs/execution/context-snapshot.md",
+        "C-015",
+        "reconstruction/CLAIMS.json",
+        "U-05",
+        "U-07",
+        "C-016",
+        "reconstruction/UNKNOWNS.md"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "o3",
+          "label_en": "Pro-code agent docs",
+          "label_ru": "Документация агента",
+          "detail_en": "O-003 • configured agent scope",
+          "detail_ru": "O-003 • конфигурация и доступ",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-003",
+            "S-054",
+            "evidence/observations.json"
+          ],
+          "review_status": "REVIEWED_PUBLIC_CONTRACT",
+          "reference_locators": [
+            {
+              "ref": "O-003",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/2",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-054",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-054",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/53",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "evidence/observations.json",
+              "path": "evidence/observations.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "o61",
+          "label_en": "Retrieval interface",
+          "label_ru": "Интерфейс извлечения",
+          "detail_en": "O-061 • proposed observation",
+          "detail_ru": "O-061 • предложенное наблюдение",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-061",
+            "S-075",
+            "evidence/observations.json"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-061",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/60",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-075",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-075",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/74",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "evidence/observations.json",
+              "path": "evidence/observations.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "o112",
+          "label_en": "Session context docs",
+          "label_ru": "Контекст сеанса",
+          "detail_en": "O-112 • proposed observation",
+          "detail_ru": "O-112 • предложенное наблюдение",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-112",
+            "S-129",
+            "evidence/observations.json"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-112",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/111",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-129",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-129",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/128",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ_RENDERED",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "evidence/observations.json",
+              "path": "evidence/observations.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "context",
+          "label_en": "Our local snapshot",
+          "label_ru": "Наш локальный снимок",
+          "detail_en": "T09 • compile permitted input",
+          "detail_ru": "T09 • допустимый вход",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T09",
+            "docs/reader-paths/scenario_trace.json",
+            "specs/execution/context-snapshot.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T09",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/8",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "specs/execution/context-snapshot.md",
+              "path": "specs/execution/context-snapshot.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "hyp",
+          "label_en": "Agent behavior",
+          "label_ru": "Поведение агента",
+          "detail_en": "C-015 • not demonstrated",
+          "detail_ru": "C-015 • не подтверждено",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "C-015",
+            "reconstruction/CLAIMS.json"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "C-015",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/14",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "reconstruction/CLAIMS.json",
+              "path": "reconstruction/CLAIMS.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "unk",
+          "label_en": "Internal mechanisms",
+          "label_ru": "Внутренние механизмы",
+          "detail_en": "U-05 / U-07 • unresolved",
+          "detail_ru": "U-05 / U-07 • не установлены",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-05",
+            "U-07",
+            "C-016",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-05",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-05 — Agent context compiler",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "U-07",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-07 — Generic agent memory",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "C-016",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/15",
+              "kind": "claims",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "evidence/source-index.json",
+          "path": "evidence/source-index.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "architecture/intelligence/context-retrieval.md",
+          "path": "architecture/intelligence/context-retrieval.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-003",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/2",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-054",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-054",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/53",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "evidence/observations.json",
+          "path": "evidence/observations.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-061",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/60",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-075",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-075",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/74",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-112",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/111",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-129",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-129",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/128",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ_RENDERED",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "T09",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/8",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_trace.json",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/execution/context-snapshot.md",
+          "path": "specs/execution/context-snapshot.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "C-015",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/14",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "reconstruction/CLAIMS.json",
+          "path": "reconstruction/CLAIMS.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "U-05",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-05 — Agent context compiler",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "U-07",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-07 — Generic agent memory",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "C-016",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/15",
+          "kind": "claims",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "reconstruction/UNKNOWNS.md",
+          "path": "reconstruction/UNKNOWNS.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/A03.svg",
+      "svg_dark": "atlas_light_dark/A03-dark.svg",
+      "editable_source": "atlas_sources/A03.json",
+      "alt_en": "A03. Context: evidence and design. Public interface descriptions and the local snapshot model constrain questions, not private context compilation or durable memory. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "A03. Контекст: следы и проект. Описания публичных интерфейсов и наша модель снимка задают вопросы, но не раскрывают закрытый сбор контекста и память. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
-# PALPATINE — Public Research Edition 1.11 / Agent lifecycle and research stages 01–10
+# PALPATINE — Public Research Edition 1.16 / Offline research exhibition
 
-**Release dated 2026-12-29.** Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
+**Candidate prepared 2026-12-29; no external publication asserted.** Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
 
 ## Presentation
 
@@ -11,6 +11,32 @@ The [evidence map](docs/EVIDENCE_MAP.md) links five reviewed and 107 proposed so
 - Public evidence and reconstruction are clearly separated from our independent mathematical reference design.
 - 129 public source pointers (126 original classified, three new); five reviewed and 107 proposed scoped observations; 24 registered hypotheses/unknowns; 12 open architectural questions.
 - 17 bounded models, original model sources and replay retained.
+
+[15-stage programme checkpoint](docs/PROGRAM_STATUS.md): results, evidence and unresolved limitations; stage 16 remains independent final review.
+
+## Offline research exhibition
+
+- [Local interactive exhibit](docs/exhibition/README.md): all 18 fictional stages, deterministic stock comparison, 519 records and 526 directed provenance relations, status/time filters, RU/EN and two themes, static fallback. No Alfarero site deployment or external actions. Local DOM emulation and static rendering are not browser verification.
+
+## Scientific manuscript
+
+- [Monograph](docs/monograph/README.md): English manuscript, extended Russian edition, selected bibliography, reproducibility appendix, citation metadata and explicit scientific-claim review.
+- No new canonical evidence, no external peer review or deposit; negative EWTAR comparison and finite model assumptions remain explicit.
+
+## International editorial edition
+
+- [EN](README.md) and [RU](README.ru.md) root overviews cover twenty semantic blocks and show all eighteen pedagogical agent transitions in-page. [Paired editorial data and checks](docs/editorial/editorial_review.md) preserve metric/ID shared provenance, the prior edition and root anchors.
+- Seven reader routes and paired terminology; all numbers use local canonical artifacts, with explicit limitations. Local render checks are not a live GitHub or human study.
+
+## Repository engineering
+
+- [Local validation and release engineering](docs/repo-engineering/README.md) consolidates the separate reproducibility checks without modifying the canonical evidence and history. No GitHub Actions deployment or CI run is claimed.
+- [Migration plan](docs/repo-engineering/migration_plan.md) · [Release checklist](docs/repo-engineering/release_checklist.md).
+
+## Scientific visual atlas
+
+- [40 new diagrams / 10 categories](docs/visual-atlas/README.md), general architecture explicitly tagged by knowledge type, origin, review status; 13 historic figures preserved, not recounted.
+- Both themes, editable records and textual transcripts. Local renderer validation; no vendor runtime or live GitHub rendering asserted.
 
 ## Agent lifecycle
 

@@ -1,0 +1,316 @@
+{
+  "figures": [
+    {
+      "id": "D01",
+      "category": "data",
+      "title_en": "From source to claim",
+      "title_ru": "От источника к утверждению",
+      "takeaway_en": "Record acquisition and what was said separately from interpreted truth.",
+      "takeaway_ru": "Фиксировать получение и высказывание отдельно от интерпретации истины.",
+      "scope": "Own-design evidence contract and logical pipeline; not an observed private service chain. O-070/S-084 proposed published connectivity context, reviewed 2026-12-27.",
+      "refs": [
+        "architecture/data/evidence-ingestion-versioning.md",
+        "specs/domain/evidence.md",
+        "specs/domain/observation.md",
+        "specs/domain/claim.md",
+        "O-070",
+        "S-084",
+        "evidence/observations.json"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "s",
+          "label_en": "Source registry",
+          "label_ru": "Реестр источников",
+          "detail_en": "Identity and authorization",
+          "detail_ru": "Идентичность и разрешение",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/evidence-ingestion-versioning.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/evidence-ingestion-versioning.md",
+              "path": "architecture/data/evidence-ingestion-versioning.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "a",
+          "label_en": "Acquisition",
+          "label_ru": "Получение",
+          "detail_en": "Raw and normalized inputs",
+          "detail_ru": "Исходные и нормализованные",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/evidence-ingestion-versioning.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/evidence-ingestion-versioning.md",
+              "path": "architecture/data/evidence-ingestion-versioning.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "label_en": "Evidence",
+          "label_ru": "Свидетельство",
+          "detail_en": "Source-grounded record",
+          "detail_ru": "Запись из источника",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/domain/evidence.md",
+            "architecture/data/evidence-ingestion-versioning.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/domain/evidence.md",
+              "path": "specs/domain/evidence.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "architecture/data/evidence-ingestion-versioning.md",
+              "path": "architecture/data/evidence-ingestion-versioning.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "o",
+          "label_en": "Observation",
+          "label_ru": "Наблюдение",
+          "detail_en": "What source emitted",
+          "detail_ru": "Что сообщил источник",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/domain/observation.md",
+            "architecture/data/evidence-ingestion-versioning.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/domain/observation.md",
+              "path": "specs/domain/observation.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "architecture/data/evidence-ingestion-versioning.md",
+              "path": "architecture/data/evidence-ingestion-versioning.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "label_en": "Claim",
+          "label_ru": "Утверждение",
+          "detail_en": "Interpretation and support",
+          "detail_ru": "Интерпретация и поддержка",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/domain/claim.md",
+            "architecture/data/evidence-ingestion-versioning.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/domain/claim.md",
+              "path": "specs/domain/claim.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "architecture/data/evidence-ingestion-versioning.md",
+              "path": "architecture/data/evidence-ingestion-versioning.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "t",
+          "label_en": "Connectivity docs",
+          "label_ru": "О подключениях",
+          "detail_en": "Documented connectivity",
+          "detail_ru": "Публичные виды подключения",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-070",
+            "S-084",
+            "evidence/observations.json"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-070",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/69",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-084",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-084",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/83",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "evidence/observations.json",
+              "path": "evidence/observations.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "s",
+          "to": "a",
+          "label_en": "Authorized",
+          "label_ru": "Разрешено",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/evidence-ingestion-versioning.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/evidence-ingestion-versioning.md",
+              "path": "architecture/data/evidence-ingestion-versioning.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "a",
+          "to": "e",
+          "label_en": "Retain",
+          "label_ru": "Сохранить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/evidence-ingestion-versioning.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/evidence-ingestion-versioning.md",
+              "path": "architecture/data/evidence-ingestion-versioning.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "e",
+          "to": "o",
+          "label_en": "Extract",
+          "label_ru": "Извлечь",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/evidence-ingestion-versioning.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/evidence-ingestion-versioning.md",
+              "path": "architecture/data/evidence-ingestion-versioning.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "o",
+          "to": "c",
+          "label_en": "Interpret",
+          "label_ru": "Толковать",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/evidence-ingestion-versioning.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/evidence-ingestion-versioning.md",
+              "path": "architecture/data/evidence-ingestion-versioning.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "architecture/data/evidence-ingestion-versioning.md",
+          "path": "architecture/data/evidence-ingestion-versioning.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/domain/evidence.md",
+          "path": "specs/domain/evidence.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/domain/observation.md",
+          "path": "specs/domain/observation.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/domain/claim.md",
+          "path": "specs/domain/claim.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-070",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/69",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-084",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-084",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/83",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "evidence/observations.json",
+          "path": "evidence/observations.json",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/D01.svg",
+      "svg_dark": "atlas_light_dark/D01-dark.svg",
+      "editable_source": "atlas_sources/D01.json",
+      "alt_en": "D01. From source to claim. Record acquisition and what was said separately from interpreted truth. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "D01. От источника к утверждению. Фиксировать получение и высказывание отдельно от интерпретации истины. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3371" viewBox="0 0 1200 3371" role="img" aria-labelledby="title description">
+<title id="title">M02 — Execution memory is a graph / Память исполнения — граф</title>
+<desc id="description">Execution memory is a graph. Память исполнения — граф. Select a valid branch context; failed branches never enter automatically.. В контекст входит допустимая ветвь; ошибочные ветви не включаются автоматически.. Scope: Own design specified, not a deployed PALPATINE service or vendor memory; conceptual checkpoint/branch model. No real memory operations.. r: Root task / Корневая задача; Execution-state identity / Идентичность исполнения; LOGICAL_RECONSTRUCTION; OWN_DESIGN; review status OWN_DESIGN_ONLY; references specs/execution/execution-memory.md. a: Active path / Активная ветвь; Validated context only / Только проверенный контекст; LOGICAL_RECONSTRUCTION; OWN_DESIGN; review status OWN_DESIGN_ONLY; references specs/execution/execution-memory.md · architecture/data/execution-procedural-memory.md. k: Checkpoint / Контрольная точка; Durable cut with versions / Срез с версиями; LOGICAL_RECONSTRUCTION; OWN_DESIGN; review status OWN_DESIGN_ONLY; references specs/execution/execution-memory.md. b: Failed branch / Ошибочная ветвь; Isolated or quarantined / Изоляция или карантин; LOGICAL_RECONSTRUCTION; OWN_DESIGN; review status OWN_DESIGN_ONLY; references specs/execution/execution-memory.md. x: Resume / Продолжение; Resume from valid cut / Из допустимого среза; LOGICAL_RECONSTRUCTION; OWN_DESIGN; review status OWN_DESIGN_ONLY; references specs/execution/execution-memory.md. c: Lineage / Происхождение; Retain audit and evidence / Сохранять аудит и доказательства; LOGICAL_RECONSTRUCTION; OWN_DESIGN; review status OWN_DESIGN_ONLY; references specs/execution/execution-memory.md · architecture/data/execution-procedural-memory.md. r → a: Select / Выбор; LOGICAL_RECONSTRUCTION; OWN_DESIGN; review status OWN_DESIGN_ONLY; references specs/execution/execution-memory.md. r → b: Isolate / Изоляция; LOGICAL_RECONSTRUCTION; OWN_DESIGN; review status OWN_DESIGN_ONLY; references specs/execution/execution-memory.md. a → k: Record cut / Сохранить срез; LOGICAL_RECONSTRUCTION; OWN_DESIGN; review status OWN_DESIGN_ONLY; references specs/execution/execution-memory.md. k → x: Resume / Возобновить; LOGICAL_RECONSTRUCTION; OWN_DESIGN; review status OWN_DESIGN_ONLY; references specs/execution/execution-memory.md. k → c: Preserve / Сохранить; LOGICAL_RECONSTRUCTION; OWN_DESIGN; review status OWN_DESIGN_ONLY; references specs/execution/execution-memory.md · architecture/data/execution-procedural-memory.md. b → c: Preserve / Сохранить; LOGICAL_RECONSTRUCTION; OWN_DESIGN; review status OWN_DESIGN_ONLY; references specs/execution/execution-memory.md · architecture/data/execution-procedural-memory.md. References: architecture/data/execution-procedural-memory.md · specs/execution/execution-memory.md · specs/execution/context-snapshot.md · U-07</desc>
+<rect x="0" y="0" width="1200" height="3371" rx="14" fill="#111d2a"/>
+<rect x="40.00" y="30.00" width="6.00" height="37.00" rx="3" fill="#94cefb" stroke="none" stroke-width="1"/>
+<text x="60.00" y="54.00" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">PALPATINE / ATLAS M02</text>
+<text x="1160.00" y="54.00" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="400" fill="#bbcadc" text-anchor="end">2026-12-29</text>
+<text x="40.00" y="122.00" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="39" font-weight="700" fill="#edf6ff" text-anchor="start">Execution memory is a graph</text>
+<text x="40.00" y="164.65" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="600" fill="#edf6ff" text-anchor="start">Память исполнения — граф</text>
+<text x="40.00" y="198.45" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#94cefb" text-anchor="start">MEMORY</text>
+<line x1="40.00" y1="215.35" x2="1160.00" y2="215.35" stroke="#526b82" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40.00" y="245.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">DIRECTED ADJACENCY / МАТРИЦА СВЯЗЕЙ</text>
+<rect x="40.00" y="265.35" width="1120.00" height="467.00" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<text x="58.00" y="287.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="start">FROM ↓ / ИЗ ↓</text>
+<text x="58.00" y="308.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="start">TO → / В →</text>
+<rect x="220.00" y="271.35" width="151.67" height="57.00" rx="5" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="295.83" y="290.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">r</text>
+<text x="295.83" y="311.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#d5b6ff" text-anchor="middle">R/OD/V6</text>
+<rect x="52.00" y="331.35" width="164.00" height="55.00" rx="5" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="62.00" y="353.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#edf6ff" text-anchor="start">r</text>
+<text x="62.00" y="373.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#d5b6ff" text-anchor="start">R/OD/V6</text>
+<rect x="220.00" y="331.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="374.67" y="331.35" width="151.67" height="55.00" rx="4" fill="#1a293a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="378.67" y="338.35" width="143.67" height="28.00" rx="5" fill="#23384c" stroke="#d5b6ff" stroke-width="1.1"/>
+<text x="450.50" y="350.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#d5b6ff" text-anchor="middle">E01</text>
+<text x="450.50" y="362.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#d5b6ff" text-anchor="middle">R/OD/V6</text>
+<rect x="529.33" y="331.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="684.00" y="331.35" width="151.67" height="55.00" rx="4" fill="#1a293a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="688.00" y="338.35" width="143.67" height="28.00" rx="5" fill="#23384c" stroke="#d5b6ff" stroke-width="1.1"/>
+<text x="759.83" y="350.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#d5b6ff" text-anchor="middle">E02</text>
+<text x="759.83" y="362.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#d5b6ff" text-anchor="middle">R/OD/V6</text>
+<rect x="838.67" y="331.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="993.33" y="331.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="374.67" y="271.35" width="151.67" height="57.00" rx="5" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="450.50" y="290.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">a</text>
+<text x="450.50" y="311.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#d5b6ff" text-anchor="middle">R/OD/V6</text>
+<rect x="52.00" y="389.35" width="164.00" height="55.00" rx="5" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="62.00" y="411.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#edf6ff" text-anchor="start">a</text>
+<text x="62.00" y="431.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#d5b6ff" text-anchor="start">R/OD/V6</text>
+<rect x="220.00" y="389.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="374.67" y="389.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="529.33" y="389.35" width="151.67" height="55.00" rx="4" fill="#1a293a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="533.33" y="396.35" width="143.67" height="28.00" rx="5" fill="#23384c" stroke="#d5b6ff" stroke-width="1.1"/>
+<text x="605.17" y="408.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#d5b6ff" text-anchor="middle">E03</text>
+<text x="605.17" y="420.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#d5b6ff" text-anchor="middle">R/OD/V6</text>
+<rect x="684.00" y="389.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="838.67" y="389.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="993.33" y="389.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="529.33" y="271.35" width="151.67" height="57.00" rx="5" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="605.17" y="290.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">k</text>
+<text x="605.17" y="311.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#d5b6ff" text-anchor="middle">R/OD/V6</text>
+<rect x="52.00" y="447.35" width="164.00" height="55.00" rx="5" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="62.00" y="469.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#edf6ff" text-anchor="start">k</text>
+<text x="62.00" y="489.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#d5b6ff" text-anchor="start">R/OD/V6</text>
+<rect x="220.00" y="447.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="374.67" y="447.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="529.33" y="447.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="684.00" y="447.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="838.67" y="447.35" width="151.67" height="55.00" rx="4" fill="#1a293a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="842.67" y="454.35" width="143.67" height="28.00" rx="5" fill="#23384c" stroke="#d5b6ff" stroke-width="1.1"/>
+<text x="914.50" y="466.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#d5b6ff" text-anchor="middle">E04</text>
+<text x="914.50" y="478.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#d5b6ff" text-anchor="middle">R/OD/V6</text>
+<rect x="993.33" y="447.35" width="151.67" height="55.00" rx="4" fill="#1a293a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="997.33" y="454.35" width="143.67" height="28.00" rx="5" fill="#23384c" stroke="#d5b6ff" stroke-width="1.1"/>
+<text x="1069.17" y="466.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#d5b6ff" text-anchor="middle">E05</text>
+<text x="1069.17" y="478.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#d5b6ff" text-anchor="middle">R/OD/V6</text>
+<rect x="684.00" y="271.35" width="151.67" height="57.00" rx="5" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="759.83" y="290.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">b</text>
+<text x="759.83" y="311.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#d5b6ff" text-anchor="middle">R/OD/V6</text>
+<rect x="52.00" y="505.35" width="164.00" height="55.00" rx="5" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="62.00" y="527.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#edf6ff" text-anchor="start">b</text>
+<text x="62.00" y="547.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#d5b6ff" text-anchor="start">R/OD/V6</text>
+<rect x="220.00" y="505.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="374.67" y="505.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="529.33" y="505.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="684.00" y="505.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="838.67" y="505.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="993.33" y="505.35" width="151.67" height="55.00" rx="4" fill="#1a293a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="997.33" y="512.35" width="143.67" height="28.00" rx="5" fill="#23384c" stroke="#d5b6ff" stroke-width="1.1"/>
+<text x="1069.17" y="524.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#d5b6ff" text-anchor="middle">E06</text>
+<text x="1069.17" y="536.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#d5b6ff" text-anchor="middle">R/OD/V6</text>
+<rect x="838.67" y="271.35" width="151.67" height="57.00" rx="5" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="914.50" y="290.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">x</text>
+<text x="914.50" y="311.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#d5b6ff" text-anchor="middle">R/OD/V6</text>
+<rect x="52.00" y="563.35" width="164.00" height="55.00" rx="5" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="62.00" y="585.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#edf6ff" text-anchor="start">x</text>
+<text x="62.00" y="605.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#d5b6ff" text-anchor="start">R/OD/V6</text>
+<rect x="220.00" y="563.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="374.67" y="563.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="529.33" y="563.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="684.00" y="563.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="838.67" y="563.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="993.33" y="563.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="993.33" y="271.35" width="151.67" height="57.00" rx="5" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="1069.17" y="290.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">c</text>
+<text x="1069.17" y="311.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#d5b6ff" text-anchor="middle">R/OD/V6</text>
+<rect x="52.00" y="621.35" width="164.00" height="55.00" rx="5" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="62.00" y="643.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#edf6ff" text-anchor="start">c</text>
+<text x="62.00" y="663.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#d5b6ff" text-anchor="start">R/OD/V6</text>
+<rect x="220.00" y="621.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="374.67" y="621.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="529.33" y="621.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="684.00" y="621.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="838.67" y="621.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<rect x="993.33" y="621.35" width="151.67" height="55.00" rx="4" fill="#111d2a" stroke="#526b82" stroke-width="0.6"/>
+<text x="58.00" y="696.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ROW → COLUMN; EMPTY CELL = NO RELATION ASSERTED HERE.</text>
+<text x="58.00" y="715.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">СТРОКА → СТОЛБЕЦ; ПУСТАЯ ЯЧЕЙКА = СВЯЗЬ В ЭТОЙ СХЕМЕ НЕ ЗАЯВЛЕНА.</text>
+<text x="40.00" y="766.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">NODE REGISTER / УЗЛЫ</text>
+<rect x="40.00" y="780.35" width="553.00" height="226.00" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="41.00" y="781.35" width="551.00" height="5.00" rx="2" fill="#d5b6ff" stroke="none" stroke-width="1"/>
+<text x="60.00" y="812.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION     [OD]   S:V6</text>
+<text x="576.00" y="812.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">r</text>
+<text x="60.00" y="853.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#edf6ff" text-anchor="start">Root task</text>
+<text x="60.00" y="886.75" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Корневая задача</text>
+<text x="60.00" y="916.40" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#bbcadc" text-anchor="start">Execution-state identity</text>
+<text x="60.00" y="944.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">Идентичность исполнения</text>
+<text x="60.00" y="967.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / specs/execution/execution-memory.md</text>
+<rect x="607.00" y="780.35" width="553.00" height="226.00" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="608.00" y="781.35" width="551.00" height="5.00" rx="2" fill="#d5b6ff" stroke="none" stroke-width="1"/>
+<text x="627.00" y="812.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION     [OD]   S:V6</text>
+<text x="1143.00" y="812.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">a</text>
+<text x="627.00" y="853.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#edf6ff" text-anchor="start">Active path</text>
+<text x="627.00" y="886.75" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Активная ветвь</text>
+<text x="627.00" y="916.40" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#bbcadc" text-anchor="start">Validated context only</text>
+<text x="627.00" y="944.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">Только проверенный контекст</text>
+<text x="627.00" y="967.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / specs/execution/execution-memory.md ·</text>
+<text x="627.00" y="984.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">architecture/data/execution-procedural-memory.md</text>
+<rect x="40.00" y="1020.35" width="553.00" height="209.80" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="41.00" y="1021.35" width="551.00" height="5.00" rx="2" fill="#d5b6ff" stroke="none" stroke-width="1"/>
+<text x="60.00" y="1052.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION     [OD]   S:V6</text>
+<text x="576.00" y="1052.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">k</text>
+<text x="60.00" y="1093.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#edf6ff" text-anchor="start">Checkpoint</text>
+<text x="60.00" y="1126.75" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Контрольная точка</text>
+<text x="60.00" y="1156.40" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#bbcadc" text-anchor="start">Durable cut with versions</text>
+<text x="60.00" y="1184.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">Срез с версиями</text>
+<text x="60.00" y="1207.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / specs/execution/execution-memory.md</text>
+<rect x="607.00" y="1020.35" width="553.00" height="209.80" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="608.00" y="1021.35" width="551.00" height="5.00" rx="2" fill="#d5b6ff" stroke="none" stroke-width="1"/>
+<text x="627.00" y="1052.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION     [OD]   S:V6</text>
+<text x="1143.00" y="1052.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">b</text>
+<text x="627.00" y="1093.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#edf6ff" text-anchor="start">Failed branch</text>
+<text x="627.00" y="1126.75" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Ошибочная ветвь</text>
+<text x="627.00" y="1156.40" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#bbcadc" text-anchor="start">Isolated or quarantined</text>
+<text x="627.00" y="1184.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">Изоляция или карантин</text>
+<text x="627.00" y="1207.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / specs/execution/execution-memory.md</text>
+<rect x="40.00" y="1244.15" width="553.00" height="226.00" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="41.00" y="1245.15" width="551.00" height="5.00" rx="2" fill="#d5b6ff" stroke="none" stroke-width="1"/>
+<text x="60.00" y="1276.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION     [OD]   S:V6</text>
+<text x="576.00" y="1276.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">x</text>
+<text x="60.00" y="1317.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#edf6ff" text-anchor="start">Resume</text>
+<text x="60.00" y="1350.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Продолжение</text>
+<text x="60.00" y="1380.20" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#bbcadc" text-anchor="start">Resume from valid cut</text>
+<text x="60.00" y="1408.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">Из допустимого среза</text>
+<text x="60.00" y="1431.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / specs/execution/execution-memory.md</text>
+<rect x="607.00" y="1244.15" width="553.00" height="226.00" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="608.00" y="1245.15" width="551.00" height="5.00" rx="2" fill="#d5b6ff" stroke="none" stroke-width="1"/>
+<text x="627.00" y="1276.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION     [OD]   S:V6</text>
+<text x="1143.00" y="1276.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">c</text>
+<text x="627.00" y="1317.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#edf6ff" text-anchor="start">Lineage</text>
+<text x="627.00" y="1350.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Происхождение</text>
+<text x="627.00" y="1380.20" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#bbcadc" text-anchor="start">Retain audit and evidence</text>
+<text x="627.00" y="1408.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">Сохранять аудит и доказательства</text>
+<text x="627.00" y="1431.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / specs/execution/execution-memory.md ·</text>
+<text x="627.00" y="1447.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">architecture/data/execution-procedural-memory.md</text>
+<text x="40.00" y="1509.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#94cefb" text-anchor="start">DIRECTED RELATIONS / НАПРАВЛЕННЫЕ СВЯЗИ</text>
+<rect x="40.00" y="1523.10" width="1120.00" height="160.20" rx="10" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="58.00" y="1537.10" width="260.00" height="72.00" rx="7" fill="#23384c" stroke="none" stroke-width="1"/>
+<rect x="882.00" y="1537.10" width="260.00" height="72.00" rx="7" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="69.00" y="1559.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">r • Root task</text>
+<text x="69.00" y="1582.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Корневая задача</text>
+<text x="893.00" y="1559.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">a • Active path</text>
+<text x="893.00" y="1582.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Активная ветвь</text>
+<text x="341.00" y="1557.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">Select</text>
+<text x="341.00" y="1579.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Выбор</text>
+<line x1="341.00" y1="1595.10" x2="846.00" y2="1595.10" stroke="#d5b6ff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="11 4 2 4"/>
+<path d="M846.00 1589.10 L859.00 1595.10 L846.00 1601.10" fill="none" stroke="#d5b6ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58.00" y="1641.10" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#bbcadc" text-anchor="start">E01</text>
+<text x="125.00" y="1641.10" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION [OD] S:V6</text>
+<text x="58.00" y="1664.10" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / specs/execution/execution-memory.md</text>
+<rect x="40.00" y="1695.30" width="1120.00" height="160.20" rx="10" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="58.00" y="1709.30" width="260.00" height="72.00" rx="7" fill="#23384c" stroke="none" stroke-width="1"/>
+<rect x="882.00" y="1709.30" width="260.00" height="72.00" rx="7" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="69.00" y="1731.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">r • Root task</text>
+<text x="69.00" y="1754.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Корневая задача</text>
+<text x="893.00" y="1731.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">b • Failed branch</text>
+<text x="893.00" y="1754.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Ошибочная ветвь</text>
+<text x="341.00" y="1729.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">Isolate</text>
+<text x="341.00" y="1751.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Изоляция</text>
+<line x1="341.00" y1="1767.30" x2="846.00" y2="1767.30" stroke="#d5b6ff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="11 4 2 4"/>
+<path d="M846.00 1761.30 L859.00 1767.30 L846.00 1773.30" fill="none" stroke="#d5b6ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58.00" y="1813.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#bbcadc" text-anchor="start">E02</text>
+<text x="125.00" y="1813.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION [OD] S:V6</text>
+<text x="58.00" y="1836.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / specs/execution/execution-memory.md</text>
+<rect x="40.00" y="1867.50" width="1120.00" height="160.20" rx="10" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="58.00" y="1881.50" width="260.00" height="72.00" rx="7" fill="#23384c" stroke="none" stroke-width="1"/>
+<rect x="882.00" y="1881.50" width="260.00" height="72.00" rx="7" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="69.00" y="1903.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">a • Active path</text>
+<text x="69.00" y="1927.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Активная ветвь</text>
+<text x="893.00" y="1903.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">k • Checkpoint</text>
+<text x="893.00" y="1927.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Контрольная точка</text>
+<text x="341.00" y="1901.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">Record cut</text>
+<text x="341.00" y="1924.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Сохранить срез</text>
+<line x1="341.00" y1="1939.50" x2="846.00" y2="1939.50" stroke="#d5b6ff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="11 4 2 4"/>
+<path d="M846.00 1933.50 L859.00 1939.50 L846.00 1945.50" fill="none" stroke="#d5b6ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58.00" y="1985.50" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#bbcadc" text-anchor="start">E03</text>
+<text x="125.00" y="1985.50" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION [OD] S:V6</text>
+<text x="58.00" y="2008.50" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / specs/execution/execution-memory.md</text>
+<rect x="40.00" y="2039.70" width="1120.00" height="160.20" rx="10" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="58.00" y="2053.70" width="260.00" height="72.00" rx="7" fill="#23384c" stroke="none" stroke-width="1"/>
+<rect x="882.00" y="2053.70" width="260.00" height="72.00" rx="7" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="69.00" y="2075.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">k • Checkpoint</text>
+<text x="69.00" y="2099.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Контрольная точка</text>
+<text x="893.00" y="2075.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">x • Resume</text>
+<text x="893.00" y="2099.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Продолжение</text>
+<text x="341.00" y="2073.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">Resume</text>
+<text x="341.00" y="2096.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Возобновить</text>
+<line x1="341.00" y1="2111.70" x2="846.00" y2="2111.70" stroke="#d5b6ff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="11 4 2 4"/>
+<path d="M846.00 2105.70 L859.00 2111.70 L846.00 2117.70" fill="none" stroke="#d5b6ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58.00" y="2157.70" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#bbcadc" text-anchor="start">E04</text>
+<text x="125.00" y="2157.70" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION [OD] S:V6</text>
+<text x="58.00" y="2180.70" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / specs/execution/execution-memory.md</text>
+<rect x="40.00" y="2211.90" width="1120.00" height="160.20" rx="10" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="58.00" y="2225.90" width="260.00" height="72.00" rx="7" fill="#23384c" stroke="none" stroke-width="1"/>
+<rect x="882.00" y="2225.90" width="260.00" height="72.00" rx="7" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="69.00" y="2247.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">k • Checkpoint</text>
+<text x="69.00" y="2271.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Контрольная точка</text>
+<text x="893.00" y="2247.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">c • Lineage</text>
+<text x="893.00" y="2271.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Происхождение</text>
+<text x="341.00" y="2245.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">Preserve</text>
+<text x="341.00" y="2268.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Сохранить</text>
+<line x1="341.00" y1="2283.90" x2="846.00" y2="2283.90" stroke="#d5b6ff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="11 4 2 4"/>
+<path d="M846.00 2277.90 L859.00 2283.90 L846.00 2289.90" fill="none" stroke="#d5b6ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58.00" y="2329.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#bbcadc" text-anchor="start">E05</text>
+<text x="125.00" y="2329.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION [OD] S:V6</text>
+<text x="58.00" y="2352.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / specs/execution/execution-memory.md · architecture/data/execution-procedural-memory.md</text>
+<rect x="40.00" y="2384.10" width="1120.00" height="160.20" rx="10" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="58.00" y="2398.10" width="260.00" height="72.00" rx="7" fill="#23384c" stroke="none" stroke-width="1"/>
+<rect x="882.00" y="2398.10" width="260.00" height="72.00" rx="7" fill="#23384c" stroke="none" stroke-width="1"/>
+<text x="69.00" y="2420.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">b • Failed branch</text>
+<text x="69.00" y="2443.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Ошибочная ветвь</text>
+<text x="893.00" y="2420.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">c • Lineage</text>
+<text x="893.00" y="2443.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Происхождение</text>
+<text x="341.00" y="2418.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#edf6ff" text-anchor="start">Preserve</text>
+<text x="341.00" y="2440.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">Сохранить</text>
+<line x1="341.00" y1="2456.10" x2="846.00" y2="2456.10" stroke="#d5b6ff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="11 4 2 4"/>
+<path d="M846.00 2450.10 L859.00 2456.10 L846.00 2462.10" fill="none" stroke="#d5b6ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58.00" y="2502.10" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#bbcadc" text-anchor="start">E06</text>
+<text x="125.00" y="2502.10" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION [OD] S:V6</text>
+<text x="58.00" y="2525.10" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / specs/execution/execution-memory.md · architecture/data/execution-procedural-memory.md</text>
+<line x1="40.00" y1="2562.30" x2="1160.00" y2="2562.30" stroke="#526b82" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40.00" y="2594.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">EPISTEMIC CODE / ТИП ЗНАНИЯ</text>
+<rect x="40.00" y="2607.30" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#92cef9" stroke-width="1.3"/>
+<text x="54.00" y="2627.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#92cef9" text-anchor="middle">F</text>
+<text x="76.00" y="2620.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">FACT</text>
+<text x="76.00" y="2639.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ФАКТ</text>
+<rect x="264.00" y="2607.30" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#70dfd0" stroke-width="1.3"/>
+<text x="278.00" y="2627.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#70dfd0" text-anchor="middle">I</text>
+<text x="300.00" y="2620.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">INDIRECT TRACE</text>
+<text x="300.00" y="2639.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">КОСВЕННЫЙ СЛЕД</text>
+<rect x="488.00" y="2607.30" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#d5b6ff" stroke-width="1.3"/>
+<text x="502.00" y="2627.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#d5b6ff" text-anchor="middle">R</text>
+<text x="524.00" y="2620.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">RECONSTRUCTION</text>
+<text x="524.00" y="2639.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">РЕКОНСТРУКЦИЯ</text>
+<rect x="712.00" y="2607.30" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#ffbf76" stroke-width="1.3"/>
+<text x="726.00" y="2627.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#ffbf76" text-anchor="middle">H</text>
+<text x="748.00" y="2620.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">HYPOTHESIS</text>
+<text x="748.00" y="2639.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ГИПОТЕЗА</text>
+<rect x="936.00" y="2607.30" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#c3cfda" stroke-width="1.3"/>
+<text x="950.00" y="2627.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#c3cfda" text-anchor="middle">U</text>
+<text x="972.00" y="2620.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">UNKNOWN</text>
+<text x="972.00" y="2639.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">НЕИЗВЕСТНО</text>
+<text x="40.00" y="2684.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">ORIGIN CODE / ПРОИСХОЖДЕНИЕ</text>
+<rect x="40.00" y="2698.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="2718.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">PS</text>
+<text x="90.00" y="2711.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">PUBLIC SOURCE</text>
+<text x="90.00" y="2730.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ПУБЛИЧНЫЙ ИСТОЧНИК</text>
+<rect x="413.33" y="2698.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="433.33" y="2718.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">VP</text>
+<text x="463.33" y="2711.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">VENDOR PUBLIC</text>
+<text x="463.33" y="2730.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ПУБЛ. МАТЕРИАЛ ВЕНДОРА</text>
+<rect x="786.67" y="2698.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="806.67" y="2718.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">RS</text>
+<text x="836.67" y="2711.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">RESEARCH SYNTHESIS</text>
+<text x="836.67" y="2730.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">СИНТЕЗ ИССЛЕДОВАНИЯ</text>
+<rect x="40.00" y="2748.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="2768.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">OD</text>
+<text x="90.00" y="2761.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">OWN DESIGN</text>
+<text x="90.00" y="2780.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">СОБСТВЕННЫЙ ПРОЕКТ</text>
+<rect x="413.33" y="2748.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="433.33" y="2768.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">MR</text>
+<text x="463.33" y="2761.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">MODEL RESULT</text>
+<text x="463.33" y="2780.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">РЕЗУЛЬТАТ МОДЕЛИ</text>
+<rect x="786.67" y="2748.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="806.67" y="2768.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">EX</text>
+<text x="836.67" y="2761.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">ILLUSTRATIVE</text>
+<text x="836.67" y="2780.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ИЛЛЮСТРАТИВНЫЙ ПРИМЕР</text>
+<text x="40.00" y="2823.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">REVIEW STATUS / СТАТУС ПРОВЕРКИ</text>
+<rect x="40.00" y="2837.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="2857.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V1</text>
+<text x="90.00" y="2850.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">REVIEWED PUBLIC CONTRACT</text>
+<text x="90.00" y="2869.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ПРОВЕРЕННЫЙ ПУБЛИЧНЫЙ КОНТРАКТ</text>
+<rect x="600.00" y="2837.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="620.00" y="2857.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V2</text>
+<text x="650.00" y="2850.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">PROPOSED SOURCE CONTEXT</text>
+<text x="650.00" y="2869.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ПРЕДЛОЖЕННЫЙ КОНТЕКСТ ИСТОЧНИКА</text>
+<rect x="40.00" y="2887.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="2907.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V3</text>
+<text x="90.00" y="2900.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">MIXED CONTEXT</text>
+<text x="90.00" y="2919.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">СМЕШАННЫЙ КОНТЕКСТ</text>
+<rect x="600.00" y="2887.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="620.00" y="2907.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V4</text>
+<text x="650.00" y="2900.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">HYPOTHESIS UNCHANGED</text>
+<text x="650.00" y="2919.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ГИПОТЕЗА БЕЗ ИЗМЕНЕНИЙ</text>
+<rect x="40.00" y="2937.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="2957.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V5</text>
+<text x="90.00" y="2950.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">UNKNOWN UNCHANGED</text>
+<text x="90.00" y="2969.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">НЕИЗВЕСТНОЕ БЕЗ ИЗМЕНЕНИЙ</text>
+<rect x="600.00" y="2937.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="620.00" y="2957.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V6</text>
+<text x="650.00" y="2950.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">OWN DESIGN ONLY</text>
+<text x="650.00" y="2969.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ТОЛЬКО СОБСТВЕННЫЙ ПРОЕКТ</text>
+<rect x="40.00" y="2987.30" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="3007.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V7</text>
+<text x="90.00" y="3000.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">MODEL RESULT BOUNDED</text>
+<text x="90.00" y="3019.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ОГРАНИЧЕННЫЙ РЕЗУЛЬТАТ МОДЕЛИ</text>
+<rect x="40.00" y="3039.30" width="1120.00" height="4.00" rx="2" fill="#94cefb" stroke="none" stroke-width="1"/>
+<text x="40.00" y="3075.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">READING / ВЫВОД</text>
+<text x="40.00" y="3109.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="600" fill="#edf6ff" text-anchor="start">Select a valid branch context; failed branches never enter automatically.</text>
+<text x="40.00" y="3140.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">В контекст входит допустимая ветвь; ошибочные ветви не включаются автоматически.</text>
+<text x="40.00" y="3175.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#94cefb" text-anchor="start">SCOPE / ГРАНИЦЫ</text>
+<text x="40.00" y="3200.85" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">Own design specified, not a deployed PALPATINE service or vendor memory; conceptual checkpoint/branch model. No real</text>
+<text x="40.00" y="3222.45" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">memory operations.</text>
+<text x="40.00" y="3254.05" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#94cefb" text-anchor="start">REFERENCES / ССЫЛКИ</text>
+<text x="40.00" y="3275.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="start">architecture/data/execution-procedural-memory.md · specs/execution/execution-memory.md · specs/execution/context-snapshot.md · U-07</text>
+<line x1="40.00" y1="3308.50" x2="1160.00" y2="3308.50" stroke="#526b82" stroke-width="1" stroke-linecap="round"/>
+<text x="40.00" y="3342.50" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="start">INDEPENDENT RESEARCH  ·  НЕЗАВИСИМОЕ ИССЛЕДОВАНИЕ</text>
+<text x="1160.00" y="3342.50" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">M02</text>
+</svg>

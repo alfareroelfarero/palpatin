@@ -1,0 +1,440 @@
+{
+  "figures": [
+    {
+      "id": "O03",
+      "category": "ontology",
+      "title_en": "Query contract versus optimizer internals",
+      "title_ru": "Контракт запроса и скрытый оптимизатор",
+      "takeaway_en": "A short result page can still have a continuation token; neither this nor a patent proves sampled runtime costing.",
+      "takeaway_ru": "Короткая страница может иметь токен продолжения; ни это, ни патент не доказывают выборочную стоимость в рантайме.",
+      "scope": "O-091 proposed published usage description (not reviewed mechanism proof), O-026 indirect patent evidence, C-011 candidate sampled optimizer, U-03 unknown. No measured latency or performance claim.",
+      "refs": [
+        "reconstruction/system/component_catalog.md",
+        "reconstruction/provenance/claim_lineage.json",
+        "O-091",
+        "S-106",
+        "O-026",
+        "S-036",
+        "C-011",
+        "U-03",
+        "reconstruction/UNKNOWNS.md"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "query",
+          "label_en": "Object query",
+          "label_ru": "Запрос объектов",
+          "detail_en": "O-091: documented backend and operation limits.",
+          "detail_ru": "O-091: описаны ограничения backend и операций.",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-091",
+            "S-106",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-091",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/90",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-106",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-106",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/105",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "page",
+          "label_en": "Result page",
+          "label_ru": "Страница результатов",
+          "detail_en": "Short page does not mean complete response.",
+          "detail_ru": "Короткая страница не означает завершённый ответ.",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-091",
+            "S-106"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-091",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/90",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-106",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-106",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/105",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "id": "token",
+          "label_en": "Continuation token",
+          "label_ru": "Токен продолжения",
+          "detail_en": "Continue according to published pagination contract.",
+          "detail_ru": "Продолжить согласно опубликованному контракту.",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-091",
+            "S-106"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-091",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/90",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-106",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-106",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/105",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "id": "patent",
+          "label_en": "Cost-estimation patent",
+          "label_ru": "Патент оценки стоимости",
+          "detail_en": "O-026: sampled work estimate in disclosure, not deployment.",
+          "detail_ru": "O-026: оценка на выборке в патенте, не внедрение.",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "PUBLIC_SOURCE",
+          "refs": [
+            "O-026",
+            "S-036"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-026",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/25",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-036",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-036",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/35",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "id": "candidate",
+          "label_en": "Sampled costing",
+          "label_ru": "Оценка на выборке",
+          "detail_en": "Candidate C-011, alternatives: rules or maintained stats.",
+          "detail_ru": "Гипотеза C-011; альтернативы — правила или статистика.",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "C-011",
+            "reconstruction/provenance/claim_lineage.json"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "C-011",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/10",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "reconstruction/provenance/claim_lineage.json",
+              "path": "reconstruction/provenance/claim_lineage.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "unknown",
+          "label_en": "Optimizer unknown",
+          "label_ru": "Оптимизатор неизвестен",
+          "detail_en": "Need scoped plan or diagnostic cost inputs.",
+          "detail_ru": "Нужно версионное описание плана или входов стоимости.",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-03",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-03",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-03 — Optimizer statistics and caches",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "query",
+          "to": "page",
+          "label_en": "Paginated result",
+          "label_ru": "Страница ответа",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-091",
+            "S-106"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-091",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/90",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-106",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-106",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/105",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "from": "page",
+          "to": "token",
+          "label_en": "Continue if present",
+          "label_ru": "Продолжить при наличии",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-091",
+            "S-106"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-091",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/90",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-106",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-106",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/105",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "from": "patent",
+          "to": "candidate",
+          "label_en": "Possible explanation",
+          "label_ru": "Возможное объяснение",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "PUBLIC_SOURCE",
+          "refs": [
+            "O-026",
+            "S-036",
+            "C-011"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-026",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/25",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-036",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-036",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/35",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "C-011",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/10",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            }
+          ]
+        },
+        {
+          "from": "candidate",
+          "to": "unknown",
+          "label_en": "Mechanism not proven",
+          "label_ru": "Механизм не доказан",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "C-011",
+            "U-03"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "C-011",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/10",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "U-03",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-03 — Optimizer statistics and caches",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "reconstruction/system/component_catalog.md",
+          "path": "reconstruction/system/component_catalog.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/provenance/claim_lineage.json",
+          "path": "reconstruction/provenance/claim_lineage.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-091",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/90",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-106",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-106",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/105",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-026",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/25",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-036",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-036",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/35",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "C-011",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/10",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "U-03",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-03 — Optimizer statistics and caches",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "reconstruction/UNKNOWNS.md",
+          "path": "reconstruction/UNKNOWNS.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/O03.svg",
+      "svg_dark": "atlas_light_dark/O03-dark.svg",
+      "editable_source": "atlas_sources/O03.json",
+      "alt_en": "O03. Query contract versus optimizer internals. A short result page can still have a continuation token; neither this nor a patent proves sampled runtime costing. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "O03. Контракт запроса и скрытый оптимизатор. Короткая страница может иметь токен продолжения; ни это, ни патент не доказывают выборочную стоимость в рантайме. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

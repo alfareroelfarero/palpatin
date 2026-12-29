@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1890" viewBox="0 0 1200 1890" role="img" aria-labelledby="title description">
+<title id="title">P04 — Accounting is not efficacy / Баланс — не эффективность</title>
+<desc id="description">Accounting is not efficacy. Баланс — не эффективность. A local conservation check verifies arithmetic within the scenario; a real causal benefit or supplier outcome would need separate evidence.. Локальная проверка баланса подтверждает арифметику сценария; реальные выгоды и поставка требуют отдельных свидетельств.. Scope: MODEL_RESULT / ILLUSTRATIVE SYNTHETIC ONLY: deterministic sheet-accounting in CARTON-DEMO; not an actual inventory, calibrated forecast, feasibility or economic finding.. given: Fixed supply / Фиксированный запас; 720 + 960 = 1,680 modeled sheets / 720 + 960 = 1 680 условных листов; LOGICAL_RECONSTRUCTION; MODEL_RESULT; review status MODEL_RESULT_BOUNDED; references T12 · docs/reader-paths/scenario_fixtures.json. demand: Demand to h96 / Потребность к 96 ч; 96 × 10 = 960 sheets / 96 × 10 = 960 листов; LOGICAL_RECONSTRUCTION; MODEL_RESULT; review status MODEL_RESULT_BOUNDED; references T12 · docs/reader-paths/scenario_fixtures.json. wait: WAIT balance / Баланс ожидания; 1,680 − 720 met = 960 stock / 1 680 − 720 покрыто = 960 остаток; LOGICAL_RECONSTRUCTION; MODEL_RESULT; review status MODEL_RESULT_BOUNDED; references T12 · T17 · docs/reader-paths/scenario_fixtures.json · docs/agent-lifecycle/scenario_tests/oracle_result.json. split: SPLIT balance / Баланс деления; 1,680 − 960 met = 720 stock / 1 680 − 960 покрыто = 720 остаток; LOGICAL_RECONSTRUCTION; MODEL_RESULT; review status MODEL_RESULT_BOUNDED; references T12 · T17 · docs/reader-paths/scenario_fixtures.json · docs/agent-lifecycle/scenario_tests/oracle_result.json. test: Local validation / Локальная сверка; T17 • modeled result only / T17 • лишь условный итог; LOGICAL_RECONSTRUCTION; MODEL_RESULT; review status MODEL_RESULT_BOUNDED; references T17 · docs/agent-lifecycle/scenario_tests/acceptance_result.json · docs/agent-lifecycle/scenario_tests/oracle_result.json. unknown: Real impact unknown / Реальный эффект неизвестен; No measured outcome or KPI / Нет измеренного исхода и KPI; UNKNOWN; RESEARCH_SYNTHESIS; review status UNKNOWN_UNCHANGED; references T17 · docs/reader-paths/scenario_trace.json. References: docs/agent-lifecycle/agent_lifecycle.md · T12 · docs/reader-paths/scenario_fixtures.json · T17 · docs/agent-lifecycle/scenario_tests/oracle_result.json · docs/agent-lifecycle/scenario_tests/acceptance_result.json · docs/reader-paths/scenario_trace.json</desc>
+<rect x="0" y="0" width="1200" height="1890" rx="14" fill="#111d2a"/>
+<rect x="40.00" y="30.00" width="6.00" height="37.00" rx="3" fill="#94cefb" stroke="none" stroke-width="1"/>
+<text x="60.00" y="54.00" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">PALPATINE / ATLAS P04</text>
+<text x="1160.00" y="54.00" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="400" fill="#bbcadc" text-anchor="end">2026-12-29</text>
+<text x="40.00" y="122.00" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="39" font-weight="700" fill="#edf6ff" text-anchor="start">Accounting is not efficacy</text>
+<text x="40.00" y="164.65" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="600" fill="#edf6ff" text-anchor="start">Баланс — не эффективность</text>
+<text x="40.00" y="198.45" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#94cefb" text-anchor="start">PLANNING</text>
+<line x1="40.00" y1="215.35" x2="1160.00" y2="215.35" stroke="#526b82" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40.00" y="245.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">NODE REGISTER / УЗЛЫ</text>
+<rect x="40.00" y="259.35" width="553.00" height="209.80" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="41.00" y="260.35" width="551.00" height="5.00" rx="2" fill="#d5b6ff" stroke="none" stroke-width="1"/>
+<text x="60.00" y="291.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION     [MR]   S:V7</text>
+<text x="576.00" y="291.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">given</text>
+<text x="60.00" y="332.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#edf6ff" text-anchor="start">Fixed supply</text>
+<text x="60.00" y="365.75" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Фиксированный запас</text>
+<text x="60.00" y="395.40" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#bbcadc" text-anchor="start">720 + 960 = 1,680 modeled sheets</text>
+<text x="60.00" y="423.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">720 + 960 = 1 680 условных листов</text>
+<text x="60.00" y="446.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / T12 · docs/reader-paths/scenario_fixtures.json</text>
+<rect x="607.00" y="259.35" width="553.00" height="209.80" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="608.00" y="260.35" width="551.00" height="5.00" rx="2" fill="#d5b6ff" stroke="none" stroke-width="1"/>
+<text x="627.00" y="291.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION     [MR]   S:V7</text>
+<text x="1143.00" y="291.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">demand</text>
+<text x="627.00" y="332.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#edf6ff" text-anchor="start">Demand to h96</text>
+<text x="627.00" y="365.75" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Потребность к 96 ч</text>
+<text x="627.00" y="395.40" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#bbcadc" text-anchor="start">96 × 10 = 960 sheets</text>
+<text x="627.00" y="423.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">96 × 10 = 960 листов</text>
+<text x="627.00" y="446.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / T12 · docs/reader-paths/scenario_fixtures.json</text>
+<rect x="40.00" y="483.15" width="553.00" height="226.00" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="41.00" y="484.15" width="551.00" height="5.00" rx="2" fill="#d5b6ff" stroke="none" stroke-width="1"/>
+<text x="60.00" y="515.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION     [MR]   S:V7</text>
+<text x="576.00" y="515.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">wait</text>
+<text x="60.00" y="556.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#edf6ff" text-anchor="start">WAIT balance</text>
+<text x="60.00" y="589.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Баланс ожидания</text>
+<text x="60.00" y="619.20" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#bbcadc" text-anchor="start">1,680 − 720 met = 960 stock</text>
+<text x="60.00" y="647.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">1 680 − 720 покрыто = 960 остаток</text>
+<text x="60.00" y="670.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / T12 · T17 · docs/reader-paths/scenario_fixtures.json ·</text>
+<text x="60.00" y="686.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">docs/agent-lifecycle/scenario_tests/oracle_result.json</text>
+<rect x="607.00" y="483.15" width="553.00" height="226.00" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="608.00" y="484.15" width="551.00" height="5.00" rx="2" fill="#d5b6ff" stroke="none" stroke-width="1"/>
+<text x="627.00" y="515.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION     [MR]   S:V7</text>
+<text x="1143.00" y="515.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">split</text>
+<text x="627.00" y="556.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#edf6ff" text-anchor="start">SPLIT balance</text>
+<text x="627.00" y="589.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Баланс деления</text>
+<text x="627.00" y="619.20" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#bbcadc" text-anchor="start">1,680 − 960 met = 720 stock</text>
+<text x="627.00" y="647.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">1 680 − 960 покрыто = 720 остаток</text>
+<text x="627.00" y="670.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / T12 · T17 · docs/reader-paths/scenario_fixtures.json ·</text>
+<text x="627.00" y="686.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">docs/agent-lifecycle/scenario_tests/oracle_result.json</text>
+<rect x="40.00" y="723.15" width="553.00" height="242.20" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="41.00" y="724.15" width="551.00" height="5.00" rx="2" fill="#d5b6ff" stroke="none" stroke-width="1"/>
+<text x="60.00" y="755.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#d5b6ff" text-anchor="start">R / RECONSTRUCTION     [MR]   S:V7</text>
+<text x="576.00" y="755.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">test</text>
+<text x="60.00" y="796.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#edf6ff" text-anchor="start">Local validation</text>
+<text x="60.00" y="829.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Локальная сверка</text>
+<text x="60.00" y="859.20" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#bbcadc" text-anchor="start">T17 • modeled result only</text>
+<text x="60.00" y="887.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">T17 • лишь условный итог</text>
+<text x="60.00" y="910.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / T17 ·</text>
+<text x="60.00" y="926.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">docs/agent-lifecycle/scenario_tests/acceptance_result.json ·</text>
+<text x="60.00" y="943.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">docs/agent-lifecycle/scenario_tests/oracle_result.json</text>
+<rect x="607.00" y="723.15" width="553.00" height="242.20" rx="12" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<rect x="608.00" y="724.15" width="551.00" height="5.00" rx="2" fill="#c3cfda" stroke="none" stroke-width="1"/>
+<text x="627.00" y="755.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#c3cfda" text-anchor="start">U / UNKNOWN     [RS]   S:V5</text>
+<text x="1143.00" y="755.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">unknown</text>
+<text x="627.00" y="796.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#edf6ff" text-anchor="start">Real impact unknown</text>
+<text x="627.00" y="829.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Реальный эффект неизвестен</text>
+<text x="627.00" y="859.20" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#bbcadc" text-anchor="start">No measured outcome or KPI</text>
+<text x="627.00" y="887.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">Нет измеренного исхода и KPI</text>
+<text x="627.00" y="910.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / T17 · docs/reader-paths/scenario_trace.json</text>
+<line x1="40.00" y1="993.35" x2="1160.00" y2="993.35" stroke="#526b82" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40.00" y="1025.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">EPISTEMIC CODE / ТИП ЗНАНИЯ</text>
+<rect x="40.00" y="1038.35" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#92cef9" stroke-width="1.3"/>
+<text x="54.00" y="1058.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#92cef9" text-anchor="middle">F</text>
+<text x="76.00" y="1051.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">FACT</text>
+<text x="76.00" y="1070.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ФАКТ</text>
+<rect x="264.00" y="1038.35" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#70dfd0" stroke-width="1.3"/>
+<text x="278.00" y="1058.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#70dfd0" text-anchor="middle">I</text>
+<text x="300.00" y="1051.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">INDIRECT TRACE</text>
+<text x="300.00" y="1070.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">КОСВЕННЫЙ СЛЕД</text>
+<rect x="488.00" y="1038.35" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#d5b6ff" stroke-width="1.3"/>
+<text x="502.00" y="1058.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#d5b6ff" text-anchor="middle">R</text>
+<text x="524.00" y="1051.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">RECONSTRUCTION</text>
+<text x="524.00" y="1070.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">РЕКОНСТРУКЦИЯ</text>
+<rect x="712.00" y="1038.35" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#ffbf76" stroke-width="1.3"/>
+<text x="726.00" y="1058.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#ffbf76" text-anchor="middle">H</text>
+<text x="748.00" y="1051.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">HYPOTHESIS</text>
+<text x="748.00" y="1070.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ГИПОТЕЗА</text>
+<rect x="936.00" y="1038.35" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#c3cfda" stroke-width="1.3"/>
+<text x="950.00" y="1058.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#c3cfda" text-anchor="middle">U</text>
+<text x="972.00" y="1051.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">UNKNOWN</text>
+<text x="972.00" y="1070.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">НЕИЗВЕСТНО</text>
+<text x="40.00" y="1115.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">ORIGIN CODE / ПРОИСХОЖДЕНИЕ</text>
+<rect x="40.00" y="1129.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="1149.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">PS</text>
+<text x="90.00" y="1142.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">PUBLIC SOURCE</text>
+<text x="90.00" y="1161.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ПУБЛИЧНЫЙ ИСТОЧНИК</text>
+<rect x="413.33" y="1129.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="433.33" y="1149.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">VP</text>
+<text x="463.33" y="1142.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">VENDOR PUBLIC</text>
+<text x="463.33" y="1161.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ПУБЛ. МАТЕРИАЛ ВЕНДОРА</text>
+<rect x="786.67" y="1129.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="806.67" y="1149.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">RS</text>
+<text x="836.67" y="1142.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">RESEARCH SYNTHESIS</text>
+<text x="836.67" y="1161.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">СИНТЕЗ ИССЛЕДОВАНИЯ</text>
+<rect x="40.00" y="1179.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="1199.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">OD</text>
+<text x="90.00" y="1192.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">OWN DESIGN</text>
+<text x="90.00" y="1211.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">СОБСТВЕННЫЙ ПРОЕКТ</text>
+<rect x="413.33" y="1179.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="433.33" y="1199.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">MR</text>
+<text x="463.33" y="1192.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">MODEL RESULT</text>
+<text x="463.33" y="1211.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">РЕЗУЛЬТАТ МОДЕЛИ</text>
+<rect x="786.67" y="1179.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="806.67" y="1199.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">EX</text>
+<text x="836.67" y="1192.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">ILLUSTRATIVE</text>
+<text x="836.67" y="1211.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ИЛЛЮСТРАТИВНЫЙ ПРИМЕР</text>
+<text x="40.00" y="1254.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">REVIEW STATUS / СТАТУС ПРОВЕРКИ</text>
+<rect x="40.00" y="1268.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="1288.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V1</text>
+<text x="90.00" y="1281.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">REVIEWED PUBLIC CONTRACT</text>
+<text x="90.00" y="1300.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ПРОВЕРЕННЫЙ ПУБЛИЧНЫЙ КОНТРАКТ</text>
+<rect x="600.00" y="1268.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="620.00" y="1288.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V2</text>
+<text x="650.00" y="1281.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">PROPOSED SOURCE CONTEXT</text>
+<text x="650.00" y="1300.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ПРЕДЛОЖЕННЫЙ КОНТЕКСТ ИСТОЧНИКА</text>
+<rect x="40.00" y="1318.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="1338.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V3</text>
+<text x="90.00" y="1331.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">MIXED CONTEXT</text>
+<text x="90.00" y="1350.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">СМЕШАННЫЙ КОНТЕКСТ</text>
+<rect x="600.00" y="1318.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="620.00" y="1338.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V4</text>
+<text x="650.00" y="1331.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">HYPOTHESIS UNCHANGED</text>
+<text x="650.00" y="1350.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ГИПОТЕЗА БЕЗ ИЗМЕНЕНИЙ</text>
+<rect x="40.00" y="1368.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="1388.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V5</text>
+<text x="90.00" y="1381.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">UNKNOWN UNCHANGED</text>
+<text x="90.00" y="1400.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">НЕИЗВЕСТНОЕ БЕЗ ИЗМЕНЕНИЙ</text>
+<rect x="600.00" y="1368.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="620.00" y="1388.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V6</text>
+<text x="650.00" y="1381.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">OWN DESIGN ONLY</text>
+<text x="650.00" y="1400.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ТОЛЬКО СОБСТВЕННЫЙ ПРОЕКТ</text>
+<rect x="40.00" y="1418.35" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="1438.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V7</text>
+<text x="90.00" y="1431.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">MODEL RESULT BOUNDED</text>
+<text x="90.00" y="1450.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ОГРАНИЧЕННЫЙ РЕЗУЛЬТАТ МОДЕЛИ</text>
+<rect x="40.00" y="1470.35" width="1120.00" height="4.00" rx="2" fill="#94cefb" stroke="none" stroke-width="1"/>
+<text x="40.00" y="1506.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">READING / ВЫВОД</text>
+<text x="40.00" y="1540.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="600" fill="#edf6ff" text-anchor="start">A local conservation check verifies arithmetic within the scenario; a real causal benefit or</text>
+<text x="40.00" y="1567.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="600" fill="#edf6ff" text-anchor="start">supplier outcome would need separate evidence.</text>
+<text x="40.00" y="1598.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Локальная проверка баланса подтверждает арифметику сценария; реальные выгоды и поставка</text>
+<text x="40.00" y="1624.00" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">требуют отдельных свидетельств.</text>
+<text x="40.00" y="1659.65" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#94cefb" text-anchor="start">SCOPE / ГРАНИЦЫ</text>
+<text x="40.00" y="1684.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">MODEL_RESULT / ILLUSTRATIVE SYNTHETIC ONLY: deterministic sheet-accounting in CARTON-DEMO; not an actual</text>
+<text x="40.00" y="1706.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">inventory, calibrated forecast, feasibility or economic finding.</text>
+<text x="40.00" y="1737.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#94cefb" text-anchor="start">REFERENCES / ССЫЛКИ</text>
+<text x="40.00" y="1759.65" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="start">docs/agent-lifecycle/agent_lifecycle.md · T12 · docs/reader-paths/scenario_fixtures.json · T17 ·</text>
+<text x="40.00" y="1777.20" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="start">docs/agent-lifecycle/scenario_tests/oracle_result.json · docs/agent-lifecycle/scenario_tests/acceptance_result.json ·</text>
+<text x="40.00" y="1794.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="start">docs/reader-paths/scenario_trace.json</text>
+<line x1="40.00" y1="1827.30" x2="1160.00" y2="1827.30" stroke="#526b82" stroke-width="1" stroke-linecap="round"/>
+<text x="40.00" y="1861.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="start">INDEPENDENT RESEARCH  ·  НЕЗАВИСИМОЕ ИССЛЕДОВАНИЕ</text>
+<text x="1160.00" y="1861.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">P04</text>
+</svg>

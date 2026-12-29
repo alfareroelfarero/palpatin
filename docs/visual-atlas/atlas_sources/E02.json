@@ -1,0 +1,215 @@
+{
+  "figures": [
+    {
+      "id": "E02",
+      "category": "EWTAR",
+      "title_en": "Three axes, not a ladder",
+      "title_ru": "Три измерения, а не лестница",
+      "takeaway_en": "Source access, observation review and claim status are separate. A dated artefact is not a dated deployment.",
+      "takeaway_ru": "Доступ, ревью наблюдения и статус вывода разделены. Дата артефакта не датирует внедрение.",
+      "scope": "Historical cutoff 2026-08-23; public audit 2026-12-27; counts computed from frozen current public registers (129 S,112 O,24 C,12 U); no automatic claim promotion. Descriptive 0 count of reviewed implementation proof does not establish vendor absence.",
+      "refs": [
+        "evidence/source-index.json",
+        "evidence/observations.json",
+        "reconstruction/CLAIMS.json",
+        "reconstruction/UNKNOWNS.md",
+        "reconstruction/provenance/claim_lineage.json",
+        "reconstruction/provenance/evidence_graph.json",
+        "methodology/EWTAR_SPEC.md"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "sources",
+          "label_en": "Source access",
+          "label_ru": "Доступ к источникам",
+          "detail_en": "129 pointers: 114 retrieved, 15 not",
+          "detail_ru": "129: 114 прочитаны, 15 не перепроверены",
+          "epistemic": "FACT",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "evidence/source-index.json",
+            "methodology/EWTAR_SPEC.md"
+          ],
+          "review_status": "MIXED_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "evidence/source-index.json",
+              "path": "evidence/source-index.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "methodology/EWTAR_SPEC.md",
+              "path": "methodology/EWTAR_SPEC.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "obs",
+          "label_en": "Observation review",
+          "label_ru": "Ревью наблюдений",
+          "detail_en": "112 records: 5 reviewed, 107 proposed",
+          "detail_ru": "112: 5 проверены, 107 предложены",
+          "epistemic": "FACT",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "evidence/observations.json",
+            "methodology/EWTAR_SPEC.md"
+          ],
+          "review_status": "MIXED_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "evidence/observations.json",
+              "path": "evidence/observations.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "methodology/EWTAR_SPEC.md",
+              "path": "methodology/EWTAR_SPEC.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "claims",
+          "label_en": "Claim register",
+          "label_ru": "Реестр выводов",
+          "detail_en": "24: 22 hypotheses, 2 unknown statuses",
+          "detail_ru": "24: 22 гипотезы, 2 UNKNOWN",
+          "epistemic": "FACT",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "reconstruction/CLAIMS.json",
+            "reconstruction/provenance/claim_lineage.json",
+            "methodology/EWTAR_SPEC.md"
+          ],
+          "review_status": "MIXED_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "reconstruction/CLAIMS.json",
+              "path": "reconstruction/CLAIMS.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "reconstruction/provenance/claim_lineage.json",
+              "path": "reconstruction/provenance/claim_lineage.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "methodology/EWTAR_SPEC.md",
+              "path": "methodology/EWTAR_SPEC.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "scope",
+          "label_en": "Temporal scope",
+          "label_ru": "Границы времени",
+          "detail_en": "35 dated pins; 0 known applicability intervals",
+          "detail_ru": "35 датированных артефактов; 0 интервалов",
+          "epistemic": "FACT",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "evidence/source-index.json",
+            "methodology/EWTAR_SPEC.md"
+          ],
+          "review_status": "MIXED_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "evidence/source-index.json",
+              "path": "evidence/source-index.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "methodology/EWTAR_SPEC.md",
+              "path": "methodology/EWTAR_SPEC.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "unknown",
+          "label_en": "Implementation gaps",
+          "label_ru": "Пробелы реализации",
+          "detail_en": "12 separate questions; 0 direct proof entries",
+          "detail_ru": "12 отдельных вопросов; 0 прямых доказательств",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "reconstruction/UNKNOWNS.md",
+            "reconstruction/provenance/claim_lineage.json",
+            "reconstruction/provenance/evidence_graph.json"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "reconstruction/provenance/claim_lineage.json",
+              "path": "reconstruction/provenance/claim_lineage.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "reconstruction/provenance/evidence_graph.json",
+              "path": "reconstruction/provenance/evidence_graph.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "evidence/source-index.json",
+          "path": "evidence/source-index.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "evidence/observations.json",
+          "path": "evidence/observations.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/CLAIMS.json",
+          "path": "reconstruction/CLAIMS.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/UNKNOWNS.md",
+          "path": "reconstruction/UNKNOWNS.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/provenance/claim_lineage.json",
+          "path": "reconstruction/provenance/claim_lineage.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/provenance/evidence_graph.json",
+          "path": "reconstruction/provenance/evidence_graph.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "methodology/EWTAR_SPEC.md",
+          "path": "methodology/EWTAR_SPEC.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/E02.svg",
+      "svg_dark": "atlas_light_dark/E02-dark.svg",
+      "editable_source": "atlas_sources/E02.json",
+      "alt_en": "E02. Three axes, not a ladder. Source access, observation review and claim status are separate. A dated artefact is not a dated deployment. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "E02. Три измерения, а не лестница. Доступ, ревью наблюдения и статус вывода разделены. Дата артефакта не датирует внедрение. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

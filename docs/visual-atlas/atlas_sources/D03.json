@@ -1,0 +1,282 @@
+{
+  "figures": [
+    {
+      "id": "D03",
+      "category": "data",
+      "title_en": "Two clocks, one historic cut",
+      "title_ru": "Два времени, один исторический срез",
+      "takeaway_en": "Late evidence can change a later view of earlier events, not an earlier known-at cut.",
+      "takeaway_ru": "Позднее свидетельство меняет поздний взгляд на прошлое, но не прежний срез знания.",
+      "scope": "Own-design bitemporal semantics and illustrative version order, not actual dates or vendor guarantees. Scenario F-002/F-003 and T04 context only; historical cutoff remains 2026-08-23.",
+      "refs": [
+        "architecture/data/temporal-consistency.md",
+        "specs/domain/temporal-version.md",
+        "T04",
+        "docs/reader-paths/scenario_trace.json",
+        "docs/reader-paths/scenario_fixtures.json"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "v",
+          "label_en": "Valid time",
+          "label_ru": "Время действия",
+          "detail_en": "When statement applies",
+          "detail_ru": "Когда утверждение действует",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/temporal-consistency.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/temporal-consistency.md",
+              "path": "architecture/data/temporal-consistency.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "s",
+          "label_en": "System time",
+          "label_ru": "Системное время",
+          "detail_en": "When version was committed",
+          "detail_ru": "Когда зафиксирована версия",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/temporal-consistency.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/temporal-consistency.md",
+              "path": "architecture/data/temporal-consistency.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "a",
+          "label_en": "Earlier version",
+          "label_ru": "Ранняя версия",
+          "detail_en": "Original promise F-002",
+          "detail_ru": "Исходное обещание F-002",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T04",
+            "docs/reader-paths/scenario_trace.json",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T04",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/3",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "label_en": "Later version",
+          "label_ru": "Поздняя версия",
+          "detail_en": "Superseding notice F-003",
+          "detail_ru": "Новое уведомление F-003",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T04",
+            "docs/reader-paths/scenario_trace.json",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T04",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/3",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "q",
+          "label_en": "Known at cut",
+          "label_ru": "Знание на срезе",
+          "detail_en": "No future knowledge",
+          "detail_ru": "Без будущего знания",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/temporal-consistency.md",
+            "specs/domain/temporal-version.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/temporal-consistency.md",
+              "path": "architecture/data/temporal-consistency.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "specs/domain/temporal-version.md",
+              "path": "specs/domain/temporal-version.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "v",
+          "to": "q",
+          "label_en": "Applicable",
+          "label_ru": "Применимо",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/temporal-consistency.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/temporal-consistency.md",
+              "path": "architecture/data/temporal-consistency.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "s",
+          "to": "q",
+          "label_en": "Visible",
+          "label_ru": "Видимо",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/temporal-consistency.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/temporal-consistency.md",
+              "path": "architecture/data/temporal-consistency.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "a",
+          "to": "b",
+          "label_en": "Preserve both",
+          "label_ru": "Сохранить обе",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T04",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T04",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/3",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "b",
+          "to": "q",
+          "label_en": "Only if eligible",
+          "label_ru": "Если допустимо",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/temporal-consistency.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/temporal-consistency.md",
+              "path": "architecture/data/temporal-consistency.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "architecture/data/temporal-consistency.md",
+          "path": "architecture/data/temporal-consistency.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/domain/temporal-version.md",
+          "path": "specs/domain/temporal-version.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T04",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/3",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_trace.json",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_fixtures.json",
+          "path": "docs/reader-paths/scenario_fixtures.json",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/D03.svg",
+      "svg_dark": "atlas_light_dark/D03-dark.svg",
+      "editable_source": "atlas_sources/D03.json",
+      "alt_en": "D03. Two clocks, one historic cut. Late evidence can change a later view of earlier events, not an earlier known-at cut. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "D03. Два времени, один исторический срез. Позднее свидетельство меняет поздний взгляд на прошлое, но не прежний срез знания. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

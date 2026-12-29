@@ -1,0 +1,111 @@
+{
+  "figures": [
+    {
+      "id": "E03",
+      "category": "EWTAR",
+      "title_en": "External control: no measured gain",
+      "title_ru": "Внешний контроль: прироста нет",
+      "takeaway_en": "Both arms 14/20 correct, 6/20 abstained, 0 wrong. One additional static key unresolved; no superiority or equivalence claim.",
+      "takeaway_ru": "Оба метода: 14/20 верно, 6/20 воздержались, 0 ошибок. Ещё один ключ не определён; превосходство не доказано.",
+      "scope": "Exploratory packet-constrained Marquez 0.50.0 comparison, 21 real OSS units; known static keys 20 per arm; unresolved key excluded only from correctness. Not technically blinded, no OSS runtime execution. Synthetic controls excluded. Benchmark 2026-12-29.",
+      "refs": [
+        "methodology/benchmark-control/scored_rows.json",
+        "methodology/benchmark-control/benchmark_report.md",
+        "methodology/benchmark-control/blind_protocol.json",
+        "methodology/benchmark-control/independent_scores.json"
+      ],
+      "kind": "bars",
+      "nodes": [
+        {
+          "id": "ordinary",
+          "label_en": "Ordinary reconstruction",
+          "label_ru": "Обычная реконструкция",
+          "detail_en": "14 correct; 6 abstained; 0 wrong",
+          "detail_ru": "14 верно; 6 воздержаний; 0 ошибок",
+          "epistemic": "FACT",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "methodology/benchmark-control/scored_rows.json",
+            "methodology/benchmark-control/benchmark_report.md"
+          ],
+          "value": 14,
+          "denominator": 20,
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "methodology/benchmark-control/scored_rows.json",
+              "path": "methodology/benchmark-control/scored_rows.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "methodology/benchmark-control/benchmark_report.md",
+              "path": "methodology/benchmark-control/benchmark_report.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "ewtar",
+          "label_en": "EWTAR reconstruction",
+          "label_ru": "Реконструкция EWTAR",
+          "detail_en": "14 correct; 6 abstained; 0 wrong",
+          "detail_ru": "14 верно; 6 воздержаний; 0 ошибок",
+          "epistemic": "FACT",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "methodology/benchmark-control/scored_rows.json",
+            "methodology/benchmark-control/benchmark_report.md"
+          ],
+          "value": 14,
+          "denominator": 20,
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "methodology/benchmark-control/scored_rows.json",
+              "path": "methodology/benchmark-control/scored_rows.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "methodology/benchmark-control/benchmark_report.md",
+              "path": "methodology/benchmark-control/benchmark_report.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "methodology/benchmark-control/scored_rows.json",
+          "path": "methodology/benchmark-control/scored_rows.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "methodology/benchmark-control/benchmark_report.md",
+          "path": "methodology/benchmark-control/benchmark_report.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "methodology/benchmark-control/blind_protocol.json",
+          "path": "methodology/benchmark-control/blind_protocol.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "methodology/benchmark-control/independent_scores.json",
+          "path": "methodology/benchmark-control/independent_scores.json",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/E03.svg",
+      "svg_dark": "atlas_light_dark/E03-dark.svg",
+      "editable_source": "atlas_sources/E03.json",
+      "alt_en": "E03. External control: no measured gain. Both arms 14/20 correct, 6/20 abstained, 0 wrong. One additional static key unresolved; no superiority or equivalence claim. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "E03. Внешний контроль: прироста нет. Оба метода: 14/20 верно, 6/20 воздержались, 0 ошибок. Ещё один ключ не определён; превосходство не доказано. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

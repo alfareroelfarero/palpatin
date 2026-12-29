@@ -1,0 +1,405 @@
+{
+  "figures": [
+    {
+      "id": "A04",
+      "category": "agent",
+      "title_en": "Review is not authority",
+      "title_ru": "Согласование не равно праву",
+      "takeaway_en": "The fictional reviewer checks exact scope and proposal; stale or revoked permission blocks even the local mock intent.",
+      "takeaway_ru": "Условный согласующий проверяет точный контекст и предложение; устаревшее или отозванное право блокирует даже макетное намерение.",
+      "scope": "OWN_DESIGN / ILLUSTRATIVE SYNTHETIC ONLY: local CARTON-DEMO, logical roles, not vendor services; no real supplier, model invocation or external effects.",
+      "refs": [
+        "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+        "specs/execution/action.md",
+        "T13",
+        "docs/reader-paths/scenario_trace.json",
+        "specs/execution/decision-record.md",
+        "T14",
+        "docs/agent-lifecycle/agent_states.json",
+        "T15",
+        "docs/agent-lifecycle/executable_subset.json"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "proposal",
+          "label_en": "Conditional proposal",
+          "label_ru": "Условное предложение",
+          "detail_en": "T13 • not permission",
+          "detail_ru": "T13 • не разрешение",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T13",
+            "docs/reader-paths/scenario_trace.json",
+            "specs/execution/decision-record.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T13",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/12",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "specs/execution/decision-record.md",
+              "path": "specs/execution/decision-record.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "review",
+          "label_en": "Simulated reviewer",
+          "label_ru": "Условный согласующий",
+          "detail_en": "T14 • exact input + proposal",
+          "detail_ru": "T14 • точный вход и предложение",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T14",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T14",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/13",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "guard",
+          "label_en": "Current guards",
+          "label_ru": "Актуальные ограничения",
+          "detail_en": "Scope, policy, fixture, manifest",
+          "detail_ru": "Границы, политика, набор, версия",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T14",
+            "T15",
+            "docs/agent-lifecycle/executable_subset.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T14",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/13",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T15",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/14",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/executable_subset.json",
+              "path": "docs/agent-lifecycle/executable_subset.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "intent",
+          "label_en": "Local mock intent",
+          "label_ru": "Макетное намерение",
+          "detail_en": "T15 • no supplier or real write",
+          "detail_ru": "T15 • без внешней записи",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T15",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T15",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/14",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "stop",
+          "label_en": "Stop before intent",
+          "label_ru": "Стоп до намерения",
+          "detail_en": "Denied, timeout, stale, revoked",
+          "detail_ru": "Отказ, таймаут, отзыв, устаревание",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T14",
+            "T15",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T14",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/13",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T15",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/14",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "proposal",
+          "to": "review",
+          "label_en": "submit",
+          "label_ru": "передать",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T13",
+            "T14",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T13",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/12",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T14",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/13",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "review",
+          "to": "guard",
+          "label_en": "review valid",
+          "label_ru": "согласовано",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T14",
+            "T15",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T14",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/13",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T15",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/14",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "review",
+          "to": "stop",
+          "label_en": "deny / wait out",
+          "label_ru": "отказ / таймаут",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T14",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T14",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/13",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "guard",
+          "to": "intent",
+          "label_en": "all guards pass",
+          "label_ru": "проверки пройдены",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T15",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T15",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/14",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "guard",
+          "to": "stop",
+          "label_en": "stale or revoked",
+          "label_ru": "отзыв / устаревание",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T15",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T15",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/14",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/execution/action.md",
+          "path": "specs/execution/action.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T13",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/12",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_trace.json",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/execution/decision-record.md",
+          "path": "specs/execution/decision-record.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T14",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/13",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/agent-lifecycle/agent_states.json",
+          "path": "docs/agent-lifecycle/agent_states.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T15",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/14",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/agent-lifecycle/executable_subset.json",
+          "path": "docs/agent-lifecycle/executable_subset.json",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/A04.svg",
+      "svg_dark": "atlas_light_dark/A04-dark.svg",
+      "editable_source": "atlas_sources/A04.json",
+      "alt_en": "A04. Review is not authority. The fictional reviewer checks exact scope and proposal; stale or revoked permission blocks even the local mock intent. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "A04. Согласование не равно праву. Условный согласующий проверяет точный контекст и предложение; устаревшее или отозванное право блокирует даже макетное намерение. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

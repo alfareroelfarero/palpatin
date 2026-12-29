@@ -1,0 +1,274 @@
+{
+  "figures": [
+    {
+      "id": "M04",
+      "category": "memory",
+      "title_en": "Forgetting and lawful history",
+      "title_ru": "Забывание и законная история",
+      "takeaway_en": "Exclude revoked memory; preserve only permitted lineage and report incomplete purges.",
+      "takeaway_ru": "Отозванное не извлекать; хранить лишь разрешённую историю и показывать незавершённое удаление.",
+      "scope": "Own-design lifecycle and retrieval revocation; no actual deletion, real data or external systems. C-021 distributed acknowledgement is hypothesis, not proof.",
+      "refs": [
+        "architecture/data/execution-procedural-memory.md",
+        "architecture/assurance/memory-learning-security.md",
+        "architecture/data/data-lifecycle-retention-deletion.md",
+        "C-021",
+        "reconstruction/CLAIMS.json"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "r",
+          "label_en": "Revoke or expire",
+          "label_ru": "Отзыв или истечение",
+          "detail_en": "Eligibility withdrawn",
+          "detail_ru": "Извлечение запрещено",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/assurance/memory-learning-security.md",
+            "architecture/data/execution-procedural-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/assurance/memory-learning-security.md",
+              "path": "architecture/assurance/memory-learning-security.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "architecture/data/execution-procedural-memory.md",
+              "path": "architecture/data/execution-procedural-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "g",
+          "label_en": "Retrieval gate",
+          "label_ru": "Контроль извлечения",
+          "detail_en": "Exclude revoked item",
+          "detail_ru": "Исключить отозванное",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/assurance/memory-learning-security.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/assurance/memory-learning-security.md",
+              "path": "architecture/assurance/memory-learning-security.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "p",
+          "label_en": "Purge handlers",
+          "label_ru": "Обработчики удаления",
+          "detail_en": "Registered derived copies",
+          "detail_ru": "Учтённые производные копии",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/data-lifecycle-retention-deletion.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/data-lifecycle-retention-deletion.md",
+              "path": "architecture/data/data-lifecycle-retention-deletion.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "a",
+          "label_en": "Acknowledgements",
+          "label_ru": "Подтверждения",
+          "detail_en": "Report incomplete purge",
+          "detail_ru": "Частичное удаление видно",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/data-lifecycle-retention-deletion.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/data-lifecycle-retention-deletion.md",
+              "path": "architecture/data/data-lifecycle-retention-deletion.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "h",
+          "label_en": "Lawful lineage",
+          "label_ru": "Разрешённая история",
+          "detail_en": "Only minimal lawful trace",
+          "detail_ru": "Только законный минимум",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/data-lifecycle-retention-deletion.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/data-lifecycle-retention-deletion.md",
+              "path": "architecture/data/data-lifecycle-retention-deletion.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "u",
+          "label_en": "Deployment claim?",
+          "label_ru": "А как у поставщика?",
+          "detail_en": "Distributed ACK unproven",
+          "detail_ru": "Общий механизм не доказан",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "C-021",
+            "reconstruction/CLAIMS.json"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "C-021",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/20",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "reconstruction/CLAIMS.json",
+              "path": "reconstruction/CLAIMS.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "r",
+          "to": "g",
+          "label_en": "Block",
+          "label_ru": "Блокировать",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/assurance/memory-learning-security.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/assurance/memory-learning-security.md",
+              "path": "architecture/assurance/memory-learning-security.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "r",
+          "to": "p",
+          "label_en": "Coordinate",
+          "label_ru": "Координировать",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/data-lifecycle-retention-deletion.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/data-lifecycle-retention-deletion.md",
+              "path": "architecture/data/data-lifecycle-retention-deletion.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "p",
+          "to": "a",
+          "label_en": "Report",
+          "label_ru": "Отчитаться",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/data-lifecycle-retention-deletion.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/data-lifecycle-retention-deletion.md",
+              "path": "architecture/data/data-lifecycle-retention-deletion.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "p",
+          "to": "h",
+          "label_en": "If lawful",
+          "label_ru": "Если законно",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/data-lifecycle-retention-deletion.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/data-lifecycle-retention-deletion.md",
+              "path": "architecture/data/data-lifecycle-retention-deletion.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "architecture/data/execution-procedural-memory.md",
+          "path": "architecture/data/execution-procedural-memory.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "architecture/assurance/memory-learning-security.md",
+          "path": "architecture/assurance/memory-learning-security.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "architecture/data/data-lifecycle-retention-deletion.md",
+          "path": "architecture/data/data-lifecycle-retention-deletion.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "C-021",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/20",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "reconstruction/CLAIMS.json",
+          "path": "reconstruction/CLAIMS.json",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/M04.svg",
+      "svg_dark": "atlas_light_dark/M04-dark.svg",
+      "editable_source": "atlas_sources/M04.json",
+      "alt_en": "M04. Forgetting and lawful history. Exclude revoked memory; preserve only permitted lineage and report incomplete purges. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "M04. Забывание и законная история. Отозванное не извлекать; хранить лишь разрешённую историю и показывать незавершённое удаление. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

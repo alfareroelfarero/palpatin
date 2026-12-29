@@ -2,7 +2,7 @@
 
 **Role: research evidence and proposed refinements; non-normative.** This document collects the mathematical rationale for the architecture in one place. The registered semantic owners and contracts remain authoritative. The seven law families are proposed organizing principles, not a proven minimal or complete axiomatization.
 
-The derivations below are conditional on their stated models. Executable bounded checks provide falsification and reference comparisons, not proof of arbitrary production implementations. For exact outputs see [Replay](unified-core-replay-016.json) and [Research results](../docs/RESEARCH_RESULTS.md). The source documents and their original versions are preserved in Git history at `5b1ae9608991e3f31073408b4024cd6393270717`. No empirical claim is upgraded by this editorial consolidation.
+The derivations below are conditional on their stated models. Executable bounded checks provide falsification and reference comparisons, not proof of arbitrary production implementations. For exact outputs see [Replay](unified-core-replay-016.json) and [Research results](../docs/RESEARCH_RESULTS.md). The historical consolidation revision is not independently retrievable from the public repository. Current model sources, original result payloads and the public replay are the reproducible anchors. No empirical claim is upgraded by this editorial consolidation.
 
 ## 1. Seven invariant families
 
@@ -101,7 +101,7 @@ Two task slots, one unit of abstract dispatch budget, two evidence versions, one
 For a fixed domain D of transition systems and precisely defined trace properties P1,...,Pn, Pi is independent of the other properties relative to D if there exists a system M_i in D such that M_i satisfies every P_j for j != i but does not satisfy Pi. This is a semantic non-implication witness, not a count of prose laws. D, initial states, environment and observation semantics must be fixed; replacing the domain or hiding a trace invalidates the comparison. A complete family L_i is a conjunction of atomic obligations, not an atomic predicate. Independence of selected representatives does not establish independence or completeness of full families. Combining conjunctions into one named law does not reduce semantic complexity.
 
 ### 2. Full-graph ablation experiment
-Run `node research/unified-core-independence-model.mjs`, commit f54e01cef1d10972c26f8e7044045aad09e3f8b7.
+Run `node research/unified-core-independence-model.mjs`. The historical revision is not independently retrievable from the public repository; see the [public reproduction notes](REPRODUCTION.md).
 For each variant, all reachable states and edges are explored; monitor every representative even after violations. Every negative variant disables only one family of guards (L2 disables two checks). The fixed domain is the bounded model described in the script. Monitor checks independently inspect the transition labels or successor state. The model was executed in the research tool, not in GitHub CI.
 
 | Variant | States | Edges | Violating monitored families | Violating edges for that family |
@@ -131,7 +131,7 @@ Then t does not change inputs/guards of u, and conversely. Each remains enabled 
 For operations with overlapping footprints or shared invariant dependencies: use a suitable owner transaction, serializable predicate/range validation, shared atomic coordinator/reservation, or explicitly weaker saga semantics with intermediate states. Do not claim serializability for a distributed non-atomic check followed by commit. Outbox and receipts handle effects, not magically global transactions.
 
 ### 4. Executed cross-owner write skew example
-Run `node research/unified-core-readset-model.mjs`, commit b06cb487d3b1d09f1c1242301b1af4b20f5525f5.
+Run `node research/unified-core-readset-model.mjs`. The historical revision is not independently retrievable from the public repository; see the [public reproduction notes](REPRODUCTION.md).
 Two owners A and B each manage an active unit; global invariant A OR B. Each may deactivate its unit only if the other remains active. Both propose using initial (true,true). Owner-local compare-and-set (CAS) validates only its own version. Both changes commit; final (false,false). Thus single ownership plus local version validation does not imply preservation of a cross-owner invariant. Full read-set validation with atomic check-and-commit makes the second proposal stale.
 
 | Protocol | Schedules | Violations | Stale proposals |

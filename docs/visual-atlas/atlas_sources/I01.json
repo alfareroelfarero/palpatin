@@ -1,0 +1,514 @@
+{
+  "figures": [
+    {
+      "id": "I01",
+      "category": "infrastructure",
+      "title_en": "Software delivery is not a business action",
+      "title_ru": "Доставка ПО не равна бизнес-действию",
+      "takeaway_en": "Plans and observed deployment state are documented; rollback internals and universal target version are not established.",
+      "takeaway_ru": "Планы и наблюдаемое состояние документированы; внутренняя реализация отката и единая целевая версия не установлены.",
+      "scope": "Civilian software-release concepts. Public O-004 describes a contract, not actual internal topology; O-074 and O-078 remain proposed source observations. PALPATINE lifecycle is independent.",
+      "refs": [
+        "S-052",
+        "O-004",
+        "reconstruction/system/component_catalog.md",
+        "S-088",
+        "O-074",
+        "S-092",
+        "O-078",
+        "U-10",
+        "C-019",
+        "reconstruction/UNKNOWNS.md",
+        "architecture/control/deployment-lifecycle.md",
+        "specs/control/deployment-manifest.md"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "release",
+          "label_en": "Release inputs",
+          "label_ru": "Входы релиза",
+          "detail_en": "Catalog and environment constraints",
+          "detail_ru": "Каталог и ограничения среды",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "S-052",
+            "O-004",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "REVIEWED_PUBLIC_CONTRACT",
+          "reference_locators": [
+            {
+              "ref": "S-052",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/51",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-004",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/3",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-052",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "hub",
+          "label_en": "Hub plan",
+          "label_ru": "План Hub",
+          "detail_en": "Select admissible plan",
+          "detail_ru": "Выбор допустимого плана",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "S-052",
+            "O-004"
+          ],
+          "review_status": "REVIEWED_PUBLIC_CONTRACT",
+          "reference_locators": [
+            {
+              "ref": "S-052",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/51",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-004",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/3",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-052",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            }
+          ]
+        },
+        {
+          "id": "spoke",
+          "label_en": "Spoke",
+          "label_ru": "Spoke",
+          "detail_en": "Execute plan; report state",
+          "detail_ru": "Выполнить план; сообщить состояние",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "S-052",
+            "O-004"
+          ],
+          "review_status": "REVIEWED_PUBLIC_CONTRACT",
+          "reference_locators": [
+            {
+              "ref": "S-052",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/51",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-004",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/3",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-052",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            }
+          ]
+        },
+        {
+          "id": "branch",
+          "label_en": "Release boundary",
+          "label_ru": "Граница релиза",
+          "detail_en": "Dev/test/prod; supported branches",
+          "detail_ru": "Dev/test/prod; поддерживаемые ветки",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "S-088",
+            "O-074",
+            "S-092",
+            "O-078",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "S-088",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/87",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-074",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/73",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-088",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-092",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/91",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-078",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/77",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-092",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "rollback",
+          "label_en": "Rollback internals",
+          "label_ru": "Детали отката",
+          "detail_en": "Artifact store and transaction unknown",
+          "detail_ru": "Хранилище артефактов и транзакция неизвестны",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-10",
+            "C-019",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-10",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-10 — Artifact store and rollback",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "C-019",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/18",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "design",
+          "label_en": "Our release rules",
+          "label_ru": "Наши правила релиза",
+          "detail_en": "New governed rollback decision",
+          "detail_ru": "Откат — новое управляемое решение",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/control/deployment-lifecycle.md",
+            "specs/control/deployment-manifest.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/control/deployment-lifecycle.md",
+              "path": "architecture/control/deployment-lifecycle.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "specs/control/deployment-manifest.md",
+              "path": "specs/control/deployment-manifest.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "release",
+          "to": "hub",
+          "label_en": "Constraints",
+          "label_ru": "Ограничения",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-004",
+            "S-052"
+          ],
+          "review_status": "REVIEWED_PUBLIC_CONTRACT",
+          "reference_locators": [
+            {
+              "ref": "O-004",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/3",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-052",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-052",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/51",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "from": "hub",
+          "to": "spoke",
+          "label_en": "Plan",
+          "label_ru": "План",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-004",
+            "S-052"
+          ],
+          "review_status": "REVIEWED_PUBLIC_CONTRACT",
+          "reference_locators": [
+            {
+              "ref": "O-004",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/3",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-052",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-052",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/51",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "from": "spoke",
+          "to": "hub",
+          "label_en": "Reported state",
+          "label_ru": "Состояние",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-004",
+            "S-052"
+          ],
+          "review_status": "REVIEWED_PUBLIC_CONTRACT",
+          "reference_locators": [
+            {
+              "ref": "O-004",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/3",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-052",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-052",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/51",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "from": "branch",
+          "to": "release",
+          "label_en": "Release versions",
+          "label_ru": "Версии релиза",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-074",
+            "O-078",
+            "S-088",
+            "S-092"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-074",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/73",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-088",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "O-078",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/77",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-092",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-088",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/87",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "S-092",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/91",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "S-052",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/51",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-004",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/3",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-052",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "reconstruction/system/component_catalog.md",
+          "path": "reconstruction/system/component_catalog.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "S-088",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/87",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-074",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/73",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-088",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-092",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/91",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-078",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/77",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-092",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "U-10",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-10 — Artifact store and rollback",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "C-019",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/18",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "reconstruction/UNKNOWNS.md",
+          "path": "reconstruction/UNKNOWNS.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "architecture/control/deployment-lifecycle.md",
+          "path": "architecture/control/deployment-lifecycle.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/control/deployment-manifest.md",
+          "path": "specs/control/deployment-manifest.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/I01.svg",
+      "svg_dark": "atlas_light_dark/I01-dark.svg",
+      "editable_source": "atlas_sources/I01.json",
+      "alt_en": "I01. Software delivery is not a business action. Plans and observed deployment state are documented; rollback internals and universal target version are not established. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "I01. Доставка ПО не равна бизнес-действию. Планы и наблюдаемое состояние документированы; внутренняя реализация отката и единая целевая версия не установлены. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

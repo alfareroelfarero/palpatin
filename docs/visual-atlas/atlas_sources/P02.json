@@ -1,0 +1,231 @@
+{
+  "figures": [
+    {
+      "id": "P02",
+      "category": "planning",
+      "title_en": "Compare two modeled schedules",
+      "title_ru": "Два условных графика поставки",
+      "takeaway_en": "Same 960-sheet order, same demand; unmet demand is cumulative and the late receipt does not erase it.",
+      "takeaway_ru": "Одинаковый заказ на 960 листов и одинаковый расход; непокрытая потребность накапливается и не исчезает от позднего прихода.",
+      "scope": "MODEL_RESULT / ILLUSTRATIVE SYNTHETIC ONLY: deterministic sheet-accounting in CARTON-DEMO; not an actual inventory, calibrated forecast, feasibility or economic finding.",
+      "refs": [
+        "docs/agent-lifecycle/scenario_simulator/simulate.py",
+        "docs/agent-lifecycle/agent_lifecycle.md",
+        "T10",
+        "T12",
+        "docs/reader-paths/scenario_fixtures.json",
+        "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+        "T11"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "w72",
+          "label_en": "WAIT · h72",
+          "label_ru": "ОЖИДАНИЕ · 72 ч",
+          "detail_en": "Stock 0 · unmet 0",
+          "detail_ru": "Остаток 0 · дефицит 0",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "T10",
+            "T12",
+            "docs/reader-paths/scenario_fixtures.json",
+            "docs/agent-lifecycle/scenario_tests/oracle_result.json"
+          ],
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "T10",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/9",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T12",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/11",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "path": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "s72",
+          "label_en": "SPLIT · h72",
+          "label_ru": "ДЕЛЕНИЕ · 72 ч",
+          "detail_en": "Stock 480 · unmet 0",
+          "detail_ru": "Остаток 480 · дефицит 0",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "T11",
+            "T12",
+            "docs/reader-paths/scenario_fixtures.json",
+            "docs/agent-lifecycle/scenario_tests/oracle_result.json"
+          ],
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "T11",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/10",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T12",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/11",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "path": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "w96",
+          "label_en": "WAIT · h96",
+          "label_ru": "ОЖИДАНИЕ · 96 ч",
+          "detail_en": "Stock 960 · cumulative unmet 240",
+          "detail_ru": "Остаток 960 · дефицит 240",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "T12",
+            "docs/reader-paths/scenario_fixtures.json",
+            "docs/agent-lifecycle/scenario_tests/oracle_result.json"
+          ],
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "T12",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/11",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "path": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "s96",
+          "label_en": "SPLIT · h96",
+          "label_ru": "ДЕЛЕНИЕ · 96 ч",
+          "detail_en": "Stock 720 · cumulative unmet 0",
+          "detail_ru": "Остаток 720 · дефицит 0",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "T12",
+            "docs/reader-paths/scenario_fixtures.json",
+            "docs/agent-lifecycle/scenario_tests/oracle_result.json"
+          ],
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "T12",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/11",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "path": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "docs/agent-lifecycle/scenario_simulator/simulate.py",
+          "path": "docs/agent-lifecycle/scenario_simulator/simulate.py",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "docs/agent-lifecycle/agent_lifecycle.md",
+          "path": "docs/agent-lifecycle/agent_lifecycle.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T10",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/9",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T12",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/11",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_fixtures.json",
+          "path": "docs/reader-paths/scenario_fixtures.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+          "path": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T11",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/10",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/P02.svg",
+      "svg_dark": "atlas_light_dark/P02-dark.svg",
+      "editable_source": "atlas_sources/P02.json",
+      "alt_en": "P02. Compare two modeled schedules. Same 960-sheet order, same demand; unmet demand is cumulative and the late receipt does not erase it. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "P02. Два условных графика поставки. Одинаковый заказ на 960 листов и одинаковый расход; непокрытая потребность накапливается и не исчезает от позднего прихода. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

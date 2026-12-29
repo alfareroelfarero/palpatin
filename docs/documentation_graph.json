@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "scope": "documentation derivation, curated cross-links and verification; no vendor runtime or scientific support inference Stage12 integrated local checks; no remote CI or publication executed.",
+  "baseline_version": "1.12 local 641 files",
+  "coverage": "selected primary routes and generation dependencies, not all Markdown hyperlinks",
+  "nodes": [
+    {
+      "id": "public_sources",
+      "path": "evidence/source-index.json",
+      "role": "canonical evidence pointers",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "public_observations",
+      "path": "evidence/observations.json",
+      "role": "canonical scoped observations",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "claims",
+      "path": "reconstruction/CLAIMS.json",
+      "role": "canonical historical hypotheses",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "unknowns",
+      "path": "reconstruction/UNKNOWNS.md",
+      "role": "canonical open problems",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "ewtar",
+      "path": "methodology/SCHEMA.md",
+      "role": "epistemic method schema",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "provenance",
+      "path": "reconstruction/provenance/README.md",
+      "role": "provenance history and review",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "old_catalog",
+      "path": "docs/atlas/index.json",
+      "role": "canonical legacy figure inventory",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "old_generator",
+      "path": "scripts/plates.mjs",
+      "role": "legacy generator",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "old_plates",
+      "path": "docs/plates",
+      "role": "generated legacy front plates",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "old_atlas",
+      "path": "docs/atlas",
+      "role": "generated 13 legacy plates plus inventory",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "evidence_map",
+      "path": "docs/EVIDENCE_MAP.md",
+      "role": "generated evidence map",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "legacy_validator",
+      "path": "scripts/validate-atlas.py",
+      "role": "read-only deterministic verification",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "new_catalog",
+      "path": "docs/visual-atlas/atlas_catalog.json",
+      "role": "authoritative stage-11 presentation catalogue",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "md_generator",
+      "path": "scripts/generate-atlas-markdown.py",
+      "role": "stage-12 pure projection",
+      "state": "PRESENT_STAGE12"
+    },
+    {
+      "id": "md_index",
+      "path": "docs/visual-atlas/README.md",
+      "role": "generated navigation index",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "mirror_dir",
+      "path": "docs/visual-atlas/atlas_sources",
+      "role": "40 generated per-exhibit mirrors",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "new_svg_generator",
+      "path": "docs/visual-atlas/atlas_sources/generate_visual_atlas.py",
+      "role": "existing deterministic SVG generation",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "svg_dir",
+      "path": "docs/visual-atlas/atlas_light_dark",
+      "role": "80 generated theme variants",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "new_validator",
+      "path": "docs/visual-atlas/atlas_sources/validate_visual_atlas.py",
+      "role": "static and deterministic checks",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "reader_map",
+      "path": "docs/reader-paths/reading_map.json",
+      "role": "authored reader route data",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "reader_fixture",
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "role": "synthetic fixture",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "reader_trace",
+      "path": "docs/reader-paths/scenario_trace.json",
+      "role": "synthetic trace",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "reader_text",
+      "path": "docs/reader-paths/reader_journeys.md",
+      "role": "curated reader narrative",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "agent_state",
+      "path": "docs/agent-lifecycle/agent_states.json",
+      "role": "own design state table",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "agent_tools",
+      "path": "docs/agent-lifecycle/tool_contracts.json",
+      "role": "own design tool contract",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "agent_guide",
+      "path": "docs/agent-lifecycle/agent_lifecycle.md",
+      "role": "curated lifecycle narrative",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "replay",
+      "path": "evidence/model-replay-local.json",
+      "role": "recorded bounded replay",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "model_sources",
+      "path": "research/README.md",
+      "role": "model source inventory",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "old_assets",
+      "path": "docs/assets",
+      "role": "preserved historical illustrations",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "old_asset_generator",
+      "path": "scripts/generate-readme-figures.mjs",
+      "role": "preserved historic generator",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "map",
+      "path": "docs/REPOSITORY_MAP.md",
+      "role": "curated navigation",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "root_en",
+      "path": "README.md",
+      "role": "curated entry point",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "root_ru",
+      "path": "README.ru.md",
+      "role": "curated entry point",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "release",
+      "path": "RELEASE.md",
+      "role": "curated release metadata",
+      "state": "PRESENT_BASELINE"
+    },
+    {
+      "id": "pipeline",
+      "path": "docs/documentation_pipeline.md",
+      "role": "stage-12 documentation ownership map",
+      "state": "PRESENT_STAGE12"
+    },
+    {
+      "id": "local_suite",
+      "path": "scripts/validate_all.py",
+      "role": "local regression orchestrator",
+      "state": "PRESENT_STAGE12"
+    },
+    {
+      "id": "registry_lock",
+      "path": "docs/repo-engineering/data_registry_lock.json",
+      "role": "frozen data/history manifest",
+      "state": "PRESENT_STAGE12"
+    },
+    {
+      "id": "release_manifest",
+      "path": "repo_manifest.json",
+      "role": "current candidate integrity lock",
+      "state": "PRESENT_STAGE12"
+    },
+    {
+      "id": "release_tool",
+      "path": "scripts/release_manifest.py",
+      "role": "local hash/checksum tool",
+      "state": "PRESENT_STAGE12"
+    },
+    {
+      "id": "link_validator",
+      "path": "scripts/validate_links.py",
+      "role": "offline link/fragment/structural bilingual parity check",
+      "state": "PRESENT_STAGE12"
+    },
+    {
+      "id": "graph_validator",
+      "path": "scripts/repository_engineering/validate_doc_graph.py",
+      "role": "documentation graph closure",
+      "state": "PRESENT_STAGE12"
+    }
+  ],
+  "edges": [
+    {
+      "from": "public_sources",
+      "to": "old_generator",
+      "relation": "input"
+    },
+    {
+      "from": "public_observations",
+      "to": "old_generator",
+      "relation": "input"
+    },
+    {
+      "from": "claims",
+      "to": "old_generator",
+      "relation": "input"
+    },
+    {
+      "from": "replay",
+      "to": "old_generator",
+      "relation": "input"
+    },
+    {
+      "from": "old_catalog",
+      "to": "old_generator",
+      "relation": "input"
+    },
+    {
+      "from": "old_generator",
+      "to": "old_plates",
+      "relation": "generates"
+    },
+    {
+      "from": "old_generator",
+      "to": "old_atlas",
+      "relation": "generates_svg_only"
+    },
+    {
+      "from": "old_generator",
+      "to": "evidence_map",
+      "relation": "generates"
+    },
+    {
+      "from": "legacy_validator",
+      "to": "old_plates",
+      "relation": "checks"
+    },
+    {
+      "from": "legacy_validator",
+      "to": "old_atlas",
+      "relation": "checks"
+    },
+    {
+      "from": "legacy_validator",
+      "to": "evidence_map",
+      "relation": "checks"
+    },
+    {
+      "from": "public_sources",
+      "to": "new_catalog",
+      "relation": "scope_context"
+    },
+    {
+      "from": "public_observations",
+      "to": "new_catalog",
+      "relation": "scope_context"
+    },
+    {
+      "from": "claims",
+      "to": "new_catalog",
+      "relation": "scope_context"
+    },
+    {
+      "from": "unknowns",
+      "to": "new_catalog",
+      "relation": "scope_context"
+    },
+    {
+      "from": "reader_trace",
+      "to": "new_catalog",
+      "relation": "synthetic_context"
+    },
+    {
+      "from": "new_catalog",
+      "to": "md_generator",
+      "relation": "input"
+    },
+    {
+      "from": "md_generator",
+      "to": "md_index",
+      "relation": "generates"
+    },
+    {
+      "from": "md_generator",
+      "to": "mirror_dir",
+      "relation": "generates_exhibit_json_only"
+    },
+    {
+      "from": "new_catalog",
+      "to": "new_svg_generator",
+      "relation": "input"
+    },
+    {
+      "from": "new_svg_generator",
+      "to": "svg_dir",
+      "relation": "generates"
+    },
+    {
+      "from": "new_validator",
+      "to": "new_catalog",
+      "relation": "checks"
+    },
+    {
+      "from": "new_validator",
+      "to": "svg_dir",
+      "relation": "checks"
+    },
+    {
+      "from": "new_validator",
+      "to": "mirror_dir",
+      "relation": "checks"
+    },
+    {
+      "from": "reader_map",
+      "to": "reader_text",
+      "relation": "curated_context"
+    },
+    {
+      "from": "reader_fixture",
+      "to": "reader_trace",
+      "relation": "synthetic_context"
+    },
+    {
+      "from": "reader_trace",
+      "to": "agent_guide",
+      "relation": "synthetic_context"
+    },
+    {
+      "from": "agent_state",
+      "to": "agent_guide",
+      "relation": "curated_context"
+    },
+    {
+      "from": "agent_tools",
+      "to": "agent_guide",
+      "relation": "curated_context"
+    },
+    {
+      "from": "ewtar",
+      "to": "provenance",
+      "relation": "review_method"
+    },
+    {
+      "from": "claims",
+      "to": "provenance",
+      "relation": "scope_context"
+    },
+    {
+      "from": "model_sources",
+      "to": "replay",
+      "relation": "bounded_replay_context"
+    },
+    {
+      "from": "old_asset_generator",
+      "to": "old_assets",
+      "relation": "historical_generation"
+    },
+    {
+      "from": "root_en",
+      "to": "map",
+      "relation": "navigation"
+    },
+    {
+      "from": "root_ru",
+      "to": "map",
+      "relation": "navigation"
+    },
+    {
+      "from": "root_en",
+      "to": "md_index",
+      "relation": "navigation"
+    },
+    {
+      "from": "root_ru",
+      "to": "md_index",
+      "relation": "navigation"
+    },
+    {
+      "from": "map",
+      "to": "pipeline",
+      "relation": "planned_navigation"
+    },
+    {
+      "from": "pipeline",
+      "to": "md_generator",
+      "relation": "navigation"
+    },
+    {
+      "from": "pipeline",
+      "to": "new_validator",
+      "relation": "navigation"
+    },
+    {
+      "from": "release",
+      "to": "pipeline",
+      "relation": "planned_release_context"
+    },
+    {
+      "from": "local_suite",
+      "to": "registry_lock",
+      "relation": "check"
+    },
+    {
+      "from": "local_suite",
+      "to": "release_manifest",
+      "relation": "check"
+    },
+    {
+      "from": "release_tool",
+      "to": "release_manifest",
+      "relation": "projection"
+    },
+    {
+      "from": "local_suite",
+      "to": "link_validator",
+      "relation": "check"
+    },
+    {
+      "from": "local_suite",
+      "to": "graph_validator",
+      "relation": "check"
+    },
+    {
+      "from": "pipeline",
+      "to": "local_suite",
+      "relation": "navigation"
+    }
+  ]
+}

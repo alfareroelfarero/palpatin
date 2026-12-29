@@ -1,0 +1,289 @@
+{
+  "figures": [
+    {
+      "id": "P01",
+      "category": "planning",
+      "title_en": "Model inputs and horizon",
+      "title_ru": "Входы модели и горизонт",
+      "takeaway_en": "The toy question fixes its assumptions before arithmetic; it does not estimate demand, price, or actual delivery.",
+      "takeaway_ru": "Условная задача фиксирует допущения до расчёта; она не оценивает реальный расход, цену или доставку.",
+      "scope": "MODEL_RESULT / ILLUSTRATIVE SYNTHETIC ONLY: deterministic sheet-accounting in CARTON-DEMO; not an actual inventory, calibrated forecast, feasibility or economic finding.",
+      "refs": [
+        "docs/agent-lifecycle/agent_lifecycle.md",
+        "T03",
+        "docs/reader-paths/scenario_fixtures.json",
+        "T05",
+        "T04",
+        "T06",
+        "T01",
+        "T10",
+        "T11",
+        "docs/reader-paths/scenario_trace.json"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "stock",
+          "label_en": "720 sheets",
+          "label_ru": "720 листов",
+          "detail_en": "Initial synthetic stock at h0",
+          "detail_ru": "Условный остаток в час 0",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T03",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T03",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/2",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "rate",
+          "label_en": "10 sheets/hour",
+          "label_ru": "10 листов/час",
+          "detail_en": "Assumed constant demand",
+          "detail_ru": "Допущение постоянного расхода",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T05",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T05",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/4",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "delay",
+          "label_en": "48 → 96 h",
+          "label_ru": "48 → 96 ч",
+          "detail_en": "Modeled delivery postponement",
+          "detail_ru": "Условный перенос поставки",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T04",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T04",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/3",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "order",
+          "label_en": "960 sheets",
+          "label_ru": "960 листов",
+          "detail_en": "One fixed order quantity",
+          "detail_ru": "Один фиксированный заказ",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T06",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T06",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/5",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "horizon",
+          "label_en": "72 h question",
+          "label_ru": "Вопрос на 72 ч",
+          "detail_en": "Compare through hour 96",
+          "detail_ru": "Сравнение до 96-го часа",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T01",
+            "T10",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T01",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/0",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T10",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/9",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "unknown",
+          "label_en": "Unmeasured reality",
+          "label_ru": "Неизмеренная реальность",
+          "detail_en": "Actual demand and ETA unknown",
+          "detail_ru": "Фактический расход и срок неизвестны",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "T10",
+            "T11",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "T10",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/9",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T11",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/10",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "docs/agent-lifecycle/agent_lifecycle.md",
+          "path": "docs/agent-lifecycle/agent_lifecycle.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T03",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/2",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_fixtures.json",
+          "path": "docs/reader-paths/scenario_fixtures.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T05",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/4",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T04",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/3",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T06",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/5",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T01",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/0",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T10",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/9",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T11",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/10",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_trace.json",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/P01.svg",
+      "svg_dark": "atlas_light_dark/P01-dark.svg",
+      "editable_source": "atlas_sources/P01.json",
+      "alt_en": "P01. Model inputs and horizon. The toy question fixes its assumptions before arithmetic; it does not estimate demand, price, or actual delivery. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "P01. Входы модели и горизонт. Условная задача фиксирует допущения до расчёта; она не оценивает реальный расход, цену или доставку. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

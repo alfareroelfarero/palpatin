@@ -1,0 +1,404 @@
+{
+  "figures": [
+    {
+      "id": "D02",
+      "category": "data",
+      "title_en": "A dataset is not a global transaction",
+      "title_ru": "Набор данных — не общая транзакция",
+      "takeaway_en": "A published dataset transaction contract does not prove cross-store atomicity.",
+      "takeaway_ru": "Контракт транзакций набора не доказывает атомарность между хранилищами.",
+      "scope": "Proposed O-069/S-083 observation from current public documentation, 2026-12-27; no archived availability by cutoff. C-023 multiple consistency domains and U-04 cross-store atomicity remain unresolved.",
+      "refs": [
+        "evidence/observations.json",
+        "reconstruction/CLAIMS.json",
+        "reconstruction/UNKNOWNS.md",
+        "O-069",
+        "S-083",
+        "C-023",
+        "U-04",
+        "architecture/data/state-consistency.md"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "d",
+          "label_en": "Dataset view",
+          "label_ru": "Представление набора",
+          "detail_en": "Branch files at a point in time",
+          "detail_ru": "Файлы ветви на момент времени",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-069",
+            "S-083",
+            "evidence/observations.json"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-069",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/68",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-083",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-083",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/82",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "evidence/observations.json",
+              "path": "evidence/observations.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "a",
+          "label_en": "Snapshot / append",
+          "label_ru": "Снимок / добавление",
+          "detail_en": "Documented transaction modes",
+          "detail_ru": "Описанные виды транзакций",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-069",
+            "S-083",
+            "evidence/observations.json"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-069",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/68",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-083",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-083",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/82",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "evidence/observations.json",
+              "path": "evidence/observations.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "u",
+          "label_en": "Update / delete",
+          "label_ru": "Обновление / удаление",
+          "detail_en": "Documented transaction modes",
+          "detail_ru": "Описанные виды транзакций",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-069",
+            "S-083",
+            "evidence/observations.json"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-069",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/68",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-083",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-083",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/82",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "evidence/observations.json",
+              "path": "evidence/observations.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "h",
+          "label_en": "Separate domains?",
+          "label_ru": "Разные домены?",
+          "detail_en": "C-023 candidate explanation",
+          "detail_ru": "C-023 возможное объяснение",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "C-023",
+            "reconstruction/CLAIMS.json"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "C-023",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/22",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "reconstruction/CLAIMS.json",
+              "path": "reconstruction/CLAIMS.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "q",
+          "label_en": "Cross-store ACID?",
+          "label_ru": "Общий ACID?",
+          "detail_en": "U-04 remains unknown",
+          "detail_ru": "U-04 не разрешён",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-04",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-04",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-04 — Cross-store atomicity",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "d",
+          "to": "a",
+          "label_en": "Documented",
+          "label_ru": "Описано",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-069",
+            "S-083"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-069",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/68",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-083",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-083",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/82",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "from": "d",
+          "to": "u",
+          "label_en": "Documented",
+          "label_ru": "Описано",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-069",
+            "S-083"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-069",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/68",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-083",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-083",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/82",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "from": "d",
+          "to": "q",
+          "label_en": "Does not imply",
+          "label_ru": "Не доказывает",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "O-069",
+            "U-04",
+            "S-083"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "O-069",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/68",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-083",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "U-04",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-04 — Cross-store atomicity",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "S-083",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/82",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "from": "q",
+          "to": "h",
+          "label_en": "Candidate",
+          "label_ru": "Вариант",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "C-023",
+            "U-04"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "C-023",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/22",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "U-04",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-04 — Cross-store atomicity",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "evidence/observations.json",
+          "path": "evidence/observations.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/CLAIMS.json",
+          "path": "reconstruction/CLAIMS.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/UNKNOWNS.md",
+          "path": "reconstruction/UNKNOWNS.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-069",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/68",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-083",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-083",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/82",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "C-023",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/22",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "U-04",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-04 — Cross-store atomicity",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "architecture/data/state-consistency.md",
+          "path": "architecture/data/state-consistency.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/D02.svg",
+      "svg_dark": "atlas_light_dark/D02-dark.svg",
+      "editable_source": "atlas_sources/D02.json",
+      "alt_en": "D02. A dataset is not a global transaction. A published dataset transaction contract does not prove cross-store atomicity. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "D02. Набор данных — не общая транзакция. Контракт транзакций набора не доказывает атомарность между хранилищами. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

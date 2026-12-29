@@ -1,0 +1,784 @@
+{
+  "schema_version": 1,
+  "scope": "Same 20 sections, source-derived metric placeholders, IDs and common links; semantic equivalence requires independent editorial review, not inferred from token parity. No vendor implementation claim.",
+  "metrics": {
+    "sources": {
+      "value": 129,
+      "path": "evidence/manifest.json",
+      "locator": "/public_source_count",
+      "scope": "manifest describes bounded public research, not private implementation"
+    },
+    "observations": {
+      "value": 112,
+      "path": "evidence/manifest.json",
+      "locator": "/observations_count",
+      "scope": "manifest describes bounded public research, not private implementation"
+    },
+    "reviewed": {
+      "value": 5,
+      "path": "evidence/manifest.json",
+      "locator": "/reviewed_observations_count",
+      "scope": "manifest describes bounded public research, not private implementation"
+    },
+    "proposed": {
+      "value": 107,
+      "path": "evidence/manifest.json",
+      "locator": "/proposed_observations_count",
+      "scope": "manifest describes bounded public research, not private implementation"
+    },
+    "models": {
+      "value": 17,
+      "path": "evidence/manifest.json",
+      "locator": "/models filter -model.mjs (runner excluded)",
+      "scope": "manifest describes bounded public research, not private implementation"
+    },
+    "cutoff": {
+      "value": "2026-08-23",
+      "path": "evidence/manifest.json",
+      "locator": "/evidence_cutoff",
+      "scope": "manifest describes bounded public research, not private implementation"
+    },
+    "review_date": {
+      "value": "2026-12-27",
+      "path": "evidence/manifest.json",
+      "locator": "/edition",
+      "scope": "manifest describes bounded public research, not private implementation"
+    },
+    "baseline_sources": {
+      "value": 126,
+      "path": "evidence/source-index.json",
+      "locator": "/sources filter baseline_member",
+      "scope": "initial public pointers; not independent roots"
+    },
+    "claims": {
+      "value": 24,
+      "path": "reconstruction/CLAIMS.json",
+      "locator": "/claims",
+      "scope": "registered claims"
+    },
+    "hypotheses": {
+      "value": 22,
+      "path": "reconstruction/CLAIMS.json",
+      "locator": "/claims filter status HYPOTHESIS",
+      "scope": "unchanged hypotheses"
+    },
+    "claim_unknowns": {
+      "value": 2,
+      "path": "reconstruction/CLAIMS.json",
+      "locator": "/claims filter status UNKNOWN",
+      "scope": "registered UNKNOWN claims, not broad U questions"
+    },
+    "unknowns": {
+      "value": 12,
+      "path": "reconstruction/UNKNOWNS.md",
+      "locator": "U-xx headings",
+      "scope": "separate open gaps"
+    },
+    "components": {
+      "value": 28,
+      "path": "reconstruction/system/system_map.json",
+      "locator": "/counts/components",
+      "scope": "logical capabilities/interfaces, not physical topology"
+    },
+    "interfaces": {
+      "value": 36,
+      "path": "reconstruction/system/system_map.json",
+      "locator": "/counts/interfaces",
+      "scope": "logical capabilities/interfaces, not physical topology"
+    },
+    "opaque": {
+      "value": 13,
+      "path": "reconstruction/system/system_map.json",
+      "locator": "/counts/opaque_boundaries",
+      "scope": "logical capabilities/interfaces, not physical topology"
+    },
+    "groups": {
+      "value": 6,
+      "path": "reconstruction/system/system_map.json",
+      "locator": "/counts/groups",
+      "scope": "logical capabilities/interfaces, not physical topology"
+    },
+    "graph_nodes": {
+      "value": 519,
+      "path": "reconstruction/provenance/evidence_graph.json",
+      "locator": "/counts/node_total",
+      "scope": "local provenance graph projection"
+    },
+    "graph_edges": {
+      "value": 526,
+      "path": "reconstruction/provenance/evidence_graph.json",
+      "locator": "/counts/edge_total",
+      "scope": "not actual runtime calls"
+    },
+    "exhibits": {
+      "value": 40,
+      "path": "docs/visual-atlas/atlas_catalog.json",
+      "locator": "/figures",
+      "scope": "new scientific illustrations"
+    },
+    "legacy_exhibits": {
+      "value": 13,
+      "path": "docs/visual-atlas/atlas_catalog.json",
+      "locator": "/legacy_figures",
+      "scope": "historical figures"
+    },
+    "trace_steps": {
+      "value": 18,
+      "path": "docs/reader-paths/scenario_trace.json",
+      "locator": "/steps",
+      "scope": "synthetic trace, no vendor runtime"
+    },
+    "reader_levels": {
+      "value": 7,
+      "path": "docs/reader-paths/reading_map.json",
+      "locator": "/levels",
+      "scope": "reading goals, not measured"
+    },
+    "mock_cases": {
+      "value": 31,
+      "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+      "locator": "/cases",
+      "scope": "local mock only"
+    },
+    "mock_passed": {
+      "value": 31,
+      "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+      "locator": "/passing",
+      "scope": "local mock only"
+    },
+    "initial_stock": {
+      "value": 720,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/t0_stock",
+      "scope": "CARTON-DEMO fictional assumptions/calculations"
+    },
+    "rate": {
+      "value": 10,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/demand_sheets_per_hour",
+      "scope": "CARTON-DEMO fictional assumptions/calculations"
+    },
+    "order_qty": {
+      "value": 960,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/delay_notice/quantity",
+      "scope": "CARTON-DEMO fictional assumptions/calculations"
+    },
+    "risk_h": {
+      "value": 72,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/planning_horizon_hours",
+      "scope": "CARTON-DEMO fictional assumptions/calculations"
+    },
+    "delay_h": {
+      "value": 96,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/delay_notice/eta_hour",
+      "scope": "CARTON-DEMO fictional assumptions/calculations"
+    },
+    "original_h": {
+      "value": 48,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/original_promise/arrival_hour",
+      "scope": "CARTON-DEMO fictional assumptions/calculations"
+    },
+    "split_qty": {
+      "value": 480,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/alternative_schedules/1/receipts/0/quantity",
+      "scope": "CARTON-DEMO fictional assumptions/calculations"
+    },
+    "unmet_wait": {
+      "value": 240,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/checkpoint_results/WAIT/last/unmet_demand_cumulative",
+      "scope": "CARTON-DEMO fictional assumptions/calculations"
+    },
+    "unmet_split": {
+      "value": 0,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/checkpoint_results/SIMULATED_SPLIT/last/unmet_demand_cumulative",
+      "scope": "CARTON-DEMO fictional assumptions/calculations"
+    },
+    "stock_split_h72": {
+      "value": 480,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/checkpoint_results/SIMULATED_SPLIT/at planning_horizon_hours/stock_after_receipt",
+      "scope": "CARTON-DEMO fictional assumptions/calculations"
+    },
+    "stock_split_h96": {
+      "value": 720,
+      "path": "docs/reader-paths/scenario_fixtures.json",
+      "locator": "/checkpoint_results/SIMULATED_SPLIT/last/stock_after_receipt",
+      "scope": "CARTON-DEMO fictional assumptions/calculations"
+    },
+    "benchmark_correct": {
+      "value": 14,
+      "path": "methodology/benchmark-control/scoring.json",
+      "locator": "/OSS/baseline/mechanism/correct",
+      "scope": "both arms equal; exploratory packet constrained NOT_BLIND; no superiority or equivalence"
+    },
+    "benchmark_known": {
+      "value": 20,
+      "path": "methodology/benchmark-control/scoring.json",
+      "locator": "/OSS/baseline/mechanism/N",
+      "scope": "both arms equal; exploratory packet constrained NOT_BLIND; no superiority or equivalence"
+    },
+    "benchmark_abstained": {
+      "value": 6,
+      "path": "methodology/benchmark-control/scoring.json",
+      "locator": "/OSS/baseline/mechanism/abstained",
+      "scope": "both arms equal; exploratory packet constrained NOT_BLIND; no superiority or equivalence"
+    },
+    "benchmark_unresolved": {
+      "value": 1,
+      "path": "methodology/benchmark-control/scoring.json",
+      "locator": "/OSS/baseline/mechanism/key_unresolved",
+      "scope": "both arms equal; exploratory packet constrained NOT_BLIND; no superiority or equivalence"
+    },
+    "model_graphs": {
+      "value": 4096,
+      "path": "evidence/model-replay-local.json",
+      "locator": "/results[name=epistemic]/output/graphs",
+      "scope": "finite stated graph domain; not actual platform rate"
+    },
+    "model_retractions": {
+      "value": 131072,
+      "path": "evidence/model-replay-local.json",
+      "locator": "/results[name=epistemic]/output/retractions",
+      "scope": "finite stated graph domain; not actual platform rate"
+    },
+    "model_unsupported": {
+      "value": 17668,
+      "path": "evidence/model-replay-local.json",
+      "locator": "/results[name=epistemic]/output/cyclicFalseSupport",
+      "scope": "finite stated graph domain; not actual platform rate"
+    },
+    "model_basecases": {
+      "value": 65536,
+      "path": "evidence/model-replay-local.json",
+      "locator": "/results[name=epistemic]/output/baseCases",
+      "scope": "finite stated graph domain; not actual platform rate"
+    },
+    "model_comparisons": {
+      "value": 196608,
+      "path": "evidence/model-replay-local.json",
+      "locator": "/results[name=epistemic]/output/baseCases+retractions",
+      "scope": "finite stated graph domain"
+    }
+  },
+  "blocks": [
+    {
+      "id": "B01",
+      "heading_en": "PALPATINE — architecture research",
+      "heading_ru": "PALPATINE — исследование архитектуры",
+      "metric_ids": {},
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "RELEASE.md",
+        "docs/REPOSITORY_MAP.md",
+        "docs/visual-atlas/general.md#g01"
+      ],
+      "scientific_fact_ids": [
+        "F13-01",
+        "F13-24",
+        "F13-25"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B02",
+      "heading_en": "Research scope",
+      "heading_ru": "Границы исследования",
+      "metric_ids": {
+        "sources": 1,
+        "baseline_sources": 1,
+        "observations": 1,
+        "reviewed": 1,
+        "proposed": 1,
+        "cutoff": 1,
+        "review_date": 1,
+        "reader_levels": 1
+      },
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "methodology/PROTOCOL.md",
+        "reconstruction/provenance/README.md",
+        "docs/READING_GUIDE.md",
+        "docs/reader-paths/reader_journeys.md#l0",
+        "docs/reader-paths/reader_journeys.md#l1",
+        "docs/reader-paths/reader_journeys.md#l2",
+        "docs/reader-paths/reader_journeys.md#l3",
+        "docs/reader-paths/reader_journeys.md#l4",
+        "docs/reader-paths/reader_journeys.md#l5",
+        "docs/reader-paths/reader_journeys.md#l6"
+      ],
+      "scientific_fact_ids": [
+        "F13-01",
+        "F13-02",
+        "F13-03",
+        "F13-04",
+        "F13-27"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B03",
+      "heading_en": "What system are we studying?",
+      "heading_ru": "Какую систему мы изучаем?",
+      "metric_ids": {},
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "docs/EVIDENCE_MAP.md#public-observations",
+        "docs/ATLAS.md#01--system-map",
+        "docs/visual-atlas/general.md#g02"
+      ],
+      "scientific_fact_ids": [
+        "F13-02",
+        "F13-03",
+        "F13-04",
+        "F13-05",
+        "F13-06",
+        "F13-07",
+        "F13-08",
+        "F13-09"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B04",
+      "heading_en": "One example: a workshop running out of cardboard",
+      "heading_ru": "Один пример: в мастерской заканчивается картон",
+      "metric_ids": {
+        "initial_stock": 1,
+        "rate": 1,
+        "order_qty": 1,
+        "original_h": 1,
+        "delay_h": 1,
+        "risk_h": 2,
+        "unmet_wait": 1,
+        "split_qty": 1,
+        "stock_split_h72": 1,
+        "stock_split_h96": 1,
+        "unmet_split": 1
+      },
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "docs/reader-paths/scenario.md",
+        "docs/reader-paths/scenario_fixtures.json",
+        "docs/visual-atlas/planning.md#p02"
+      ],
+      "scientific_fact_ids": [
+        "F13-10",
+        "F13-27"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B05",
+      "heading_en": "Architecture",
+      "heading_ru": "Архитектура",
+      "metric_ids": {
+        "components": 1,
+        "interfaces": 1,
+        "groups": 1,
+        "opaque": 1
+      },
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "reconstruction/system/README.md",
+        "ARCHITECTURE.md",
+        "docs/visual-atlas/README.md"
+      ],
+      "scientific_fact_ids": [
+        "F13-06",
+        "F13-11",
+        "F13-25"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B06",
+      "heading_en": "The complete agent lifecycle",
+      "heading_ru": "Полный жизненный цикл агента",
+      "metric_ids": {
+        "trace_steps": 1
+      },
+      "evidence_and_trace_id_occurrences": {
+        "T01": 1,
+        "T02": 1,
+        "T03": 1,
+        "T04": 1,
+        "T05": 1,
+        "T06": 1,
+        "T07": 1,
+        "T08": 1,
+        "T09": 1,
+        "T10": 1,
+        "T11": 1,
+        "T12": 1,
+        "T13": 1,
+        "T14": 1,
+        "T15": 1,
+        "T16": 1,
+        "T17": 1,
+        "T18": 1
+      },
+      "shared_link_targets": [
+        "docs/agent-lifecycle/agent_lifecycle.md",
+        "docs/reader-paths/scenario_trace.json",
+        "docs/visual-atlas/agent.md#a01"
+      ],
+      "scientific_fact_ids": [
+        "F13-10",
+        "F13-11",
+        "F13-12"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B07",
+      "heading_en": "Memory and context",
+      "heading_ru": "Память и контекст",
+      "metric_ids": {},
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "docs/visual-atlas/memory.md#m01",
+        "architecture/data/execution-procedural-memory.md",
+        "specs/README.md"
+      ],
+      "scientific_fact_ids": [
+        "F13-06",
+        "F13-09",
+        "F13-11",
+        "F13-12",
+        "F13-13"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B08",
+      "heading_en": "Ontology: giving data meaning",
+      "heading_ru": "Онтология: придание смысла данным",
+      "metric_ids": {},
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "docs/visual-atlas/ontology.md#o01",
+        "architecture/semantic/ontology-engine.md",
+        "docs/EVIDENCE_MAP.md#o-001"
+      ],
+      "scientific_fact_ids": [
+        "F13-05",
+        "F13-09",
+        "F13-11",
+        "F13-12"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B09",
+      "heading_en": "Intelligence: from context to options",
+      "heading_ru": "Интеллект: от контекста к вариантам",
+      "metric_ids": {},
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "docs/visual-atlas/planning.md",
+        "architecture/intelligence/agent-runtime.md",
+        "architecture/intelligence/active-intelligence-planner.md"
+      ],
+      "scientific_fact_ids": [
+        "F13-07",
+        "F13-11",
+        "F13-12",
+        "F13-13"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B10",
+      "heading_en": "Execution: from proposal to receipt",
+      "heading_ru": "Исполнение: от предложения до подтверждения",
+      "metric_ids": {},
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "docs/visual-atlas/agent.md#a05",
+        "docs/agent-lifecycle/tool_contracts.json",
+        "docs/agent-lifecycle/executable_subset.json"
+      ],
+      "scientific_fact_ids": [
+        "F13-10",
+        "F13-11",
+        "F13-12",
+        "F13-14"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B11",
+      "heading_en": "Feedback: outcomes become bounded knowledge",
+      "heading_ru": "Обратная связь: результаты становятся ограниченным знанием",
+      "metric_ids": {},
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "architecture/assurance/feedback-loops.md",
+        "docs/visual-atlas/agent.md#a07",
+        "docs/visual-atlas/memory.md#m03"
+      ],
+      "scientific_fact_ids": [
+        "F13-10",
+        "F13-11",
+        "F13-12",
+        "F13-14"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B12",
+      "heading_en": "Infrastructure: a separate delivery loop",
+      "heading_ru": "Инфраструктура: отдельный цикл поставки",
+      "metric_ids": {},
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "docs/visual-atlas/infrastructure.md#i01",
+        "architecture/control/deployment-topology.md",
+        "docs/EVIDENCE_MAP.md#o-004"
+      ],
+      "scientific_fact_ids": [
+        "F13-08",
+        "F13-09",
+        "F13-11"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B13",
+      "heading_en": "Safety and authority",
+      "heading_ru": "Безопасность и полномочия",
+      "metric_ids": {
+        "mock_passed": 1,
+        "mock_cases": 1
+      },
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "docs/visual-atlas/security.md",
+        "architecture/core/trust-boundaries.md",
+        "SECURITY.md"
+      ],
+      "scientific_fact_ids": [
+        "F13-07",
+        "F13-11",
+        "F13-12",
+        "F13-13",
+        "F13-14",
+        "F13-15"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B14",
+      "heading_en": "EWTAR: an evidence-aware reconstruction method",
+      "heading_ru": "EWTAR: метод реконструкции с учётом свидетельств",
+      "metric_ids": {
+        "benchmark_correct": 1,
+        "benchmark_known": 1,
+        "benchmark_abstained": 1,
+        "benchmark_unresolved": 1,
+        "graph_nodes": 1,
+        "graph_edges": 1
+      },
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "methodology/EWTAR_SPEC.md",
+        "docs/visual-atlas/ewtar.md",
+        "methodology/benchmark-control/README.md"
+      ],
+      "scientific_fact_ids": [
+        "F13-03",
+        "F13-04",
+        "F13-15",
+        "F13-16",
+        "F13-17"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B15",
+      "heading_en": "What is established",
+      "heading_ru": "Что установлено",
+      "metric_ids": {},
+      "evidence_and_trace_id_occurrences": {
+        "O-001": 1,
+        "O-002": 1,
+        "O-003": 1,
+        "O-004": 1,
+        "O-005": 1
+      },
+      "shared_link_targets": [
+        "docs/EVIDENCE_MAP.md#public-observations",
+        "evidence/source-index.json",
+        "evidence/observations.json",
+        "docs/EVIDENCE_MAP.md#o-001",
+        "docs/EVIDENCE_MAP.md#o-002",
+        "docs/EVIDENCE_MAP.md#o-003",
+        "docs/EVIDENCE_MAP.md#o-004",
+        "docs/EVIDENCE_MAP.md#o-005"
+      ],
+      "scientific_fact_ids": [
+        "F13-02",
+        "F13-03",
+        "F13-04",
+        "F13-05",
+        "F13-06",
+        "F13-07",
+        "F13-08",
+        "F13-09",
+        "F13-15",
+        "F13-16"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B16",
+      "heading_en": "Where the evidence ends",
+      "heading_ru": "Где заканчиваются свидетельства",
+      "metric_ids": {
+        "claims": 1,
+        "hypotheses": 1,
+        "claim_unknowns": 1
+      },
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "reconstruction/CLAIMS.json",
+        "reconstruction/falsification/README.md",
+        "reconstruction/falsification/hypothesis_cards/C-009.md",
+        "docs/EVIDENCE_MAP.md#c-009"
+      ],
+      "scientific_fact_ids": [
+        "F13-15",
+        "F13-16",
+        "F13-18"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B17",
+      "heading_en": "What remains unknown",
+      "heading_ru": "Что остаётся неизвестным",
+      "metric_ids": {
+        "unknowns": 1
+      },
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "reconstruction/UNKNOWNS.md",
+        "reconstruction/falsification/unknowns_workbook.json",
+        "docs/visual-atlas/ontology.md#o02"
+      ],
+      "scientific_fact_ids": [
+        "F13-13",
+        "F13-15",
+        "F13-16",
+        "F13-18",
+        "F13-19"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B18",
+      "heading_en": "Experiment",
+      "heading_ru": "Эксперимент",
+      "metric_ids": {
+        "models": 1,
+        "exhibits": 1,
+        "legacy_exhibits": 1,
+        "model_comparisons": 1,
+        "model_graphs": 1,
+        "model_basecases": 1,
+        "model_retractions": 1,
+        "model_unsupported": 1
+      },
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "research/formal-audit/README.md",
+        "docs/RESEARCH_RESULTS.md",
+        "docs/visual-atlas/mathematics.md#q01"
+      ],
+      "scientific_fact_ids": [
+        "F13-17",
+        "F13-20",
+        "F13-21"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B19",
+      "heading_en": "Reproduce",
+      "heading_ru": "Воспроизведение",
+      "metric_ids": {},
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "docs/repo-engineering/README.md",
+        "research/REPRODUCTION.md",
+        "CONTRIBUTING.md"
+      ],
+      "scientific_fact_ids": [
+        "F13-14",
+        "F13-17",
+        "F13-20",
+        "F13-21",
+        "F13-22",
+        "F13-23",
+        "F13-25",
+        "F13-26",
+        "F13-27"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    },
+    {
+      "id": "B20",
+      "heading_en": "Authorship and citation",
+      "heading_ru": "Авторство и цитирование",
+      "metric_ids": {},
+      "evidence_and_trace_id_occurrences": {},
+      "shared_link_targets": [
+        "RELEASE.md",
+        "docs/GLOSSARY.md",
+        "evidence/README.md",
+        "docs/editorial/archive/README.md",
+        "docs/editorial/editorial_review.md",
+        "docs/monograph/README.md",
+        "docs/exhibition/README.md"
+      ],
+      "scientific_fact_ids": [
+        "F13-01",
+        "F13-04",
+        "F13-22",
+        "F13-23",
+        "F13-24",
+        "F13-26"
+      ],
+      "status": "STRUCTURAL_PARITY"
+    }
+  ],
+  "legacy_anchors": {
+    "EN": [
+      "research-scope",
+      "architecture",
+      "where-the-evidence-ends",
+      "experiment",
+      "reproduce"
+    ],
+    "RU": [
+      "границы-исследования",
+      "архитектура",
+      "где-заканчиваются-свидетельства",
+      "эксперимент",
+      "воспроизведение"
+    ]
+  },
+  "semantic_review": {
+    "state": "PASS_LOCAL_EDITORIAL_REVIEW",
+    "reviewed_blocks": 20,
+    "method": "Independent bilingual clause review of final paired text against frozen source facts; 44 metric keys, 20/20 metric and explicit ID parity; no claim of human comprehension or external validation.",
+    "notes": "Glossary RECONSTRUCTION definition clarified after review; no canonical epistemic promotion."
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "figures": [
+    {
+      "id": "O01",
+      "category": "ontology",
+      "title_en": "Objects and relationships in CARTON-DEMO",
+      "title_ru": "Объекты и связи CARTON-DEMO",
+      "takeaway_en": "The typed local scenario is a concrete teaching model, not an extracted Palantir schema.",
+      "takeaway_ru": "Локальный типизированный сценарий — учебная модель, а не полученная схема Palantir.",
+      "scope": "Fictional fixture object/relationship records only; O-001 public context, C-004/C-005 hypotheses, actual entity matching U-11 unknown.",
+      "refs": [
+        "O-001",
+        "S-061",
+        "C-004",
+        "C-005",
+        "U-11",
+        "specs/domain/entity.md",
+        "specs/domain/relationship.md",
+        "architecture/semantic/ontology-world-model.md",
+        "T06",
+        "docs/reader-paths/scenario_fixtures.json",
+        "T04",
+        "T11",
+        "T12"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "plant",
+          "label_en": "Workshop",
+          "label_ru": "Цех",
+          "detail_en": "OBJ-PLANT / fictional packaging workshop.",
+          "detail_ru": "OBJ-PLANT / вымышленный упаковочный цех.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T06",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T06",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/5",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "stock",
+          "label_en": "Cardboard stock",
+          "label_ru": "Остаток картона",
+          "detail_en": "OBJ-STOCK / 720 sheets initially, unit sheets.",
+          "detail_ru": "OBJ-STOCK / 720 листов исходно.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T06",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T06",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/5",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "order",
+          "label_en": "Existing order",
+          "label_ru": "Существующий заказ",
+          "detail_en": "OBJ-ORDER / 960 sheets; assumption ETA h96.",
+          "detail_ru": "OBJ-ORDER / 960 листов; срок h96 условно.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T04",
+            "T06",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T04",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/3",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T06",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/5",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "demand",
+          "label_en": "Demand assumption",
+          "label_ru": "Допущение спроса",
+          "detail_en": "OBJ-DEMAND / modeled 10 sheets per hour.",
+          "detail_ru": "OBJ-DEMAND / 10 листов в час в модели.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T06",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T06",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/5",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "branch",
+          "label_en": "Local scenario",
+          "label_ru": "Локальный сценарий",
+          "detail_en": "OBJ-BRANCH / compares when same order would arrive.",
+          "detail_ru": "OBJ-BRANCH / сравнивает сроки того же заказа.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T11",
+            "T12",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T11",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/10",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T12",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/11",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "plant",
+          "to": "stock",
+          "label_en": "R-01 · holds",
+          "label_ru": "R-01 · содержит",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T06",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T06",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/5",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "order",
+          "to": "stock",
+          "label_en": "R-02 · would replenish",
+          "label_ru": "R-02 · пополнил бы",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T06",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T06",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/5",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "demand",
+          "to": "stock",
+          "label_en": "R-03 · assumed consumption",
+          "label_ru": "R-03 · условный расход",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T06",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T06",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/5",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "branch",
+          "to": "order",
+          "label_en": "R-04 · models timing only",
+          "label_ru": "R-04 · только сроки",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T11",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T11",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/10",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "O-001",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/0",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-061",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-061",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/60",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "C-004",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/3",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "C-005",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/4",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "U-11",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-11 — Entity resolution ensemble",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "specs/domain/entity.md",
+          "path": "specs/domain/entity.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/domain/relationship.md",
+          "path": "specs/domain/relationship.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "architecture/semantic/ontology-world-model.md",
+          "path": "architecture/semantic/ontology-world-model.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T06",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/5",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_fixtures.json",
+          "path": "docs/reader-paths/scenario_fixtures.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T04",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/3",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T11",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/10",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T12",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/11",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/O01.svg",
+      "svg_dark": "atlas_light_dark/O01-dark.svg",
+      "editable_source": "atlas_sources/O01.json",
+      "alt_en": "O01. Objects and relationships in CARTON-DEMO. The typed local scenario is a concrete teaching model, not an extracted Palantir schema. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "O01. Объекты и связи CARTON-DEMO. Локальный типизированный сценарий — учебная модель, а не полученная схема Palantir. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "figures": [
+    {
+      "id": "G02",
+      "category": "general",
+      "title_en": "Two time axes, one historical cutoff",
+      "title_ru": "Две оси времени: исторический срез",
+      "takeaway_en": "An August hypothesis and a December document reading are not the same event.",
+      "takeaway_ru": "Августовская гипотеза и декабрьское чтение документа — разные события.",
+      "scope": "Historical hypotheses 2026-08-23; later source snapshot 2026-12-27; selected document rechecks on 2026-12-29. Document dates, retrieval times, deployment validity are distinct; no retroactive evidence admission.",
+      "refs": [
+        "reconstruction/provenance/historical_timeline.json",
+        "reconstruction/provenance/claim_lineage.json",
+        "reconstruction/provenance/version_timeline.json",
+        "C-001",
+        "O-001",
+        "S-061",
+        "O-002",
+        "S-103",
+        "O-003",
+        "S-054",
+        "O-004",
+        "S-052",
+        "O-005",
+        "S-113",
+        "evidence/observations.json",
+        "reconstruction/system/crosschecks.md",
+        "O-070",
+        "S-084",
+        "U-10",
+        "U-12",
+        "methodology/EWTAR_SPEC.md"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "cut",
+          "label_en": "23 Aug 2026",
+          "label_ru": "23 авг 2026",
+          "detail_en": "Registered hypotheses at the historical cutoff.",
+          "detail_ru": "Срез зарегистрированных гипотез.",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "C-001",
+            "reconstruction/provenance/claim_lineage.json"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "C-001",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/0",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "reconstruction/provenance/claim_lineage.json",
+              "path": "reconstruction/provenance/claim_lineage.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "public",
+          "label_en": "27 Dec 2026",
+          "label_ru": "27 дек 2026",
+          "detail_en": "Public observation snapshot: reviewed O-001–005.",
+          "detail_ru": "Срез публичных наблюдений O-001–005.",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-001",
+            "S-061",
+            "O-002",
+            "S-103",
+            "O-003",
+            "S-054",
+            "O-004",
+            "S-052",
+            "O-005",
+            "S-113",
+            "evidence/observations.json"
+          ],
+          "review_status": "REVIEWED_PUBLIC_CONTRACT",
+          "reference_locators": [
+            {
+              "ref": "O-001",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/0",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-061",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-061",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/60",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-002",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/1",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-103",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-103",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/102",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-003",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/2",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-054",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-054",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/53",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-004",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/3",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-052",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-052",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/51",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-005",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/4",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-113",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-113",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/112",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "evidence/observations.json",
+              "path": "evidence/observations.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "review",
+          "label_en": "29 Dec 2026",
+          "label_ru": "29 дек 2026",
+          "detail_en": "Selected documentation scope rechecks recorded.",
+          "detail_ru": "Зафиксированы повторные проверки отдельных описаний.",
+          "epistemic": "FACT",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "reconstruction/system/crosschecks.md"
+          ],
+          "review_status": "MIXED_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "reconstruction/system/crosschecks.md",
+              "path": "reconstruction/system/crosschecks.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "date",
+          "label_en": "Publication ≠ retrieval",
+          "label_ru": "Публикация ≠ чтение",
+          "detail_en": "Last-Modified is delivery metadata, not content date.",
+          "detail_ru": "Last-Modified — метаданные доставки, не дата публикации.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "reconstruction/provenance/historical_timeline.json",
+            "O-070",
+            "S-084"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "reconstruction/provenance/historical_timeline.json",
+              "path": "reconstruction/provenance/historical_timeline.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "O-070",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/69",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-084",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-084",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/83",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "id": "valid",
+          "label_en": "Deployment dates unknown",
+          "label_ru": "Даты внедрения неизвестны",
+          "detail_en": "Public artifact date does not establish production validity.",
+          "detail_ru": "Дата артефакта не устанавливает срок внедрения.",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "reconstruction/provenance/historical_timeline.json",
+            "U-10",
+            "U-12"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "reconstruction/provenance/historical_timeline.json",
+              "path": "reconstruction/provenance/historical_timeline.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "U-10",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-10 — Artifact store and rollback",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "U-12",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-12 — Private organization/deployment map",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "id": "rule",
+          "label_en": "No automatic promotion",
+          "label_ru": "Нет автоматического повышения",
+          "detail_en": "Keep hypothesis status when later material is contextual.",
+          "detail_ru": "Сохранять статус гипотезы при косвенном контексте.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "reconstruction/provenance/claim_lineage.json",
+            "methodology/EWTAR_SPEC.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "reconstruction/provenance/claim_lineage.json",
+              "path": "reconstruction/provenance/claim_lineage.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "methodology/EWTAR_SPEC.md",
+              "path": "methodology/EWTAR_SPEC.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "reconstruction/provenance/historical_timeline.json",
+          "path": "reconstruction/provenance/historical_timeline.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/provenance/claim_lineage.json",
+          "path": "reconstruction/provenance/claim_lineage.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/provenance/version_timeline.json",
+          "path": "reconstruction/provenance/version_timeline.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "C-001",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/0",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "O-001",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/0",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-061",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-061",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/60",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-002",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/1",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-103",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-103",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/102",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-003",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/2",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-054",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-054",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/53",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-004",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/3",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-052",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-052",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/51",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-005",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/4",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-113",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-113",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/112",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "evidence/observations.json",
+          "path": "evidence/observations.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/system/crosschecks.md",
+          "path": "reconstruction/system/crosschecks.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-070",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/69",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-084",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-084",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/83",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "U-10",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-10 — Artifact store and rollback",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "U-12",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-12 — Private organization/deployment map",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "methodology/EWTAR_SPEC.md",
+          "path": "methodology/EWTAR_SPEC.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/G02.svg",
+      "svg_dark": "atlas_light_dark/G02-dark.svg",
+      "editable_source": "atlas_sources/G02.json",
+      "alt_en": "G02. Two time axes, one historical cutoff. An August hypothesis and a December document reading are not the same event. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "G02. Две оси времени: исторический срез. Августовская гипотеза и декабрьское чтение документа — разные события. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

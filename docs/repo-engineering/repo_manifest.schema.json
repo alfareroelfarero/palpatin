@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PALPATINE release content lock v1",
+  "description": "Structural shape only. Exact path policy, SHA-256, canonical serialization, delta equations, immutable baseline, and archive verification are checked by scripts/release_manifest.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "candidate_version", "state", "as_of_date", "public_main_at_stage_start", "baseline", "policy", "content", "delta", "files"],
+  "properties": {
+    "schema_version": {"const": "PALPATINE-REPO-LOCK/1"},
+    "candidate_version": {"$ref": "#/$defs/version"},
+    "state": {"const": "LOCAL_CANDIDATE_NOT_PUBLICATION_PROOF"},
+    "as_of_date": {"type": "string", "format": "date"},
+    "public_main_at_stage_start": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+    "baseline": {
+      "type": "object", "additionalProperties": false,
+      "required": ["version", "input_format", "inventory_sha256", "input_file_sha256", "content_paths_count"],
+      "properties": {
+        "version": {"$ref": "#/$defs/version"},
+        "input_format": {"enum": ["previous_release_content_lock", "external_flat_path_hash_inventory"]},
+        "inventory_sha256": {"$ref": "#/$defs/hash"},
+        "input_file_sha256": {"$ref": "#/$defs/hash"},
+        "content_paths_count": {"type": "integer", "minimum": 1}
+      }
+    },
+    "policy": {
+      "type": "object", "additionalProperties": false,
+      "required": ["content_digest_algorithm", "manifest_excluded_from_content", "zip_includes_manifest", "ignored_metadata", "forbidden_policy", "public_top_level_directories", "permitted_top_level_files", "permitted_extensions_under_public_roots", "normalization"],
+      "properties": {
+        "content_digest_algorithm": {"type": "string"},
+        "manifest_excluded_from_content": {"const": "repo_manifest.json"},
+        "zip_includes_manifest": {"const": true},
+        "ignored_metadata": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true},
+        "forbidden_policy": {"type": "string"},
+        "public_top_level_directories": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true},
+        "permitted_top_level_files": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true},
+        "permitted_extensions_under_public_roots": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true},
+        "normalization": {"type": "string"}
+      }
+    },
+    "content": {
+      "type": "object", "additionalProperties": false,
+      "required": ["file_count", "total_bytes", "sha256"],
+      "properties": {
+        "file_count": {"type": "integer", "minimum": 1}, "total_bytes": {"type": "integer", "minimum": 0}, "sha256": {"$ref": "#/$defs/hash"}
+      }
+    },
+    "delta": {
+      "type": "object", "additionalProperties": false,
+      "required": ["created", "changed", "unchanged_count", "deleted"],
+      "properties": {
+        "created": {"type": "array", "items": {"$ref": "#/$defs/path"}, "uniqueItems": true},
+        "changed": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["path", "old_sha256", "new_sha256"], "properties": {"path": {"$ref": "#/$defs/path"}, "old_sha256": {"$ref": "#/$defs/hash"}, "new_sha256": {"$ref": "#/$defs/hash"}}}, "uniqueItems": true},
+        "unchanged_count": {"type": "integer", "minimum": 0},
+        "deleted": {"const": []}
+      }
+    },
+    "files": {
+      "type": "object", "minProperties": 1,
+      "propertyNames": {"$ref": "#/$defs/path"},
+      "additionalProperties": {"$ref": "#/$defs/file"}
+    }
+  },
+  "$defs": {
+    "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+(?:\\.[0-9]+)?(?:[-+][A-Za-z0-9.-]+)?$"},
+    "path": {"type": "string", "minLength": 1, "not": {"const": "repo_manifest.json"}},
+    "file": {"type": "object", "additionalProperties": false, "required": ["sha256", "size_bytes"], "properties": {"sha256": {"$ref": "#/$defs/hash"}, "size_bytes": {"type": "integer", "minimum": 0}}}
+  }
+}

@@ -1,0 +1,30 @@
+# International editorial review / Международная редактура
+
+Stage 13 covers the two root README files, the reading guide and glossary. The research project name is **PALPATINE** (repository slug `palpatin`). The 1.11 public README and commit were independently read before this local candidate was prepared. No affiliation, legal author name, assigned licence or publication of local activities is inferred.
+
+## Sources of truth
+
+- [Paired content](readme_content.json) holds 20 stable blocks B01–B20, the two curated narratives and one shared link list. Both root README files are deterministic projections. [Translation parity](translation_parity.json) records each block's numerical metric IDs, original O/C/U/T ID occurrences, common links, and source locators. Each of the 44 metric keys is computed from a manifest, canonical registry, fixture, model replay or prior bounded acceptance record.
+- [Scientific assertion audit of the frozen 1.13 input](scientific_facts_1.13.json) contains 27 bounded assertion groups and 82 checked baseline references. Its recorded hashes verify the historical local input, not future versions of files altered by editorial work. Assertions and source links are context only. Source status, epistemic kind, historical applicability, independent design and model result remain distinct.
+- [Preserved previous edition](archive/README.md): 1.13 EN/RU root texts stored byte-for-byte, with all original relative path wording retained as text. Five old root anchor headings per language remain unchanged in current roots. All 12 required legacy cover/map/retraction theme/language images and the shared worked-hypothesis pair are preserved.
+- [Reading guide](../READING_GUIDE.md) offers the seven role-specific choices directly; durations remain unmeasured design goals. [Glossary](../GLOSSARY.md) gives paired terminology without promoting private mechanisms.
+
+## Actual editorial acceptance
+
+Seven specialists delivered independent scoped reports. The independent EN/RU reviewer checked all 20 blocks clause by clause against the frozen scientific matrix: **20/20 substantive agreement**, 44 metric keys and 20/20 token/ID parity, the full T01–T18 sequence on each root, 40 stable B anchors, ten preserved old headings, two byte-identical archive snapshots. The local checked links resolve to files and anchors. RECONSTRUCTION wording was corrected to distinguish explanatory synthesis from formal admission requirements and vendor proof. These are expert editorial checks, not a population test or automatic semantic guarantee.
+
+The two languages were converted from GFM to HTML with Pandoc, actual theme SVGs rendered using Inkscape and laid out in a local MuPDF document renderer at 320px and 1024px widths, light and dark. Eight runs recovered all 20 section headings, all 18 T IDs and all four figure occurrences per root; no extracted text outside page width. This is not a test of live GitHub CSS, actual mobile web browser, screen reader or human comprehension. No vendor runtime was executed.
+
+## Update rule
+
+Edit the curated paired block source, not generated root pages. Change factual claims only with an explicitly reviewed source and compatible scope. Metrics are derived, not manually updated in separate language files. Regenerate to a new **external** directory, review the differences, and copy approved outputs. The generator never edits the repository or publishes directly:
+
+```sh
+python3 scripts/generate-international-readme.py --output-dir /tmp/palpatine-editorial-projection
+python3 scripts/generate-international-readme.py
+python3 scripts/test-international-readme.py
+```
+
+Check the output, including the shared link targets and exact old anchors. Regenerate the release lock last with the previous exact manifest held separately. The [unified local suite](../repo-engineering/README.md) runs the new deterministic checks as well as previous research validations. No public update is made in this stage. Citation must name the exact published revision actually consulted; the local candidate's last verified public baseline is separately stated.
+
+[Current EN](../../README.md) · [Current RU](../../README.ru.md) · [Reader levels](../reader-paths/reader_journeys.md)

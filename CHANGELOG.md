@@ -1,5 +1,31 @@
 # Changelog
 
+## 1.16 — 2026-12-29 — Offline research exhibition
+
+- Added reproducible local standalone prototype, immutable public-record display projection, conditional civilian stock timeline, provenance inspector, all 18 steps, two interface languages and themes, full no-JS fallback.
+- Actual browser reflow/performance unverified; Node/DOM emulation and static security checks only. No Alfarero deployment or canonical evidence/model changes.
+
+## 1.15 — 2026-12-29 — Scientific manuscript candidate
+
+- Added EN manuscript, extended RU edition, selected bibliography, reproducibility appendix, claim review and citation metadata.
+- Independently recounted frozen comparison and finite model domains; zero measured EWTAR gain remains explicit. No claim promotions, DOI, assigned licence or publication.
+- Added narrow BibTeX text support to release and publication hygiene checks; linked manuscript from both readmes.
+
+## 1.14 — 2026-12-29 — International bilingual exposition
+
+- Added 20 paired README blocks, complete T01–T18 trace on each page, 44 source-derived metric keys, shared links and exact archived 1.13 root texts.
+- Expanded bilingual glossary and direct reading guide; added deterministic generation and parity regression guards. No new evidence, claim promotion, model result or public publication.
+
+## 1.13 — 2026-12-29 — Reproducible repository infrastructure
+
+- Added a unified local validation entry point, protected data/history projection, deterministic visual-document checks, and release integrity procedures.
+- Preserve all inherited research paths, source/claim/model IDs and evidence boundaries; no unapproved publication, CI, branch or history change.
+
+## 1.12 — 2026-12-29 — Scientific visual atlas
+
+- Added 40 scoped new figures in 10 categories: separate knowledge type, origin and review status for each node and relationship.
+- Original 13 charts preserved; bilingual transcript, editable sources and light/dark SVGs; no new canonical evidence or model claims.
+
 ## 1.11 — 2026-12-29 — Agent lifecycle and cumulative stages 01–10
 
 - Added own-design 18-step agent lifecycle, bounded local simulator, negative-path states and proposed seven-tool interface schemas.

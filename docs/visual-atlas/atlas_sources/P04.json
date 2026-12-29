@@ -1,0 +1,279 @@
+{
+  "figures": [
+    {
+      "id": "P04",
+      "category": "planning",
+      "title_en": "Accounting is not efficacy",
+      "title_ru": "Баланс — не эффективность",
+      "takeaway_en": "A local conservation check verifies arithmetic within the scenario; a real causal benefit or supplier outcome would need separate evidence.",
+      "takeaway_ru": "Локальная проверка баланса подтверждает арифметику сценария; реальные выгоды и поставка требуют отдельных свидетельств.",
+      "scope": "MODEL_RESULT / ILLUSTRATIVE SYNTHETIC ONLY: deterministic sheet-accounting in CARTON-DEMO; not an actual inventory, calibrated forecast, feasibility or economic finding.",
+      "refs": [
+        "docs/agent-lifecycle/agent_lifecycle.md",
+        "T12",
+        "docs/reader-paths/scenario_fixtures.json",
+        "T17",
+        "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+        "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+        "docs/reader-paths/scenario_trace.json"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "given",
+          "label_en": "Fixed supply",
+          "label_ru": "Фиксированный запас",
+          "detail_en": "720 + 960 = 1,680 modeled sheets",
+          "detail_ru": "720 + 960 = 1 680 условных листов",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "T12",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "T12",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/11",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "demand",
+          "label_en": "Demand to h96",
+          "label_ru": "Потребность к 96 ч",
+          "detail_en": "96 × 10 = 960 sheets",
+          "detail_ru": "96 × 10 = 960 листов",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "T12",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "T12",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/11",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "wait",
+          "label_en": "WAIT balance",
+          "label_ru": "Баланс ожидания",
+          "detail_en": "1,680 − 720 met = 960 stock",
+          "detail_ru": "1 680 − 720 покрыто = 960 остаток",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "T12",
+            "T17",
+            "docs/reader-paths/scenario_fixtures.json",
+            "docs/agent-lifecycle/scenario_tests/oracle_result.json"
+          ],
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "T12",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/11",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T17",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/16",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "path": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "split",
+          "label_en": "SPLIT balance",
+          "label_ru": "Баланс деления",
+          "detail_en": "1,680 − 960 met = 720 stock",
+          "detail_ru": "1 680 − 960 покрыто = 720 остаток",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "T12",
+            "T17",
+            "docs/reader-paths/scenario_fixtures.json",
+            "docs/agent-lifecycle/scenario_tests/oracle_result.json"
+          ],
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "T12",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/11",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T17",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/16",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "path": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "test",
+          "label_en": "Local validation",
+          "label_ru": "Локальная сверка",
+          "detail_en": "T17 • modeled result only",
+          "detail_ru": "T17 • лишь условный итог",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "T17",
+            "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+            "docs/agent-lifecycle/scenario_tests/oracle_result.json"
+          ],
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "T17",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/16",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+              "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "path": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "unknown",
+          "label_en": "Real impact unknown",
+          "label_ru": "Реальный эффект неизвестен",
+          "detail_en": "No measured outcome or KPI",
+          "detail_ru": "Нет измеренного исхода и KPI",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "T17",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "T17",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/16",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "docs/agent-lifecycle/agent_lifecycle.md",
+          "path": "docs/agent-lifecycle/agent_lifecycle.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T12",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/11",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_fixtures.json",
+          "path": "docs/reader-paths/scenario_fixtures.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T17",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/16",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+          "path": "docs/agent-lifecycle/scenario_tests/oracle_result.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_trace.json",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/P04.svg",
+      "svg_dark": "atlas_light_dark/P04-dark.svg",
+      "editable_source": "atlas_sources/P04.json",
+      "alt_en": "P04. Accounting is not efficacy. A local conservation check verifies arithmetic within the scenario; a real causal benefit or supplier outcome would need separate evidence. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "P04. Баланс — не эффективность. Локальная проверка баланса подтверждает арифметику сценария; реальные выгоды и поставка требуют отдельных свидетельств. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

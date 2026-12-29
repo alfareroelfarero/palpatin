@@ -38,3 +38,11 @@ The repository has two separate verification surfaces: source/record/model integ
 [Seven readership levels and unified scenario](reader-paths/reader_journeys.md) (1.10).
 
 [Agent lifecycle, local simulator and proposed contracts](agent-lifecycle/agent_lifecycle.md) (1.11).
+
+[Scientific atlas and editable figures](visual-atlas/README.md) (1.12 local research edition).
+
+[Reproducible repository engineering](repo-engineering/README.md) (1.13).
+
+[Documentation ownership and dependency map](documentation_pipeline.md) · [machine-readable graph](documentation_graph.json).
+
+[International editorial content and translation parity](editorial/editorial_review.md) (1.14).

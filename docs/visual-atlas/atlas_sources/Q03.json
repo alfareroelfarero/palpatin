@@ -1,0 +1,133 @@
+{
+  "figures": [
+    {
+      "id": "Q03",
+      "category": "mathematics",
+      "title_en": "Equal current choice ≠ equal policy",
+      "title_ru": "Равный текущий выбор ≠ равная политика",
+      "takeaway_en": "Same tied actions, observation kernel and cost; different terminal loss flips the optimal stop/acquire policy.",
+      "takeaway_ru": "Текущий выбор, наблюдение и цена совпадают; терминальный штраф меняет оптимальную политику.",
+      "scope": "Independent own-design fair binary latent bit, correct terminal loss 0, wrong loss 1 versus 10, perfect observation cost 1, equal prior. Conditional toy risk, not empirical uncertainty, inference performance or deployed mechanism.",
+      "refs": [
+        "research/formal-audit/supplemental/lead_context_counterexample.json",
+        "research/formal-audit/theorem_assumptions.md",
+        "research/formal-audit/counterexamples.md",
+        "research/formal-audit/supplemental/lead_context_counterexample.py"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "same",
+          "label_en": "Shared assumptions",
+          "label_ru": "Общие предпосылки",
+          "detail_en": "Fair bit; perfect observation costs 1",
+          "detail_ru": "Равный prior; точное наблюдение стоит 1",
+          "epistemic": "FACT",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "research/formal-audit/supplemental/lead_context_counterexample.json",
+            "research/formal-audit/theorem_assumptions.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "research/formal-audit/supplemental/lead_context_counterexample.json",
+              "path": "research/formal-audit/supplemental/lead_context_counterexample.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "research/formal-audit/theorem_assumptions.md",
+              "path": "research/formal-audit/theorem_assumptions.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "l1",
+          "label_en": "Wrong decision costs 1",
+          "label_ru": "Цена ошибки 1",
+          "detail_en": "Stop 1/2 vs acquire 1 → STOP",
+          "detail_ru": "Стоп 1/2 против сбора 1 → СТОП",
+          "epistemic": "FACT",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "research/formal-audit/supplemental/lead_context_counterexample.json",
+            "research/formal-audit/theorem_assumptions.md"
+          ],
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "research/formal-audit/supplemental/lead_context_counterexample.json",
+              "path": "research/formal-audit/supplemental/lead_context_counterexample.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "research/formal-audit/theorem_assumptions.md",
+              "path": "research/formal-audit/theorem_assumptions.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "l10",
+          "label_en": "Wrong decision costs 10",
+          "label_ru": "Цена ошибки 10",
+          "detail_en": "Stop 5 vs acquire 1 → ACQUIRE",
+          "detail_ru": "Стоп 5 против сбора 1 → СОБРАТЬ",
+          "epistemic": "FACT",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "research/formal-audit/supplemental/lead_context_counterexample.json",
+            "research/formal-audit/theorem_assumptions.md"
+          ],
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "research/formal-audit/supplemental/lead_context_counterexample.json",
+              "path": "research/formal-audit/supplemental/lead_context_counterexample.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "research/formal-audit/theorem_assumptions.md",
+              "path": "research/formal-audit/theorem_assumptions.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "research/formal-audit/supplemental/lead_context_counterexample.json",
+          "path": "research/formal-audit/supplemental/lead_context_counterexample.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "research/formal-audit/theorem_assumptions.md",
+          "path": "research/formal-audit/theorem_assumptions.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "research/formal-audit/counterexamples.md",
+          "path": "research/formal-audit/counterexamples.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "research/formal-audit/supplemental/lead_context_counterexample.py",
+          "path": "research/formal-audit/supplemental/lead_context_counterexample.py",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/Q03.svg",
+      "svg_dark": "atlas_light_dark/Q03-dark.svg",
+      "editable_source": "atlas_sources/Q03.json",
+      "alt_en": "Q03. Equal current choice ≠ equal policy. Same tied actions, observation kernel and cost; different terminal loss flips the optimal stop/acquire policy. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "Q03. Равный текущий выбор ≠ равная политика. Текущий выбор, наблюдение и цена совпадают; терминальный штраф меняет оптимальную политику. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

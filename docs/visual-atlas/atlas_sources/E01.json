@@ -1,0 +1,105 @@
+{
+  "figures": [
+    {
+      "id": "E01",
+      "category": "EWTAR",
+      "title_en": "Provenance is not independence",
+      "title_ru": "Происхождение ≠ независимость",
+      "takeaway_en": "120 of 129 public pointers share one vendor root. The other nine are unresolved or provisional, not verified independent evidence.",
+      "takeaway_ru": "120 из 129 указателей имеют общий корень. Девять остальных не доказывают независимость.",
+      "scope": "Observed registry cardinality as of 2026-12-27; all 129 pointers, not independent samples, support weights or confidence. Root labels are bookkeeping; no implementation proof.",
+      "refs": [
+        "evidence/source-index.json",
+        "methodology/EWTAR_SPEC.md",
+        "reconstruction/provenance/claim_lineage.json"
+      ],
+      "kind": "bars",
+      "nodes": [
+        {
+          "id": "common",
+          "label_en": "Common vendor root",
+          "label_ru": "Общий корень поставщика",
+          "detail_en": "120 pointers, one provenance root",
+          "detail_ru": "120 указателей, один корень",
+          "epistemic": "FACT",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "evidence/source-index.json",
+            "methodology/EWTAR_SPEC.md"
+          ],
+          "value": 120,
+          "denominator": 129,
+          "review_status": "MIXED_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "evidence/source-index.json",
+              "path": "evidence/source-index.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "methodology/EWTAR_SPEC.md",
+              "path": "methodology/EWTAR_SPEC.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "label_en": "Unresolved / provisional",
+          "label_ru": "Неясные / предварительные",
+          "detail_en": "9 pointers, independence unverified",
+          "detail_ru": "9 указателей, независимость не доказана",
+          "epistemic": "FACT",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "evidence/source-index.json",
+            "methodology/EWTAR_SPEC.md"
+          ],
+          "value": 9,
+          "denominator": 129,
+          "review_status": "MIXED_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "evidence/source-index.json",
+              "path": "evidence/source-index.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "methodology/EWTAR_SPEC.md",
+              "path": "methodology/EWTAR_SPEC.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "evidence/source-index.json",
+          "path": "evidence/source-index.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "methodology/EWTAR_SPEC.md",
+          "path": "methodology/EWTAR_SPEC.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/provenance/claim_lineage.json",
+          "path": "reconstruction/provenance/claim_lineage.json",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/E01.svg",
+      "svg_dark": "atlas_light_dark/E01-dark.svg",
+      "editable_source": "atlas_sources/E01.json",
+      "alt_en": "E01. Provenance is not independence. 120 of 129 public pointers share one vendor root. The other nine are unresolved or provisional, not verified independent evidence. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "E01. Происхождение ≠ независимость. 120 из 129 указателей имеют общий корень. Девять остальных не доказывают независимость. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

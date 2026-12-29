@@ -1,0 +1,457 @@
+{
+  "figures": [
+    {
+      "id": "A07",
+      "category": "agent",
+      "title_en": "Knowledge stays local",
+      "title_ru": "Знание остаётся локальным",
+      "takeaway_en": "A simulated receipt can support only a synthetic branch conclusion. Revocation or canonical-admission attempt blocks the append.",
+      "takeaway_ru": "Условный ответ поддерживает лишь вывод синтетической ветки. Отзыв доступа или попытка канонизации блокируют запись.",
+      "scope": "OWN_DESIGN / ILLUSTRATIVE SYNTHETIC ONLY: local CARTON-DEMO, logical roles, not vendor services; no real supplier, model invocation or external effects.",
+      "refs": [
+        "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+        "specs/domain/outcome.md",
+        "architecture/core/temporal-epistemic-kernel.md",
+        "T16",
+        "docs/agent-lifecycle/agent_states.json",
+        "T17",
+        "docs/reader-paths/scenario_trace.json",
+        "T18",
+        "docs/agent-lifecycle/executable_subset.json",
+        "U-07",
+        "C-016",
+        "reconstruction/UNKNOWNS.md"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "receipt",
+          "label_en": "Matching mock receipt",
+          "label_ru": "Совпавший условный ответ",
+          "detail_en": "T16 • no real outcome",
+          "detail_ru": "T16 • не реальный исход",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "evaluate",
+          "label_en": "Check against model",
+          "label_ru": "Сверить с моделью",
+          "detail_en": "T17 • conditional comparison",
+          "detail_ru": "T17 • условное сравнение",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T17",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T17",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/16",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "gate",
+          "label_en": "Visibility + scope",
+          "label_ru": "Видимость и границы",
+          "detail_en": "T18 • current gate",
+          "detail_ru": "T18 • актуальный фильтр",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T18",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T18",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/17",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "local",
+          "label_en": "Branch conclusion",
+          "label_ru": "Вывод ветки",
+          "detail_en": "Registry admission = false",
+          "detail_ru": "Допуск в реестр = false",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T18",
+            "docs/agent-lifecycle/executable_subset.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T18",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/17",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/executable_subset.json",
+              "path": "docs/agent-lifecycle/executable_subset.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "stop",
+          "label_en": "Deny append",
+          "label_ru": "Отказать в записи",
+          "detail_en": "Revoked or real-label attempt",
+          "detail_ru": "Отзыв или метка реальности",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T18",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T18",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/17",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "unknown",
+          "label_en": "Real outcome unknown",
+          "label_ru": "Реальный исход неизвестен",
+          "detail_en": "No observation or durable memory",
+          "detail_ru": "Нет наблюдения или памяти",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "T18",
+            "U-07",
+            "C-016",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "T18",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/17",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "U-07",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-07 — Generic agent memory",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "C-016",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/15",
+              "kind": "claims",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "receipt",
+          "to": "evaluate",
+          "label_en": "compare",
+          "label_ru": "сравнить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "T17",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T17",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/16",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "evaluate",
+          "to": "gate",
+          "label_en": "conditional result",
+          "label_ru": "условный итог",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T17",
+            "T18",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T17",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/16",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T18",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/17",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "gate",
+          "to": "local",
+          "label_en": "valid",
+          "label_ru": "допустимо",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T18",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T18",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/17",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "gate",
+          "to": "stop",
+          "label_en": "deny",
+          "label_ru": "отказать",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T18",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T18",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/17",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "local",
+          "to": "unknown",
+          "label_en": "not proof",
+          "label_ru": "не доказательство",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "T18",
+            "U-07",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "T18",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/17",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "U-07",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-07 — Generic agent memory",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/domain/outcome.md",
+          "path": "specs/domain/outcome.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "architecture/core/temporal-epistemic-kernel.md",
+          "path": "architecture/core/temporal-epistemic-kernel.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T16",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/15",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/agent-lifecycle/agent_states.json",
+          "path": "docs/agent-lifecycle/agent_states.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T17",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/16",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_trace.json",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T18",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/17",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/agent-lifecycle/executable_subset.json",
+          "path": "docs/agent-lifecycle/executable_subset.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "U-07",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-07 — Generic agent memory",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "C-016",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/15",
+          "kind": "claims",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "reconstruction/UNKNOWNS.md",
+          "path": "reconstruction/UNKNOWNS.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/A07.svg",
+      "svg_dark": "atlas_light_dark/A07-dark.svg",
+      "editable_source": "atlas_sources/A07.json",
+      "alt_en": "A07. Knowledge stays local. A simulated receipt can support only a synthetic branch conclusion. Revocation or canonical-admission attempt blocks the append. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "A07. Знание остаётся локальным. Условный ответ поддерживает лишь вывод синтетической ветки. Отзыв доступа или попытка канонизации блокируют запись. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

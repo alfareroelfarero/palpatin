@@ -1,0 +1,161 @@
+{
+  "figures": [
+    {
+      "id": "Q02",
+      "category": "mathematics",
+      "title_en": "Allocation gain: separate factors",
+      "title_ru": "Выигрыш в распределении: раздельные факторы",
+      "takeaway_en": "Exact selection and shared union cost are distinct. Combined gain 38,961/296,352 is not attributable to optimizer alone.",
+      "takeaway_ru": "Точный выбор и совместная стоимость — разные факторы. 38 961/296 352 нельзя приписать лишь алгоритму.",
+      "scope": "Finite enumeration of 3 fictional tasks/artifacts, dependency masks, integer utilities, allowed sets and budgets; four disjoint strata over all 296352 cases. Idealized utility comparison; neither speed nor production savings.",
+      "refs": [
+        "research/formal-audit/supplemental/palp_07_05_allocation.json",
+        "research/formal-audit/supplemental/palp_07_05_allocation.py",
+        "research/formal-audit/counterexamples.md"
+      ],
+      "kind": "bars",
+      "nodes": [
+        {
+          "id": "both",
+          "label_en": "Both factors improve",
+          "label_ru": "Оба фактора улучшают",
+          "detail_en": "3,525 cases; exact and sharing",
+          "detail_ru": "3 525: точный выбор и совместность",
+          "epistemic": "FACT",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "research/formal-audit/supplemental/palp_07_05_allocation.json",
+            "research/formal-audit/counterexamples.md"
+          ],
+          "value": 3525,
+          "denominator": 296352,
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "research/formal-audit/supplemental/palp_07_05_allocation.json",
+              "path": "research/formal-audit/supplemental/palp_07_05_allocation.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "research/formal-audit/counterexamples.md",
+              "path": "research/formal-audit/counterexamples.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "exact",
+          "label_en": "Exact-selection gain only",
+          "label_ru": "Только точный выбор",
+          "detail_en": "702 cases; no added sharing gain",
+          "detail_ru": "702: без выигрыша от совместности",
+          "epistemic": "FACT",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "research/formal-audit/supplemental/palp_07_05_allocation.json",
+            "research/formal-audit/counterexamples.md"
+          ],
+          "value": 702,
+          "denominator": 296352,
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "research/formal-audit/supplemental/palp_07_05_allocation.json",
+              "path": "research/formal-audit/supplemental/palp_07_05_allocation.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "research/formal-audit/counterexamples.md",
+              "path": "research/formal-audit/counterexamples.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "share",
+          "label_en": "Shared-cost gain only",
+          "label_ru": "Только совместная стоимость",
+          "detail_en": "34,734 cases; no exact-selection gain",
+          "detail_ru": "34 734: без выигрыша выбора",
+          "epistemic": "FACT",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "research/formal-audit/supplemental/palp_07_05_allocation.json",
+            "research/formal-audit/counterexamples.md"
+          ],
+          "value": 34734,
+          "denominator": 296352,
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "research/formal-audit/supplemental/palp_07_05_allocation.json",
+              "path": "research/formal-audit/supplemental/palp_07_05_allocation.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "research/formal-audit/counterexamples.md",
+              "path": "research/formal-audit/counterexamples.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "neither",
+          "label_en": "Neither improves",
+          "label_ru": "Ни один не улучшает",
+          "detail_en": "257,391 cases; no improvement",
+          "detail_ru": "257 391: улучшения нет",
+          "epistemic": "FACT",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "research/formal-audit/supplemental/palp_07_05_allocation.json",
+            "research/formal-audit/counterexamples.md"
+          ],
+          "value": 257391,
+          "denominator": 296352,
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "research/formal-audit/supplemental/palp_07_05_allocation.json",
+              "path": "research/formal-audit/supplemental/palp_07_05_allocation.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "research/formal-audit/counterexamples.md",
+              "path": "research/formal-audit/counterexamples.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "research/formal-audit/supplemental/palp_07_05_allocation.json",
+          "path": "research/formal-audit/supplemental/palp_07_05_allocation.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "research/formal-audit/supplemental/palp_07_05_allocation.py",
+          "path": "research/formal-audit/supplemental/palp_07_05_allocation.py",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "research/formal-audit/counterexamples.md",
+          "path": "research/formal-audit/counterexamples.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/Q02.svg",
+      "svg_dark": "atlas_light_dark/Q02-dark.svg",
+      "editable_source": "atlas_sources/Q02.json",
+      "alt_en": "Q02. Allocation gain: separate factors. Exact selection and shared union cost are distinct. Combined gain 38,961/296,352 is not attributable to optimizer alone. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "Q02. Выигрыш в распределении: раздельные факторы. Точный выбор и совместная стоимость — разные факторы. 38 961/296 352 нельзя приписать лишь алгоритму. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

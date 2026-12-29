@@ -1,0 +1,410 @@
+{
+  "figures": [
+    {
+      "id": "A06",
+      "category": "agent",
+      "title_en": "One local logical effect",
+      "title_ru": "Один условный эффект",
+      "takeaway_en": "Identical duplicates reuse the local receipt; a changed payload is rejected separately. No distributed exactly-once claim follows.",
+      "takeaway_ru": "Точный повтор использует прежний условный ответ; изменённая нагрузка отклоняется отдельно. Гарантия распределённого exactly-once не следует.",
+      "scope": "OWN_DESIGN / ILLUSTRATIVE SYNTHETIC ONLY: local CARTON-DEMO, logical roles, not vendor services; no real supplier, model invocation or external effects.",
+      "refs": [
+        "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+        "docs/agent-lifecycle/scenario_simulator/simulate.py",
+        "T15",
+        "docs/agent-lifecycle/executable_subset.json",
+        "T16",
+        "docs/agent-lifecycle/agent_states.json"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "key",
+          "label_en": "Fixed request identity",
+          "label_ru": "Фиксированная идентичность",
+          "detail_en": "T15 • key and fingerprint",
+          "detail_ru": "T15 • ключ и отпечаток",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T15",
+            "docs/agent-lifecycle/executable_subset.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T15",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/14",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/executable_subset.json",
+              "path": "docs/agent-lifecycle/executable_subset.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "apply",
+          "label_en": "Initial mock application",
+          "label_ru": "Первое макетное применение",
+          "detail_en": "T16 • one local application",
+          "detail_ru": "T16 • одно применение",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/executable_subset.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/executable_subset.json",
+              "path": "docs/agent-lifecycle/executable_subset.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "same",
+          "label_en": "Identical duplicate",
+          "label_ru": "Точный повтор",
+          "detail_en": "Same key + payload",
+          "detail_ru": "Тот же ключ и нагрузка",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "different",
+          "label_en": "Conflicting duplicate",
+          "label_ru": "Конфликтующий повтор",
+          "detail_en": "Same key, changed payload",
+          "detail_ru": "Тот же ключ, иная нагрузка",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "saved",
+          "label_en": "Original receipt",
+          "label_ru": "Изначальный ответ",
+          "detail_en": "Preserved, no new effect",
+          "detail_ru": "Сохранён; без нового эффекта",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "reject",
+          "label_en": "Conflict rejected",
+          "label_ru": "Конфликт отклонён",
+          "detail_en": "Original retained; no apply",
+          "detail_ru": "Оригинал сохранён; нет записи",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "key",
+          "to": "apply",
+          "label_en": "first",
+          "label_ru": "первый",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T15",
+            "T16",
+            "docs/agent-lifecycle/executable_subset.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T15",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/14",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/executable_subset.json",
+              "path": "docs/agent-lifecycle/executable_subset.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "apply",
+          "to": "saved",
+          "label_en": "store local",
+          "label_ru": "сохранить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/executable_subset.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/executable_subset.json",
+              "path": "docs/agent-lifecycle/executable_subset.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "key",
+          "to": "same",
+          "label_en": "duplicate",
+          "label_ru": "повтор",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "key",
+          "to": "different",
+          "label_en": "changed",
+          "label_ru": "изменение",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "same",
+          "to": "saved",
+          "label_en": "reuse if allowed",
+          "label_ru": "повторить ответ",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "different",
+          "to": "reject",
+          "label_en": "conflict",
+          "label_ru": "конфликт",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "docs/agent-lifecycle/scenario_simulator/simulate.py",
+          "path": "docs/agent-lifecycle/scenario_simulator/simulate.py",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T15",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/14",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/agent-lifecycle/executable_subset.json",
+          "path": "docs/agent-lifecycle/executable_subset.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T16",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/15",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/agent-lifecycle/agent_states.json",
+          "path": "docs/agent-lifecycle/agent_states.json",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/A06.svg",
+      "svg_dark": "atlas_light_dark/A06-dark.svg",
+      "editable_source": "atlas_sources/A06.json",
+      "alt_en": "A06. One local logical effect. Identical duplicates reuse the local receipt; a changed payload is rejected separately. No distributed exactly-once claim follows. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "A06. Один условный эффект. Точный повтор использует прежний условный ответ; изменённая нагрузка отклоняется отдельно. Гарантия распределённого exactly-once не следует. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

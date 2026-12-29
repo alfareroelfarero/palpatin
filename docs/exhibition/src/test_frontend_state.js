@@ -1,0 +1,36 @@
+"use strict";
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const path=require("node:path");
+const api=require("./app.js");
+const source=fs.readFileSync(path.join(__dirname,"index.template.html"),"utf8");
+const fixture=JSON.parse(fs.readFileSync(path.join(__dirname,"../../reader-paths/scenario_fixtures.json"),"utf8"));
+const trace=JSON.parse(fs.readFileSync(path.join(__dirname,"../../reader-paths/scenario_trace.json"),"utf8"));
+const sim=require("./simulator.js");
+let count=0;
+function check(name,test){test();count++;return name}
+const run=[];
+function t(name,fn){run.push(check(name,fn))}
+t("initial state",()=>assert.deepEqual(api.initial(),{lang:"ru",theme:"dark",step:0,stopped:false,hour:72,schedule:"WAIT",recordId:null,claim:"C-009",static:false}));
+t("reducer is immutable",()=>{const s=Object.freeze(api.initial());assert.notEqual(s,api.reduce(s,{type:"next"}));assert.equal(s.step,0)});
+t("all 18 steps via next",()=>{let s=api.initial();for(let i=0;i<18;i++){assert.equal(s.step,i);s=api.reduce(s,{type:"next"});}assert.equal(s.step,17)});
+t("previous boundary",()=>assert.equal(api.reduce(api.initial(),{type:"prev"}).step,0));
+t("every explicit step",()=>{for(let i=0;i<18;i++)assert.equal(api.reduce(api.initial(),{type:"step",value:i}).step,i)});
+t("invalid steps",()=>{for(const i of [-1,18,4.5,"1",NaN])assert.equal(api.reduce(api.initial(),{type:"step",value:i}).step,0)});
+t("stop freezes trace navigation",()=>{let s=api.reduce(api.initial(),{type:"step",value:7});s=api.reduce(s,{type:"stop"});for(const a of [{type:"next"},{type:"prev"},{type:"step",value:4}])assert.equal(api.reduce(s,a).step,7)});
+t("reset restores T01",()=>{const s=api.reduce({...api.initial(),stopped:true,step:17},{type:"reset"});assert.equal(s.stopped,false);assert.equal(s.step,0)});
+t("languages",()=>{for(const l of ["ru","en"])assert.equal(api.reduce(api.initial(),{type:"lang",value:l}).lang,l);assert.equal(api.reduce(api.initial(),{type:"lang",value:"other"}).lang,"ru")});
+t("theme round trip",()=>{let s=api.initial();s=api.reduce(s,{type:"theme"});assert.equal(s.theme,"light");s=api.reduce(s,{type:"theme"});assert.equal(s.theme,"dark")});
+t("static fallback toggle",()=>{let s=api.reduce(api.initial(),{type:"static"});assert.equal(s.static,true);assert.equal(api.reduce(s,{type:"static"}).static,false)});
+t("range all hours",()=>{for(let i=0;i<=96;i++)assert.equal(api.reduce(api.initial(),{type:"hour",value:i}).hour,i)});
+t("reject invalid hours",()=>{for(const i of [-1,97,1.1,"72",Infinity,NaN])assert.equal(api.reduce(api.initial(),{type:"hour",value:i}).hour,72)});
+t("schedule selection",()=>{assert.equal(api.reduce(api.initial(),{type:"schedule",value:"SIMULATED_SPLIT"}).schedule,"SIMULATED_SPLIT");assert.equal(api.reduce(api.initial(),{type:"schedule",value:"UNKNOWN"}).schedule,"WAIT")});
+t("claim and record local-only state",()=>{let s=api.initial();s=api.reduce(s,{type:"record",value:"S-103"});s=api.reduce(s,{type:"claim",value:"C-001"});assert.equal(s.recordId,"S-103");assert.equal(s.claim,"C-001")});
+t("complete matching UI translation keys",()=>{assert.deepEqual(Object.keys(api.translations.ru).sort(),Object.keys(api.translations.en).sort());for(const match of source.matchAll(/data-i18n="([^"]+)"/g)){for(const l of ["ru","en"])assert.ok(api.translations[l][match[1]],l+" "+match[1])}});
+t("all canonical trace records are strictly illustrative and non-production",()=>{assert.equal(trace.steps.length,18);trace.steps.forEach((s,i)=>{assert.equal(s.id,"T"+String(i+1).padStart(2,"0"));assert.equal(s.production_write,false);assert.equal(s.scope,"ILLUSTRATIVE_SYNTHETIC_ONLY");assert.ok(s.title_ru&&s.example_ru);})});
+t("simulator values selected from live fixture",()=>{const a=sim.calculate(fixture,"WAIT",72),b=sim.calculate(fixture,"WAIT",96),c=sim.calculate(fixture,"SIMULATED_SPLIT",72),d=sim.calculate(fixture,"SIMULATED_SPLIT",96);assert.deepEqual([a.stock,a.unmet,b.stock,b.unmet,c.stock,c.unmet,d.stock,d.unmet],[0,0,960,240,480,0,720,0])});
+t("all 97 timeline values agree with calculate (2 schedules)",()=>{for(const schedule of ["WAIT","SIMULATED_SPLIT"])sim.timeline(fixture,schedule).forEach((row,i)=>assert.deepEqual(row,sim.calculate(fixture,schedule,i)))});
+t("template fallback visible before script",()=>{assert.match(source,/<section class="fallback" id="static-fallback" aria-label="[^"]+">/);assert.match(source,/<div id="interactive" hidden>/);assert.match(source,/__STATIC_FALLBACK__/);assert.match(source,/connect-src 'none'/)});
+t("template placeholders exactly once",()=>{for(const marker of ["__STATIC_FALLBACK__","__INLINE_DATA__","__INLINE_CSS__","__INLINE_SIM__","__INLINE_GRAPH__","__INLINE_APP__"])assert.equal(source.split(marker).length-1,1)});
+t("no dynamic HTML/update or external API calls in app module",()=>{const js=fs.readFileSync(path.join(__dirname,"app.js"),"utf8");assert.doesNotMatch(js,/\.innerHTML\b|\.outerHTML\b|\bfetch\(|\bXMLHttpRequest\b|\bWebSocket\b|\bEventSource\b|\bnew\s+Function\b|\beval\(|\blocalStorage\b|\bsessionStorage\b|\bindexedDB\b|\bsetInterval\(/)});
+console.log(JSON.stringify({status:"PASS",test_count:count,cases:run,scope:"Node pure reducer, translation metadata, canonical trace, exact fixture calculations and static template checks; not browser, DOM or assistive technology tests"}));

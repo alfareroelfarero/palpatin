@@ -1,0 +1,215 @@
+{
+  "allocation_recount": {
+    "both": 3525,
+    "cases": 296352,
+    "combined_gain": 38961,
+    "exact_only": 702,
+    "neither": 257391,
+    "sharing_only": 34734
+  },
+  "baseline": {
+    "OSS": {
+      "counts": {
+        "AN": 4,
+        "AP": 2,
+        "TN": 7,
+        "TP": 7,
+        "abstained": 6,
+        "correct": 14,
+        "eligible": 21,
+        "key_unresolved": 1,
+        "known": 20,
+        "warranted": 21,
+        "warranted_assertions": 14,
+        "warranted_unknown": 7
+      },
+      "strata": {
+        "EXPLICIT": {
+          "TN": 5,
+          "TP": 7,
+          "correct": 12,
+          "eligible": 12,
+          "known": 12,
+          "warranted": 12,
+          "warranted_assertions": 12
+        },
+        "INFERABLE": {
+          "TN": 2,
+          "correct": 2,
+          "eligible": 2,
+          "known": 2,
+          "warranted": 2,
+          "warranted_assertions": 2
+        },
+        "UNDERDETERMINED": {
+          "AN": 4,
+          "AP": 2,
+          "abstained": 6,
+          "eligible": 7,
+          "key_unresolved": 1,
+          "known": 6,
+          "warranted": 7,
+          "warranted_unknown": 7
+        }
+      }
+    },
+    "SYNTHETIC": {
+      "counts": {
+        "AN": 1,
+        "AP": 1,
+        "TN": 1,
+        "TP": 1,
+        "abstained": 2,
+        "correct": 2,
+        "eligible": 4,
+        "known": 4,
+        "warranted": 4,
+        "warranted_assertions": 2,
+        "warranted_unknown": 2
+      },
+      "strata": {
+        "EXPLICIT": {
+          "TN": 1,
+          "TP": 1,
+          "correct": 2,
+          "eligible": 2,
+          "known": 2,
+          "warranted": 2,
+          "warranted_assertions": 2
+        },
+        "UNDERDETERMINED": {
+          "AN": 1,
+          "AP": 1,
+          "abstained": 2,
+          "eligible": 2,
+          "known": 2,
+          "warranted": 2,
+          "warranted_unknown": 2
+        }
+      }
+    }
+  },
+  "ewtar": {
+    "OSS": {
+      "counts": {
+        "AN": 4,
+        "AP": 2,
+        "TN": 7,
+        "TP": 7,
+        "abstained": 6,
+        "correct": 14,
+        "eligible": 21,
+        "key_unresolved": 1,
+        "known": 20,
+        "warranted": 21,
+        "warranted_assertions": 14,
+        "warranted_unknown": 7
+      },
+      "strata": {
+        "EXPLICIT": {
+          "TN": 5,
+          "TP": 7,
+          "correct": 12,
+          "eligible": 12,
+          "known": 12,
+          "warranted": 12,
+          "warranted_assertions": 12
+        },
+        "INFERABLE": {
+          "TN": 2,
+          "correct": 2,
+          "eligible": 2,
+          "known": 2,
+          "warranted": 2,
+          "warranted_assertions": 2
+        },
+        "UNDERDETERMINED": {
+          "AN": 4,
+          "AP": 2,
+          "abstained": 6,
+          "eligible": 7,
+          "key_unresolved": 1,
+          "known": 6,
+          "warranted": 7,
+          "warranted_unknown": 7
+        }
+      }
+    },
+    "SYNTHETIC": {
+      "counts": {
+        "AN": 1,
+        "AP": 1,
+        "TN": 1,
+        "TP": 1,
+        "abstained": 2,
+        "correct": 2,
+        "eligible": 4,
+        "known": 4,
+        "warranted": 4,
+        "warranted_assertions": 2,
+        "warranted_unknown": 2
+      },
+      "strata": {
+        "EXPLICIT": {
+          "TN": 1,
+          "TP": 1,
+          "correct": 2,
+          "eligible": 2,
+          "known": 2,
+          "warranted": 2,
+          "warranted_assertions": 2
+        },
+        "UNDERDETERMINED": {
+          "AN": 1,
+          "AP": 1,
+          "abstained": 2,
+          "eligible": 2,
+          "known": 2,
+          "warranted": 2,
+          "warranted_unknown": 2
+        }
+      }
+    }
+  },
+  "graph_recount": [
+    {
+      "fraction": 0.125,
+      "graphs": 4,
+      "graphs_with_any_failure": 1,
+      "initial": 16,
+      "n": 2,
+      "retractions": 16,
+      "unsupported": 2
+    },
+    {
+      "fraction": 0.16796875,
+      "graphs": 64,
+      "graphs_with_any_failure": 39,
+      "initial": 512,
+      "n": 3,
+      "retractions": 768,
+      "unsupported": 129
+    },
+    {
+      "fraction": 0.134796142578125,
+      "graphs": 4096,
+      "graphs_with_any_failure": 3553,
+      "initial": 65536,
+      "n": 4,
+      "retractions": 131072,
+      "unsupported": 17668
+    }
+  ],
+  "identical_predictions_all_25": true,
+  "inputs_sha256": {
+    "ground_truth.json": "501ce873d9e4c1dab00023a146552780a340bc0a8194a3a1a5af378856dd80de",
+    "predictions_frozen.json": "26587e36a83a77774d9835c6e5a42dafe0a00811a905e65f5ca3e1578e925f24",
+    "scored_rows.json": "19165653c81962b01cd48f8eb5c254620b0f378b9aa895597beba5401e871f72",
+    "synthetic_truth.json": "da792bbff105f6b8ac1b84287ad6b6b20eceaf323b026a926b581b6a04344886",
+    "warrant_key_frozen.json": "84b9b2f2157e574ad881d826c6246ba2a87fca7f21f9bce94a446ec086846764",
+    "warrant_rows.json": "06bb4b0fa384d0810b073150fcb7f53bf52ea7a3c173689a7dee06045f520749"
+  },
+  "unresolved": [
+    "P18"
+  ]
+}

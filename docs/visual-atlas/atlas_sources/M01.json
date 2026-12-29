@@ -1,0 +1,493 @@
+{
+  "figures": [
+    {
+      "id": "M01",
+      "category": "memory",
+      "title_en": "What memory remains unknown",
+      "title_ru": "Какой механизм памяти неизвестен",
+      "takeaway_en": "Documented session and vector features do not choose a generic memory architecture.",
+      "takeaway_ru": "Сессии и векторный поиск не определяют общую архитектуру памяти.",
+      "scope": "Public documentation observed 2026-12-27; O-112 indexed only; both observations proposed. Historical cutoff 2026-08-23; no historical availability or private implementation inferred. Candidate explanations U-07 remain unknown.",
+      "refs": [
+        "evidence/observations.json",
+        "reconstruction/CLAIMS.json",
+        "reconstruction/UNKNOWNS.md",
+        "O-112",
+        "S-129",
+        "O-097",
+        "S-112",
+        "C-016",
+        "U-07",
+        "S-075",
+        "S-076"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "s",
+          "label_en": "Session context",
+          "label_ru": "Контекст сессии",
+          "detail_en": "Public session description",
+          "detail_ru": "Публичное описание сессий",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-112",
+            "S-129",
+            "evidence/observations.json"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-112",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/111",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-129",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-129",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/128",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ_RENDERED",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "evidence/observations.json",
+              "path": "evidence/observations.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "v",
+          "label_en": "Vector retrieval",
+          "label_ru": "Векторный поиск",
+          "detail_en": "Embedding-based feature",
+          "detail_ru": "Поиск по эмбеддингам",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-097",
+            "S-112",
+            "evidence/observations.json"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-097",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/96",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-112",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-112",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/111",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "evidence/observations.json",
+              "path": "evidence/observations.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "u",
+          "label_en": "Generic memory?",
+          "label_ru": "Общая память?",
+          "detail_en": "Private mechanism unknown",
+          "detail_ru": "Закрытый механизм неизвестен",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "C-016",
+            "U-07",
+            "reconstruction/UNKNOWNS.md",
+            "reconstruction/CLAIMS.json"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "C-016",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/15",
+              "kind": "claims",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "U-07",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-07 — Generic agent memory",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "reconstruction/CLAIMS.json",
+              "path": "reconstruction/CLAIMS.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "a",
+          "label_en": "Session only",
+          "label_ru": "Только сессия",
+          "detail_en": "Candidate mechanism",
+          "detail_ru": "Возможный механизм",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-07",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-07",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-07 — Generic agent memory",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "label_en": "Ontology memory",
+          "label_ru": "Память онтологии",
+          "detail_en": "Explicit application state",
+          "detail_ru": "Явное состояние приложения",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-07",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-07",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-07 — Generic agent memory",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "label_en": "Retrieval / hybrid",
+          "label_ru": "Поиск / гибрид",
+          "detail_en": "External or combined memory",
+          "detail_ru": "Внешняя или смешанная память",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-07",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-07",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-07 — Generic agent memory",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "s",
+          "to": "u",
+          "label_en": "Does not settle",
+          "label_ru": "Не определяет",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "O-112",
+            "C-016",
+            "U-07",
+            "S-129"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "O-112",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/111",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-129",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "C-016",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/15",
+              "kind": "claims",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "U-07",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-07 — Generic agent memory",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "S-129",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/128",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ_RENDERED",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "from": "v",
+          "to": "u",
+          "label_en": "Does not settle",
+          "label_ru": "Не определяет",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "O-097",
+            "C-016",
+            "U-07",
+            "S-112"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "O-097",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/96",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-112",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "C-016",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/15",
+              "kind": "claims",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "U-07",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-07 — Generic agent memory",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "S-112",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/111",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "from": "u",
+          "to": "a",
+          "label_en": "Possible",
+          "label_ru": "Возможно",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-07"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-07",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-07 — Generic agent memory",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "from": "u",
+          "to": "b",
+          "label_en": "Possible",
+          "label_ru": "Возможно",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-07"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-07",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-07 — Generic agent memory",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            }
+          ]
+        },
+        {
+          "from": "u",
+          "to": "c",
+          "label_en": "Possible",
+          "label_ru": "Возможно",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-07"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-07",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-07 — Generic agent memory",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "evidence/observations.json",
+          "path": "evidence/observations.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/CLAIMS.json",
+          "path": "reconstruction/CLAIMS.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/UNKNOWNS.md",
+          "path": "reconstruction/UNKNOWNS.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-112",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/111",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-129",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-129",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/128",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ_RENDERED",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-097",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/96",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-112",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-112",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/111",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "C-016",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/15",
+          "kind": "claims",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "U-07",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-07 — Generic agent memory",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "S-075",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/74",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "S-076",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/75",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/M01.svg",
+      "svg_dark": "atlas_light_dark/M01-dark.svg",
+      "editable_source": "atlas_sources/M01.json",
+      "alt_en": "M01. What memory remains unknown. Documented session and vector features do not choose a generic memory architecture. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "M01. Какой механизм памяти неизвестен. Сессии и векторный поиск не определяют общую архитектуру памяти. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

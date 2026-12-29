@@ -1,0 +1,268 @@
+{
+  "figures": [
+    {
+      "id": "M03",
+      "category": "memory",
+      "title_en": "A write to memory is privileged",
+      "title_ru": "Запись в память требует полномочий",
+      "takeaway_en": "A result is not evidence or durable knowledge merely because the model produced it.",
+      "takeaway_ru": "Результат модели не становится свидетельством или долговременным знанием сам по себе.",
+      "scope": "Own-design memory write decision contract; not executed as a generic memory service. CARTON-DEMO T18 appends only synthetic branch-local knowledge; no canonical admission.",
+      "refs": [
+        "architecture/assurance/memory-learning-security.md",
+        "architecture/data/execution-procedural-memory.md",
+        "specs/execution/context-snapshot.md",
+        "docs/reader-paths/scenario_trace.json",
+        "T18"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "p",
+          "label_en": "Candidate item",
+          "label_ru": "Кандидат в память",
+          "detail_en": "Source, scope and trust",
+          "detail_ru": "Источник, область, доверие",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/assurance/memory-learning-security.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/assurance/memory-learning-security.md",
+              "path": "architecture/assurance/memory-learning-security.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "g",
+          "label_en": "Memory Write Gate",
+          "label_ru": "Контроль записи",
+          "detail_en": "Independent decision",
+          "detail_ru": "Независимое решение",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/assurance/memory-learning-security.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/assurance/memory-learning-security.md",
+              "path": "architecture/assurance/memory-learning-security.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "r",
+          "label_en": "Reject / quarantine",
+          "label_ru": "Отказ / карантин",
+          "detail_en": "Do not retrieve",
+          "detail_ru": "Не извлекать автоматически",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/assurance/memory-learning-security.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/assurance/memory-learning-security.md",
+              "path": "architecture/assurance/memory-learning-security.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "s",
+          "label_en": "Session only",
+          "label_ru": "Только сессия",
+          "detail_en": "No durable admission",
+          "detail_ru": "Без долговременной записи",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/assurance/memory-learning-security.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/assurance/memory-learning-security.md",
+              "path": "architecture/assurance/memory-learning-security.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "label_en": "Scoped durability",
+          "label_ru": "Ограниченная память",
+          "detail_en": "Governed retrieval eligible",
+          "detail_ru": "Право извлечения по политике",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/assurance/memory-learning-security.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/assurance/memory-learning-security.md",
+              "path": "architecture/assurance/memory-learning-security.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "t",
+          "label_en": "Synthetic trace",
+          "label_ru": "Условный след",
+          "detail_en": "T18 local; not admitted",
+          "detail_ru": "T18 локально; вне реестра",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T18",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T18",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/17",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "p",
+          "to": "g",
+          "label_en": "Validate",
+          "label_ru": "Проверить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/assurance/memory-learning-security.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/assurance/memory-learning-security.md",
+              "path": "architecture/assurance/memory-learning-security.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "g",
+          "to": "r",
+          "label_en": "If rejected",
+          "label_ru": "При отказе",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/assurance/memory-learning-security.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/assurance/memory-learning-security.md",
+              "path": "architecture/assurance/memory-learning-security.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "g",
+          "to": "s",
+          "label_en": "If scoped",
+          "label_ru": "При ограничении",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/assurance/memory-learning-security.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/assurance/memory-learning-security.md",
+              "path": "architecture/assurance/memory-learning-security.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "g",
+          "to": "d",
+          "label_en": "If authorized",
+          "label_ru": "При разрешении",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/assurance/memory-learning-security.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/assurance/memory-learning-security.md",
+              "path": "architecture/assurance/memory-learning-security.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "architecture/assurance/memory-learning-security.md",
+          "path": "architecture/assurance/memory-learning-security.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "architecture/data/execution-procedural-memory.md",
+          "path": "architecture/data/execution-procedural-memory.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/execution/context-snapshot.md",
+          "path": "specs/execution/context-snapshot.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_trace.json",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T18",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/17",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/M03.svg",
+      "svg_dark": "atlas_light_dark/M03-dark.svg",
+      "editable_source": "atlas_sources/M03.json",
+      "alt_en": "M03. A write to memory is privileged. A result is not evidence or durable knowledge merely because the model produced it. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "M03. Запись в память требует полномочий. Результат модели не становится свидетельством или долговременным знанием сам по себе. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "title": {
+    "en": "PALPATINE: Evidence-Weighted Temporal Architectural Reconstruction of Publicly Documented Software Systems",
+    "ru": "PALPATINE: доказательно-взвешенная временная реконструкция архитектуры публично документированных программных систем"
+  },
+  "author_attribution": {
+    "type": "public_repository_handle",
+    "handle": "alfareroelfarero",
+    "verified_on": "2026-12-29",
+    "verification_url": "https://github.com/alfareroelfarero/palpatin",
+    "legal_name": null,
+    "orcid": null,
+    "affiliation": null,
+    "contribution_statement": "Prepared for the repository owner with AI-assisted drafting, analysis and verification. Formal author/contributor declarations are pending owner review; the public handle identifies the repository attribution, not a verified legal identity or an exhaustive authorship list."
+  },
+  "manuscript_version": "1.15",
+  "manuscript_date": "2026-12-29",
+  "publication_date": null,
+  "publication_status": "LOCAL_UNPUBLISHED_RESEARCH_MANUSCRIPT",
+  "peer_review_status": "NOT_ESTABLISHED",
+  "doi": null,
+  "license": null,
+  "license_status": "NO_LICENSE_ASSIGNED",
+  "funding_declaration": null,
+  "competing_interests_declaration": null,
+  "repository": "https://github.com/alfareroelfarero/palpatin",
+  "verified_public_baseline": {
+    "version": "1.11",
+    "commit": "417b90586fbae7a7ae41c461e974e2668f7adbdf",
+    "verified_on": "2026-12-29",
+    "url": "https://github.com/alfareroelfarero/palpatin/commit/417b90586fbae7a7ae41c461e974e2668f7adbdf",
+    "scope": "Historical last-verified public baseline at manuscript preparation; not the manuscript's unpublished revision."
+  },
+  "local_preceding_candidate": {
+    "version": "1.14",
+    "flat_file_inventory_sha256": "5e0bd6f6eb7efd5ea8b3b43e473f4810788f8a45c30b7c776136d0f0df97c2e9",
+    "scope": "670 files including the preceding release manifest; SHA-256 over canonical sorted path-to-file-hash JSON, not a Git commit."
+  },
+  "historical_hypothesis_cutoff": "2026-08-23",
+  "public_evidence_review_date": "2026-12-27",
+  "manuscript_preparation_check_date": "2026-12-29",
+  "citation_suggestion_unpublished": "alfareroelfarero. PALPATINE: Evidence-Weighted Temporal Architectural Reconstruction of Publicly Documented Software Systems. Unpublished research manuscript, version 1.15, 29 December 2026. Cite the exact supplied manuscript artifact; do not identify its public predecessor as the manuscript.",
+  "repository_citation_suggestion": "alfareroelfarero. PALPATINE: architecture research. Repository revision actually consulted (full Git commit SHA). https://github.com/alfareroelfarero/palpatin",
+  "publication_notes": [
+    "Recheck the exact manuscript artifact, author and contribution statements, funding and competing interests, release status, assigned licence and any registered identifier before a journal or repository deposit.",
+    "The comparator Marquez 0.50.0 has its own Apache-2.0 licence at pinned revision 4984ca939b3a6f59e1092c6397702eb1e53ff1cc; that does not license PALPATINE, Palantir documentation or the manuscript.",
+    "No Palantir affiliation, endorsement, proprietary system access, novelty claim or external peer review is asserted."
+  ]
+}

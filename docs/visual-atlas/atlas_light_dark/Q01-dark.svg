@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1847" viewBox="0 0 1200 1847" role="img" aria-labelledby="title description">
+<title id="title">Q01 — Warm support after retraction / Ложная поддержка после удаления</title>
+<desc id="description">Warm support after retraction. Ложная поддержка после удаления. Unsupported warm fixed points appear in a finite domain. Rates are nonmonotone as node count varies; cold grounding has no mismatch.. Ложная поддержка возникает в конечных моделях. Доли немонотонны; пересчёт с нуля совпал с оракулом.. Scope: Finite loop-free directed positive-unary rule graphs with fixed rules/eligibility; all single eligible seed removals at n=2,3,4; denominator = retractions, not sources, incidents or independent observations. Own model check 2026-12-29, not real system failure rate.. two: 2 literals / 2 литерала; 2 unsupported / 16 retractions / 2 ложных / 16 удалений; FACT; MODEL_RESULT; review status MODEL_RESULT_BOUNDED; references research/formal-audit/supplemental/lead_cycle_characterization.json · research/formal-audit/theorem_assumptions.md; 2 of 16. three: 3 literals / 3 литерала; 129 unsupported / 768 retractions / 129 ложных / 768 удалений; FACT; MODEL_RESULT; review status MODEL_RESULT_BOUNDED; references research/formal-audit/supplemental/lead_cycle_characterization.json · research/formal-audit/theorem_assumptions.md; 129 of 768. four: 4 literals / 4 литерала; 17,668 unsupported / 131,072 retractions / 17 668 ложных / 131 072 удаления; FACT; MODEL_RESULT; review status MODEL_RESULT_BOUNDED; references research/formal-audit/supplemental/lead_cycle_characterization.json · research/formal-audit/theorem_assumptions.md; 17668 of 131072. References: research/formal-audit/supplemental/lead_cycle_characterization.json · research/formal-audit/theorem_assumptions.md · research/formal-audit/counterexamples.md · research/unified-core-epistemic-model.mjs</desc>
+<rect x="0" y="0" width="1200" height="1847" rx="14" fill="#111d2a"/>
+<rect x="40.00" y="30.00" width="6.00" height="37.00" rx="3" fill="#94cefb" stroke="none" stroke-width="1"/>
+<text x="60.00" y="54.00" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">PALPATINE / ATLAS Q01</text>
+<text x="1160.00" y="54.00" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="400" fill="#bbcadc" text-anchor="end">2026-12-29</text>
+<text x="40.00" y="122.00" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="39" font-weight="700" fill="#edf6ff" text-anchor="start">Warm support after retraction</text>
+<text x="40.00" y="164.65" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="600" fill="#edf6ff" text-anchor="start">Ложная поддержка после удаления</text>
+<text x="40.00" y="198.45" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#94cefb" text-anchor="start">MATHEMATICS</text>
+<line x1="40.00" y1="215.35" x2="1160.00" y2="215.35" stroke="#526b82" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40.00" y="247.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">N / DENOMINATOR   ·   ZERO-BASED PERCENT SCALE</text>
+<text x="535.00" y="279.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="middle">0%</text>
+<text x="682.50" y="279.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="middle">25%</text>
+<text x="830.00" y="279.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="middle">50%</text>
+<text x="977.50" y="279.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="middle">75%</text>
+<text x="1125.00" y="279.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="middle">100%</text>
+<rect x="40.00" y="292.35" width="1120.00" height="201.40" rx="10" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<text x="58.00" y="313.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#92cef9" text-anchor="start">two  ·  F / FACT     [MR]   S:V7</text>
+<text x="58.00" y="347.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#edf6ff" text-anchor="start">2 literals</text>
+<text x="58.00" y="375.40" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18" font-weight="600" fill="#edf6ff" text-anchor="start">2 литерала</text>
+<text x="58.00" y="403.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">2 unsupported / 16 retractions</text>
+<text x="58.00" y="427.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">2 ложных / 16 удалений</text>
+<rect x="535.00" y="347.35" width="590.00" height="34.00" rx="4" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<rect x="535.00" y="347.35" width="73.75" height="34.00" rx="4" fill="#92cef9" stroke="none" stroke-width="1"/>
+<line x1="535.00" y1="340.35" x2="535.00" y2="346.35" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<line x1="682.50" y1="340.35" x2="682.50" y2="346.35" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<line x1="830.00" y1="340.35" x2="830.00" y2="346.35" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<line x1="977.50" y1="340.35" x2="977.50" y2="346.35" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<line x1="1125.00" y1="340.35" x2="1125.00" y2="346.35" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<text x="535.00" y="405.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="18" font-weight="600" fill="#edf6ff" text-anchor="start">2 / 16  ·  12.50%</text>
+<text x="58.00" y="471.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / research/formal-audit/supplemental/lead_cycle_characterization.json · research/formal-audit/theorem_assumptions.md</text>
+<rect x="40.00" y="505.75" width="1120.00" height="201.40" rx="10" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<text x="58.00" y="526.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#92cef9" text-anchor="start">three  ·  F / FACT     [MR]   S:V7</text>
+<text x="58.00" y="560.75" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#edf6ff" text-anchor="start">3 literals</text>
+<text x="58.00" y="588.80" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18" font-weight="600" fill="#edf6ff" text-anchor="start">3 литерала</text>
+<text x="58.00" y="617.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">129 unsupported / 768 retractions</text>
+<text x="58.00" y="640.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">129 ложных / 768 удалений</text>
+<rect x="535.00" y="560.75" width="590.00" height="34.00" rx="4" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<rect x="535.00" y="560.75" width="99.10" height="34.00" rx="4" fill="#92cef9" stroke="none" stroke-width="1"/>
+<line x1="535.00" y1="553.75" x2="535.00" y2="559.75" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<line x1="682.50" y1="553.75" x2="682.50" y2="559.75" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<line x1="830.00" y1="553.75" x2="830.00" y2="559.75" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<line x1="977.50" y1="553.75" x2="977.50" y2="559.75" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<line x1="1125.00" y1="553.75" x2="1125.00" y2="559.75" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<text x="535.00" y="618.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="18" font-weight="600" fill="#edf6ff" text-anchor="start">129 / 768  ·  16.80%</text>
+<text x="58.00" y="684.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / research/formal-audit/supplemental/lead_cycle_characterization.json · research/formal-audit/theorem_assumptions.md</text>
+<rect x="40.00" y="719.15" width="1120.00" height="201.40" rx="10" fill="#1a293a" stroke="#526b82" stroke-width="1"/>
+<text x="58.00" y="740.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#92cef9" text-anchor="start">four  ·  F / FACT     [MR]   S:V7</text>
+<text x="58.00" y="774.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#edf6ff" text-anchor="start">4 literals</text>
+<text x="58.00" y="802.20" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18" font-weight="600" fill="#edf6ff" text-anchor="start">4 литерала</text>
+<text x="58.00" y="830.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">17,668 unsupported / 131,072 retractions</text>
+<text x="58.00" y="854.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#bbcadc" text-anchor="start">17 668 ложных / 131 072 удаления</text>
+<rect x="535.00" y="774.15" width="590.00" height="34.00" rx="4" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<rect x="535.00" y="774.15" width="79.53" height="34.00" rx="4" fill="#92cef9" stroke="none" stroke-width="1"/>
+<line x1="535.00" y1="767.15" x2="535.00" y2="773.15" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<line x1="682.50" y1="767.15" x2="682.50" y2="773.15" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<line x1="830.00" y1="767.15" x2="830.00" y2="773.15" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<line x1="977.50" y1="767.15" x2="977.50" y2="773.15" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<line x1="1125.00" y1="767.15" x2="1125.00" y2="773.15" stroke="#9cb2c8" stroke-width="1" stroke-linecap="round"/>
+<text x="535.00" y="832.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="18" font-weight="600" fill="#edf6ff" text-anchor="start">17668 / 131072  ·  13.48%</text>
+<text x="58.00" y="898.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#94cefb" text-anchor="start">REF / research/formal-audit/supplemental/lead_cycle_characterization.json · research/formal-audit/theorem_assumptions.md</text>
+<line x1="40.00" y1="946.55" x2="1160.00" y2="946.55" stroke="#526b82" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40.00" y="978.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">EPISTEMIC CODE / ТИП ЗНАНИЯ</text>
+<rect x="40.00" y="991.55" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#92cef9" stroke-width="1.3"/>
+<text x="54.00" y="1011.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#92cef9" text-anchor="middle">F</text>
+<text x="76.00" y="1004.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">FACT</text>
+<text x="76.00" y="1023.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ФАКТ</text>
+<rect x="264.00" y="991.55" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#70dfd0" stroke-width="1.3"/>
+<text x="278.00" y="1011.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#70dfd0" text-anchor="middle">I</text>
+<text x="300.00" y="1004.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">INDIRECT TRACE</text>
+<text x="300.00" y="1023.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">КОСВЕННЫЙ СЛЕД</text>
+<rect x="488.00" y="991.55" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#d5b6ff" stroke-width="1.3"/>
+<text x="502.00" y="1011.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#d5b6ff" text-anchor="middle">R</text>
+<text x="524.00" y="1004.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">RECONSTRUCTION</text>
+<text x="524.00" y="1023.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">РЕКОНСТРУКЦИЯ</text>
+<rect x="712.00" y="991.55" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#ffbf76" stroke-width="1.3"/>
+<text x="726.00" y="1011.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#ffbf76" text-anchor="middle">H</text>
+<text x="748.00" y="1004.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">HYPOTHESIS</text>
+<text x="748.00" y="1023.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ГИПОТЕЗА</text>
+<rect x="936.00" y="991.55" width="28.00" height="30.00" rx="5" fill="#23384c" stroke="#c3cfda" stroke-width="1.3"/>
+<text x="950.00" y="1011.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#c3cfda" text-anchor="middle">U</text>
+<text x="972.00" y="1004.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">UNKNOWN</text>
+<text x="972.00" y="1023.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">НЕИЗВЕСТНО</text>
+<text x="40.00" y="1068.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">ORIGIN CODE / ПРОИСХОЖДЕНИЕ</text>
+<rect x="40.00" y="1082.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="1102.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">PS</text>
+<text x="90.00" y="1095.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">PUBLIC SOURCE</text>
+<text x="90.00" y="1114.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ПУБЛИЧНЫЙ ИСТОЧНИК</text>
+<rect x="413.33" y="1082.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="433.33" y="1102.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">VP</text>
+<text x="463.33" y="1095.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">VENDOR PUBLIC</text>
+<text x="463.33" y="1114.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ПУБЛ. МАТЕРИАЛ ВЕНДОРА</text>
+<rect x="786.67" y="1082.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="806.67" y="1102.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">RS</text>
+<text x="836.67" y="1095.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">RESEARCH SYNTHESIS</text>
+<text x="836.67" y="1114.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">СИНТЕЗ ИССЛЕДОВАНИЯ</text>
+<rect x="40.00" y="1132.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="1152.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">OD</text>
+<text x="90.00" y="1145.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">OWN DESIGN</text>
+<text x="90.00" y="1164.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">СОБСТВЕННЫЙ ПРОЕКТ</text>
+<rect x="413.33" y="1132.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="433.33" y="1152.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">MR</text>
+<text x="463.33" y="1145.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">MODEL RESULT</text>
+<text x="463.33" y="1164.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">РЕЗУЛЬТАТ МОДЕЛИ</text>
+<rect x="786.67" y="1132.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="806.67" y="1152.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">EX</text>
+<text x="836.67" y="1145.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">ILLUSTRATIVE</text>
+<text x="836.67" y="1164.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ИЛЛЮСТРАТИВНЫЙ ПРИМЕР</text>
+<text x="40.00" y="1207.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">REVIEW STATUS / СТАТУС ПРОВЕРКИ</text>
+<rect x="40.00" y="1221.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="1241.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V1</text>
+<text x="90.00" y="1234.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">REVIEWED PUBLIC CONTRACT</text>
+<text x="90.00" y="1253.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ПРОВЕРЕННЫЙ ПУБЛИЧНЫЙ КОНТРАКТ</text>
+<rect x="600.00" y="1221.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="620.00" y="1241.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V2</text>
+<text x="650.00" y="1234.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">PROPOSED SOURCE CONTEXT</text>
+<text x="650.00" y="1253.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ПРЕДЛОЖЕННЫЙ КОНТЕКСТ ИСТОЧНИКА</text>
+<rect x="40.00" y="1271.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="1291.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V3</text>
+<text x="90.00" y="1284.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">MIXED CONTEXT</text>
+<text x="90.00" y="1303.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">СМЕШАННЫЙ КОНТЕКСТ</text>
+<rect x="600.00" y="1271.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="620.00" y="1291.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V4</text>
+<text x="650.00" y="1284.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">HYPOTHESIS UNCHANGED</text>
+<text x="650.00" y="1303.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ГИПОТЕЗА БЕЗ ИЗМЕНЕНИЙ</text>
+<rect x="40.00" y="1321.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="1341.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V5</text>
+<text x="90.00" y="1334.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">UNKNOWN UNCHANGED</text>
+<text x="90.00" y="1353.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">НЕИЗВЕСТНОЕ БЕЗ ИЗМЕНЕНИЙ</text>
+<rect x="600.00" y="1321.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="620.00" y="1341.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V6</text>
+<text x="650.00" y="1334.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">OWN DESIGN ONLY</text>
+<text x="650.00" y="1353.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ТОЛЬКО СОБСТВЕННЫЙ ПРОЕКТ</text>
+<rect x="40.00" y="1371.55" width="40.00" height="30.00" rx="5" fill="#23384c" stroke="#526b82" stroke-width="1"/>
+<text x="60.00" y="1391.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="middle">V7</text>
+<text x="90.00" y="1384.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#edf6ff" text-anchor="start">MODEL RESULT BOUNDED</text>
+<text x="90.00" y="1403.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#bbcadc" text-anchor="start">ОГРАНИЧЕННЫЙ РЕЗУЛЬТАТ МОДЕЛИ</text>
+<rect x="40.00" y="1423.55" width="1120.00" height="4.00" rx="2" fill="#94cefb" stroke="none" stroke-width="1"/>
+<text x="40.00" y="1459.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#94cefb" text-anchor="start">READING / ВЫВОД</text>
+<text x="40.00" y="1493.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="600" fill="#edf6ff" text-anchor="start">Unsupported warm fixed points appear in a finite domain. Rates are nonmonotone as node count</text>
+<text x="40.00" y="1520.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="600" fill="#edf6ff" text-anchor="start">varies; cold grounding has no mismatch.</text>
+<text x="40.00" y="1551.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">Ложная поддержка возникает в конечных моделях. Доли немонотонны; пересчёт с нуля совпал с</text>
+<text x="40.00" y="1577.20" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#edf6ff" text-anchor="start">оракулом.</text>
+<text x="40.00" y="1612.85" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#94cefb" text-anchor="start">SCOPE / ГРАНИЦЫ</text>
+<text x="40.00" y="1637.75" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">Finite loop-free directed positive-unary rule graphs with fixed rules/eligibility; all single eligible seed removals at n=2,3,4;</text>
+<text x="40.00" y="1659.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">denominator = retractions, not sources, incidents or independent observations. Own model check 2026-12-29, not real</text>
+<text x="40.00" y="1680.95" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#bbcadc" text-anchor="start">system failure rate.</text>
+<text x="40.00" y="1712.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#94cefb" text-anchor="start">REFERENCES / ССЫЛКИ</text>
+<text x="40.00" y="1734.45" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="start">research/formal-audit/supplemental/lead_cycle_characterization.json · research/formal-audit/theorem_assumptions.md ·</text>
+<text x="40.00" y="1752.00" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="start">research/formal-audit/counterexamples.md · research/unified-core-epistemic-model.mjs</text>
+<line x1="40.00" y1="1784.55" x2="1160.00" y2="1784.55" stroke="#526b82" stroke-width="1" stroke-linecap="round"/>
+<text x="40.00" y="1818.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="400" fill="#bbcadc" text-anchor="start">INDEPENDENT RESEARCH  ·  НЕЗАВИСИМОЕ ИССЛЕДОВАНИЕ</text>
+<text x="1160.00" y="1818.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#bbcadc" text-anchor="end">Q01</text>
+</svg>

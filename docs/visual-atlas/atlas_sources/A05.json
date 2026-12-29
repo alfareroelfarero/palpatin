@@ -1,0 +1,440 @@
+{
+  "figures": [
+    {
+      "id": "A05",
+      "category": "agent",
+      "title_en": "Unknown receipt is not failure",
+      "title_ru": "Неизвестный ответ — не отказ",
+      "takeaway_en": "A lost local receipt triggers at most two read-only probes; never repeat the mock effect or assume success.",
+      "takeaway_ru": "Потерянный условный ответ вызывает максимум две проверки статуса; повтор эффекта и вывод об успехе запрещены.",
+      "scope": "OWN_DESIGN / ILLUSTRATIVE SYNTHETIC ONLY: local CARTON-DEMO, logical roles, not vendor services; no real supplier, model invocation or external effects.",
+      "refs": [
+        "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+        "docs/agent-lifecycle/tool_contracts.json",
+        "T15",
+        "docs/agent-lifecycle/executable_subset.json",
+        "T16",
+        "docs/agent-lifecycle/agent_states.json",
+        "T17",
+        "docs/reader-paths/scenario_trace.json"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "intent",
+          "label_en": "Mock intent",
+          "label_ru": "Макетное намерение",
+          "detail_en": "T15 • fixed key + fingerprint",
+          "detail_ru": "T15 • ключ и отпечаток",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T15",
+            "docs/agent-lifecycle/executable_subset.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T15",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/14",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/executable_subset.json",
+              "path": "docs/agent-lifecycle/executable_subset.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "confirmed",
+          "label_en": "Matching receipt",
+          "label_ru": "Совпавший ответ",
+          "detail_en": "T16 • SIMULATED only",
+          "detail_ru": "T16 • только SIMULATED",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "unknown",
+          "label_en": "Receipt unknown",
+          "label_ru": "Ответ неизвестен",
+          "detail_en": "No visible matching receipt",
+          "detail_ru": "Нет видимого совпадения",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "lookup",
+          "label_en": "Reconcile status",
+          "label_ru": "Сверить статус",
+          "detail_en": "Read-only • ≤2 probes",
+          "detail_ru": "Только чтение • ≤2 проверки",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "T17",
+            "docs/agent-lifecycle/executable_subset.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T17",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/16",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/executable_subset.json",
+              "path": "docs/agent-lifecycle/executable_subset.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "stop",
+          "label_en": "Unresolved: stop",
+          "label_ru": "Не разрешено: стоп",
+          "detail_en": "No redispatch or assertion",
+          "detail_ru": "Без повтора и утверждения",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "evaluate",
+          "label_en": "Evaluate result",
+          "label_ru": "Оценить результат",
+          "detail_en": "T17 • synthetic only",
+          "detail_ru": "T17 • только условно",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T17",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T17",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/16",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "intent",
+          "to": "confirmed",
+          "label_en": "matching receipt",
+          "label_ru": "ответ совпал",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T15",
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T15",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/14",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "intent",
+          "to": "unknown",
+          "label_en": "receipt absent",
+          "label_ru": "нет ответа",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "unknown",
+          "to": "lookup",
+          "label_en": "status only",
+          "label_ru": "только статус",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "lookup",
+          "to": "confirmed",
+          "label_en": "matched",
+          "label_ru": "совпало",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "lookup",
+          "to": "stop",
+          "label_en": "denied / limit",
+          "label_ru": "отказ / предел",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "confirmed",
+          "to": "evaluate",
+          "label_en": "evaluate",
+          "label_ru": "оценить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "T17",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T17",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/16",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "docs/agent-lifecycle/tool_contracts.json",
+          "path": "docs/agent-lifecycle/tool_contracts.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T15",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/14",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/agent-lifecycle/executable_subset.json",
+          "path": "docs/agent-lifecycle/executable_subset.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T16",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/15",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/agent-lifecycle/agent_states.json",
+          "path": "docs/agent-lifecycle/agent_states.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T17",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/16",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_trace.json",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/A05.svg",
+      "svg_dark": "atlas_light_dark/A05-dark.svg",
+      "editable_source": "atlas_sources/A05.json",
+      "alt_en": "A05. Unknown receipt is not failure. A lost local receipt triggers at most two read-only probes; never repeat the mock effect or assume success. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "A05. Неизвестный ответ — не отказ. Потерянный условный ответ вызывает максимум две проверки статуса; повтор эффекта и вывод об успехе запрещены. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

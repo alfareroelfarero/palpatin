@@ -1,0 +1,316 @@
+{
+  "figures": [
+    {
+      "id": "M02",
+      "category": "memory",
+      "title_en": "Execution memory is a graph",
+      "title_ru": "Память исполнения — граф",
+      "takeaway_en": "Select a valid branch context; failed branches never enter automatically.",
+      "takeaway_ru": "В контекст входит допустимая ветвь; ошибочные ветви не включаются автоматически.",
+      "scope": "Own design specified, not a deployed PALPATINE service or vendor memory; conceptual checkpoint/branch model. No real memory operations.",
+      "refs": [
+        "architecture/data/execution-procedural-memory.md",
+        "specs/execution/execution-memory.md",
+        "specs/execution/context-snapshot.md",
+        "U-07"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "r",
+          "label_en": "Root task",
+          "label_ru": "Корневая задача",
+          "detail_en": "Execution-state identity",
+          "detail_ru": "Идентичность исполнения",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/execution/execution-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/execution/execution-memory.md",
+              "path": "specs/execution/execution-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "a",
+          "label_en": "Active path",
+          "label_ru": "Активная ветвь",
+          "detail_en": "Validated context only",
+          "detail_ru": "Только проверенный контекст",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/execution/execution-memory.md",
+            "architecture/data/execution-procedural-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/execution/execution-memory.md",
+              "path": "specs/execution/execution-memory.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "architecture/data/execution-procedural-memory.md",
+              "path": "architecture/data/execution-procedural-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "k",
+          "label_en": "Checkpoint",
+          "label_ru": "Контрольная точка",
+          "detail_en": "Durable cut with versions",
+          "detail_ru": "Срез с версиями",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/execution/execution-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/execution/execution-memory.md",
+              "path": "specs/execution/execution-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "label_en": "Failed branch",
+          "label_ru": "Ошибочная ветвь",
+          "detail_en": "Isolated or quarantined",
+          "detail_ru": "Изоляция или карантин",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/execution/execution-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/execution/execution-memory.md",
+              "path": "specs/execution/execution-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "x",
+          "label_en": "Resume",
+          "label_ru": "Продолжение",
+          "detail_en": "Resume from valid cut",
+          "detail_ru": "Из допустимого среза",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/execution/execution-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/execution/execution-memory.md",
+              "path": "specs/execution/execution-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "label_en": "Lineage",
+          "label_ru": "Происхождение",
+          "detail_en": "Retain audit and evidence",
+          "detail_ru": "Сохранять аудит и доказательства",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/execution/execution-memory.md",
+            "architecture/data/execution-procedural-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/execution/execution-memory.md",
+              "path": "specs/execution/execution-memory.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "architecture/data/execution-procedural-memory.md",
+              "path": "architecture/data/execution-procedural-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "r",
+          "to": "a",
+          "label_en": "Select",
+          "label_ru": "Выбор",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/execution/execution-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/execution/execution-memory.md",
+              "path": "specs/execution/execution-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "r",
+          "to": "b",
+          "label_en": "Isolate",
+          "label_ru": "Изоляция",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/execution/execution-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/execution/execution-memory.md",
+              "path": "specs/execution/execution-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "a",
+          "to": "k",
+          "label_en": "Record cut",
+          "label_ru": "Сохранить срез",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/execution/execution-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/execution/execution-memory.md",
+              "path": "specs/execution/execution-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "k",
+          "to": "x",
+          "label_en": "Resume",
+          "label_ru": "Возобновить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/execution/execution-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/execution/execution-memory.md",
+              "path": "specs/execution/execution-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "k",
+          "to": "c",
+          "label_en": "Preserve",
+          "label_ru": "Сохранить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/execution/execution-memory.md",
+            "architecture/data/execution-procedural-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/execution/execution-memory.md",
+              "path": "specs/execution/execution-memory.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "architecture/data/execution-procedural-memory.md",
+              "path": "architecture/data/execution-procedural-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "label_en": "Preserve",
+          "label_ru": "Сохранить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/execution/execution-memory.md",
+            "architecture/data/execution-procedural-memory.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/execution/execution-memory.md",
+              "path": "specs/execution/execution-memory.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "architecture/data/execution-procedural-memory.md",
+              "path": "architecture/data/execution-procedural-memory.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "architecture/data/execution-procedural-memory.md",
+          "path": "architecture/data/execution-procedural-memory.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/execution/execution-memory.md",
+          "path": "specs/execution/execution-memory.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/execution/context-snapshot.md",
+          "path": "specs/execution/context-snapshot.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "U-07",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-07 — Generic agent memory",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/M02.svg",
+      "svg_dark": "atlas_light_dark/M02-dark.svg",
+      "editable_source": "atlas_sources/M02.json",
+      "alt_en": "M02. Execution memory is a graph. Select a valid branch context; failed branches never enter automatically. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "M02. Память исполнения — граф. В контекст входит допустимая ветвь; ошибочные ветви не включаются автоматически. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

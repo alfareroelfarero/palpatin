@@ -1,0 +1,329 @@
+{
+  "figures": [
+    {
+      "id": "I04",
+      "category": "infrastructure",
+      "title_en": "Concurrency is not a cost cap",
+      "title_ru": "Лимит параллельности не равен лимиту затрат",
+      "takeaway_en": "Documented usage and queues describe allocation constraints, not private optimizer, scheduler or a measured spend guarantee.",
+      "takeaway_ru": "Документированные учёт использования и очереди задают ограничения, а не внутренний оптимизатор, планировщик или измеренную гарантию затрат.",
+      "scope": "Current vendor-authored proposed descriptions and separate independent resource-budget ledger. No performance numbers, production costs, or optimizer implementation asserted.",
+      "refs": [
+        "O-102",
+        "S-118",
+        "reconstruction/system/component_catalog.md",
+        "O-103",
+        "S-119",
+        "O-092",
+        "S-107",
+        "U-03",
+        "C-010",
+        "C-011",
+        "reconstruction/UNKNOWNS.md",
+        "architecture/control/resource-budget-ledger.md",
+        "specs/execution/resource-budget.md"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "usage",
+          "label_en": "Usage attribution",
+          "label_ru": "Учёт использования",
+          "detail_en": "Project and usage-account hierarchy",
+          "detail_ru": "Иерархия проектов и учётных записей",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-102",
+            "S-118",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-102",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/101",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-118",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-118",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/117",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "queue",
+          "label_en": "Resource queues",
+          "label_ru": "Очереди ресурсов",
+          "detail_en": "Bound concurrent use for scoped jobs",
+          "detail_ru": "Ограничение параллельности в заданной области",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-103",
+            "S-119",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-103",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/102",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-119",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-119",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/118",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "account",
+          "label_en": "Compute accounting",
+          "label_ru": "Учёт вычислений",
+          "detail_en": "Use and minimum overhead concepts",
+          "detail_ru": "Использование и минимальные накладные расходы",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-092",
+            "S-107",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-092",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/91",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-107",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-107",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/106",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "optimizer",
+          "label_en": "Private optimizer",
+          "label_ru": "Внутренний оптимизатор",
+          "detail_en": "Statistics and caches unresolved",
+          "detail_ru": "Статистика и кэши не установлены",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-03",
+            "C-010",
+            "C-011",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-03",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-03 — Optimizer statistics and caches",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "C-010",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/9",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "C-011",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/10",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "budget",
+          "label_en": "Our budget ledger",
+          "label_ru": "Наш журнал бюджета",
+          "detail_en": "Distinct capacity and cost dimensions",
+          "detail_ru": "Раздельный учёт мощности и затрат",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/control/resource-budget-ledger.md",
+            "specs/execution/resource-budget.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/control/resource-budget-ledger.md",
+              "path": "architecture/control/resource-budget-ledger.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "specs/execution/resource-budget.md",
+              "path": "specs/execution/resource-budget.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "O-102",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/101",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-118",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-118",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/117",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "reconstruction/system/component_catalog.md",
+          "path": "reconstruction/system/component_catalog.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-103",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/102",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-119",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-119",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/118",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-092",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/91",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-107",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-107",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/106",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "U-03",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-03 — Optimizer statistics and caches",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "C-010",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/9",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "C-011",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/10",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "reconstruction/UNKNOWNS.md",
+          "path": "reconstruction/UNKNOWNS.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "architecture/control/resource-budget-ledger.md",
+          "path": "architecture/control/resource-budget-ledger.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/execution/resource-budget.md",
+          "path": "specs/execution/resource-budget.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/I04.svg",
+      "svg_dark": "atlas_light_dark/I04-dark.svg",
+      "editable_source": "atlas_sources/I04.json",
+      "alt_en": "I04. Concurrency is not a cost cap. Documented usage and queues describe allocation constraints, not private optimizer, scheduler or a measured spend guarantee. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "I04. Лимит параллельности не равен лимиту затрат. Документированные учёт использования и очереди задают ограничения, а не внутренний оптимизатор, планировщик или измеренную гарантию затрат. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

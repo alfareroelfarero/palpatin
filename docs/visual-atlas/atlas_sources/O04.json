@@ -1,0 +1,331 @@
+{
+  "figures": [
+    {
+      "id": "O04",
+      "category": "ontology",
+      "title_en": "Typed identifiers ≠ entity resolution",
+      "title_ru": "Типизированные ID ≠ разрешение сущностей",
+      "takeaway_en": "Public identifier contracts constrain matching questions but do not disclose the real matching ensemble.",
+      "takeaway_ru": "Контракты идентификаторов ограничивают вопросы сопоставления, но не раскрывают реальный алгоритм.",
+      "scope": "O-005 reviewed peering mapping description, O-009 proposed immutable public SDK artifact, O-036 proposed indirect patent trace. C-005 hypothesis and U-11 unknown; no actual customer IDs or match data.",
+      "refs": [
+        "reconstruction/system/component_catalog.md",
+        "reconstruction/provenance/claim_lineage.json",
+        "architecture/data/entity-resolution.md",
+        "O-009",
+        "S-014",
+        "O-005",
+        "S-113",
+        "O-036",
+        "S-046",
+        "C-005",
+        "U-11",
+        "reconstruction/UNKNOWNS.md",
+        "T06",
+        "docs/reader-paths/scenario_fixtures.json"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "sdk",
+          "label_en": "Typed SDK filter",
+          "label_ru": "Типизированный фильтр SDK",
+          "detail_en": "O-009: propertyless-interface key/title filtering test.",
+          "detail_ru": "O-009: тест фильтров ключа/названия интерфейса.",
+          "epistemic": "FACT",
+          "origin": "PUBLIC_SOURCE",
+          "refs": [
+            "O-009",
+            "S-014"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-009",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/8",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-014",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-014",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/13",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "PUBLIC_CONNECTOR",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "id": "peer",
+          "label_en": "Peering mapping",
+          "label_ru": "Сопоставление peering",
+          "detail_en": "O-005: identifier translation and property mapping.",
+          "detail_ru": "O-005: перевод идентификаторов и свойств.",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-005",
+            "S-113"
+          ],
+          "review_status": "REVIEWED_PUBLIC_CONTRACT",
+          "reference_locators": [
+            {
+              "ref": "O-005",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/4",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-113",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-113",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/112",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "id": "patent",
+          "label_en": "Matching proposal",
+          "label_ru": "Предложение сопоставления",
+          "detail_en": "O-036 patent: incoming record matching with user feedback.",
+          "detail_ru": "O-036: патент сопоставления записей с обратной связью.",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "PUBLIC_SOURCE",
+          "refs": [
+            "O-036",
+            "S-046"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-036",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/35",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-046",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-046",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/45",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "id": "claim",
+          "label_en": "Separate identity resolution",
+          "label_ru": "Отдельное разрешение сущностей",
+          "detail_en": "C-005: possible distinction from semantic mapping.",
+          "detail_ru": "C-005: возможное отличие от семантического маппинга.",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "C-005",
+            "reconstruction/provenance/claim_lineage.json"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "C-005",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/4",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "reconstruction/provenance/claim_lineage.json",
+              "path": "reconstruction/provenance/claim_lineage.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "gap",
+          "label_en": "Ensemble unresolved",
+          "label_ru": "Ансамбль неизвестен",
+          "detail_en": "U-11: rules, learned scoring, or customer-specific hybrid.",
+          "detail_ru": "U-11: правила, обучение или гибрид клиента.",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-11",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-11",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-11 — Entity resolution ensemble",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "mock",
+          "label_en": "Synthetic objects",
+          "label_ru": "Условные объекты",
+          "detail_en": "T06 links a single known fictional item; no real matching.",
+          "detail_ru": "T06 связывает известный условный объект; без реального поиска.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T06",
+            "docs/reader-paths/scenario_fixtures.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T06",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/5",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "reconstruction/system/component_catalog.md",
+          "path": "reconstruction/system/component_catalog.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/provenance/claim_lineage.json",
+          "path": "reconstruction/provenance/claim_lineage.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "architecture/data/entity-resolution.md",
+          "path": "architecture/data/entity-resolution.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-009",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/8",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-014",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-014",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/13",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "PUBLIC_CONNECTOR",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-005",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/4",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-113",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-113",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/112",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-036",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/35",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-046",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-046",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/45",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "C-005",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/4",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "U-11",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-11 — Entity resolution ensemble",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "reconstruction/UNKNOWNS.md",
+          "path": "reconstruction/UNKNOWNS.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T06",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/5",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_fixtures.json",
+          "path": "docs/reader-paths/scenario_fixtures.json",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/O04.svg",
+      "svg_dark": "atlas_light_dark/O04-dark.svg",
+      "editable_source": "atlas_sources/O04.json",
+      "alt_en": "O04. Typed identifiers ≠ entity resolution. Public identifier contracts constrain matching questions but do not disclose the real matching ensemble. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "O04. Типизированные ID ≠ разрешение сущностей. Контракты идентификаторов ограничивают вопросы сопоставления, но не раскрывают реальный алгоритм. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

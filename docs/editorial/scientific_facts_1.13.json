@@ -1,0 +1,914 @@
+{
+  "schema_version": "PALPATINE-SCI-ASSERTIONS/1",
+  "baseline": "1.13 LOCAL_CANDIDATE_NOT_PUBLICATION_PROOF",
+  "scope": "Read-only scientific editorial cross-check. Assertions refer to snapshot facts, public documentary descriptions, own design, or synthetic data; not new findings.",
+  "historical_cutoff": "2026-08-23",
+  "review_date": "2026-12-27",
+  "local_snapshot_date": "2026-12-29",
+  "assertions": [
+    {
+      "fact_id": "F13-01",
+      "blocks": [
+        1,
+        2,
+        20
+      ],
+      "epistemic_kind": "FACT",
+      "status": "LOCAL_SNAPSHOT",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "PALPATINE is an independent public-evidence research project with separate reconstruction and own reference design; repository slug palpatin. The source under review is candidate 1.13.",
+      "prohibited_inference": "Official affiliation, proprietary source/code or deployed clone, author legal name, or publication of local candidate.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "RELEASE.md",
+          "sha256": "3ad99f83c8e6e8ef522956fa8bd0f300ce20019feb309989c2bae6dfa8ec3436",
+          "text_locator": "# PALPATINE"
+        },
+        {
+          "path": "repo_manifest.json",
+          "sha256": "755aec314580cdf1a5ac75bfabc1ced0812419043288d10edd10d75b2a3769f6",
+          "json_pointer": "/candidate_version"
+        },
+        {
+          "path": "repo_manifest.json",
+          "sha256": "755aec314580cdf1a5ac75bfabc1ced0812419043288d10edd10d75b2a3769f6",
+          "json_pointer": "/state"
+        },
+        {
+          "path": "repo_manifest.json",
+          "sha256": "755aec314580cdf1a5ac75bfabc1ced0812419043288d10edd10d75b2a3769f6",
+          "json_pointer": "/public_main_at_stage_start"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-02",
+      "blocks": [
+        2,
+        3,
+        15
+      ],
+      "epistemic_kind": "FACT",
+      "status": "RECORDED_INVENTORY",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "129 registered public pointers, 126 original and 3 new; 112 observations, of which 5 published-contract observations and 107 proposed. 24 registered claims, 22 HYPOTHESIS and 2 UNKNOWN; 12 canonical open questions.",
+      "prohibited_inference": "129 independent sources; all 112 reviewed; 24 confirmed mechanisms; 12 plus X13 counted as 13 canonical questions.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "evidence/source-index.json",
+          "sha256": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+          "json_pointer": "/sources"
+        },
+        {
+          "path": "evidence/observations.json",
+          "sha256": "51e5c6fedb2f4c13a16b4a5438ccc7e2e4a41ddbf42dde663366221e5cc423d2",
+          "json_pointer": "/observations"
+        },
+        {
+          "path": "reconstruction/CLAIMS.json",
+          "sha256": "927ae19026f0aba5475b17e679b741b8c30b6410321311e08ed7c4cb97427d69",
+          "json_pointer": "/claims"
+        },
+        {
+          "path": "reconstruction/UNKNOWNS.md",
+          "sha256": "d354bb2701bcd8606148eef17d6d333ce51882a047979ab9a66827f83ca4d795",
+          "text_locator": "# Open questions — 12"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-03",
+      "blocks": [
+        2,
+        3,
+        14,
+        15
+      ],
+      "epistemic_kind": "FACT",
+      "status": "RECORDED_ACCESS_AUDIT",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "Original 126: 109 relevant direct/connector readings, 9 indexed relevant, 4 nonrelevant/context-only, 4 restricted; total 129: 112 relevant direct/connector/rendered, 9 indexed relevant, 4 nonrelevant, 4 restricted. 120 share conservative ROOT-PALANTIR; 9 provisional/unresolved roots.",
+      "prohibited_inference": "Treat indexed snippets as full body, restricted as disproven, or 129 pointers as independent confirmations.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "evidence/source-index.json",
+          "sha256": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+          "json_pointer": "/sources"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-04",
+      "blocks": [
+        2,
+        3,
+        14,
+        15,
+        20
+      ],
+      "epistemic_kind": "FACT",
+      "status": "RECORDED_TEMPORAL_SCOPE",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "35 pre-cutoff artifact pins; 94 not pinned. Current retrieved evidence dates 2026-12-27 are separate from hypothesis cutoff 2026-08-23; no deployment applicability interval inferred.",
+      "prohibited_inference": "Backdate current documents, equate source publication/retrieval with production deployment.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "evidence/source-index.json",
+          "sha256": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+          "json_pointer": "/historical_cutoff"
+        },
+        {
+          "path": "evidence/source-index.json",
+          "sha256": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+          "json_pointer": "/audit_date"
+        },
+        {
+          "path": "evidence/source-index.json",
+          "sha256": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+          "json_pointer": "/historical_semantics"
+        },
+        {
+          "path": "evidence/source-index.json",
+          "sha256": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+          "json_pointer": "/sources"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-05",
+      "blocks": [
+        3,
+        8,
+        15
+      ],
+      "epistemic_kind": "FACT",
+      "status": "PUBLISHED_CONTRACT_OBSERVED",
+      "origin": "VENDOR_PUBLIC",
+      "allowed_assertion": "Palantir's public architecture description combines data, logic, actions and security in its Ontology and distinguishes language, engine and tooling.",
+      "prohibited_inference": "Describes published architecture concepts, not private component topology or proof of a universal transaction domain.",
+      "scope_date": "Document retrieved 2026-12-27; stated document description only, no deployment verification.",
+      "references": [
+        {
+          "path": "evidence/observations.json",
+          "sha256": "51e5c6fedb2f4c13a16b4a5438ccc7e2e4a41ddbf42dde663366221e5cc423d2",
+          "json_pointer": "/observations/0",
+          "ids": [
+            "O-001"
+          ]
+        },
+        {
+          "path": "evidence/source-index.json",
+          "sha256": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+          "json_pointer": "/sources/60",
+          "ids": [
+            "S-061"
+          ]
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-06",
+      "blocks": [
+        3,
+        5,
+        7,
+        15
+      ],
+      "epistemic_kind": "FACT",
+      "status": "PUBLISHED_CONTRACT_OBSERVED",
+      "origin": "VENDOR_PUBLIC",
+      "allowed_assertion": "The OSv2 indexing documentation identifies Object Data Funnel as the orchestration service for batch and streaming pipelines, and lists direct datasources as an option for low-latency writes.",
+      "prohibited_inference": "Establishes documented indexing interfaces only; does not establish Highbury internals, crash recovery or exact cutover implementation.",
+      "scope_date": "Document retrieved 2026-12-27; stated document description only, no deployment verification.",
+      "references": [
+        {
+          "path": "evidence/observations.json",
+          "sha256": "51e5c6fedb2f4c13a16b4a5438ccc7e2e4a41ddbf42dde663366221e5cc423d2",
+          "json_pointer": "/observations/1",
+          "ids": [
+            "O-002"
+          ]
+        },
+        {
+          "path": "evidence/source-index.json",
+          "sha256": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+          "json_pointer": "/sources/102",
+          "ids": [
+            "S-103"
+          ]
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-07",
+      "blocks": [
+        3,
+        9,
+        13,
+        15
+      ],
+      "epistemic_kind": "FACT",
+      "status": "PUBLISHED_CONTRACT_OBSERVED",
+      "origin": "VENDOR_PUBLIC",
+      "allowed_assertion": "Public pro-code agent documentation describes custom Foundry code published as a function, Ontology binding, tool configuration and scoped authentication.",
+      "prohibited_inference": "Does not establish generic production memory, model-routing or hidden context construction.",
+      "scope_date": "Document retrieved 2026-12-27; stated document description only, no deployment verification.",
+      "references": [
+        {
+          "path": "evidence/observations.json",
+          "sha256": "51e5c6fedb2f4c13a16b4a5438ccc7e2e4a41ddbf42dde663366221e5cc423d2",
+          "json_pointer": "/observations/2",
+          "ids": [
+            "O-003"
+          ]
+        },
+        {
+          "path": "evidence/source-index.json",
+          "sha256": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+          "json_pointer": "/sources/53",
+          "ids": [
+            "S-054"
+          ]
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-08",
+      "blocks": [
+        3,
+        12,
+        15
+      ],
+      "epistemic_kind": "FACT",
+      "status": "PUBLISHED_CONTRACT_OBSERVED",
+      "origin": "VENDOR_PUBLIC",
+      "allowed_assertion": "The public Apollo architecture describes Hubs issuing Plans and Spoke Control Planes reporting observed state and executing Plans; orchestration uses release catalog and environment constraints.",
+      "prohibited_inference": "The document explicitly describes constraint-based choices rather than one target version; exact deployment internals and rollback transaction semantics remain unknown.",
+      "scope_date": "Document retrieved 2026-12-27; stated document description only, no deployment verification.",
+      "references": [
+        {
+          "path": "evidence/observations.json",
+          "sha256": "51e5c6fedb2f4c13a16b4a5438ccc7e2e4a41ddbf42dde663366221e5cc423d2",
+          "json_pointer": "/observations/3",
+          "ids": [
+            "O-004"
+          ]
+        },
+        {
+          "path": "evidence/source-index.json",
+          "sha256": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+          "json_pointer": "/sources/51",
+          "ids": [
+            "S-052"
+          ]
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-09",
+      "blocks": [
+        3,
+        7,
+        8,
+        12,
+        15
+      ],
+      "epistemic_kind": "FACT",
+      "status": "PUBLISHED_CONTRACT_OBSERVED",
+      "origin": "VENDOR_PUBLIC",
+      "allowed_assertion": "Ontology peering documentation describes synchronization of object and link types across enrollments, with object identifiers translated and properties mapped across peer connections.",
+      "prohibited_inference": "Does not establish offline local storage, conflict resolution or convergence algorithms.",
+      "scope_date": "Document retrieved 2026-12-27; stated document description only, no deployment verification.",
+      "references": [
+        {
+          "path": "evidence/observations.json",
+          "sha256": "51e5c6fedb2f4c13a16b4a5438ccc7e2e4a41ddbf42dde663366221e5cc423d2",
+          "json_pointer": "/observations/4",
+          "ids": [
+            "O-005"
+          ]
+        },
+        {
+          "path": "evidence/source-index.json",
+          "sha256": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+          "json_pointer": "/sources/112",
+          "ids": [
+            "S-113"
+          ]
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-10",
+      "blocks": [
+        4,
+        6,
+        10,
+        11
+      ],
+      "epistemic_kind": "FACT",
+      "status": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "origin": "ILLUSTRATIVE",
+      "allowed_assertion": "Fictional 720 sheets at h0, consumption 10/h; a 960-sheet order delayed h48 to h96. Conditional simulation compares wait vs split same 960 into 480 at h48/h96. At h72 wait stock=0 (no accumulated unmet yet), split=480; at h96 wait 960 after receipt and 240 historically unmet; split 240 before/720 after, unmet 0.",
+      "prohibited_inference": "Actual facility, supplier feasibility, economic optimality, actual order or external action. A late receipt does not retroactively meet historical demand.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "docs/reader-paths/scenario_fixtures.json",
+          "sha256": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d",
+          "json_pointer": "/status"
+        },
+        {
+          "path": "docs/reader-paths/scenario_fixtures.json",
+          "sha256": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d",
+          "json_pointer": "/checkpoint_results"
+        },
+        {
+          "path": "docs/reader-paths/scenario_fixtures.json",
+          "sha256": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d",
+          "json_pointer": "/original_promise"
+        },
+        {
+          "path": "docs/reader-paths/scenario_fixtures.json",
+          "sha256": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d",
+          "json_pointer": "/delay_notice"
+        },
+        {
+          "path": "docs/reader-paths/scenario_fixtures.json",
+          "sha256": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d",
+          "json_pointer": "/alternative_schedules"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-11",
+      "blocks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "epistemic_kind": "LOGICAL_RECONSTRUCTION",
+      "status": "PROPOSED_DESCRIPTION_ONLY",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "Logical map: 28 capabilities, six groups, 36 typed interfaces, 13 opaque boundaries including X13. Names/functions are public descriptions or reconstructive mappings, not physical components.",
+      "prohibited_inference": "Actual service topology, verified call graph, confirmed deployment count or implementation completeness.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "reconstruction/system/system_map.json",
+          "sha256": "6ba79255ba53d93fc02e6f32f59d81dddd9e3b615e03b3784734c8e6f30d45b4",
+          "json_pointer": "/counts"
+        },
+        {
+          "path": "reconstruction/system/system_map.json",
+          "sha256": "6ba79255ba53d93fc02e6f32f59d81dddd9e3b615e03b3784734c8e6f30d45b4",
+          "json_pointer": "/components"
+        },
+        {
+          "path": "reconstruction/system/system_map.json",
+          "sha256": "6ba79255ba53d93fc02e6f32f59d81dddd9e3b615e03b3784734c8e6f30d45b4",
+          "json_pointer": "/opaque_boundaries"
+        },
+        {
+          "path": "reconstruction/system/interface_matrix.json",
+          "sha256": "457ed325efcb7f65f942354d27a56e1b597d2bd2c46dba27a0d71000f78d3e6b",
+          "json_pointer": "/interfaces"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-12",
+      "blocks": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13
+      ],
+      "epistemic_kind": "LOGICAL_RECONSTRUCTION",
+      "status": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "origin": "OWN_DESIGN",
+      "allowed_assertion": "18 pedagogical transitions from INTENT to KNOWLEDGE_UPDATE; seven-tool schemas and bounded in-memory simulation are own design; context/evidence, proposed decisions, separate review and receipts remain distinct.",
+      "prohibited_inference": "Normative vendor call sequence, working production agent, actual model invocation or accepted external approval.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "docs/reader-paths/scenario_trace.json",
+          "sha256": "09c61154a254880b464c3bcc5b48b45e83f0bba9c682bd04b2d05353dd05f856",
+          "json_pointer": "/steps"
+        },
+        {
+          "path": "docs/agent-lifecycle/tool_contracts.json",
+          "sha256": "933f35a47266242f61d8b4751523333306160f02fc7144801851fd6d9d8c435c",
+          "json_pointer": ""
+        },
+        {
+          "path": "RELEASE.md",
+          "sha256": "3ad99f83c8e6e8ef522956fa8bd0f300ce20019feb309989c2bae6dfa8ec3436",
+          "text_locator": "## Agent lifecycle"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-13",
+      "blocks": [
+        7,
+        9,
+        13,
+        17
+      ],
+      "epistemic_kind": "UNKNOWN",
+      "status": "UNKNOWN",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "Generic agent memory, context compiler and model router are unresolved. Data/observation history in own design does not demonstrate generic vendor memory.",
+      "prohibited_inference": "Vendor stores a particular memory representation, model routing algorithm or compiler implementation.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "reconstruction/system/system_map.json",
+          "sha256": "6ba79255ba53d93fc02e6f32f59d81dddd9e3b615e03b3784734c8e6f30d45b4",
+          "json_pointer": "/opaque_boundaries/4",
+          "ids": [
+            "X05"
+          ]
+        },
+        {
+          "path": "reconstruction/system/system_map.json",
+          "sha256": "6ba79255ba53d93fc02e6f32f59d81dddd9e3b615e03b3784734c8e6f30d45b4",
+          "json_pointer": "/opaque_boundaries/5",
+          "ids": [
+            "X06"
+          ]
+        },
+        {
+          "path": "reconstruction/system/system_map.json",
+          "sha256": "6ba79255ba53d93fc02e6f32f59d81dddd9e3b615e03b3784734c8e6f30d45b4",
+          "json_pointer": "/opaque_boundaries/6",
+          "ids": [
+            "X07"
+          ]
+        },
+        {
+          "path": "reconstruction/CLAIMS.json",
+          "sha256": "927ae19026f0aba5475b17e679b741b8c30b6410321311e08ed7c4cb97427d69",
+          "json_pointer": "/claims/15",
+          "ids": [
+            "C-016"
+          ]
+        },
+        {
+          "path": "reconstruction/CLAIMS.json",
+          "sha256": "927ae19026f0aba5475b17e679b741b8c30b6410321311e08ed7c4cb97427d69",
+          "json_pointer": "/claims/23",
+          "ids": [
+            "C-024"
+          ]
+        },
+        {
+          "path": "reconstruction/UNKNOWNS.md",
+          "sha256": "d354bb2701bcd8606148eef17d6d333ce51882a047979ab9a66827f83ca4d795",
+          "text_locator": "## U-05"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-14",
+      "blocks": [
+        10,
+        11,
+        13,
+        19
+      ],
+      "epistemic_kind": "FACT",
+      "status": "LOCAL_MOCK_PASS",
+      "origin": "MODEL_RESULT",
+      "allowed_assertion": "Stored acceptance receipt reports 31/31 local mock cases, 421 protected files unchanged, local-only; network isolation was not tested. No external effects.",
+      "prohibited_inference": "Exactly-once external side effects, real security assurance, production execution, fresh stage13 test run.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "sha256": "32600f8991c98ba8fd2c5bf65401bed61373efcea34eed445da6da4ca462bf3d",
+          "json_pointer": "/cases"
+        },
+        {
+          "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "sha256": "32600f8991c98ba8fd2c5bf65401bed61373efcea34eed445da6da4ca462bf3d",
+          "json_pointer": "/passing"
+        },
+        {
+          "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "sha256": "32600f8991c98ba8fd2c5bf65401bed61373efcea34eed445da6da4ca462bf3d",
+          "json_pointer": "/network_isolation_tested"
+        },
+        {
+          "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "sha256": "32600f8991c98ba8fd2c5bf65401bed61373efcea34eed445da6da4ca462bf3d",
+          "json_pointer": "/direct_ledger_checks"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-15",
+      "blocks": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "epistemic_kind": "FACT",
+      "status": "RECORDED_GRAPH_INVENTORY",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "519 typed provenance nodes and 526 edges, 36 assumption nodes, 16 orphan sources, zero cycles and no reviewed hidden-mechanism proof edges.",
+      "prohibited_inference": "Absence of contradictions or full consistency, or independent verification of all mechanism hypotheses.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "reconstruction/provenance/evidence_graph.json",
+          "sha256": "aa3aa4ca02662678077a14066bd5aeee1400f75cc770d32374cd9e2124054bdc",
+          "json_pointer": "/counts"
+        },
+        {
+          "path": "RELEASE.md",
+          "sha256": "3ad99f83c8e6e8ef522956fa8bd0f300ce20019feb309989c2bae6dfa8ec3436",
+          "text_locator": "## Provenance and chronology"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-16",
+      "blocks": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "epistemic_kind": "FACT",
+      "status": "DOCUMENTED_METHOD_SPEC",
+      "origin": "OWN_DESIGN",
+      "allowed_assertion": "EWTAR = Evidence-Weighted Temporal Architectural Reconstruction, operational specification, revision 1.0-candidate; separates epistemic kind, review status, origin, temporal scope, alternatives and discriminators. 49 conditional status pairs.",
+      "prohibited_inference": "Automatic promotions or calibrated truth probabilities; source count as independent confidence; proprietary access.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "methodology/EWTAR_SPEC.md",
+          "sha256": "433b0f12686a2d548f1a32a510c122e72ce6cee8ee726fe2417b210856af572c",
+          "text_locator": "# EWTAR"
+        },
+        {
+          "path": "methodology/claim_transition_rules.json",
+          "sha256": "ff801cafac7ac70dbfbd9433ebf94f2552322ddec9896a41bbc46aac27268c91",
+          "json_pointer": ""
+        },
+        {
+          "path": "RELEASE.md",
+          "sha256": "3ad99f83c8e6e8ef522956fa8bd0f300ce20019feb309989c2bae6dfa8ec3436",
+          "text_locator": "## Formal EWTAR"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-17",
+      "blocks": [
+        14,
+        18,
+        19
+      ],
+      "epistemic_kind": "FACT",
+      "status": "EXPLORATORY_NOT_BLIND",
+      "origin": "MODEL_RESULT",
+      "allowed_assertion": "Marquez 0.50.0 static code/contract key: 21 OSS units (20 known), both arms 14 correct issued, 0 wrong, 6 known abstentions and 1 key-unresolved abstention. Conditional correctness 14/14; all-known exact 14/20. Tie across all 20 known mechanism units. Separate synthetic fixture not merged.",
+      "prohibited_inference": "Blind benchmark, OSS runtime execution, empirical superiority/equivalence, generalized or vendor mechanism inference.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "methodology/benchmark-control/scoring.json",
+          "sha256": "2647a98fc2e06491913c2666479556874a8046e54e3ac0f2c6131eb06e147fb8",
+          "json_pointer": "/scope"
+        },
+        {
+          "path": "methodology/benchmark-control/scoring.json",
+          "sha256": "2647a98fc2e06491913c2666479556874a8046e54e3ac0f2c6131eb06e147fb8",
+          "json_pointer": "/OSS/baseline/mechanism"
+        },
+        {
+          "path": "methodology/benchmark-control/scoring.json",
+          "sha256": "2647a98fc2e06491913c2666479556874a8046e54e3ac0f2c6131eb06e147fb8",
+          "json_pointer": "/OSS/ewtar/mechanism"
+        },
+        {
+          "path": "methodology/benchmark-control/scoring.json",
+          "sha256": "2647a98fc2e06491913c2666479556874a8046e54e3ac0f2c6131eb06e147fb8",
+          "json_pointer": "/OSS/mechanism_gain_loss_tie"
+        },
+        {
+          "path": "methodology/benchmark-control/scoring.json",
+          "sha256": "2647a98fc2e06491913c2666479556874a8046e54e3ac0f2c6131eb06e147fb8",
+          "json_pointer": "/SYNTHETIC"
+        },
+        {
+          "path": "RELEASE.md",
+          "sha256": "3ad99f83c8e6e8ef522956fa8bd0f300ce20019feb309989c2bae6dfa8ec3436",
+          "text_locator": "## External EWTAR control"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-18",
+      "blocks": [
+        16,
+        17
+      ],
+      "epistemic_kind": "HYPOTHESIS",
+      "status": "UNPROMOTED",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "22 canonical hypotheses; C-016 and C-024 UNKNOWN; preserve alternatives, prediction and falsification fields. 37 subject cards cover 24 C + 12 U + X13, eleven documentary counterexamples to stronger scoped propositions and seven provisional leads.",
+      "prohibited_inference": "Claims promoted by context-only links, or falsification of stronger proposition treated as resolution of canonical unknown.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "reconstruction/CLAIMS.json",
+          "sha256": "927ae19026f0aba5475b17e679b741b8c30b6410321311e08ed7c4cb97427d69",
+          "json_pointer": "/claims"
+        },
+        {
+          "path": "reconstruction/falsification/claim_revision_log.json",
+          "sha256": "4dd95766eb92e6ac49f667d287e3b19c5f26f51c4c7e99b4242119b419a9eb73",
+          "json_pointer": ""
+        },
+        {
+          "path": "RELEASE.md",
+          "sha256": "3ad99f83c8e6e8ef522956fa8bd0f300ce20019feb309989c2bae6dfa8ec3436",
+          "text_locator": "## Hypotheses and falsification"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-19",
+      "blocks": [
+        17
+      ],
+      "epistemic_kind": "UNKNOWN",
+      "status": "UNKNOWN",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "12 canonical U boundaries remain UNKNOWN; X13 security audit completeness is additional opaque gap, not a U-13.",
+      "prohibited_inference": "Unknown means nonexistent, inaccessible means disproven, no proof means evidence against.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "reconstruction/UNKNOWNS.md",
+          "sha256": "d354bb2701bcd8606148eef17d6d333ce51882a047979ab9a66827f83ca4d795",
+          "text_locator": "# Open questions — 12"
+        },
+        {
+          "path": "reconstruction/system/system_map.json",
+          "sha256": "6ba79255ba53d93fc02e6f32f59d81dddd9e3b615e03b3784734c8e6f30d45b4",
+          "json_pointer": "/opaque_boundaries/12",
+          "ids": [
+            "X13"
+          ]
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-20",
+      "blocks": [
+        18,
+        19
+      ],
+      "epistemic_kind": "FACT",
+      "status": "BOUNDED_LOCAL_REPLAY",
+      "origin": "MODEL_RESULT",
+      "allowed_assertion": "17/17 inherited bounded model replays passed; separate replay manifest lists 19 source/runner/replay hashes, recorded suite byte-identical. Not a real-world benchmark.",
+      "prohibited_inference": "Universal correctness, proof about production architectures, benchmark speed, new test run stage13.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "evidence/model-replay-local.json",
+          "sha256": "09f83000ef33049dc194010c41b7ef45cdf8a3c8ee4f13ba7e5b22559f0a6904",
+          "json_pointer": "/passed"
+        },
+        {
+          "path": "evidence/model-replay-local.json",
+          "sha256": "09f83000ef33049dc194010c41b7ef45cdf8a3c8ee4f13ba7e5b22559f0a6904",
+          "json_pointer": "/total"
+        },
+        {
+          "path": "research/formal-audit/replay_manifest.json",
+          "sha256": "25afa675ee7beda92b9d17be206a14a97382c8ae0767f96679d826c96fd623a4",
+          "json_pointer": "/source_integrity"
+        },
+        {
+          "path": "research/formal-audit/replay_manifest.json",
+          "sha256": "25afa675ee7beda92b9d17be206a14a97382c8ae0767f96679d826c96fd623a4",
+          "json_pointer": "/raw_suite_byte_equal"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-21",
+      "blocks": [
+        18,
+        19
+      ],
+      "epistemic_kind": "FACT",
+      "status": "FINITE_MODEL_RESULT",
+      "origin": "MODEL_RESULT",
+      "allowed_assertion": "n=4 positive-unary support-retraction enumeration: 4096 directed graphs without self edges, 65536 base cases, 131072 single-seed retractions, 196608 comparisons, 17668 unsupported warm results, no greatest-fixed mismatch. Exact finite scope.",
+      "prohibited_inference": "New universal theorem, general inference engine certification, empirical accuracy or vendor deployment conclusions.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "research/formal-audit/supplemental/lead_cycle_characterization.json",
+          "sha256": "c16ff1c578fdd5457343fe60d05e8816c64762c5c3a1cb88fb20865fa105d58a",
+          "json_pointer": "/scope"
+        },
+        {
+          "path": "research/formal-audit/supplemental/lead_cycle_characterization.json",
+          "sha256": "c16ff1c578fdd5457343fe60d05e8816c64762c5c3a1cb88fb20865fa105d58a",
+          "json_pointer": "/results/2"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-22",
+      "blocks": [
+        19,
+        20
+      ],
+      "epistemic_kind": "FACT",
+      "status": "LOCAL_CANDIDATE",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "Candidate manifest identifies 1.13, hashes 660 content files (manifest itself additional = 661 physical files); live main at stage start recorded as 417b90586fbae7a7ae41c461e974e2668f7adbdf. Publication not established by local manifest. Cite exact public commit, not unpublished candidate.",
+      "prohibited_inference": "Published stage13, successful remote CI, private provenance/identity or license inferred from public availability.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "repo_manifest.json",
+          "sha256": "755aec314580cdf1a5ac75bfabc1ced0812419043288d10edd10d75b2a3769f6",
+          "json_pointer": "/state"
+        },
+        {
+          "path": "repo_manifest.json",
+          "sha256": "755aec314580cdf1a5ac75bfabc1ced0812419043288d10edd10d75b2a3769f6",
+          "json_pointer": "/files"
+        },
+        {
+          "path": "repo_manifest.json",
+          "sha256": "755aec314580cdf1a5ac75bfabc1ced0812419043288d10edd10d75b2a3769f6",
+          "json_pointer": "/public_main_at_stage_start"
+        },
+        {
+          "path": "docs/repo-engineering/release_checklist.md",
+          "sha256": "a4d9e24d14e0f4d1513f338b0b9d8663f8b9b779e0463cc295ec119376701541",
+          "text_locator": "## Separate owner-authorized publication"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-23",
+      "blocks": [
+        19,
+        20
+      ],
+      "epistemic_kind": "FACT",
+      "status": "LOCAL_SCOPE_LIMIT",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "Release provenance restrictions: public research only, private corpus not included; historical replay revision null when unavailable, replay contents preserved. Do not equate inaccessible revisions with private origin.",
+      "prohibited_inference": "Private source inspection or disclosure, archived commit origin proven, historical record rewritten.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "evidence/manifest.json",
+          "sha256": "1cecc6b5eca91f760e2ddc865058e353b2b4e2c3ebf55e983a7cb847c6f59a7a",
+          "json_pointer": "/publication_scope"
+        },
+        {
+          "path": "evidence/manifest.json",
+          "sha256": "1cecc6b5eca91f760e2ddc865058e353b2b4e2c3ebf55e983a7cb847c6f59a7a",
+          "json_pointer": "/private_corpus_included"
+        },
+        {
+          "path": "research/unified-core-replay-016.json",
+          "sha256": "e969b1435c4627aeec623656278005a888adf3dae7f5ae3a890b017192d876fd",
+          "json_pointer": "/revision"
+        },
+        {
+          "path": "RELEASE.md",
+          "sha256": "3ad99f83c8e6e8ef522956fa8bd0f300ce20019feb309989c2bae6dfa8ec3436",
+          "text_locator": "## Limits"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-24",
+      "blocks": [
+        1,
+        20
+      ],
+      "epistemic_kind": "FACT",
+      "status": "PUBLICATION_SCOPE",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "Independent and unaffiliated with Palantir Technologies; no license assigned, public visibility is not an open-source license.",
+      "prohibited_inference": "Official partnership or license permission, copyright transfer, inferred legal author identity.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "RELEASE.md",
+          "sha256": "3ad99f83c8e6e8ef522956fa8bd0f300ce20019feb309989c2bae6dfa8ec3436",
+          "text_locator": "No license was assigned"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-25",
+      "blocks": [
+        1,
+        5,
+        19
+      ],
+      "epistemic_kind": "FACT",
+      "status": "RECORDED_ATLAS_INVENTORY",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "40 new substantive visual exhibits in 10 categories, 80 light/dark SVGs; 13 historic figures preserved, not recounted as new. Visual tags separate knowledge type, origin and review status.",
+      "prohibited_inference": "83 unique new architectures, physical system topology or live GitHub rendering verification.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "docs/visual-atlas/README.md",
+          "sha256": "e67bc97035f166b400b62064cb645d0f1da523b9377937d160c03945d5657d15",
+          "text_locator": "40 new substantive exhibits"
+        },
+        {
+          "path": "RELEASE.md",
+          "sha256": "3ad99f83c8e6e8ef522956fa8bd0f300ce20019feb309989c2bae6dfa8ec3436",
+          "text_locator": "## Scientific visual atlas"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-26",
+      "blocks": [
+        19,
+        20
+      ],
+      "epistemic_kind": "FACT",
+      "status": "LOCAL_METADATA_REMEDIATION",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "Four historical revision references not retrievable via public-repository checks (404). Current candidate removed unverified identifiers from three prose locations and nulled only legacy Replay 016 root revision; original snapshot retained, execution and 17 result records unchanged.",
+      "prohibited_inference": "404 proves private origin, source destruction, history rewrite, new evidence admission, status change, or complete archival reconciliation.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "docs/repo-engineering/README.md",
+          "sha256": "ea6ad77438f19076e29fc277e144a9a16720c3683733fe347df57c10c7223fa8",
+          "text_locator": "## Explicit metadata correction"
+        },
+        {
+          "path": "research/unified-core-replay-016.json",
+          "sha256": "e969b1435c4627aeec623656278005a888adf3dae7f5ae3a890b017192d876fd",
+          "json_pointer": "/revision"
+        }
+      ]
+    },
+    {
+      "fact_id": "F13-27",
+      "blocks": [
+        2,
+        4,
+        19
+      ],
+      "epistemic_kind": "FACT",
+      "status": "DOCUMENTED_READER_PROTOCOL",
+      "origin": "RESEARCH_SYNTHESIS",
+      "allowed_assertion": "Seven reading levels and seven audience routes; prospective reader test protocol only. No human tests or timed usability studies took place.",
+      "prohibited_inference": "Measured user comprehension, validated real audience time, usability superiority.",
+      "scope_date": "Local snapshot 1.13 dated 2026-12-29; historical hypothesis cutoff 2026-08-23; evidence review 2026-12-27.",
+      "references": [
+        {
+          "path": "docs/reader-paths/reader_test_protocol.md",
+          "sha256": "11bdd64e894779037aaa7219e3dedff43be7c81d8260e383f8a668739fd2a163",
+          "text_locator": "#"
+        },
+        {
+          "path": "RELEASE.md",
+          "sha256": "3ad99f83c8e6e8ef522956fa8bd0f300ce20019feb309989c2bae6dfa8ec3436",
+          "text_locator": "## Reader architecture"
+        }
+      ]
+    }
+  ]
+}

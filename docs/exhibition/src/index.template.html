@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; font-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'">
+<title>PALPATINE / Evidence atlas</title>
+<style>__INLINE_CSS__
+[hidden]{display:none!important}.skip-link:not(:focus){position:absolute;left:-10000px;top:0;width:1px;height:1px;overflow:hidden}.skip-link:focus{position:absolute;z-index:99;left:1rem;top:1rem}.record-panel pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:24rem;overflow:auto}svg.sim-chart{display:block;width:100%;height:auto}.sim-chart text{font:12px system-ui}.sim-chart .axis{stroke:currentColor;opacity:.5}.sim-chart .stock-line{stroke:#d19458;stroke-width:3;fill:none}.sim-chart .unmet-line{stroke:#b95170;stroke-width:2;fill:none;stroke-dasharray:6 4}.sim-chart .current-hour{stroke:currentColor;stroke-width:1;stroke-dasharray:3 3}.sim-chart .chart-text{fill:currentColor}.record-list{display:flex;flex-wrap:wrap;gap:.45rem}.tab-steps{display:flex;flex-wrap:wrap;gap:.5rem}.status-line{min-height:1.75em}.record-panel dd{margin-inline-start:0;overflow-wrap:anywhere}.record-panel dt{font-weight:bold}.record-panel dd p{margin-block:.35rem}.record-panel dl{display:block}.record-panel .record-spec{display:grid;grid-template-columns:minmax(5rem,.35fr) minmax(0,1fr);gap:.5rem;margin-block:.5rem}.record-panel .record-spec>*{min-width:0}@media(max-width:600px){.record-panel .record-spec{grid-template-columns:minmax(0,1fr);gap:.15rem}.sim-chart text{font-size:18px}} 
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip">Перейти к содержанию</a>
+<header class="site-header">
+  <div class="brand"><span class="eyebrow">ALFARERO / RESEARCH</span><strong>PALPATINE</strong><span class="brand-note" data-i18n="brandNote">Независимая экспозиция · локальная версия</span></div>
+  <div class="header-controls" id="header-controls" hidden>
+    <div role="group" aria-label="Язык / Language"><button type="button" id="lang-ru" aria-pressed="true" lang="ru">RU</button> <button type="button" id="lang-en" aria-pressed="false" lang="en">EN</button></div>
+    <button type="button" id="theme-toggle" aria-pressed="true" data-i18n="themeDark">Тёмная тема</button>
+    <button type="button" id="static-toggle" aria-expanded="false" aria-controls="static-fallback" data-i18n="staticOpen">Текстовая версия</button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero">
+  <div class="hero-copy"><p class="eyebrow" data-i18n="heroEyebrow">15 / Интерактивная экспозиция</p><h1 data-i18n="heroTitle">От свидетельства к решению.</h1><p data-i18n="heroBody">Публичная документация, допустимые гипотезы и собственные математические модели — разные уровни знания. Проследите синтетический сценарий, исследуйте происхождение записи и сравните альтернативы.</p></div>
+  <div class="hero-meta"><p class="badge" data-i18n="localBadge">ТОЛЬКО ЛОКАЛЬНО</p><p data-i18n="historical">Срез гипотез: 23.08.2026 · чтение документов: 27.12.2026</p><p data-i18n="boundary">Не реализация Palantir и не подключение к её системам. Ни одна кнопка не производит внешнего действия.</p></div>
+</section>
+<p id="boot-error" class="panel" role="status" hidden data-i18n="bootError">Интерактив недоступен. Полностью читаемая текстовая версия приведена ниже.</p>
+<section class="fallback" id="static-fallback" aria-label="Текстовая версия / Text version">
+__STATIC_FALLBACK__
+</section>
+<div id="interactive" hidden>
+<section class="panel legend" aria-labelledby="legend-title">
+ <div class="section-heading"><span class="eyebrow">00 / EWTAR</span><h2 id="legend-title" data-i18n="legendTitle">Уровни знания</h2></div>
+ <ul class="legend-list">
+  <li><span class="badge" data-kind="FACT">FACT</span> <span data-i18n="fact">Узкое утверждение из допущенного артефакта. Публичный контракт ≠ закрытая реализация.</span></li>
+  <li><span class="badge" data-kind="INDIRECT_TRACE">INDIRECT_TRACE</span> <span data-i18n="indirect">Наблюдаемый след с неопределённой связью с механизмом.</span></li>
+  <li><span class="badge" data-kind="RECONSTRUCTION">RECONSTRUCTION</span> <span data-i18n="reconstruction">Объяснение при явных допущениях и альтернативах.</span></li>
+  <li><span class="badge" data-kind="HYPOTHESIS">HYPOTHESIS</span> <span data-i18n="hypothesis">Проверяемый кандидат, не подтверждение.</span></li>
+  <li><span class="badge" data-kind="UNKNOWN">UNKNOWN</span> <span data-i18n="unknown">Недостаток различающих данных, не отсутствие механизма.</span></li>
+  <li><span class="badge" data-kind="OWN_DESIGN">OWN_DESIGN</span> <span class="badge" data-kind="MODEL_RESULT">MODEL_RESULT</span> <span data-i18n="designResult">Отдельное происхождение: собственное проектное решение или результат ограниченной модели, не доказательство о поставщике.</span></li>
+ </ul>
+ <p data-i18n="statusBoundary">Статус доступа к источнику, статус проверки наблюдения и статус утверждения независимы.</p>
+</section>
+<section class="layout" aria-label="CARTON-DEMO">
+<article class="panel trace-panel" aria-labelledby="trace-title">
+ <div class="section-heading"><span class="eyebrow">01 / CARTON-DEMO</span><h2 id="trace-title" data-i18n="traceTitle">Цепочка из 18 шагов</h2></div>
+ <p data-i18n="traceNote">Вымышленная мастерская. Шаги только показывают логическую последовательность; это не наблюдаемые вызовы сервиса.</p>
+ <div class="step-panel"><div class="step-list" id="step-list" role="group" aria-label="Шаги T01–T18"></div></div>
+ <div class="step-detail" id="step-detail" aria-live="polite" aria-atomic="true"></div>
+ <div class="controls">
+   <button id="step-prev" type="button" data-i18n="prev">Назад</button>
+   <button id="step-next" type="button" data-i18n="next">Следующий шаг</button>
+   <button id="trace-stop" type="button" data-i18n="stop">Остановить</button>
+   <button id="trace-reset" type="button" data-i18n="reset">Сбросить</button>
+ </div>
+ <p id="trace-status" class="status-line" role="status"></p>
+</article>
+<article class="panel sim-panel" aria-labelledby="sim-title">
+ <div class="section-heading"><span class="eyebrow">02 / SYNTHETIC ONLY</span><h2 id="sim-title" data-i18n="simTitle">Локальная модель запасов</h2></div>
+ <p data-i18n="simNote">720 листов на старте, постоянный спрос 10 листов/час. Условные поставки происходят после спроса предыдущего часа. Дефицит не погашается задним числом.</p>
+ <fieldset class="sim-controls"><legend data-i18n="schedule">Гипотетический сценарий</legend>
+   <label><input type="radio" name="schedule" value="WAIT" checked> <span data-i18n="waiting">WAIT — 960 в h96</span></label>
+   <label><input type="radio" name="schedule" value="SIMULATED_SPLIT"> <span data-i18n="splitting">SPLIT — 480 в h48 и h96</span></label>
+ </fieldset>
+ <div class="sim-controls"><label for="sim-hour" data-i18n="simulationHour">Час после начала</label><output id="hour-out" for="sim-hour">72</output><input id="sim-hour" type="range" min="0" max="96" step="1" value="72"></div>
+ <div class="metric-grid" id="sim-metrics" aria-live="polite"></div>
+ <svg class="sim-chart" id="sim-chart" viewBox="0 0 640 230" role="img" aria-labelledby="sim-chart-title sim-chart-desc"><title id="sim-chart-title">Модель запасов</title><desc id="sim-chart-desc">Числовые значения приведены в таблице.</desc></svg>
+ <p class="chart-legend"><span data-i18n="stock">Остаток</span> — <span class="badge" data-kind="MODEL_RESULT" data-i18n="chartSolid">сплошная линия</span>; <span data-i18n="unmet">Неудовлетворённый спрос</span> — <span class="badge" data-kind="UNKNOWN" data-i18n="chartDash">пунктир</span></p>
+ <div class="schedule-comparison" id="compare-table"></div>
+ <p data-i18n="simBoundary">Стоимость, доступность поставщика и реальные действия не моделируются; обе ветки — иллюстрации.</p>
+</article>
+</section>
+<section class="panel graph-panel" aria-labelledby="graph-title">
+ <div class="section-heading"><span class="eyebrow">03 / PROVENANCE</span><h2 id="graph-title" data-i18n="graphTitle">Карта происхождения</h2></div>
+ <p data-i18n="graphNote">Фильтры изменяют только видимое представление. Рёбра не доказывают скрытый механизм. Выберите запись для просмотра статуса, источника и ограничений.</p>
+ <div class="graph-grid" id="graph-root"></div>
+ <aside class="record-panel" id="record-panel" aria-labelledby="record-title">
+  <div class="section-heading"><h3 id="record-title" tabindex="-1" data-i18n="recordTitle">Карточка записи</h3></div>
+  <form id="record-form"><label for="record-id" data-i18n="recordId">Канонический ID</label> <input type="search" id="record-id" placeholder="O-002, C-009, S-103" autocomplete="off" spellcheck="false"><button type="submit" data-i18n="lookup">Найти запись</button></form>
+  <p id="record-status" role="status"></p>
+  <div id="record-body"></div>
+ </aside>
+</section>
+<section class="panel timeline-panel" aria-labelledby="timeline-title">
+ <div class="section-heading"><span class="eyebrow">04 / TIME</span><h2 id="timeline-title" data-i18n="timelineTitle">Хронология публичных сообщений</h2></div>
+ <p data-i18n="timelineNote">Дата сообщаемого события, публикации и чтения — разные вещи. Ни одна из них не является установленной датой внутреннего внедрения.</p>
+ <div class="timeline-list" id="timeline-list"></div>
+</section>
+<section class="panel alternatives-panel" aria-labelledby="alternatives-title">
+ <div class="section-heading"><span class="eyebrow">05 / FALSIFICATION</span><h2 id="alternatives-title" data-i18n="alternativesTitle">Гипотезы и альтернативы</h2></div>
+ <label for="claim-select" data-i18n="selectClaim">Выбор канонического утверждения</label>
+ <select id="claim-select"></select><div id="alternatives-body"></div>
+ <p data-i18n="altBoundary">H0 означает недостаточное свидетельство; совместимость альтернативы с фактами не означает её истинность. Статусы не изменяются.</p>
+</section>
+</div>
+</main>
+<footer class="panel footer"><p data-i18n="footer">Локальный прототип PALPATINE — независимый исследовательский проект. Никаких внешних действий, доступа к закрытым системам, подтверждения развёртывания или научного превосходства.</p></footer>
+<script>__INLINE_DATA__</script>
+<script>__INLINE_SIM__</script>
+<script>__INLINE_GRAPH__</script>
+<script>__INLINE_APP__</script>
+</body>
+</html>

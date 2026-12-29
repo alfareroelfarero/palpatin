@@ -1,0 +1,337 @@
+{
+  "figures": [
+    {
+      "id": "S01",
+      "category": "security",
+      "title_en": "Identity is not blanket authority",
+      "title_ru": "Идентичность не даёт полных полномочий",
+      "takeaway_en": "Published identity and project concepts constrain access; exact enforcement internals remain unverified.",
+      "takeaway_ru": "Публичные понятия идентичности и проекта ограничивают доступ; точная внутренняя реализация не проверена.",
+      "scope": "Civilian read authorization only. O-051, O-106, O-107 are proposed source observations. Our independent authority rule is not a discovered vendor engine.",
+      "refs": [
+        "O-051",
+        "S-065",
+        "O-107",
+        "S-123",
+        "reconstruction/system/component_catalog.md",
+        "O-106",
+        "S-122",
+        "O-003",
+        "S-054",
+        "architecture/control/iam-zero-trust.md",
+        "architecture/control/security-policy.md",
+        "specs/control/policy-decision.md",
+        "C-017"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "idp",
+          "label_en": "Identity provider",
+          "label_ru": "Поставщик идентичности",
+          "detail_en": "SAML/OIDC; login and group claims",
+          "detail_ru": "SAML/OIDC; вход и группы",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-051",
+            "S-065",
+            "O-107",
+            "S-123",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-051",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/50",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-065",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-065",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/64",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-107",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/106",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-123",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-123",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/122",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "project",
+          "label_en": "Project role",
+          "label_ru": "Роль в проекте",
+          "detail_en": "Role permissions and mandatory controls",
+          "detail_ru": "Разрешения и обязательные ограничения",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-106",
+            "S-122",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-106",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/105",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-122",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-122",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/121",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "agent",
+          "label_en": "Agent authentication",
+          "label_ru": "Аутентификация агента",
+          "detail_en": "Configured function; scoped authentication",
+          "detail_ru": "Настроенная функция; ограниченная аутентификация",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-003",
+            "S-054"
+          ],
+          "review_status": "REVIEWED_PUBLIC_CONTRACT",
+          "reference_locators": [
+            {
+              "ref": "O-003",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/2",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-054",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-054",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/53",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "id": "own",
+          "label_en": "Effective authority",
+          "label_ru": "Действующие полномочия",
+          "detail_en": "Intersection of applicable restrictions",
+          "detail_ru": "Пересечение применимых ограничений",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/control/iam-zero-trust.md",
+            "architecture/control/security-policy.md",
+            "specs/control/policy-decision.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/control/iam-zero-trust.md",
+              "path": "architecture/control/iam-zero-trust.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "architecture/control/security-policy.md",
+              "path": "architecture/control/security-policy.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "specs/control/policy-decision.md",
+              "path": "specs/control/policy-decision.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "engine",
+          "label_en": "Enforcement internals",
+          "label_ru": "Механизмы контроля",
+          "detail_en": "Central/distributed enforcement undecided",
+          "detail_ru": "Централизация контроля не установлена",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "C-017",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "C-017",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/16",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "O-051",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/50",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-065",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-065",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/64",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-107",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/106",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-123",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-123",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/122",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "reconstruction/system/component_catalog.md",
+          "path": "reconstruction/system/component_catalog.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-106",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/105",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-122",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-122",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/121",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-003",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/2",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-054",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-054",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/53",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "architecture/control/iam-zero-trust.md",
+          "path": "architecture/control/iam-zero-trust.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "architecture/control/security-policy.md",
+          "path": "architecture/control/security-policy.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "specs/control/policy-decision.md",
+          "path": "specs/control/policy-decision.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "C-017",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/16",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/S01.svg",
+      "svg_dark": "atlas_light_dark/S01-dark.svg",
+      "editable_source": "atlas_sources/S01.json",
+      "alt_en": "S01. Identity is not blanket authority. Published identity and project concepts constrain access; exact enforcement internals remain unverified. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "S01. Идентичность не даёт полных полномочий. Публичные понятия идентичности и проекта ограничивают доступ; точная внутренняя реализация не проверена. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

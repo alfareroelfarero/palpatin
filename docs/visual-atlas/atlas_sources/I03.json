@@ -1,0 +1,261 @@
+{
+  "figures": [
+    {
+      "id": "I03",
+      "category": "infrastructure",
+      "title_en": "Synchronization leaves merge open",
+      "title_ru": "Синхронизация не определяет слияние",
+      "takeaway_en": "Cross-enrollment peering and optional offline sync have different scopes. Neither establishes the conflict-resolution algorithm.",
+      "takeaway_ru": "Межсредовой обмен и опциональная автономная синхронизация имеют разную область. Они не устанавливают алгоритм разрешения конфликтов.",
+      "scope": "Documented civilian object references and offline PWA concepts; O-005 is a reviewed public contract, O-073 proposed. No actual network, merge algorithm, universal consistency, or real transaction.",
+      "refs": [
+        "O-005",
+        "S-113",
+        "reconstruction/system/component_catalog.md",
+        "O-073",
+        "S-087",
+        "C-020",
+        "reconstruction/CLAIMS.json",
+        "U-09",
+        "reconstruction/UNKNOWNS.md"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "peer",
+          "label_en": "Peering",
+          "label_ru": "Межсредовой обмен",
+          "detail_en": "Object/link mappings across enrollments",
+          "detail_ru": "Соответствие объектов/связей между средами",
+          "epistemic": "FACT",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-005",
+            "S-113",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "REVIEWED_PUBLIC_CONTRACT",
+          "reference_locators": [
+            {
+              "ref": "O-005",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/4",
+              "kind": "observations",
+              "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+              "source_id": "S-113",
+              "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+            },
+            {
+              "ref": "S-113",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/112",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "offline",
+          "label_en": "Offline subset",
+          "label_ru": "Автономное подмножество",
+          "detail_en": "Configured local sync and reconnect",
+          "detail_ru": "Настраиваемая локальная синхронизация",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-073",
+            "S-087",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-073",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/72",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-087",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-087",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/86",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "candidate",
+          "label_en": "Alternative explanations",
+          "label_ru": "Альтернативные версии",
+          "detail_en": "Candidate offline control loop",
+          "detail_ru": "Гипотеза автономного контура",
+          "epistemic": "HYPOTHESIS",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "C-020",
+            "O-073",
+            "reconstruction/CLAIMS.json",
+            "S-087"
+          ],
+          "review_status": "HYPOTHESIS_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "C-020",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/19",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "O-073",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/72",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-087",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "reconstruction/CLAIMS.json",
+              "path": "reconstruction/CLAIMS.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "S-087",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/86",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "id": "merge",
+          "label_en": "Merge policy",
+          "label_ru": "Политика слияния",
+          "detail_en": "Conflict resolution not established",
+          "detail_ru": "Разрешение конфликтов не установлено",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-09",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-09",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-09 — Edge/local merge",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "O-005",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/4",
+          "kind": "observations",
+          "record_status": "PUBLISHED_CONTRACT_OBSERVED",
+          "source_id": "S-113",
+          "review_scope": "REVIEWED_PUBLIC_CONTRACT"
+        },
+        {
+          "ref": "S-113",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/112",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "reconstruction/system/component_catalog.md",
+          "path": "reconstruction/system/component_catalog.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-073",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/72",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-087",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-087",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/86",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "C-020",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/19",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "reconstruction/CLAIMS.json",
+          "path": "reconstruction/CLAIMS.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "U-09",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-09 — Edge/local merge",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "reconstruction/UNKNOWNS.md",
+          "path": "reconstruction/UNKNOWNS.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/I03.svg",
+      "svg_dark": "atlas_light_dark/I03-dark.svg",
+      "editable_source": "atlas_sources/I03.json",
+      "alt_en": "I03. Synchronization leaves merge open. Cross-enrollment peering and optional offline sync have different scopes. Neither establishes the conflict-resolution algorithm. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "I03. Синхронизация не определяет слияние. Межсредовой обмен и опциональная автономная синхронизация имеют разную область. Они не устанавливают алгоритм разрешения конфликтов. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

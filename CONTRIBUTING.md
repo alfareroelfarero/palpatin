@@ -68,3 +68,7 @@ Research и ADR не становятся новым каноном без яв�
 ## Гигиена репозитория
 
 Не добавляйте пустые scaffolds, параллельные версии canonical документов, credentials, unauthorized data или claims без evidence. Superseded design удаляется после переноса уникального содержания; история сохраняется Git. Broken links, stale status и несогласованные terms являются merge blockers.
+
+## Local research release checks
+
+Before an approved public release, follow [repository engineering](docs/repo-engineering/README.md) and [release checklist](docs/repo-engineering/release_checklist.md). Run the local aggregate suite; preserve prior source/claim IDs, all existing paths, data history and previous digest lock. A successful local check is not GitHub CI, external truth, or platform deployment verification. No license is assigned by these checks.

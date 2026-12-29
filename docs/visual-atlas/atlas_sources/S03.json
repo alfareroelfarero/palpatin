@@ -1,0 +1,351 @@
+{
+  "figures": [
+    {
+      "id": "S03",
+      "category": "security",
+      "title_en": "Retention is not recovery proof",
+      "title_ru": "Хранение не доказывает восстановление",
+      "takeaway_en": "Documented deletion policies, availability and backups address different guarantees; no live restore or deletion test is claimed.",
+      "takeaway_ru": "Документированные политики удаления, доступность и резервное копирование дают разные гарантии; реальное восстановление или удаление не тестировались.",
+      "scope": "Civilian data governance. O-071, O-104 and O-105 are proposed vendor-authored observations, managed cloud only for O-105; no private data, measured deletion, or restore evidence.",
+      "refs": [
+        "O-071",
+        "S-085",
+        "O-104",
+        "S-120",
+        "reconstruction/system/component_catalog.md",
+        "O-105",
+        "S-121",
+        "C-021",
+        "specs/control/data-use.md",
+        "architecture/assurance/recovery-continuity.md"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "retention",
+          "label_en": "Transaction retention",
+          "label_ru": "Хранение транзакций",
+          "detail_en": "Policy-based dataset deletion",
+          "detail_ru": "Удаление данных по политике",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-071",
+            "S-085",
+            "O-104",
+            "S-120",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-071",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/70",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-085",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-085",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/84",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "O-104",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/103",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-120",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-120",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/119",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "availability",
+          "label_en": "Availability",
+          "label_ru": "Доступность",
+          "detail_en": "Separate from backups in managed cloud",
+          "detail_ru": "Отдельно от копий в managed cloud",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-105",
+            "S-121",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-105",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/104",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-121",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-121",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/120",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "restore",
+          "label_en": "Backup responsibility",
+          "label_ru": "Ответственность за копии",
+          "detail_en": "Metadata/config vs object durability",
+          "detail_ru": "Метаданные/настройки и сохранность объектов",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-105",
+            "S-121",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-105",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/104",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-121",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-121",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/120",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "evidence",
+          "label_en": "Verification gap",
+          "label_ru": "Пробел проверки",
+          "detail_en": "No measured restore/deletion guarantee",
+          "detail_ru": "Нет измеренной гарантии восстановления/удаления",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "C-021",
+            "O-104",
+            "O-105",
+            "reconstruction/system/component_catalog.md",
+            "S-120",
+            "S-121"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "C-021",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/20",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "O-104",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/103",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-120",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "O-105",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/104",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-121",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "S-120",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/119",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "S-121",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/120",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            }
+          ]
+        },
+        {
+          "id": "our",
+          "label_en": "Our closure rule",
+          "label_ru": "Наше правило завершения",
+          "detail_en": "Account for residual and derived copies",
+          "detail_ru": "Учесть остаточные и производные копии",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "specs/control/data-use.md",
+            "architecture/assurance/recovery-continuity.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "specs/control/data-use.md",
+              "path": "specs/control/data-use.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "architecture/assurance/recovery-continuity.md",
+              "path": "architecture/assurance/recovery-continuity.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "O-071",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/70",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-085",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-085",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/84",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-104",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/103",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-120",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-120",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/119",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "reconstruction/system/component_catalog.md",
+          "path": "reconstruction/system/component_catalog.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-105",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/104",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-121",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-121",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/120",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "C-021",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/20",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "specs/control/data-use.md",
+          "path": "specs/control/data-use.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "architecture/assurance/recovery-continuity.md",
+          "path": "architecture/assurance/recovery-continuity.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/S03.svg",
+      "svg_dark": "atlas_light_dark/S03-dark.svg",
+      "editable_source": "atlas_sources/S03.json",
+      "alt_en": "S03. Retention is not recovery proof. Documented deletion policies, availability and backups address different guarantees; no live restore or deletion test is claimed. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "S03. Хранение не доказывает восстановление. Документированные политики удаления, доступность и резервное копирование дают разные гарантии; реальное восстановление или удаление не тестировались. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

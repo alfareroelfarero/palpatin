@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3205" viewBox="0 0 1200 3205" role="img" aria-labelledby="title description">
+<title id="title">M01 — What memory remains unknown / Какой механизм памяти неизвестен</title>
+<desc id="description">What memory remains unknown. Какой механизм памяти неизвестен. Documented session and vector features do not choose a generic memory architecture.. Сессии и векторный поиск не определяют общую архитектуру памяти.. Scope: Public documentation observed 2026-12-27; O-112 indexed only; both observations proposed. Historical cutoff 2026-08-23; no historical availability or private implementation inferred. Candidate explanations U-07 remain unknown.. s: Session context / Контекст сессии; Public session description / Публичное описание сессий; INDIRECT_TRACE; VENDOR_PUBLIC; review status PROPOSED_SOURCE_CONTEXT; references O-112 · S-129 · evidence/observations.json. v: Vector retrieval / Векторный поиск; Embedding-based feature / Поиск по эмбеддингам; INDIRECT_TRACE; VENDOR_PUBLIC; review status PROPOSED_SOURCE_CONTEXT; references O-097 · S-112 · evidence/observations.json. u: Generic memory? / Общая память?; Private mechanism unknown / Закрытый механизм неизвестен; UNKNOWN; RESEARCH_SYNTHESIS; review status UNKNOWN_UNCHANGED; references C-016 · U-07 · reconstruction/UNKNOWNS.md · reconstruction/CLAIMS.json. a: Session only / Только сессия; Candidate mechanism / Возможный механизм; HYPOTHESIS; RESEARCH_SYNTHESIS; review status HYPOTHESIS_UNCHANGED; references U-07 · reconstruction/UNKNOWNS.md. b: Ontology memory / Память онтологии; Explicit application state / Явное состояние приложения; HYPOTHESIS; RESEARCH_SYNTHESIS; review status HYPOTHESIS_UNCHANGED; references U-07 · reconstruction/UNKNOWNS.md. c: Retrieval / hybrid / Поиск / гибрид; External or combined memory / Внешняя или смешанная память; HYPOTHESIS; RESEARCH_SYNTHESIS; review status HYPOTHESIS_UNCHANGED; references U-07 · reconstruction/UNKNOWNS.md. s → u: Does not settle / Не определяет; UNKNOWN; RESEARCH_SYNTHESIS; review status UNKNOWN_UNCHANGED; references O-112 · C-016 · U-07 · S-129. v → u: Does not settle / Не определяет; UNKNOWN; RESEARCH_SYNTHESIS; review status UNKNOWN_UNCHANGED; references O-097 · C-016 · U-07 · S-112. u → a: Possible / Возможно; HYPOTHESIS; RESEARCH_SYNTHESIS; review status HYPOTHESIS_UNCHANGED; references U-07. u → b: Possible / Возможно; HYPOTHESIS; RESEARCH_SYNTHESIS; review status HYPOTHESIS_UNCHANGED; references U-07. u → c: Possible / Возможно; HYPOTHESIS; RESEARCH_SYNTHESIS; review status HYPOTHESIS_UNCHANGED; references U-07. References: evidence/observations.json · reconstruction/CLAIMS.json · reconstruction/UNKNOWNS.md · O-112 · S-129 · O-097 · S-112 · C-016 · U-07 · S-075 · S-076</desc>
+<rect x="0" y="0" width="1200" height="3205" rx="14" fill="#f5f8fc"/>
+<rect x="40.00" y="30.00" width="6.00" height="37.00" rx="3" fill="#075c9f" stroke="none" stroke-width="1"/>
+<text x="60.00" y="54.00" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#075c9f" text-anchor="start">PALPATINE / ATLAS M01</text>
+<text x="1160.00" y="54.00" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="400" fill="#3f536a" text-anchor="end">2026-12-29</text>
+<text x="40.00" y="122.00" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="39" font-weight="700" fill="#14263a" text-anchor="start">What memory remains unknown</text>
+<text x="40.00" y="164.65" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="600" fill="#14263a" text-anchor="start">Какой механизм памяти неизвестен</text>
+<text x="40.00" y="198.45" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#075c9f" text-anchor="start">MEMORY</text>
+<line x1="40.00" y1="215.35" x2="1160.00" y2="215.35" stroke="#b7c8d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40.00" y="245.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#075c9f" text-anchor="start">RELATION MAP / КАРТА СВЯЗЕЙ</text>
+<rect x="40.00" y="267.35" width="1120.00" height="470.00" rx="12" fill="#ffffff" stroke="#b7c8d8" stroke-width="1"/>
+<line x1="642.30" y1="344.48" x2="921.03" y2="536.48" stroke="#596577" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="3 6"/>
+<path d="M916.55 539.46 L928.45 541.58 L922.22 531.22" fill="none" stroke="#596577" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="972.39" y1="430.85" x2="972.39" y2="530.85" stroke="#596577" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="3 6"/>
+<path d="M967.39 528.85 L972.39 539.85 L977.39 528.85" fill="none" stroke="#596577" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="897.44" y1="589.06" x2="685.67" y2="637.68" stroke="#9a4f09" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="9 5"/>
+<path d="M686.50 632.36 L676.90 639.69 L688.74 642.11" fill="none" stroke="#9a4f09" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="897.39" y1="571.85" x2="313.61" y2="571.85" stroke="#9a4f09" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="9 5"/>
+<path d="M315.61 566.85 L304.61 571.85 L315.61 576.85" fill="none" stroke="#9a4f09" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="897.44" y1="554.64" x2="313.28" y2="420.52" stroke="#9a4f09" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="9 5"/>
+<path d="M316.35 416.09 L304.51 418.51 L314.11 425.84" fill="none" stroke="#9a4f09" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="778.00" y1="453.74" x2="785.37" y2="443.03" stroke="#627991" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="785.37" cy="443.03" r="2" fill="#596577"/>
+<line x1="959.39" y1="485.35" x2="972.39" y2="485.35" stroke="#627991" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="972.39" cy="485.35" r="2" fill="#596577"/>
+<line x1="784.26" y1="601.71" x2="787.17" y2="614.38" stroke="#627991" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="787.17" cy="614.38" r="2" fill="#9a4f09"/>
+<line x1="601.00" y1="558.85" x2="601.00" y2="571.85" stroke="#627991" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="601.00" cy="571.85" r="2" fill="#9a4f09"/>
+<line x1="603.88" y1="473.90" x2="600.97" y2="486.57" stroke="#627991" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="2 2"/>
+<circle cx="600.97" cy="486.57" r="2" fill="#9a4f09"/>
+<rect x="725.70" y="441.74" width="104.59" height="24.00" rx="5" fill="#ffffff" stroke="#b7c8d8" stroke-width="0.8"/>
+<text x="778.00" y="457.74" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#596577" text-anchor="middle">E01 U/RS/V5</text>
+<rect x="907.09" y="473.35" width="104.59" height="24.00" rx="5" fill="#ffffff" stroke="#b7c8d8" stroke-width="0.8"/>
+<text x="959.39" y="489.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#596577" text-anchor="middle">E02 U/RS/V5</text>
+<rect x="731.97" y="589.71" width="104.59" height="24.00" rx="5" fill="#ffffff" stroke="#b7c8d8" stroke-width="0.8"/>
+<text x="784.26" y="605.71" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#9a4f09" text-anchor="middle">E03 H/RS/V4</text>
+<rect x="548.70" y="546.85" width="104.59" height="24.00" rx="5" fill="#ffffff" stroke="#b7c8d8" stroke-width="0.8"/>
+<text x="601.00" y="562.85" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#9a4f09" text-anchor="middle">E04 H/RS/V4</text>
+<rect x="551.59" y="461.90" width="104.59" height="24.00" rx="5" fill="#ffffff" stroke="#b7c8d8" stroke-width="0.8"/>
+<text x="603.88" y="477.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#9a4f09" text-anchor="middle">E05 H/RS/V4</text>
+<rect x="527.00" y="287.35" width="146.00" height="56.00" rx="8" fill="#e8eff6" stroke="#06766f" stroke-width="1.6"/>
+<text x="600.00" y="310.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#14263a" text-anchor="middle">s</text>
+<text x="600.00" y="332.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#06766f" text-anchor="middle">I  ·  VP  ·  V2</text>
+<rect x="899.39" y="372.85" width="146.00" height="56.00" rx="8" fill="#e8eff6" stroke="#06766f" stroke-width="1.6"/>
+<text x="972.39" y="395.85" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#14263a" text-anchor="middle">v</text>
+<text x="972.39" y="417.85" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#06766f" text-anchor="middle">I  ·  VP  ·  V2</text>
+<rect x="899.39" y="543.85" width="146.00" height="56.00" rx="8" fill="#e8eff6" stroke="#596577" stroke-width="1.6"/>
+<text x="972.39" y="566.85" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#14263a" text-anchor="middle">u</text>
+<text x="972.39" y="588.85" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#596577" text-anchor="middle">U  ·  RS  ·  V5</text>
+<rect x="527.00" y="629.35" width="146.00" height="56.00" rx="8" fill="#e8eff6" stroke="#9a4f09" stroke-width="1.6"/>
+<text x="600.00" y="652.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#14263a" text-anchor="middle">a</text>
+<text x="600.00" y="674.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#9a4f09" text-anchor="middle">H  ·  RS  ·  V4</text>
+<rect x="154.61" y="543.85" width="146.00" height="56.00" rx="8" fill="#e8eff6" stroke="#9a4f09" stroke-width="1.6"/>
+<text x="227.61" y="566.85" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#14263a" text-anchor="middle">b</text>
+<text x="227.61" y="588.85" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#9a4f09" text-anchor="middle">H  ·  RS  ·  V4</text>
+<rect x="154.61" y="372.85" width="146.00" height="56.00" rx="8" fill="#e8eff6" stroke="#9a4f09" stroke-width="1.6"/>
+<text x="227.61" y="395.85" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#14263a" text-anchor="middle">c</text>
+<text x="227.61" y="417.85" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#9a4f09" text-anchor="middle">H  ·  RS  ·  V4</text>
+<text x="56.00" y="723.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">ARROWS ARE DECLARED RELATIONS; CROSSINGS ARE NOT JUNCTIONS / ПЕРЕСЕЧЕНИЯ НЕ ЯВЛЯЮТСЯ УЗЛАМИ</text>
+<text x="40.00" y="771.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#075c9f" text-anchor="start">NODE REGISTER / УЗЛЫ</text>
+<rect x="40.00" y="785.35" width="553.00" height="209.80" rx="12" fill="#ffffff" stroke="#b7c8d8" stroke-width="1"/>
+<rect x="41.00" y="786.35" width="551.00" height="5.00" rx="2" fill="#06766f" stroke="none" stroke-width="1"/>
+<text x="60.00" y="817.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#06766f" text-anchor="start">I / INDIRECT TRACE     [VP]   S:V2</text>
+<text x="576.00" y="817.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#3f536a" text-anchor="end">s</text>
+<text x="60.00" y="858.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#14263a" text-anchor="start">Session context</text>
+<text x="60.00" y="891.75" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#14263a" text-anchor="start">Контекст сессии</text>
+<text x="60.00" y="921.40" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#3f536a" text-anchor="start">Public session description</text>
+<text x="60.00" y="949.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#3f536a" text-anchor="start">Публичное описание сессий</text>
+<text x="60.00" y="972.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#075c9f" text-anchor="start">REF / O-112 · S-129 · evidence/observations.json</text>
+<rect x="607.00" y="785.35" width="553.00" height="209.80" rx="12" fill="#ffffff" stroke="#b7c8d8" stroke-width="1"/>
+<rect x="608.00" y="786.35" width="551.00" height="5.00" rx="2" fill="#06766f" stroke="none" stroke-width="1"/>
+<text x="627.00" y="817.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#06766f" text-anchor="start">I / INDIRECT TRACE     [VP]   S:V2</text>
+<text x="1143.00" y="817.35" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#3f536a" text-anchor="end">v</text>
+<text x="627.00" y="858.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#14263a" text-anchor="start">Vector retrieval</text>
+<text x="627.00" y="891.75" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#14263a" text-anchor="start">Векторный поиск</text>
+<text x="627.00" y="921.40" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#3f536a" text-anchor="start">Embedding-based feature</text>
+<text x="627.00" y="949.35" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#3f536a" text-anchor="start">Поиск по эмбеддингам</text>
+<text x="627.00" y="972.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#075c9f" text-anchor="start">REF / O-097 · S-112 · evidence/observations.json</text>
+<rect x="40.00" y="1009.15" width="553.00" height="226.00" rx="12" fill="#ffffff" stroke="#b7c8d8" stroke-width="1"/>
+<rect x="41.00" y="1010.15" width="551.00" height="5.00" rx="2" fill="#596577" stroke="none" stroke-width="1"/>
+<text x="60.00" y="1041.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#596577" text-anchor="start">U / UNKNOWN     [RS]   S:V5</text>
+<text x="576.00" y="1041.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#3f536a" text-anchor="end">u</text>
+<text x="60.00" y="1082.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#14263a" text-anchor="start">Generic memory?</text>
+<text x="60.00" y="1115.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#14263a" text-anchor="start">Общая память?</text>
+<text x="60.00" y="1145.20" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#3f536a" text-anchor="start">Private mechanism unknown</text>
+<text x="60.00" y="1173.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#3f536a" text-anchor="start">Закрытый механизм неизвестен</text>
+<text x="60.00" y="1196.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#075c9f" text-anchor="start">REF / C-016 · U-07 · reconstruction/UNKNOWNS.md ·</text>
+<text x="60.00" y="1212.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#075c9f" text-anchor="start">reconstruction/CLAIMS.json</text>
+<rect x="607.00" y="1009.15" width="553.00" height="226.00" rx="12" fill="#ffffff" stroke="#b7c8d8" stroke-width="1"/>
+<rect x="608.00" y="1010.15" width="551.00" height="5.00" rx="2" fill="#9a4f09" stroke="none" stroke-width="1"/>
+<text x="627.00" y="1041.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#9a4f09" text-anchor="start">H / HYPOTHESIS     [RS]   S:V4</text>
+<text x="1143.00" y="1041.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#3f536a" text-anchor="end">a</text>
+<text x="627.00" y="1082.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#14263a" text-anchor="start">Session only</text>
+<text x="627.00" y="1115.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#14263a" text-anchor="start">Только сессия</text>
+<text x="627.00" y="1145.20" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#3f536a" text-anchor="start">Candidate mechanism</text>
+<text x="627.00" y="1173.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#3f536a" text-anchor="start">Возможный механизм</text>
+<text x="627.00" y="1196.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#075c9f" text-anchor="start">REF / U-07 · reconstruction/UNKNOWNS.md</text>
+<rect x="40.00" y="1249.15" width="553.00" height="209.80" rx="12" fill="#ffffff" stroke="#b7c8d8" stroke-width="1"/>
+<rect x="41.00" y="1250.15" width="551.00" height="5.00" rx="2" fill="#9a4f09" stroke="none" stroke-width="1"/>
+<text x="60.00" y="1281.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#9a4f09" text-anchor="start">H / HYPOTHESIS     [RS]   S:V4</text>
+<text x="576.00" y="1281.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#3f536a" text-anchor="end">b</text>
+<text x="60.00" y="1322.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#14263a" text-anchor="start">Ontology memory</text>
+<text x="60.00" y="1355.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#14263a" text-anchor="start">Память онтологии</text>
+<text x="60.00" y="1385.20" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#3f536a" text-anchor="start">Explicit application state</text>
+<text x="60.00" y="1413.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#3f536a" text-anchor="start">Явное состояние приложения</text>
+<text x="60.00" y="1436.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#075c9f" text-anchor="start">REF / U-07 · reconstruction/UNKNOWNS.md</text>
+<rect x="607.00" y="1249.15" width="553.00" height="209.80" rx="12" fill="#ffffff" stroke="#b7c8d8" stroke-width="1"/>
+<rect x="608.00" y="1250.15" width="551.00" height="5.00" rx="2" fill="#9a4f09" stroke="none" stroke-width="1"/>
+<text x="627.00" y="1281.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#9a4f09" text-anchor="start">H / HYPOTHESIS     [RS]   S:V4</text>
+<text x="1143.00" y="1281.15" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#3f536a" text-anchor="end">c</text>
+<text x="627.00" y="1322.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#14263a" text-anchor="start">Retrieval / hybrid</text>
+<text x="627.00" y="1355.55" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#14263a" text-anchor="start">Поиск / гибрид</text>
+<text x="627.00" y="1385.20" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#3f536a" text-anchor="start">External or combined memory</text>
+<text x="627.00" y="1413.15" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#3f536a" text-anchor="start">Внешняя или смешанная память</text>
+<text x="627.00" y="1436.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#075c9f" text-anchor="start">REF / U-07 · reconstruction/UNKNOWNS.md</text>
+<text x="40.00" y="1497.95" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#075c9f" text-anchor="start">DIRECTED RELATIONS / НАПРАВЛЕННЫЕ СВЯЗИ</text>
+<rect x="40.00" y="1511.90" width="1120.00" height="160.20" rx="10" fill="#ffffff" stroke="#b7c8d8" stroke-width="1"/>
+<rect x="58.00" y="1525.90" width="260.00" height="72.00" rx="7" fill="#e8eff6" stroke="none" stroke-width="1"/>
+<rect x="882.00" y="1525.90" width="260.00" height="72.00" rx="7" fill="#e8eff6" stroke="none" stroke-width="1"/>
+<text x="69.00" y="1547.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">s • Session context</text>
+<text x="69.00" y="1571.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Контекст сессии</text>
+<text x="893.00" y="1547.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">u • Generic memory?</text>
+<text x="893.00" y="1571.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Общая память?</text>
+<text x="341.00" y="1545.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">Does not settle</text>
+<text x="341.00" y="1568.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Не определяет</text>
+<line x1="341.00" y1="1583.90" x2="846.00" y2="1583.90" stroke="#596577" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="3 6"/>
+<path d="M846.00 1577.90 L859.00 1583.90 L846.00 1589.90" fill="none" stroke="#596577" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58.00" y="1629.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#3f536a" text-anchor="start">E01</text>
+<text x="125.00" y="1629.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#596577" text-anchor="start">U / UNKNOWN [RS] S:V5</text>
+<text x="58.00" y="1652.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#075c9f" text-anchor="start">REF / O-112 · C-016 · U-07 · S-129</text>
+<rect x="40.00" y="1684.10" width="1120.00" height="160.20" rx="10" fill="#ffffff" stroke="#b7c8d8" stroke-width="1"/>
+<rect x="58.00" y="1698.10" width="260.00" height="72.00" rx="7" fill="#e8eff6" stroke="none" stroke-width="1"/>
+<rect x="882.00" y="1698.10" width="260.00" height="72.00" rx="7" fill="#e8eff6" stroke="none" stroke-width="1"/>
+<text x="69.00" y="1720.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">v • Vector retrieval</text>
+<text x="69.00" y="1743.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Векторный поиск</text>
+<text x="893.00" y="1720.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">u • Generic memory?</text>
+<text x="893.00" y="1743.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Общая память?</text>
+<text x="341.00" y="1718.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">Does not settle</text>
+<text x="341.00" y="1740.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Не определяет</text>
+<line x1="341.00" y1="1756.10" x2="846.00" y2="1756.10" stroke="#596577" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="3 6"/>
+<path d="M846.00 1750.10 L859.00 1756.10 L846.00 1762.10" fill="none" stroke="#596577" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58.00" y="1802.10" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#3f536a" text-anchor="start">E02</text>
+<text x="125.00" y="1802.10" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#596577" text-anchor="start">U / UNKNOWN [RS] S:V5</text>
+<text x="58.00" y="1825.10" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#075c9f" text-anchor="start">REF / O-097 · C-016 · U-07 · S-112</text>
+<rect x="40.00" y="1856.30" width="1120.00" height="160.20" rx="10" fill="#ffffff" stroke="#b7c8d8" stroke-width="1"/>
+<rect x="58.00" y="1870.30" width="260.00" height="72.00" rx="7" fill="#e8eff6" stroke="none" stroke-width="1"/>
+<rect x="882.00" y="1870.30" width="260.00" height="72.00" rx="7" fill="#e8eff6" stroke="none" stroke-width="1"/>
+<text x="69.00" y="1892.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">u • Generic memory?</text>
+<text x="69.00" y="1915.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Общая память?</text>
+<text x="893.00" y="1892.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">a • Session only</text>
+<text x="893.00" y="1915.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Только сессия</text>
+<text x="341.00" y="1890.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">Possible</text>
+<text x="341.00" y="1912.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Возможно</text>
+<line x1="341.00" y1="1928.30" x2="846.00" y2="1928.30" stroke="#9a4f09" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 5"/>
+<path d="M846.00 1922.30 L859.00 1928.30 L846.00 1934.30" fill="none" stroke="#9a4f09" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58.00" y="1974.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#3f536a" text-anchor="start">E03</text>
+<text x="125.00" y="1974.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#9a4f09" text-anchor="start">H / HYPOTHESIS [RS] S:V4</text>
+<text x="58.00" y="1997.30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#075c9f" text-anchor="start">REF / U-07</text>
+<rect x="40.00" y="2028.50" width="1120.00" height="160.20" rx="10" fill="#ffffff" stroke="#b7c8d8" stroke-width="1"/>
+<rect x="58.00" y="2042.50" width="260.00" height="72.00" rx="7" fill="#e8eff6" stroke="none" stroke-width="1"/>
+<rect x="882.00" y="2042.50" width="260.00" height="72.00" rx="7" fill="#e8eff6" stroke="none" stroke-width="1"/>
+<text x="69.00" y="2064.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">u • Generic memory?</text>
+<text x="69.00" y="2088.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Общая память?</text>
+<text x="893.00" y="2064.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">b • Ontology memory</text>
+<text x="893.00" y="2088.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Память онтологии</text>
+<text x="341.00" y="2062.50" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">Possible</text>
+<text x="341.00" y="2085.10" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Возможно</text>
+<line x1="341.00" y1="2100.50" x2="846.00" y2="2100.50" stroke="#9a4f09" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 5"/>
+<path d="M846.00 2094.50 L859.00 2100.50 L846.00 2106.50" fill="none" stroke="#9a4f09" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58.00" y="2146.50" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#3f536a" text-anchor="start">E04</text>
+<text x="125.00" y="2146.50" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#9a4f09" text-anchor="start">H / HYPOTHESIS [RS] S:V4</text>
+<text x="58.00" y="2169.50" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#075c9f" text-anchor="start">REF / U-07</text>
+<rect x="40.00" y="2200.70" width="1120.00" height="160.20" rx="10" fill="#ffffff" stroke="#b7c8d8" stroke-width="1"/>
+<rect x="58.00" y="2214.70" width="260.00" height="72.00" rx="7" fill="#e8eff6" stroke="none" stroke-width="1"/>
+<rect x="882.00" y="2214.70" width="260.00" height="72.00" rx="7" fill="#e8eff6" stroke="none" stroke-width="1"/>
+<text x="69.00" y="2236.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">u • Generic memory?</text>
+<text x="69.00" y="2260.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Общая память?</text>
+<text x="893.00" y="2236.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">c • Retrieval / hybrid</text>
+<text x="893.00" y="2260.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Поиск / гибрид</text>
+<text x="341.00" y="2234.70" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#14263a" text-anchor="start">Possible</text>
+<text x="341.00" y="2257.30" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#3f536a" text-anchor="start">Возможно</text>
+<line x1="341.00" y1="2272.70" x2="846.00" y2="2272.70" stroke="#9a4f09" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 5"/>
+<path d="M846.00 2266.70 L859.00 2272.70 L846.00 2278.70" fill="none" stroke="#9a4f09" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58.00" y="2318.70" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#3f536a" text-anchor="start">E05</text>
+<text x="125.00" y="2318.70" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#9a4f09" text-anchor="start">H / HYPOTHESIS [RS] S:V4</text>
+<text x="58.00" y="2341.70" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="400" fill="#075c9f" text-anchor="start">REF / U-07</text>
+<line x1="40.00" y1="2378.90" x2="1160.00" y2="2378.90" stroke="#b7c8d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="40.00" y="2410.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#075c9f" text-anchor="start">EPISTEMIC CODE / ТИП ЗНАНИЯ</text>
+<rect x="40.00" y="2423.90" width="28.00" height="30.00" rx="5" fill="#e8eff6" stroke="#075c9f" stroke-width="1.3"/>
+<text x="54.00" y="2443.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#075c9f" text-anchor="middle">F</text>
+<text x="76.00" y="2436.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">FACT</text>
+<text x="76.00" y="2455.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">ФАКТ</text>
+<rect x="264.00" y="2423.90" width="28.00" height="30.00" rx="5" fill="#e8eff6" stroke="#06766f" stroke-width="1.3"/>
+<text x="278.00" y="2443.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#06766f" text-anchor="middle">I</text>
+<text x="300.00" y="2436.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">INDIRECT TRACE</text>
+<text x="300.00" y="2455.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">КОСВЕННЫЙ СЛЕД</text>
+<rect x="488.00" y="2423.90" width="28.00" height="30.00" rx="5" fill="#e8eff6" stroke="#735290" stroke-width="1.3"/>
+<text x="502.00" y="2443.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#735290" text-anchor="middle">R</text>
+<text x="524.00" y="2436.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">RECONSTRUCTION</text>
+<text x="524.00" y="2455.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">РЕКОНСТРУКЦИЯ</text>
+<rect x="712.00" y="2423.90" width="28.00" height="30.00" rx="5" fill="#e8eff6" stroke="#9a4f09" stroke-width="1.3"/>
+<text x="726.00" y="2443.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#9a4f09" text-anchor="middle">H</text>
+<text x="748.00" y="2436.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">HYPOTHESIS</text>
+<text x="748.00" y="2455.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">ГИПОТЕЗА</text>
+<rect x="936.00" y="2423.90" width="28.00" height="30.00" rx="5" fill="#e8eff6" stroke="#596577" stroke-width="1.3"/>
+<text x="950.00" y="2443.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#596577" text-anchor="middle">U</text>
+<text x="972.00" y="2436.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">UNKNOWN</text>
+<text x="972.00" y="2455.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">НЕИЗВЕСТНО</text>
+<text x="40.00" y="2500.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#075c9f" text-anchor="start">ORIGIN CODE / ПРОИСХОЖДЕНИЕ</text>
+<rect x="40.00" y="2514.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="60.00" y="2534.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">PS</text>
+<text x="90.00" y="2527.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">PUBLIC SOURCE</text>
+<text x="90.00" y="2546.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">ПУБЛИЧНЫЙ ИСТОЧНИК</text>
+<rect x="413.33" y="2514.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="433.33" y="2534.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">VP</text>
+<text x="463.33" y="2527.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">VENDOR PUBLIC</text>
+<text x="463.33" y="2546.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">ПУБЛ. МАТЕРИАЛ ВЕНДОРА</text>
+<rect x="786.67" y="2514.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="806.67" y="2534.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">RS</text>
+<text x="836.67" y="2527.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">RESEARCH SYNTHESIS</text>
+<text x="836.67" y="2546.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">СИНТЕЗ ИССЛЕДОВАНИЯ</text>
+<rect x="40.00" y="2564.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="60.00" y="2584.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">OD</text>
+<text x="90.00" y="2577.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">OWN DESIGN</text>
+<text x="90.00" y="2596.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">СОБСТВЕННЫЙ ПРОЕКТ</text>
+<rect x="413.33" y="2564.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="433.33" y="2584.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">MR</text>
+<text x="463.33" y="2577.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">MODEL RESULT</text>
+<text x="463.33" y="2596.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">РЕЗУЛЬТАТ МОДЕЛИ</text>
+<rect x="786.67" y="2564.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="806.67" y="2584.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">EX</text>
+<text x="836.67" y="2577.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">ILLUSTRATIVE</text>
+<text x="836.67" y="2596.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">ИЛЛЮСТРАТИВНЫЙ ПРИМЕР</text>
+<text x="40.00" y="2639.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#075c9f" text-anchor="start">REVIEW STATUS / СТАТУС ПРОВЕРКИ</text>
+<rect x="40.00" y="2653.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="60.00" y="2673.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">V1</text>
+<text x="90.00" y="2666.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">REVIEWED PUBLIC CONTRACT</text>
+<text x="90.00" y="2685.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">ПРОВЕРЕННЫЙ ПУБЛИЧНЫЙ КОНТРАКТ</text>
+<rect x="600.00" y="2653.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="620.00" y="2673.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">V2</text>
+<text x="650.00" y="2666.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">PROPOSED SOURCE CONTEXT</text>
+<text x="650.00" y="2685.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">ПРЕДЛОЖЕННЫЙ КОНТЕКСТ ИСТОЧНИКА</text>
+<rect x="40.00" y="2703.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="60.00" y="2723.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">V3</text>
+<text x="90.00" y="2716.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">MIXED CONTEXT</text>
+<text x="90.00" y="2735.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">СМЕШАННЫЙ КОНТЕКСТ</text>
+<rect x="600.00" y="2703.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="620.00" y="2723.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">V4</text>
+<text x="650.00" y="2716.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">HYPOTHESIS UNCHANGED</text>
+<text x="650.00" y="2735.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">ГИПОТЕЗА БЕЗ ИЗМЕНЕНИЙ</text>
+<rect x="40.00" y="2753.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="60.00" y="2773.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">V5</text>
+<text x="90.00" y="2766.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">UNKNOWN UNCHANGED</text>
+<text x="90.00" y="2785.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">НЕИЗВЕСТНОЕ БЕЗ ИЗМЕНЕНИЙ</text>
+<rect x="600.00" y="2753.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="620.00" y="2773.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">V6</text>
+<text x="650.00" y="2766.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">OWN DESIGN ONLY</text>
+<text x="650.00" y="2785.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">ТОЛЬКО СОБСТВЕННЫЙ ПРОЕКТ</text>
+<rect x="40.00" y="2803.90" width="40.00" height="30.00" rx="5" fill="#e8eff6" stroke="#b7c8d8" stroke-width="1"/>
+<text x="60.00" y="2823.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="middle">V7</text>
+<text x="90.00" y="2816.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#14263a" text-anchor="start">MODEL RESULT BOUNDED</text>
+<text x="90.00" y="2835.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#3f536a" text-anchor="start">ОГРАНИЧЕННЫЙ РЕЗУЛЬТАТ МОДЕЛИ</text>
+<rect x="40.00" y="2855.90" width="1120.00" height="4.00" rx="2" fill="#075c9f" stroke="none" stroke-width="1"/>
+<text x="40.00" y="2891.90" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="700" fill="#075c9f" text-anchor="start">READING / ВЫВОД</text>
+<text x="40.00" y="2925.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="600" fill="#14263a" text-anchor="start">Documented session and vector features do not choose a generic memory architecture.</text>
+<text x="40.00" y="2956.90" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="600" fill="#14263a" text-anchor="start">Сессии и векторный поиск не определяют общую архитектуру памяти.</text>
+<text x="40.00" y="2992.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#075c9f" text-anchor="start">SCOPE / ГРАНИЦЫ</text>
+<text x="40.00" y="3017.45" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#3f536a" text-anchor="start">Public documentation observed 2026-12-27; O-112 indexed only; both observations proposed. Historical cutoff 2026-08-23;</text>
+<text x="40.00" y="3039.05" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#3f536a" text-anchor="start">no historical availability or private implementation inferred. Candidate explanations U-07 remain unknown.</text>
+<text x="40.00" y="3070.65" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#075c9f" text-anchor="start">REFERENCES / ССЫЛКИ</text>
+<text x="40.00" y="3092.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="400" fill="#3f536a" text-anchor="start">evidence/observations.json · reconstruction/CLAIMS.json · reconstruction/UNKNOWNS.md · O-112 · S-129 · O-097 · S-112 · C-016 · U-07 ·</text>
+<text x="40.00" y="3110.10" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="400" fill="#3f536a" text-anchor="start">S-075 · S-076</text>
+<line x1="40.00" y1="3142.65" x2="1160.00" y2="3142.65" stroke="#b7c8d8" stroke-width="1" stroke-linecap="round"/>
+<text x="40.00" y="3176.65" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="400" fill="#3f536a" text-anchor="start">INDEPENDENT RESEARCH  ·  НЕЗАВИСИМОЕ ИССЛЕДОВАНИЕ</text>
+<text x="1160.00" y="3176.65" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#3f536a" text-anchor="end">M01</text>
+</svg>

@@ -2,7 +2,7 @@
 
 > **Public-reader boundary:** [Bounded model figure](ATLAS.md#12--bounded-models) and [current reproduction notes](../research/REPRODUCTION.md). The results below are independent finite experiments and are not observations, benchmarks or verification of Palantir's production implementation. Any historical anchors of the private investigation are not independently accessible in this public release.
 
-This is a finite-model research record. Every count below is taken from [Replay 016](../research/unified-core-replay-016.json), at the pinned model revision `9eb2736afe8ad72a76f4206e6efcd89dacb731ee`. The 17 model sources and their original hashes remain unchanged.
+This is a finite-model research record. Every count below is taken from [Replay 016](../research/unified-core-replay-016.json), with a historical revision unavailable for independent public verification. The result payload is preserved; the current public replay and exact model hashes are the reproducible anchors. The 17 model sources and their original hashes remain unchanged.
 
 ## Grounded knowledge
 

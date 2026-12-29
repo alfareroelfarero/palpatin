@@ -1,0 +1,335 @@
+{
+  "figures": [
+    {
+      "id": "D04",
+      "category": "data",
+      "title_en": "Projection rebuild and freshness",
+      "title_ru": "Перестройка и свежесть проекции",
+      "takeaway_en": "A derived view cannot redefine canonical history; validate replacement before serving it.",
+      "takeaway_ru": "Проекция не переопределяет каноническую историю; замена требует проверки.",
+      "scope": "Own-design logical rebuild/cutover contract, not production Funnel topology or universal atomic swap. C-009 and U-02 remain hypotheses/unknown respectively; public O-087 context is proposed and 2026-12-27 snapshot.",
+      "refs": [
+        "architecture/data/materialization-query-plane.md",
+        "architecture/data/state-consistency.md",
+        "reconstruction/CLAIMS.json",
+        "reconstruction/UNKNOWNS.md",
+        "O-087",
+        "S-101",
+        "C-009",
+        "U-02"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "c",
+          "label_en": "Canonical state",
+          "label_ru": "Канонич. состояние",
+          "detail_en": "Versioned owner state",
+          "detail_ru": "Версии состояния владельца",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/state-consistency.md",
+            "architecture/data/materialization-query-plane.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/state-consistency.md",
+              "path": "architecture/data/state-consistency.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "architecture/data/materialization-query-plane.md",
+              "path": "architecture/data/materialization-query-plane.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "p",
+          "label_en": "Serving view",
+          "label_ru": "Текущая проекция",
+          "detail_en": "Declared checkpoint",
+          "detail_ru": "Указанная контрольная точка",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/materialization-query-plane.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/materialization-query-plane.md",
+              "path": "architecture/data/materialization-query-plane.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "label_en": "Replacement view",
+          "label_ru": "Новая проекция",
+          "detail_en": "Rebuild from canonical input",
+          "detail_ru": "Перестройка из канона",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/materialization-query-plane.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/materialization-query-plane.md",
+              "path": "architecture/data/materialization-query-plane.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "v",
+          "label_en": "Validate",
+          "label_ru": "Проверка",
+          "detail_en": "Compare with recomputation",
+          "detail_ru": "Сравнение с полным расчётом",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/materialization-query-plane.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/materialization-query-plane.md",
+              "path": "architecture/data/materialization-query-plane.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "r",
+          "label_en": "Serve or retain",
+          "label_ru": "Выдать или сохранить",
+          "detail_en": "Do not corrupt serving view",
+          "detail_ru": "Не повреждать текущую",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/materialization-query-plane.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/materialization-query-plane.md",
+              "path": "architecture/data/materialization-query-plane.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "u",
+          "label_en": "Funnel recovery?",
+          "label_ru": "Восстановление Funnel?",
+          "detail_en": "U-02 private flow unknown",
+          "detail_ru": "U-02 механизм неизвестен",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-02",
+            "C-009",
+            "reconstruction/UNKNOWNS.md",
+            "reconstruction/CLAIMS.json"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-02",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-02 — Funnel crash consistency",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "C-009",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/8",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "reconstruction/CLAIMS.json",
+              "path": "reconstruction/CLAIMS.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "c",
+          "to": "p",
+          "label_en": "Derive",
+          "label_ru": "Получить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/materialization-query-plane.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/materialization-query-plane.md",
+              "path": "architecture/data/materialization-query-plane.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "c",
+          "to": "b",
+          "label_en": "Rebuild",
+          "label_ru": "Перестроить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/materialization-query-plane.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/materialization-query-plane.md",
+              "path": "architecture/data/materialization-query-plane.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "b",
+          "to": "v",
+          "label_en": "Compare",
+          "label_ru": "Сравнить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/materialization-query-plane.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/materialization-query-plane.md",
+              "path": "architecture/data/materialization-query-plane.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "v",
+          "to": "r",
+          "label_en": "If verified",
+          "label_ru": "Если проверено",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/materialization-query-plane.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/materialization-query-plane.md",
+              "path": "architecture/data/materialization-query-plane.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "p",
+          "to": "r",
+          "label_en": "Retain on failure",
+          "label_ru": "При сбое сохранить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "architecture/data/materialization-query-plane.md"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "architecture/data/materialization-query-plane.md",
+              "path": "architecture/data/materialization-query-plane.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "architecture/data/materialization-query-plane.md",
+          "path": "architecture/data/materialization-query-plane.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "architecture/data/state-consistency.md",
+          "path": "architecture/data/state-consistency.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/CLAIMS.json",
+          "path": "reconstruction/CLAIMS.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "reconstruction/UNKNOWNS.md",
+          "path": "reconstruction/UNKNOWNS.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-087",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/86",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-101",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-101",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/100",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "C-009",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/8",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "U-02",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-02 — Funnel crash consistency",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/D04.svg",
+      "svg_dark": "atlas_light_dark/D04-dark.svg",
+      "editable_source": "atlas_sources/D04.json",
+      "alt_en": "D04. Projection rebuild and freshness. A derived view cannot redefine canonical history; validate replacement before serving it. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "D04. Перестройка и свежесть проекции. Проекция не переопределяет каноническую историю; замена требует проверки. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

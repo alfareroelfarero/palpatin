@@ -1,0 +1,645 @@
+{
+  "figures": [
+    {
+      "id": "A01",
+      "category": "agent",
+      "title_en": "From intent to conclusion",
+      "title_ru": "От намерения до вывода",
+      "takeaway_en": "This fictional lifecycle separates proposal, review, mock receipt and knowledge; none is a real-world action.",
+      "takeaway_ru": "Условный цикл различает предложение, согласование, макетное поступление и знание; реальных действий нет.",
+      "scope": "OWN_DESIGN / ILLUSTRATIVE SYNTHETIC ONLY: local CARTON-DEMO, logical roles, not vendor services; no real supplier, model invocation or external effects.",
+      "refs": [
+        "docs/agent-lifecycle/agent_lifecycle.md",
+        "docs/agent-lifecycle/agent_sequence.mmd",
+        "T01",
+        "T02",
+        "docs/reader-paths/scenario_trace.json",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "docs/agent-lifecycle/agent_states.json",
+        "T16",
+        "T17",
+        "T18",
+        "docs/agent-lifecycle/executable_subset.json"
+      ],
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "intent",
+          "label_en": "Intent + access",
+          "label_ru": "Запрос и доступ",
+          "detail_en": "T01–T02 • scope first",
+          "detail_ru": "T01–T02 • сначала доступ",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T01",
+            "T02",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T01",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/0",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T02",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/1",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "data",
+          "label_en": "Validated context",
+          "label_ru": "Проверенный контекст",
+          "detail_en": "T03–T09 • versions + query",
+          "detail_ru": "T03–T09 • версии и запрос",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T03",
+            "T04",
+            "T05",
+            "T06",
+            "T07",
+            "T08",
+            "T09",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T03",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/2",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T04",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/3",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T05",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/4",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T06",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/5",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T07",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/6",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T08",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/7",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T09",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/8",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "label_en": "Forecast + options",
+          "label_ru": "Прогноз и варианты",
+          "detail_en": "T10–T13 • proposal only",
+          "detail_ru": "T10–T13 • лишь предложение",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T10",
+            "T11",
+            "T12",
+            "T13",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T10",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/9",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T11",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/10",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T12",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/11",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T13",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/12",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "review",
+          "label_en": "Separate review",
+          "label_ru": "Отдельное согласование",
+          "detail_en": "T14–T15 • mock intent only",
+          "detail_ru": "T14–T15 • условное намерение",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T14",
+            "T15",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T14",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/13",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T15",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/14",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "receipt",
+          "label_en": "Receipt + check",
+          "label_ru": "Поступление и оценка",
+          "detail_en": "T16–T17 • confirm or stop",
+          "detail_ru": "T16–T17 • проверить или стоп",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T16",
+            "T17",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T17",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/16",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "knowledge",
+          "label_en": "Scoped conclusion",
+          "label_ru": "Условный вывод",
+          "detail_en": "T18 • local branch only",
+          "detail_ru": "T18 • лишь локальная ветка",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T18",
+            "docs/agent-lifecycle/executable_subset.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T18",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/17",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/executable_subset.json",
+              "path": "docs/agent-lifecycle/executable_subset.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "intent",
+          "to": "data",
+          "label_en": "permitted",
+          "label_ru": "разрешено",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T02",
+            "T03",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T02",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/1",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T03",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/2",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "data",
+          "to": "plan",
+          "label_en": "valid input",
+          "label_ru": "вход проверен",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T09",
+            "T10",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T09",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/8",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T10",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/9",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "plan",
+          "to": "review",
+          "label_en": "propose",
+          "label_ru": "предложить",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T13",
+            "T14",
+            "docs/reader-paths/scenario_trace.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T13",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/12",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T14",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/13",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "review",
+          "to": "receipt",
+          "label_en": "mock only",
+          "label_ru": "лишь макет",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T15",
+            "T16",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T15",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/14",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "from": "receipt",
+          "to": "knowledge",
+          "label_en": "if matched",
+          "label_ru": "если совпало",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "OWN_DESIGN",
+          "refs": [
+            "T17",
+            "T18",
+            "docs/agent-lifecycle/agent_states.json"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T17",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/16",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T18",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/17",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_states.json",
+              "path": "docs/agent-lifecycle/agent_states.json",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "reference_locators": [
+        {
+          "ref": "docs/agent-lifecycle/agent_lifecycle.md",
+          "path": "docs/agent-lifecycle/agent_lifecycle.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "docs/agent-lifecycle/agent_sequence.mmd",
+          "path": "docs/agent-lifecycle/agent_sequence.mmd",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T01",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/0",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T02",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/1",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_trace.json",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T03",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/2",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T04",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/3",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T05",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/4",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T06",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/5",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T07",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/6",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T08",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/7",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T09",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/8",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T10",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/9",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T11",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/10",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T12",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/11",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T13",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/12",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T14",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/13",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T15",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/14",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/agent-lifecycle/agent_states.json",
+          "path": "docs/agent-lifecycle/agent_states.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T16",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/15",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T17",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/16",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T18",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/17",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/agent-lifecycle/executable_subset.json",
+          "path": "docs/agent-lifecycle/executable_subset.json",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/A01.svg",
+      "svg_dark": "atlas_light_dark/A01-dark.svg",
+      "editable_source": "atlas_sources/A01.json",
+      "alt_en": "A01. From intent to conclusion. This fictional lifecycle separates proposal, review, mock receipt and knowledge; none is a real-world action. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "A01. От намерения до вывода. Условный цикл различает предложение, согласование, макетное поступление и знание; реальных действий нет. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

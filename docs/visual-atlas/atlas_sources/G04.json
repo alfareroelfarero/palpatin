@@ -1,0 +1,287 @@
+{
+  "figures": [
+    {
+      "id": "G04",
+      "category": "general",
+      "title_en": "Four views of one synthetic case",
+      "title_ru": "Четыре представления одного примера",
+      "takeaway_en": "One fixture connects four analytical views without assuming a shared physical store.",
+      "takeaway_ru": "Один набор входов связывает четыре представления, не утверждая наличие общего физического хранилища.",
+      "scope": "Independent reference-design interpretation of C-002 and fictional CARTON-DEMO; no canonical admission, live platform or private implementation.",
+      "refs": [
+        "docs/reader-paths/scenario_fixtures.json",
+        "docs/reader-paths/scenario_trace.json",
+        "C-002",
+        "reconstruction/system/reference_design_boundary.md",
+        "T02",
+        "T06",
+        "T04",
+        "T07",
+        "T14",
+        "T16",
+        "T18",
+        "docs/agent-lifecycle/agent_lifecycle.md"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "resources",
+          "label_en": "Resource view",
+          "label_ru": "Ресурсное представление",
+          "detail_en": "RES-INPUTS, RES-CALC, RES-TRACE; three distinct roles.",
+          "detail_ru": "RES-INPUTS, RES-CALC, RES-TRACE; три отдельные роли.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T02",
+            "docs/reader-paths/scenario_fixtures.json",
+            "C-002"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T02",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/1",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "C-002",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/1",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            }
+          ]
+        },
+        {
+          "id": "operation",
+          "label_en": "Operational view",
+          "label_ru": "Операционное представление",
+          "detail_en": "Stock, delayed order, demand assumption and mock branch.",
+          "detail_ru": "Остаток, задержанный заказ, спрос и условная ветвь.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T06",
+            "docs/reader-paths/scenario_fixtures.json",
+            "C-002"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T06",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/5",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_fixtures.json",
+              "path": "docs/reader-paths/scenario_fixtures.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "C-002",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/1",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            }
+          ]
+        },
+        {
+          "id": "dependency",
+          "label_en": "Dependency view",
+          "label_ru": "Зависимости",
+          "detail_en": "F-003 supersedes F-002; preserve versions and source scope.",
+          "detail_ru": "F-003 заменяет F-002; сохранять версии и границы.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T04",
+            "T07",
+            "docs/reader-paths/scenario_trace.json",
+            "C-002"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T04",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/3",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T07",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/6",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/reader-paths/scenario_trace.json",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "C-002",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/1",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            }
+          ]
+        },
+        {
+          "id": "execution",
+          "label_en": "Execution view",
+          "label_ru": "Исполнение",
+          "detail_en": "Review, mock receipt, conditional result; no production writes.",
+          "detail_ru": "Согласование, условное поступление, условный итог.",
+          "epistemic": "LOGICAL_RECONSTRUCTION",
+          "origin": "ILLUSTRATIVE",
+          "refs": [
+            "T14",
+            "T16",
+            "T18",
+            "docs/agent-lifecycle/agent_lifecycle.md",
+            "C-002"
+          ],
+          "review_status": "OWN_DESIGN_ONLY",
+          "reference_locators": [
+            {
+              "ref": "T14",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/13",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T16",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/15",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "T18",
+              "path": "docs/reader-paths/scenario_trace.json",
+              "json_pointer": "/steps/17",
+              "kind": "steps",
+              "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+            },
+            {
+              "ref": "docs/agent-lifecycle/agent_lifecycle.md",
+              "path": "docs/agent-lifecycle/agent_lifecycle.md",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "C-002",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/1",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "docs/reader-paths/scenario_fixtures.json",
+          "path": "docs/reader-paths/scenario_fixtures.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "docs/reader-paths/scenario_trace.json",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "C-002",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/1",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "reconstruction/system/reference_design_boundary.md",
+          "path": "reconstruction/system/reference_design_boundary.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "T02",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/1",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T06",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/5",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T04",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/3",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T07",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/6",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T14",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/13",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T16",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/15",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "T18",
+          "path": "docs/reader-paths/scenario_trace.json",
+          "json_pointer": "/steps/17",
+          "kind": "steps",
+          "record_status": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+        },
+        {
+          "ref": "docs/agent-lifecycle/agent_lifecycle.md",
+          "path": "docs/agent-lifecycle/agent_lifecycle.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/G04.svg",
+      "svg_dark": "atlas_light_dark/G04-dark.svg",
+      "editable_source": "atlas_sources/G04.json",
+      "alt_en": "G04. Four views of one synthetic case. One fixture connects four analytical views without assuming a shared physical store. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "G04. Четыре представления одного примера. Один набор входов связывает четыре представления, не утверждая наличие общего физического хранилища. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

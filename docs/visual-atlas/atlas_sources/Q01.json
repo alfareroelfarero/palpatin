@@ -1,0 +1,139 @@
+{
+  "figures": [
+    {
+      "id": "Q01",
+      "category": "mathematics",
+      "title_en": "Warm support after retraction",
+      "title_ru": "Ложная поддержка после удаления",
+      "takeaway_en": "Unsupported warm fixed points appear in a finite domain. Rates are nonmonotone as node count varies; cold grounding has no mismatch.",
+      "takeaway_ru": "Ложная поддержка возникает в конечных моделях. Доли немонотонны; пересчёт с нуля совпал с оракулом.",
+      "scope": "Finite loop-free directed positive-unary rule graphs with fixed rules/eligibility; all single eligible seed removals at n=2,3,4; denominator = retractions, not sources, incidents or independent observations. Own model check 2026-12-29, not real system failure rate.",
+      "refs": [
+        "research/formal-audit/supplemental/lead_cycle_characterization.json",
+        "research/formal-audit/theorem_assumptions.md",
+        "research/formal-audit/counterexamples.md",
+        "research/unified-core-epistemic-model.mjs"
+      ],
+      "kind": "bars",
+      "nodes": [
+        {
+          "id": "two",
+          "label_en": "2 literals",
+          "label_ru": "2 литерала",
+          "detail_en": "2 unsupported / 16 retractions",
+          "detail_ru": "2 ложных / 16 удалений",
+          "epistemic": "FACT",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "research/formal-audit/supplemental/lead_cycle_characterization.json",
+            "research/formal-audit/theorem_assumptions.md"
+          ],
+          "value": 2,
+          "denominator": 16,
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "research/formal-audit/supplemental/lead_cycle_characterization.json",
+              "path": "research/formal-audit/supplemental/lead_cycle_characterization.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "research/formal-audit/theorem_assumptions.md",
+              "path": "research/formal-audit/theorem_assumptions.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "three",
+          "label_en": "3 literals",
+          "label_ru": "3 литерала",
+          "detail_en": "129 unsupported / 768 retractions",
+          "detail_ru": "129 ложных / 768 удалений",
+          "epistemic": "FACT",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "research/formal-audit/supplemental/lead_cycle_characterization.json",
+            "research/formal-audit/theorem_assumptions.md"
+          ],
+          "value": 129,
+          "denominator": 768,
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "research/formal-audit/supplemental/lead_cycle_characterization.json",
+              "path": "research/formal-audit/supplemental/lead_cycle_characterization.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "research/formal-audit/theorem_assumptions.md",
+              "path": "research/formal-audit/theorem_assumptions.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "four",
+          "label_en": "4 literals",
+          "label_ru": "4 литерала",
+          "detail_en": "17,668 unsupported / 131,072 retractions",
+          "detail_ru": "17 668 ложных / 131 072 удаления",
+          "epistemic": "FACT",
+          "origin": "MODEL_RESULT",
+          "refs": [
+            "research/formal-audit/supplemental/lead_cycle_characterization.json",
+            "research/formal-audit/theorem_assumptions.md"
+          ],
+          "value": 17668,
+          "denominator": 131072,
+          "review_status": "MODEL_RESULT_BOUNDED",
+          "reference_locators": [
+            {
+              "ref": "research/formal-audit/supplemental/lead_cycle_characterization.json",
+              "path": "research/formal-audit/supplemental/lead_cycle_characterization.json",
+              "kind": "repository_artifact"
+            },
+            {
+              "ref": "research/formal-audit/theorem_assumptions.md",
+              "path": "research/formal-audit/theorem_assumptions.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "research/formal-audit/supplemental/lead_cycle_characterization.json",
+          "path": "research/formal-audit/supplemental/lead_cycle_characterization.json",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "research/formal-audit/theorem_assumptions.md",
+          "path": "research/formal-audit/theorem_assumptions.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "research/formal-audit/counterexamples.md",
+          "path": "research/formal-audit/counterexamples.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "research/unified-core-epistemic-model.mjs",
+          "path": "research/unified-core-epistemic-model.mjs",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/Q01.svg",
+      "svg_dark": "atlas_light_dark/Q01-dark.svg",
+      "editable_source": "atlas_sources/Q01.json",
+      "alt_en": "Q01. Warm support after retraction. Unsupported warm fixed points appear in a finite domain. Rates are nonmonotone as node count varies; cold grounding has no mismatch. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "Q01. Ложная поддержка после удаления. Ложная поддержка возникает в конечных моделях. Доли немонотонны; пересчёт с нуля совпал с оракулом. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}

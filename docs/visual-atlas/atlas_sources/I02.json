@@ -1,0 +1,291 @@
+{
+  "figures": [
+    {
+      "id": "I02",
+      "category": "infrastructure",
+      "title_en": "Public tools are not runtime topology",
+      "title_ru": "Публичные инструменты не равны топологии",
+      "takeaway_en": "Pinned libraries and live API documentation identify interfaces, not an installed vendor dependency graph.",
+      "takeaway_ru": "Закреплённые версии библиотек и актуальная документация API описывают интерфейсы, а не граф внутренних зависимостей.",
+      "scope": "Civillian public transport and development tooling only. O-095, O-110, O-111 remain proposed records; no connected instance or deployment adoption inferred.",
+      "refs": [
+        "O-110",
+        "S-127",
+        "reconstruction/system/component_catalog.md",
+        "O-111",
+        "S-128",
+        "O-095",
+        "S-110",
+        "U-08",
+        "C-012",
+        "C-014",
+        "reconstruction/UNKNOWNS.md"
+      ],
+      "kind": "grid",
+      "nodes": [
+        {
+          "id": "conjure",
+          "label_en": "Conjure",
+          "label_ru": "Conjure",
+          "detail_en": "Published API definition and generators",
+          "detail_ru": "Публичное описание API и генераторы",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-110",
+            "S-127",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-110",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/109",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-127",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-127",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/126",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "PUBLIC_CONNECTOR",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "dialogue",
+          "label_en": "Dialogue",
+          "label_ru": "Dialogue",
+          "detail_en": "Published HTTP RPC client library",
+          "detail_ru": "Публичная клиентская библиотека HTTP RPC",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-111",
+            "S-128",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-111",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/110",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-128",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-128",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/127",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "PUBLIC_CONNECTOR",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "socket",
+          "label_en": "Subscription contract",
+          "label_ru": "Контракт подписки",
+          "detail_en": "Requests, acknowledgments, updates",
+          "detail_ru": "Запросы, подтверждения, изменения",
+          "epistemic": "INDIRECT_TRACE",
+          "origin": "VENDOR_PUBLIC",
+          "refs": [
+            "O-095",
+            "S-110",
+            "reconstruction/system/component_catalog.md"
+          ],
+          "review_status": "PROPOSED_SOURCE_CONTEXT",
+          "reference_locators": [
+            {
+              "ref": "O-095",
+              "path": "evidence/observations.json",
+              "json_pointer": "/observations/94",
+              "kind": "observations",
+              "record_status": "PROPOSED_SOURCE_OBSERVATION",
+              "source_id": "S-110",
+              "review_scope": "PROPOSED_SOURCE_CONTEXT"
+            },
+            {
+              "ref": "S-110",
+              "path": "evidence/source-index.json",
+              "json_pointer": "/sources/109",
+              "kind": "sources",
+              "record_status": "READ_RELEVANT",
+              "access_depth": "SOURCE_READ",
+              "review_scope": "CONTEXT_ONLY"
+            },
+            {
+              "ref": "reconstruction/system/component_catalog.md",
+              "path": "reconstruction/system/component_catalog.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        },
+        {
+          "id": "runtime",
+          "label_en": "Runtime adoption",
+          "label_ru": "Внедрение в runtime",
+          "detail_en": "No verified concrete dependency",
+          "detail_ru": "Конкретная зависимость не установлена",
+          "epistemic": "UNKNOWN",
+          "origin": "RESEARCH_SYNTHESIS",
+          "refs": [
+            "U-08",
+            "C-012",
+            "C-014",
+            "reconstruction/UNKNOWNS.md"
+          ],
+          "review_status": "UNKNOWN_UNCHANGED",
+          "reference_locators": [
+            {
+              "ref": "U-08",
+              "path": "reconstruction/UNKNOWNS.md",
+              "heading": "U-08 — Internal event topology",
+              "kind": "unknown",
+              "record_status": "UNKNOWN"
+            },
+            {
+              "ref": "C-012",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/11",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "C-014",
+              "path": "reconstruction/CLAIMS.json",
+              "json_pointer": "/claims/13",
+              "kind": "claims",
+              "record_status": "HYPOTHESIS"
+            },
+            {
+              "ref": "reconstruction/UNKNOWNS.md",
+              "path": "reconstruction/UNKNOWNS.md",
+              "kind": "repository_artifact"
+            }
+          ]
+        }
+      ],
+      "edges": [],
+      "reference_locators": [
+        {
+          "ref": "O-110",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/109",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-127",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-127",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/126",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "PUBLIC_CONNECTOR",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "reconstruction/system/component_catalog.md",
+          "path": "reconstruction/system/component_catalog.md",
+          "kind": "repository_artifact"
+        },
+        {
+          "ref": "O-111",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/110",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-128",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-128",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/127",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "PUBLIC_CONNECTOR",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "O-095",
+          "path": "evidence/observations.json",
+          "json_pointer": "/observations/94",
+          "kind": "observations",
+          "record_status": "PROPOSED_SOURCE_OBSERVATION",
+          "source_id": "S-110",
+          "review_scope": "PROPOSED_SOURCE_CONTEXT"
+        },
+        {
+          "ref": "S-110",
+          "path": "evidence/source-index.json",
+          "json_pointer": "/sources/109",
+          "kind": "sources",
+          "record_status": "READ_RELEVANT",
+          "access_depth": "SOURCE_READ",
+          "review_scope": "CONTEXT_ONLY"
+        },
+        {
+          "ref": "U-08",
+          "path": "reconstruction/UNKNOWNS.md",
+          "heading": "U-08 — Internal event topology",
+          "kind": "unknown",
+          "record_status": "UNKNOWN"
+        },
+        {
+          "ref": "C-012",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/11",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "C-014",
+          "path": "reconstruction/CLAIMS.json",
+          "json_pointer": "/claims/13",
+          "kind": "claims",
+          "record_status": "HYPOTHESIS"
+        },
+        {
+          "ref": "reconstruction/UNKNOWNS.md",
+          "path": "reconstruction/UNKNOWNS.md",
+          "kind": "repository_artifact"
+        }
+      ],
+      "created_date": "2026-12-29",
+      "historical_cutoff": "2026-08-23",
+      "source_review_date": "2026-12-27",
+      "svg_light": "atlas_light_dark/I02.svg",
+      "svg_dark": "atlas_light_dark/I02-dark.svg",
+      "editable_source": "atlas_sources/I02.json",
+      "alt_en": "I02. Public tools are not runtime topology. Pinned libraries and live API documentation identify interfaces, not an installed vendor dependency graph. Text labels encode knowledge kind, origin and review status.",
+      "alt_ru": "I02. Публичные инструменты не равны топологии. Закреплённые версии библиотек и актуальная документация API описывают интерфейсы, а не граф внутренних зависимостей. Тип знания, происхождение и статус проверки указаны текстом.",
+      "png_fallback": "PNG fallback generated separately in report archive; SVG is the repository-native portable image.",
+      "equivalence": "Scope is illustrative/documentary, not production topology or a commercial deployment."
+    }
+  ]
+}
