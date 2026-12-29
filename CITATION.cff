@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please include the exact commit and the identifier of the relation, observation or model you used."
+title: "PALPATINE — Independent architecture research on Palantir Foundry, AIP and Apollo"
+authors:
+  - name: "alfareroelfarero"
+version: "2.1"
+date-released: "2026-12-30"
+repository-code: "https://github.com/alfareroelfarero/palpatin"
+keywords:
+  - architecture
+  - agent systems
+  - reproducible research

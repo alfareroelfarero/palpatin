@@ -1,6 +1,19 @@
 # Внесение изменений в PALPATINE
 
-> **Public research first:** PALPATINE is an investigation, not a planned product or a Palantir implementation. For an evidence correction, cite a public primary source with locator/date/scope, identify the O/C/U ID, distinguish observation from inference, and disclose competing explanations. Do not publish private materials or credentials. The inherited rules below apply only to changes in the independent reference design. [Methodology](methodology/README.md) · [Public atlas](docs/ATLAS.md).
+## Correct a finding / Исправить вывод
+
+Use only public sources. Include the Git commit, the affected identifier and a precise source location. Separate what the document says from your explanation. For a model discrepancy, attach the command, versions, input, expected result and actual result after removing sensitive information.
+
+Используйте открытые источники. Для исправления укажите коммит, номер записи, раздел источника и дату обращения. Отделите наблюдение от своего объяснения и перечислите альтернативы. Для расхождения в расчёте приведите команду, версии, входные данные, ожидаемый и фактический результат без конфиденциальных сведений.
+
+| Change / Изменение | Check / Проверка |
+|---|---|
+| I08, O-003 or another record / Связь или наблюдение | [Trace the record / Проверить основание](docs/atlas-v2/relations.md) · [Method / Методика](methodology/PROTOCOL.md) |
+| Model / Модель | [Reproduce / Повторить](docs/atlas-v2/review.md) |
+| README | [Edit both languages / Обновить обе версии](docs/editorial/readme_content.json) · [Verify / Проверить](docs/repo-engineering/README.md) |
+| Sensitive material / Чувствительные данные | [Private reporting / Порядок сообщения](SECURITY.md) |
+
+The formal requirements below apply to the independent reference design. Следующие требования относятся к изменениям авторской архитектуры.
 
 <!-- PALPATINE-DIRECT-PASSPORT -->
 ## Паспорт governance-документа

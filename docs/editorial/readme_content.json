@@ -20,10 +20,10 @@
   "blocks": [
     {
       "id": "B01",
-      "heading_en": "How does an AI agent know what actually happened?",
-      "heading_ru": "Как ИИ-агент узнаёт, что произошло на самом деле?",
-      "en": "**PALPATINE is an independent architectural study of Palantir Foundry, AIP and Apollo.** We mapped {{components}} capabilities and {{interfaces}} relationships from public material. The map distinguishes documented interfaces from plausible connections and open questions.\n\nOur own design follows a decision across ten stages. **An approved plan can still have an unknown outcome.** If a tool acts but its reply is lost, the caller needs evidence before recording success or trying again. The diagram shows where that decision belongs.\n\nThe full design is a specification. The repository includes {{models}} executable mathematical models and a local simulator.",
-      "ru": "**PALPATINE — независимое исследование архитектуры Palantir Foundry, AIP и Apollo.** По открытым материалам мы составили карту из {{components}} функций и {{interfaces}} связей. Для каждой связи указано, что описано в документации, где мы предлагаем объяснение и какие вопросы остаются открытыми.\n\nВ собственной архитектуре мы проследили решение через десять этапов. **Даже у одобренного действия результат может остаться неизвестным.** Если инструмент выполнил команду, а ответ потерялся, агенту нужны основания и для записи об успехе, и для повторной попытки. На схеме видно, где принимается это решение.\n\nПолная архитектура описана в спецификации. Запустить можно {{models}} математических моделей и локальный симулятор.",
+      "heading_en": "How Foundry, AIP and Apollo fit together",
+      "heading_ru": "Как связаны Foundry, AIP и Apollo",
+      "en": "**PALPATINE** is an independent study of Palantir’s public architecture. Foundry connects records to objects and actions. AIP lets an assistant call configured tools. Apollo manages software delivery.\n\nWe mapped **{{components}} capabilities and {{interfaces}} relationships** and built {{models}} finite models to test our own design. One experiment shows how an agent can keep a conclusion in memory after its only source disappears.\n\n**Where does the assistant get its context?** The documentation explains tool configuration. It leaves open how a particular query result reaches the assistant.",
+      "ru": "**PALPATINE** — независимое исследование архитектуры Palantir по открытой документации. Foundry связывает записи с объектами и действиями. AIP позволяет ассистенту вызывать настроенные инструменты. Apollo управляет поставкой ПО.\n\nМы нанесли на карту **{{components}} функций и {{interfaces}} связей** и построили {{models}} конечных моделей для проверки собственных решений. Один из экспериментов показал, как агент может сохранить в памяти вывод после исчезновения его единственного источника.\n\n**Откуда ассистент берёт контекст?** Документация объясняет, как настроить инструменты. Каким путём конкретный результат запроса попадает к ассистенту, остаётся открытым вопросом.",
       "links": [
         {
           "path": "docs/atlas-v2/comparison.md",
@@ -47,7 +47,9 @@
         "F13-25"
       ],
       "alias_en": "palpatine--architecture-research",
-      "alias_ru": "palpatine--исследование-архитектуры"
+      "alias_ru": "palpatine--исследование-архитектуры",
+      "previous_en": "how-does-an-ai-agent-know-what-actually-happened",
+      "previous_ru": "как-ии-агент-узнаёт-что-произошло-на-самом-деле"
     },
     {
       "id": "B02",
@@ -77,10 +79,10 @@
     },
     {
       "id": "B03",
-      "heading_en": "What the Palantir documentation establishes",
-      "heading_ru": "Что известно из документации Palantir",
-      "en": "Foundry connects datasets to business objects and actions. AIP lets an assistant use configured tools. Apollo manages software delivery on a separate path. The map shows how these capabilities **could** fit together.\n\nFollow the second row from right to left. **I08** links an object query to the assistant. That route is a hypothesis. **I10** links the assistant to a configured tool. The documentation describes that interface. Knowing how the tool is called leaves the source of its context open.\n\nThe catalogue distinguishes **18 documented relationships, 12 hypotheses, 5 illustrations and one unknown**. That last link, I22, concerns the handoff between release workflows and Apollo. A single underlying transaction remains unestablished.",
-      "ru": "Foundry связывает наборы данных с объектами и действиями. AIP позволяет ассистенту вызывать настроенные инструменты. Apollo управляет поставкой ПО отдельно. Карта показывает один из возможных способов соединить эти функции.\n\nЧитайте второй ряд справа налево. Стрелка **I08** показывает, как результат запроса к объектам мог бы попасть в контекст ассистента. Это гипотеза. **I10** идёт от ассистента к настроенному инструменту. Этот интерфейс описан в документации. Описание вызова инструмента оставляет открытым вопрос об источнике контекста.\n\nВ каталоге **18 описанных связей, 12 гипотез, 5 иллюстраций и одна неизвестная связь**. Последняя, I22, касается передачи управления между процессом выпуска и Apollo. Неизвестно, образуют ли они единую транзакцию.",
+      "heading_en": "How to read the map",
+      "heading_ru": "Как читать карту",
+      "en": "**I08 is a hypothesis.** Object query results could supply the assistant’s context. **I10 is a description.** The assistant can use a configured tool. Both cite O-003 (reviewed) and O-063 (pending). Only the second relationship follows from the documented tool configuration.\n\n| Relationship | Total | At least one observation reviewed | All pending |\n|---|---:|---:|---:|\n| Description | 18 | 6 | 12 |\n| Hypothesis | 12 | 7 | 5 |\n| Illustration | 5 | 2 | 3 |\n| Unknown | 1 | 1 | 0 |\n\nA review can establish background alone. For instance, **I22** remains open because the Apollo documentation leaves a direct interface between the release workflow and Hub–Spoke unverified.",
+      "ru": "**I08 — гипотеза.** Результат запроса к объектам мог бы попасть в контекст ассистента. **I10 — описание.** Ассистент может вызвать настроенный инструмент. Обе связи ссылаются на O-003 (сверено) и O-063 (ожидает проверки). Проверенное наблюдение описывает настройку инструментов и оставляет путь данных открытым.\n\n| Статус связи | Всего | Сверено хотя бы одно наблюдение | Все ожидают проверки |\n|---|---:|---:|---:|\n| Описание | 18 | 6 | 12 |\n| Гипотеза | 12 | 7 | 5 |\n| Иллюстрация | 5 | 2 | 3 |\n| Неизвестно | 1 | 1 | 0 |\n\nПроверенное наблюдение иногда даёт только контекст. Так, для **I22** документация Apollo оставляет открытым вопрос, есть ли прямой интерфейс между процессом выпуска ПО и системой Hub–Spoke.",
       "links": [
         {
           "path": "reconstruction/system/component_catalog.md",
@@ -109,7 +111,9 @@
         "F13-09"
       ],
       "alias_en": "what-system-are-we-studying",
-      "alias_ru": "какую-систему-мы-изучаем"
+      "alias_ru": "какую-систему-мы-изучаем",
+      "previous_en": "what-the-palantir-documentation-establishes",
+      "previous_ru": "что-известно-из-документации-palantir"
     },
     {
       "id": "B04",
@@ -140,8 +144,8 @@
       "id": "B05",
       "heading_en": "Architecture",
       "heading_ru": "Архитектура",
-      "en": "Five logical blocks share responsibility for a decision in our design. **Interface** receives the question. **Knowledge** supplies a versioned view of an order. **Intelligence** compares possible actions. **Execution** records the intent and checks the receipt. **Control** enforces permissions and audit rules throughout.\n\nAn external model can suggest a schedule. It cannot grant itself permission or change an order directly. The full platform, including the proposed V0 advisory service, remains unimplemented.",
-      "ru": "В нашей архитектуре за решение отвечают пять логических блоков. **Интерфейс** принимает вопрос. Блок **знаний** передаёт нужную версию заказа. **Интеллект** сравнивает возможные действия. **Исполнение** фиксирует намерение и проверяет подтверждение. **Контроль** следит за правами и ведением журнала на всех этапах.\n\nВнешняя модель может предложить график. У неё нет права выдать себе разрешение или напрямую изменить заказ. Полная платформа и рекомендательный сервис V0 пока существуют только в проекте.",
+      "en": "**What should an agent do if a tool acts but its reply never arrives?** In our independent design, permission to act and evidence of an outcome are separate. Before retrying, the agent checks the status of the original operation. If the outcome stays unknown, it stops and keeps success out of memory.\n\nThe ten stages below span five responsibilities. The interface receives a request, the knowledge layer retrieves a versioned record, the planner compares options and the execution layer checks the receipt. Access controls and an audit trail apply throughout. The complete architecture and V0 advisory service are specifications. You can run the local simulator and {{models}} finite models.",
+      "ru": "**Что делать агенту, если инструмент выполнил команду, а ответ потерялся?** В нашей архитектуре разрешение на действие и подтверждение результата фиксируются отдельно. Перед повторной попыткой агент запрашивает статус первой операции. Если исход неизвестен, агент останавливается и не записывает успех в память.\n\nДесять этапов на схеме распределены между пятью блоками. Интерфейс принимает задачу, блок знаний находит нужную версию записи, планировщик сравнивает варианты, а блок исполнения проверяет подтверждение. Контроль прав и ведение журнала охватывают весь процесс. Полная архитектура и рекомендательный сервис V0 описаны в спецификациях. Запустить можно локальный симулятор и {{models}} конечных моделей.",
       "links": [
         {
           "path": "ARCHITECTURE.md",
@@ -553,9 +557,9 @@
           "ru": "Код демо"
         },
         {
-          "path": "docs/exhibition/index.html",
-          "en": "Offline HTML",
-          "ru": "Офлайн-версия HTML"
+          "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+          "en": "Expected outcomes",
+          "ru": "Ожидаемые результаты"
         }
       ],
       "fact_ids": [
@@ -577,6 +581,11 @@
       "en": "PALPATINE is independent of Palantir Technologies. To cite this work, use **alfareroelfarero, PALPATINE**, the Git commit you consulted and a link to the relevant artifact. The repository has no assigned open-source license. The manuscript has no assigned DOI or confirmed independent peer review.",
       "ru": "PALPATINE — независимый проект без аффилиации с Palantir Technologies. Для цитирования укажите **alfareroelfarero, PALPATINE**, идентификатор изученного коммита и ссылку на конкретный материал. Открытая лицензия не назначена. У рукописи нет DOI и подтверждённого независимого рецензирования.",
       "links": [
+        {
+          "path": "CITATION.cff",
+          "en": "Citation metadata",
+          "ru": "Данные для цитирования"
+        },
         {
           "path": "RELEASE.md",
           "en": "Edition",

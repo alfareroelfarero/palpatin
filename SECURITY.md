@@ -1,6 +1,14 @@
 # Политика безопасности PALPATINE
 
-> **Public research scope:** no deployable target system or access to Palantir infrastructure is included. The implementation-oriented controls below apply solely to the independent reference architecture. Report research publication/privacy errors privately to the repository owner. Do not probe a third-party system on the basis of any model.
+## Reporting / Как сообщить о проблеме
+
+For exposed private data or a flaw in a repository tool, contact the owner privately through a verified channel. An official private reporting address has not been designated. If no private channel is available, request a contact without including sensitive details. Never paste credentials, personal data or exploit details into a public issue.
+
+Если обнаружены персональные данные или ошибка в утилите, свяжитесь с владельцем по проверенному личному каналу. Специальный адрес для таких сообщений пока не указан. Если личной связи нет, запросите способ связи без раскрытия подробностей. Не публикуйте ключи, персональные данные или детали эксплуатации.
+
+For an ordinary research correction, see [Contributing](CONTRIBUTING.md). This repository contains research files and local simulations. Do not probe third-party systems.
+
+Для обычных исправлений исследования используйте [правила внесения изменений](CONTRIBUTING.md). Приведённые ниже требования описывают проект будущей системы. Их выполнение в промышленной среде не проверялось.
 
 <!-- PALPATINE-DIRECT-PASSPORT -->
 ## Паспорт security-документа

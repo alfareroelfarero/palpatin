@@ -1,6 +1,10 @@
 # Индекс архитектуры PALPATINE
 
-> **Research scope / Граница исследования:** this index is the independent PALPATINE reference design. Its implementation-ready terminology refers to that proposed design only, not to Palantir or a deliverable product. For the public investigation begin with [the visual atlas](../docs/ATLAS.md), [reconstruction](../reconstruction/README.md) and [repository map](../docs/REPOSITORY_MAP.md).
+[Design overview](../ARCHITECTURE.md) · [Ten stages](../docs/atlas-v2/walk.md) · [Public reconstruction](../reconstruction/README.md)
+
+Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries](core/trust-boundaries.md) and [memory](data/execution-procedural-memory.md). These specifications describe PALPATINE’s proposed architecture.
+
+Для первого знакомства проследите [десять этапов решения](../docs/atlas-v2/walk.ru.md). Чтобы отделить проектные решения от сведений о Palantir, откройте [карту источников](../docs/atlas-v2/relations.ru.md).
 
 <!-- PALPATINE-DIRECT-PASSPORT -->
 ## Паспорт документа

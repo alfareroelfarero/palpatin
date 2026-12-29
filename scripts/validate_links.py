@@ -250,7 +250,7 @@ class Audit:
             for l in self.read_md(p).links:
                 s=l.target
                 if s.startswith('#') or s in ('README.md','README.ru.md'):continue
-                s=s.replace('docs/atlas-v2/cycle-ru','docs/atlas-v2/cycle').replace('docs/atlas-v2/decision-map-ru','docs/atlas-v2/decision-map').replace('docs/atlas-v2/walk.ru.md','docs/atlas-v2/walk.md').replace('docs/atlas-v2/gallery.ru.md','docs/atlas-v2/gallery.md')
+                s=s.replace('docs/atlas-v2/interfaces-ru','docs/atlas-v2/interfaces').replace('docs/atlas-v2/relations.ru.md','docs/atlas-v2/relations.md').replace('docs/atlas-v2/cycle-ru','docs/atlas-v2/cycle').replace('docs/atlas-v2/decision-map-ru','docs/atlas-v2/decision-map').replace('docs/atlas-v2/walk.ru.md','docs/atlas-v2/walk.md').replace('docs/atlas-v2/gallery.ru.md','docs/atlas-v2/gallery.md')
                 s=re.sub(r'^(docs/editorial/figures/(?:architecture|decision|evidence|receipts))-ru(?=-dark\.svg$|\.svg$)',r'\1',s)
                 s=re.sub(r'^(docs/editorial/architecture/(?:public-flow|public-landscape|reference-design|interface-index))-ru(?=-dark\.svg$|\.svg$)',r'\1',s)
                 a.add(re.sub(r'(cover|map|retraction)-ru(?=-dark|\.svg)',r'\1',s))

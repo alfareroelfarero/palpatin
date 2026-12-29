@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1 — 2026-12-30 — Evidence guide
+
+- Trace all 36 relationships to their observations in English and Russian. Show review coverage separately from relationship type.
+- Add a deterministic check for the new diagrams and tables, citation metadata, directory guides and updated verification instructions. Preserve the model results and original evidence classifications.
+
 ## 2.0 — 2026-12-29 — Architecture atlas
 
 - Lead with the research map, a ten-stage independent design and three reproducible findings. Add bilingual decision paths, 17 experiment entries, architectural comparisons and a second implementation of three finite checks. Preserve the prior simulator, evidence registers and model sources.

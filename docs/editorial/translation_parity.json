@@ -288,8 +288,8 @@
   "blocks": [
     {
       "id": "B01",
-      "heading_en": "How does an AI agent know what actually happened?",
-      "heading_ru": "Как ИИ-агент узнаёт, что произошло на самом деле?",
+      "heading_en": "How Foundry, AIP and Apollo fit together",
+      "heading_ru": "Как связаны Foundry, AIP и Apollo",
       "metric_ids": {
         "components": 1,
         "interfaces": 1,
@@ -337,12 +337,14 @@
     },
     {
       "id": "B03",
-      "heading_en": "What the Palantir documentation establishes",
-      "heading_ru": "Что известно из документации Palantir",
+      "heading_en": "How to read the map",
+      "heading_ru": "Как читать карту",
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {
         "I08": 1,
         "I10": 1,
+        "O-003": 1,
+        "O-063": 1,
         "I22": 1
       },
       "shared_link_targets": [
@@ -392,7 +394,9 @@
       "id": "B05",
       "heading_en": "Architecture",
       "heading_ru": "Архитектура",
-      "metric_ids": {},
+      "metric_ids": {
+        "models": 1
+      },
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "ARCHITECTURE.md",
@@ -707,7 +711,7 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "scripts/quickstart.py",
-        "docs/exhibition/index.html"
+        "docs/agent-lifecycle/scenario_tests/acceptance_result.json"
       ],
       "scientific_fact_ids": [
         "F13-14",
@@ -729,6 +733,7 @@
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
+        "CITATION.cff",
         "RELEASE.md",
         "docs/READING_GUIDE.md",
         "docs/GLOSSARY.md",

@@ -1,5 +1,12 @@
 # How to read PALPATINE / Руководство читателя
 
+| Question | Вопрос |
+|---|---|
+| [Where do public descriptions end?](atlas-v2/relations.md) | [Где заканчиваются сведения из документации?](atlas-v2/relations.ru.md) |
+| [Who authorizes a change?](atlas-v2/walk.md) | [Кто разрешает изменение?](atlas-v2/walk.ru.md#разрешение) |
+| [Can a conclusion survive the loss of its source?](atlas-v2/gallery.md#epistemic) | [Может ли вывод пережить свой источник?](atlas-v2/gallery.ru.md#epistemic) |
+| [How do I repeat the tests?](repo-engineering/README.md) | [Как повторить проверки?](repo-engineering/README.md) |
+
 An independent investigation of Palantir's public descriptions of Foundry, AIP and Apollo, with a bounded reconstruction and a separate reference design. It does not reveal the vendor's private implementation.
 
 Независимое исследование публичных описаний Foundry, AIP и Apollo компании Palantir, ограниченная реконструкция и отдельная авторская референсная архитектура. Закрытая реализация компании не установлена.

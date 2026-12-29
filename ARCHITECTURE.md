@@ -1,8 +1,12 @@
 # Архитектура PALPATINE — эталонная модель
 
-> **Reader navigation:** [Visual reconstruction atlas](docs/ATLAS.md) · [Reading guide](docs/READING_GUIDE.md) · [Public evidence](evidence/README.md). The following normative design is the third, independent formal-design layer; it must never be treated as evidence of Palantir's implementation.
+**Independent design** · [Follow a decision](docs/atlas-v2/walk.md) · [Model results](docs/atlas-v2/gallery.md) · [Public evidence](docs/atlas-v2/relations.md)
 
-> **Граница исследовательской редакции 1.0 (2026-12-27).** Ниже сохранена нормативная архитектура независимой абстрактной системы PALPATINE из предыдущего релиза. Её статусы implementation-ready, контракты и обязательства относятся исключительно к этой эталонной модели, а не к скрытой реализации Palantir и не к плану создания продукта. Канонический результат расследования находится в [reconstruction/README.md](reconstruction/README.md); правила свидетельств — в [methodology/README.md](methodology/README.md). Исторический текст ниже не меняется по существу.
+**Авторская архитектура** · [Пройти путь решения](docs/atlas-v2/walk.ru.md) · [Проверить модели](docs/atlas-v2/gallery.ru.md) · [Сверить источники](docs/atlas-v2/relations.ru.md)
+
+A planner proposes an action. A separate check authorizes a particular request. The executor records intent and checks the outcome before the system updates memory. The [local simulator](docs/agent-lifecycle/executable_subset.json) demonstrates a subset of these rules.
+
+Планировщик предлагает действие. Отдельная проверка разрешает конкретный запрос. Исполнитель фиксирует намерение и проверяет результат до обновления памяти. Полный текст ниже задаёт требования к модели PALPATINE. Сведения о Palantir собраны в [реконструкции](reconstruction/README.md).
 
 <!-- PALPATINE-DIRECT-PASSPORT -->
 ## Паспорт документа

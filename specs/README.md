@@ -1,6 +1,10 @@
 # Канонические контракты PALPATINE
 
-> **Scope:** these formal contracts describe the independently proposed PALPATINE model. They are not extracted schemas or authenticated APIs of Palantir. For the public investigation and epistemic statuses see [the atlas](../docs/ATLAS.md) and [claim register](../reconstruction/CLAIMS.json).
+[Design](../ARCHITECTURE.md) · [Walkthrough](../docs/atlas-v2/walk.md) · [Executable subset](../docs/agent-lifecycle/executable_subset.json)
+
+These contracts define the proposed PALPATINE system. To see which rules the simulator actually runs, compare [tool contracts](../docs/agent-lifecycle/tool_contracts.json) with [recorded cases](../docs/agent-lifecycle/scenario_tests/acceptance_result.json).
+
+Контракты описывают авторскую модель PALPATINE. Чтобы понять, какие правила выполняются в симуляторе, сопоставьте [путь решения](../docs/atlas-v2/walk.ru.md) с [результатами прогонов](../docs/agent-lifecycle/scenario_tests/acceptance_result.json). Сведения о публичных интерфейсах Palantir собраны [отдельно](../docs/atlas-v2/relations.ru.md).
 
 <!-- PALPATINE-DIRECT-PASSPORT -->
 ## Паспорт каталога

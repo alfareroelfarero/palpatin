@@ -22,7 +22,7 @@ def check_walkthrough():
   assert "node research/unified-core-epistemic-model.mjs" in page.splitlines()
   lines=run('scripts/quickstart.py','--lang',lang).splitlines()
   assert '\n'.join(lines[2:4]) in page
-  assert page.index("docs/atlas-v2/decision-map") < page.index("docs/editorial/architecture/public-flow") < page.index("python3 scripts/quickstart.py")
+  assert page.index("docs/atlas-v2/interfaces") < page.index("docs/editorial/architecture/public-flow") < page.index("docs/atlas-v2/decision-map") < page.index("python3 scripts/quickstart.py")
  for fault in ('deny_review','lost_receipt','abort_after_commit'):
   assert all(f'python3 {simulator} --fault {fault}' in page for page in published)
   case=next(x for x in cases if x['fault']=={fault:True})

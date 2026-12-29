@@ -96,9 +96,11 @@ def render(root,c):
   localized=tr('', '.ru')
   walk=f'docs/atlas-v2/walk{localized}.md'
   gallery=f'docs/atlas-v2/gallery{localized}.md'
+  guide=f'docs/atlas-v2/relations{localized}.md'
+  nav.append(f'<a href="{guide}">'+tr('36 relationships','36 связей')+'</a>')
   nav.append(f'<a href="{walk}">'+tr('Explore decisions','Пройти путь решения')+'</a>')
   nav.append(f'<a href="{gallery}">'+tr('17 models','17 моделей')+'</a>')
-  for i,label in [(3,tr('Palantir map','Карта Palantir')),(18,tr('Findings','Результаты')),(19,tr('Run demo','Запуск')),(2,tr('Evidence','Источники'))]:
+  for i,label in [(18,tr('Findings','Результаты')),(19,tr('Run demo','Запуск')),(2,tr('Evidence','Источники'))]:
    nav.append(f'<a href="#{anchor(blocks[i-1][heading])}">{label}</a>')
   add('<p align="center">\n  '+' · '.join(nav)+'\n</p>')
   def section(i,level=2):
@@ -106,22 +108,31 @@ def render(root,c):
    ids=[row['id'].lower()]
    if 'alias_'+lang in row:
     ids.append(row['alias_'+lang])
+   if 'previous_'+lang in row:
+    ids.append(row['previous_'+lang])
    anchors='\n'.join(f'<a id="{a}"></a>' for a in ids)
    return f'{anchors}\n\n{"#"*level} {row[heading]}\n\n'+subst(row[lang],m).strip()
   def linked(i,level=2):
    return section(i,level)+'\n\n'+links(i)
 
   add(section(1,1))
+  example='docs/atlas-v2/interfaces'+tr('','-ru')
+  alt=tr('Object query to AIP assistant is hypothetical. Configured tool use is described. Both cite O-003 and O-063.',
+         'Передача данных ассистенту AIP — гипотеза. Вызов инструмента описан. Обе связи ссылаются на O-003 и O-063.')
+  add(f'<a href="{guide}"><picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{example}-dark.svg">\n  <img src="{example}.svg" width="100%" alt="{alt}">\n</picture></a>')
+  add('**['+tr('Trace all 36 relationships to sources','Проследить все 36 связей до источников')+']('+guide+')** · '+links(1))
+  add(section(3))
+  add('[O-003](docs/EVIDENCE_MAP.md#o-003) · [O-063](docs/EVIDENCE_MAP.md#o-063) · [Apollo](docs/EVIDENCE_MAP.md#o-004)')
+  add(fold(tr('Trace a possible route from data to actions. Read the second row right to left.',
+              'От данных до действия. Второй ряд схемы читайте справа налево.'),
+           figure('public-flow','Possible public route. Apollo delivery is separate.','Возможный путь по публичным интерфейсам. Поставка через Apollo показана отдельно.')+'\n\n'+links(3)))
+  add(fold(tr('Explore all capabilities and relationships','Посмотреть все функции и связи'),figure('public-landscape','All 28 capabilities grouped by function.','Все 28 функций по группам.')+'\n\n'+figure('interface-index','The 36 relationships with identifiers, status and payload.','Все 36 связей с идентификаторами, статусом и данными.')))
+  add(section(5))
   main_map='docs/atlas-v2/decision-map'+tr('','-ru')
   alt=tr('Read data and object context, plan, authorize, execute, verify the receipt and evaluate before updating memory. If unresolved, stop.',
          'Запрос, данные, онтология, контекст, план, разрешение, исполнение, проверка, оценка и память. При неизвестном результате процесс останавливается.')
   add(f'<a href="{walk}"><picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{main_map}-dark.svg">\n  <img src="{main_map}.svg" width="100%" alt="{alt}">\n</picture></a>')
   add('['+tr('Explore the ten stages and choose an outcome','Пройти десять этапов и выбрать исход')+']('+walk+') · '+links(1))
-  add(section(3))
-  add(figure('public-flow','A possible path from data ingestion through object queries to tools and actions. Apollo delivery is separate.','Возможный путь от загрузки данных через запросы к инструментам и действиям. Поставка ПО через Apollo показана отдельно.'))
-  add(links(3))
-  add(fold(tr('Explore all capabilities and relationships','Посмотреть все функции и связи'),figure('public-landscape','All 28 capabilities grouped by function.','Все 28 функций по группам.')+'\n\n'+figure('interface-index','The 36 relationships with identifiers, status and payload.','Все 36 связей с идентификаторами, статусом и данными.')))
-  add(section(5))
   add(fold(tr('Five logical blocks and their responsibilities','Пять блоков и границы ответственности'),figure('reference-design','Control spans interface, knowledge, intelligence and execution. Only verified outcomes feed back into knowledge.','Контроль охватывает интерфейс, знания, интеллект и исполнение. Для обратной связи требуется проверка результата.')))
   add(links(5))
   add(fold(tr('Seven design decisions, from memory to permissions','Семь аспектов архитектуры от памяти до полномочий'),'\n\n'.join(linked(i,3) for i in range(7,14))))
@@ -147,8 +158,8 @@ def render(root,c):
   label=tr('unmet','дефицит')
   rows=[f"{name.upper():5} | h72: {val('stock_'+name+'_h72'):>3} | h96: {val('stock_'+name+'_h96'):>3} | {label}: {val('unmet_'+name)}" for name in ('wait','split')]
   add(code('\n'.join(rows),'text'))
-  add(tr('The two result rows show stock at hours 72 and 96 and cumulative unmet demand. For an interactive walkthrough, open `docs/exhibition/index.html` locally.',
-         'Две строки результата показывают остаток на 72-м и 96-м часах и накопленный дефицит. Чтобы пройти сценарий в браузере, откройте локальный файл `docs/exhibition/index.html`.'))
+  add(tr('The two result rows show stock at hours 72 and 96 and cumulative unmet demand.',
+         'В двух строках показаны остатки на 72-м и 96-м часах и накопленный дефицит.'))
   add(links(19))
   add(section(4,3))
   add(fold(tr('Compare inventory over time','Сравнить запас по часам'),figure('decision','WAIT runs out at hour 72. SPLIT has 480 sheets left at that point.','На 72-м часу у WAIT пустой склад, а у SPLIT остаётся 480 листов.')+'\n\n'+links(4)))
@@ -164,10 +175,11 @@ def render(root,c):
 
   add(linked(2))
   add(linked(16,3))
-  add(fold(tr('Reviewed observations, open questions and the EWTAR comparison','Проверенные наблюдения, открытые вопросы и сравнение EWTAR'),'\n\n'.join(linked(i,3) for i in (15,17,14))+'\n\n'+figure('evidence','Public evidence and independent models answer different questions.','Публичные источники и собственные модели отвечают на разные вопросы.')))
+  add(linked(14,3))
+  add(fold(tr('Reviewed observations and open questions','Проверенные наблюдения и открытые вопросы'),'\n\n'.join(linked(i,3) for i in (15,17))+'\n\n'+figure('evidence','Public evidence and independent models answer different questions.','Публичные источники и собственные модели отвечают на разные вопросы.')))
   # Keep the original maintenance plate accessible without mixing it into CARTON-DEMO.
   prior='docs/plates/map'+tr('','-ru')
-  add(tr('Earlier maintenance example','Архивная схема обслуживания')+f' · [{tr("Light","Светлая")}]({prior}.svg) · [{tr("Dark","Тёмная")}]({prior}-dark.svg)')
+  add(fold(tr('Earlier maintenance example','Архивная схема обслуживания'),f'[{tr("Light","Светлая")}]({prior}.svg) · [{tr("Dark","Тёмная")}]({prior}-dark.svg)'))
   add(linked(20))
   out='\n\n'.join(sections)+'\n'
   need(all(out.count(f'id="b{i:02}"')==1 for i in range(1,21)),'missing or repeated block')

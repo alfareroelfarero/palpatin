@@ -4,44 +4,58 @@
 </picture>
 
 <p align="center">
-  <a href="README.ru.md">Русский</a> · <a href="docs/atlas-v2/walk.md">Explore decisions</a> · <a href="docs/atlas-v2/gallery.md">17 models</a> · <a href="#what-the-palantir-documentation-establishes">Palantir map</a> · <a href="#experiment">Findings</a> · <a href="#reproduce">Run demo</a> · <a href="#research-scope">Evidence</a>
+  <a href="README.ru.md">Русский</a> · <a href="docs/atlas-v2/relations.md">36 relationships</a> · <a href="docs/atlas-v2/walk.md">Explore decisions</a> · <a href="docs/atlas-v2/gallery.md">17 models</a> · <a href="#experiment">Findings</a> · <a href="#reproduce">Run demo</a> · <a href="#research-scope">Evidence</a>
 </p>
 
 <a id="b01"></a>
 <a id="palpatine--architecture-research"></a>
+<a id="how-does-an-ai-agent-know-what-actually-happened"></a>
 
-# How does an AI agent know what actually happened?
+# How Foundry, AIP and Apollo fit together
 
-**PALPATINE is an independent architectural study of Palantir Foundry, AIP and Apollo.** We mapped 28 capabilities and 36 relationships from public material. The map distinguishes documented interfaces from plausible connections and open questions.
+**PALPATINE** is an independent study of Palantir’s public architecture. Foundry connects records to objects and actions. AIP lets an assistant call configured tools. Apollo manages software delivery.
 
-Our own design follows a decision across ten stages. **An approved plan can still have an unknown outcome.** If a tool acts but its reply is lost, the caller needs evidence before recording success or trying again. The diagram shows where that decision belongs.
+We mapped **28 capabilities and 36 relationships** and built 17 finite models to test our own design. One experiment shows how an agent can keep a conclusion in memory after its only source disappears.
 
-The full design is a specification. The repository includes 17 executable mathematical models and a local simulator.
+**Where does the assistant get its context?** The documentation explains tool configuration. It leaves open how a particular query result reaches the assistant.
 
-<a href="docs/atlas-v2/walk.md"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/decision-map-dark.svg">
-  <img src="docs/atlas-v2/decision-map.svg" width="100%" alt="Read data and object context, plan, authorize, execute, verify the receipt and evaluate before updating memory. If unresolved, stop.">
+<a href="docs/atlas-v2/relations.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/interfaces-dark.svg">
+  <img src="docs/atlas-v2/interfaces.svg" width="100%" alt="Object query to AIP assistant is hypothetical. Configured tool use is described. Both cite O-003 and O-063.">
 </picture></a>
 
-[Explore the ten stages and choose an outcome](docs/atlas-v2/walk.md) · [Compare approaches](docs/atlas-v2/comparison.md) · [Manuscript](docs/monograph/README.md) · [Scientific atlas](docs/visual-atlas/README.md)
+**[Trace all 36 relationships to sources](docs/atlas-v2/relations.md)** · [Compare approaches](docs/atlas-v2/comparison.md) · [Manuscript](docs/monograph/README.md) · [Scientific atlas](docs/visual-atlas/README.md)
 
 <a id="b03"></a>
 <a id="what-system-are-we-studying"></a>
+<a id="what-the-palantir-documentation-establishes"></a>
 
-## What the Palantir documentation establishes
+## How to read the map
 
-Foundry connects datasets to business objects and actions. AIP lets an assistant use configured tools. Apollo manages software delivery on a separate path. The map shows how these capabilities **could** fit together.
+**I08 is a hypothesis.** Object query results could supply the assistant’s context. **I10 is a description.** The assistant can use a configured tool. Both cite O-003 (reviewed) and O-063 (pending). Only the second relationship follows from the documented tool configuration.
 
-Follow the second row from right to left. **I08** links an object query to the assistant. That route is a hypothesis. **I10** links the assistant to a configured tool. The documentation describes that interface. Knowing how the tool is called leaves the source of its context open.
+| Relationship | Total | At least one observation reviewed | All pending |
+|---|---:|---:|---:|
+| Description | 18 | 6 | 12 |
+| Hypothesis | 12 | 7 | 5 |
+| Illustration | 5 | 2 | 3 |
+| Unknown | 1 | 1 | 0 |
 
-The catalogue distinguishes **18 documented relationships, 12 hypotheses, 5 illustrations and one unknown**. That last link, I22, concerns the handoff between release workflows and Apollo. A single underlying transaction remains unestablished.
+A review can establish background alone. For instance, **I22** remains open because the Apollo documentation leaves a direct interface between the release workflow and Hub–Spoke unverified.
+
+[O-003](docs/EVIDENCE_MAP.md#o-003) · [O-063](docs/EVIDENCE_MAP.md#o-063) · [Apollo](docs/EVIDENCE_MAP.md#o-004)
+
+<details>
+<summary>Trace a possible route from data to actions. Read the second row right to left.</summary>
 
 <a href="docs/editorial/architecture/public-flow.svg"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/public-flow-dark.svg">
-  <img src="docs/editorial/architecture/public-flow.svg" width="100%" alt="A possible path from data ingestion through object queries to tools and actions. Apollo delivery is separate.">
+  <img src="docs/editorial/architecture/public-flow.svg" width="100%" alt="Possible public route. Apollo delivery is separate.">
 </picture></a>
 
 [Capability catalogue](reconstruction/system/component_catalog.md) · [Interface matrix](reconstruction/system/interface_matrix.md) · [Design boundary](reconstruction/system/reference_design_boundary.md)
+
+</details>
 
 <details>
 <summary>Explore all capabilities and relationships</summary>
@@ -62,9 +76,16 @@ The catalogue distinguishes **18 documented relationships, 12 hypotheses, 5 illu
 
 ## Architecture
 
-Five logical blocks share responsibility for a decision in our design. **Interface** receives the question. **Knowledge** supplies a versioned view of an order. **Intelligence** compares possible actions. **Execution** records the intent and checks the receipt. **Control** enforces permissions and audit rules throughout.
+**What should an agent do if a tool acts but its reply never arrives?** In our independent design, permission to act and evidence of an outcome are separate. Before retrying, the agent checks the status of the original operation. If the outcome stays unknown, it stops and keeps success out of memory.
 
-An external model can suggest a schedule. It cannot grant itself permission or change an order directly. The full platform, including the proposed V0 advisory service, remains unimplemented.
+The ten stages below span five responsibilities. The interface receives a request, the knowledge layer retrieves a versioned record, the planner compares options and the execution layer checks the receipt. Access controls and an audit trail apply throughout. The complete architecture and V0 advisory service are specifications. You can run the local simulator and 17 finite models.
+
+<a href="docs/atlas-v2/walk.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/decision-map-dark.svg">
+  <img src="docs/atlas-v2/decision-map.svg" width="100%" alt="Read data and object context, plan, authorize, execute, verify the receipt and evaluate before updating memory. If unresolved, stop.">
+</picture></a>
+
+[Explore the ten stages and choose an outcome](docs/atlas-v2/walk.md) · [Compare approaches](docs/atlas-v2/comparison.md) · [Manuscript](docs/monograph/README.md) · [Scientific atlas](docs/visual-atlas/README.md)
 
 <details>
 <summary>Five logical blocks and their responsibilities</summary>
@@ -216,9 +237,9 @@ WAIT  | h72:   0 | h96: 960 | unmet: 240
 SPLIT | h72: 480 | h96: 720 | unmet: 0
 ```
 
-The two result rows show stock at hours 72 and 96 and cumulative unmet demand. For an interactive walkthrough, open `docs/exhibition/index.html` locally.
+The two result rows show stock at hours 72 and 96 and cumulative unmet demand.
 
-[Demo source](scripts/quickstart.py) · [Offline HTML](docs/exhibition/index.html)
+[Demo source](scripts/quickstart.py) · [Expected outcomes](docs/agent-lifecycle/scenario_tests/acceptance_result.json)
 
 <a id="b04"></a>
 <a id="one-example-a-workshop-running-out-of-cardboard"></a>
@@ -307,8 +328,19 @@ The hypotheses cover the period through 2026-08-23. The later document review on
 
 [Read O-002](docs/EVIDENCE_MAP.md#o-002) · [Test C-009](reconstruction/falsification/hypothesis_cards/C-009.md)
 
+<a id="b14"></a>
+<a id="ewtar-an-evidence-aware-reconstruction-method"></a>
+
+### How EWTAR evaluates evidence
+
+**Evidence-Weighted Temporal Architectural Reconstruction** records who described a capability, when it applied, which competing explanations remain possible and what evidence would distinguish them. Weights express qualitative judgments.
+
+In the exploratory Marquez control, ordinary reading and EWTAR gave identical answers. Each got 14 of 20 known items right, abstained on 6 and made no errors. The remaining item had no resolved answer. The comparison used a fixed document set and was unblinded. It establishes neither an advantage nor statistical equivalence.
+
+[Method](methodology/EWTAR_SPEC.md) · [Marquez control](methodology/benchmark-control/benchmark_report.md)
+
 <details>
-<summary>Reviewed observations, open questions and the EWTAR comparison</summary>
+<summary>Reviewed observations and open questions</summary>
 
 <a id="b15"></a>
 
@@ -326,17 +358,6 @@ The 24 registered claims comprise 22 hypotheses and 2 entries marked UNKNOWN. A 
 
 [Claim register](reconstruction/CLAIMS.json) · [Open questions](reconstruction/UNKNOWNS.md)
 
-<a id="b14"></a>
-<a id="ewtar-an-evidence-aware-reconstruction-method"></a>
-
-### How EWTAR evaluates evidence
-
-**Evidence-Weighted Temporal Architectural Reconstruction** records who described a capability, when it applied, which competing explanations remain possible and what evidence would distinguish them. Weights express qualitative judgments.
-
-In the exploratory Marquez control, ordinary reading and EWTAR gave identical answers. Each got 14 of 20 known items right, abstained on 6 and made no errors. The remaining item had no resolved answer. The comparison used a fixed document set and was unblinded. It establishes neither an advantage nor statistical equivalence.
-
-[Method](methodology/EWTAR_SPEC.md) · [Marquez control](methodology/benchmark-control/benchmark_report.md)
-
 <a href="docs/editorial/figures/evidence.svg"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/evidence-dark.svg">
   <img src="docs/editorial/figures/evidence.svg" width="100%" alt="Public evidence and independent models answer different questions.">
@@ -344,7 +365,12 @@ In the exploratory Marquez control, ordinary reading and EWTAR gave identical an
 
 </details>
 
-Earlier maintenance example · [Light](docs/plates/map.svg) · [Dark](docs/plates/map-dark.svg)
+<details>
+<summary>Earlier maintenance example</summary>
+
+[Light](docs/plates/map.svg) · [Dark](docs/plates/map-dark.svg)
+
+</details>
 
 <a id="b20"></a>
 
@@ -352,4 +378,4 @@ Earlier maintenance example · [Light](docs/plates/map.svg) · [Dark](docs/plate
 
 PALPATINE is independent of Palantir Technologies. To cite this work, use **alfareroelfarero, PALPATINE**, the Git commit you consulted and a link to the relevant artifact. The repository has no assigned open-source license. The manuscript has no assigned DOI or confirmed independent peer review.
 
-[Edition](RELEASE.md) · [Reading guide](docs/READING_GUIDE.md) · [Glossary](docs/GLOSSARY.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+[Citation metadata](CITATION.cff) · [Edition](RELEASE.md) · [Reading guide](docs/READING_GUIDE.md) · [Glossary](docs/GLOSSARY.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)

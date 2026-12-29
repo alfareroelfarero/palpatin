@@ -32,7 +32,7 @@ def approved_banner(raw):
     bits=int.from_bytes(raw[21:25],'little')
     return ((bits & 0x3fff)+1, ((bits>>14)&0x3fff)+1)==(2048,768) and (bits>>28)==0
 
-ROOT_TEXT_NAMES = {'.gitignore','.gitattributes','.editorconfig','LICENSE','COPYING','NOTICE'}
+ROOT_TEXT_NAMES = {'CITATION.cff','.gitignore','.gitattributes','.editorconfig','LICENSE','COPYING','NOTICE'}
 BLOCKED_PARTS = {'.git','.env','.ssh','.aws','.config','__pycache__','.pytest_cache', 'node_modules','private_root','private-root','corpus','attachments','raw-chats','chat-export'}
 BLOCKED_SUFFIXES = {'.private','.pem','.key','.pfx','.p12','.sqlite','.db','.zip','.tar','.gz','.7z','.pdf','.docx','.xlsx','.png','.jpeg','.jpg'}
 # Deliberately do not embed a token-shaped sample in source. Regex strings are only patterns.

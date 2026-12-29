@@ -1,37 +1,60 @@
 # Reproducible research repository / Воспроизводимый исследовательский репозиторий
 
-This is stage 12, an additive local engineering layer for PALPATINE. The public main is still the previously verified 1.11 commit. The input is the exact local 1.12 candidate; the new 1.13 candidate is not yet a public release. The system references published civilian material, bounded reconstruction, independent mathematical models and our own toy design. It does not certify external truth, private implementation, or real performance.
+[Overview](../../README.md) · [Обзор](../../README.ru.md) · [Commands / Команды](../../scripts/README.md) · [Review / Рецензирование](../atlas-v2/review.md)
 
 ## Start here / Запуск
 
-From the repository root, with the dependencies already installed (the tested environment uses Python 3.12.16, Node v24.24.0, jsonschema 4.26.0):
+Run from the repository root. The demo uses the Python standard library. The models use Node.js. Tested with Python 3.12.16 and Node.js 24.24.0.
+
+Запускайте из корня репозитория. Для демо достаточно Python, для математических моделей нужен Node.js. Демо работает на условных данных без внешних сервисов.
 
 ```sh
-python3 scripts/validate_all.py --log /tmp/palpatine-test-log.json
+python3 scripts/quickstart.py --lang ru
+python3 scripts/recount_atlas.py
+node research/unified-core-run-suite.mjs
 ```
 
-Choose a fresh output filename outside the repository. The command creates a hash-verified disposable copy, runs explicit local checks and detects mutations in the copy and original. Prerequisite failures are NOT_RUN or FAIL, never represented as success. The only required external Python distribution for the schema checks is specified in [requirements.txt](../../methodology/validator_tests/requirements.txt); install it in a separate environment as needed. The runner does not install dependencies, contact a real system, change Git or use GitHub CI. Do not execute arbitrary unreviewed code.
+By hour 96 the WAIT schedule has 240 sheets of unmet demand. SPLIT has zero. See the [inputs](../reader-paths/scenario_fixtures.json) and [recorded outcomes](../agent-lifecycle/scenario_tests/acceptance_result.json).
+
+К 96-му часу при ожидании не хватило 240 листов. Две поставки покрыли спрос полностью. Сравнивайте накопленный дефицит, поскольку поздняя поставка пополняет склад, но не отменяет прошлый простой.
+
+## Full audit / Полная проверка
+
+Use a clean checkout. Put dependencies and logs outside the repository because the manifest checks every file. The install step needs access to the pinned package or a local cache. The checks run offline.
+
+Используйте чистую копию. Окружение и журнал должны находиться за её пределами. Установка требует доступа к пакету или его локальному кешу. Сама проверка работает без сети.
+
+```sh
+python3 -m venv ../palpatine-env
+../palpatine-env/bin/python -m pip install -r methodology/validator_tests/requirements.txt
+../palpatine-env/bin/python scripts/validate_all.py --log ../palpatine-check.json
+```
+
+On Windows PowerShell / Для Windows PowerShell
+
+```powershell
+py -3.12 -m venv ..\palpatine-env
+..\palpatine-env\Scripts\python.exe -m pip install -r methodology\validator_tests\requirements.txt
+..\palpatine-env\Scripts\python.exe scripts\validate_all.py --log ..\palpatine-check.json
+```
+
+Choose a new log name for each run. Inspect failed checks before regenerating anything. A pass establishes local consistency. It cannot establish external source availability, scientific validity or vendor behavior.
+
+При повторном запуске задайте новое имя журнала. Если проверка не прошла, найдите причину до перегенерации файлов. Успех означает согласованность локальной копии. Доступность внешних ссылок, научную обоснованность выводов и работу систем Palantir проверяют отдельно.
 
 ## Research and presentation sources
 
-- [Documentation pipeline](../documentation_pipeline.md) and [machine-readable dependency graph](../documentation_graph.json): where edits originate, which projections are generated and which are curated.
-- [Typed EWTAR projection](../../methodology/validator_tests/README.md): the original public source, observation and claim registries are not rewritten. Stage12 [data registry lock](data_registry_lock.json) anchors the existing history and model data to the retained baseline; no new review events were manufactured.
-- [Current visual atlas](../visual-atlas/README.md): the master catalogue is authoritative for 40 editable exhibit projections and 12 generated Markdown pages. Preserve IDs and scope; regenerate both themes and compare the isolated copies. Original 13 charts are separately preserved.
-- [Link and parity checks](../../scripts/validate_links.py): offline local paths/anchors, bilingual structural parity and SVG links. External URLs are counted, not fetched.
-- [Public candidate scan](../../scripts/repository_engineering/scan_public_candidate.py): pattern and file-structure check of public candidate only, not a proof of absence of secrets or rights.
+- [Matrix](../../reconstruction/system/interface_matrix.json) + [observations](../../evidence/observations.json) → [relationship guide](../../scripts/research_guide.py). Use `--write` only to refresh the six generated files.
+- [Bilingual text](../editorial/readme_content.json) → [renderer](../../scripts/generate-international-readme.py). Pass `--output-dir ../readme-preview` to render into a fresh directory.
+- [Model code](../../research/README.md) → [recorded outputs](../../evidence/model-replay-local.json) → [independent recount](../../scripts/recount_atlas.py).
+- [Documentation ownership](../documentation_pipeline.md) · [Registry lock](data_registry_lock.json) · [Link checks](../../scripts/validate_links.py).
 
 ## Explicit metadata correction / Исправление исторических ссылок
 
-Previously published historical revision strings in three prose locations and the legacy Replay 016 metadata were not retrievable as commit objects from the public repository (the authorized public-repository reads returned HTTP 404). This does **not** establish that the identifiers belonged to any private source. The current candidate removes these unverified textual identifiers and nulls only the root revision field of [Replay 016](../../research/unified-core-replay-016.json). The original snapshot is retained in the previous release; no Git history is rewritten. All 17 legacy result records, model source blob hashes, outputs and the execution description remain identical. [Current reproducible model replay](../../evidence/model-replay-local.json) remains byte-identical. The previously recorded initial public claim-history revision was separately found in the repository and remains unchanged. This remediation is not a new evidence admission, status change, or proof of historical archive completeness.
+The [historical note](https://github.com/alfareroelfarero/palpatin/blob/37e79a0d2041b321922f84f9a86cba73a27af30d/docs/repo-engineering/README.md) records why unverified historical revision identifiers were removed from prose and [Replay 016](../../research/unified-core-replay-016.json). The recorded model outputs were preserved.
 
 ## Release / Релиз
 
-[Migration plan](migration_plan.md) · [Release checklist](release_checklist.md) · [Root integrity lock](../../repo_manifest.json) · [Manifest schema](repo_manifest.schema.json).
+[Current edition / Редакция](../../RELEASE.md) · [Inventory / Файлы](../../repo_manifest.json) · [Schema / Схема](repo_manifest.schema.json) · [Release checklist / Регламент](release_checklist.md)
 
-The lock excludes itself from its content digest and is verified against the retained external previous manifest. Record the lock's detached SHA-256 separately. No assigned open-source licence; public availability does not confer rights. The scope of the local tests is documented in the stage report. A future publication or rollback remains separately authorized; never force-push or rewrite history.
-
-## Кратко
-
-Единая команда собирает воспроизводимые проверки: точные файлы и ссылки, реестр данных и историю, генерацию схем, математические модели, локальный агентный сценарий, отрицательные тесты и проверку целостности релиза. Файлы проверяются в изолированной копии. Внешние ссылки, закрытая архитектура, реальная эксплуатация, живой GitHub и тесты с людьми этой командой не проверяются.
-
-Stage13 adds [paired international README data](../editorial/editorial_review.md) and two deterministic editorial checks to the unified local suite; the previous stage12 result remains a historical 40-check run. Generate the 1.14 lock after content updates.
+The inventory excludes itself from its content digest. Verification of the change list also requires the previous edition’s manifest. Проверка изменений между редакциями требует сохранённого манифеста предыдущей версии.
