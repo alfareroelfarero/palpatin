@@ -1,0 +1,21 @@
+{
+  "scope": "OWN_DESIGN / ILLUSTRATIVE_LOCAL_ONLY; executable in-process subset, not the full proposed seven-tool schema or a security boundary",
+  "version": 1,
+  "fixture": "docs/reader-paths/scenario_fixtures.json",
+  "transition_table": "docs/agent-lifecycle/agent_states.json",
+  "actual_request": {
+    "closed_fields": ["schema_version", "tool", "tool_version", "manifest_digest", "snapshot_digest", "actor", "purpose", "branch", "idempotency_key", "payload_digest", "production_write"],
+    "constant_values": {"schema_version": 1, "tool": "simulation.apply", "tool_version": 1, "actor": "DEMO-CALCULATOR", "purpose": "READ_AND_SIMULATE_CARTON_DEMO", "branch": "OBJ-BRANCH", "idempotency_key": "CARTON-DEMO:LOCAL:1", "production_write": false},
+    "digest_semantics": "hash of canonical sorted JSON within this simulator, not the raw file SHA or the proposed tool manifest digest",
+    "approval": "separate synthetic reviewer, exact snapshot/payload, policy epoch, branch version 1, logical expiry marker 16, local purpose and manifest; fault-injected expiry, no actual clock/signature",
+    "payload": {"schedule":"SIMULATED_SPLIT","receipts":[{"hour":48,"quantity":480},{"hour":96,"quantity":480}]}
+  },
+  "actual_receipt": {
+    "type": "MOCK_SCENARIO_RECEIPT",
+    "fields": ["type","scope","production_write","idempotency_key","payload_digest","snapshot_digest","input_state_version","output_state_version","stock_h72","stock_h96","unmet_h96","canonical_observation","registry_admission","external_effect_status","simulated_receipts"],
+    "constant_values": {"scope":"ILLUSTRATIVE_SYNTHETIC_ONLY","production_write":false,"canonical_observation":false,"registry_admission":false,"external_effect_status":"NOT_APPLICABLE"}
+  },
+  "limits": {"read_attempts":3,"read_retries":2,"reconcile_probes":2,"per_run_mock_logical_applications":1,"redispatch_after_lost_receipt":0,"external_effects":0,"actual_model_calls":0},
+  "negative_semantics": "Denied/stale request is blocked before mock intent; identical duplicate is locally deduped; conflicting duplicate rejected separately, prior receipt retained; after possible local commit invisible receipt is UNKNOWN, no redispatch; reconciliation is authorized local lookup only.",
+  "unimplemented": ["actual distributed identity and authorization", "production Action Coordinator", "network or external effect", "real tool service and all seven full wire implementations", "durable memory or canonical-world mutation", "wall-clock deadlines", "process security isolation", "fully implemented proposed state alternatives"]
+}

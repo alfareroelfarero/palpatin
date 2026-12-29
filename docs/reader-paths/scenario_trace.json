@@ -1,0 +1,864 @@
+{
+  "schema_version": 1,
+  "scenario_id": "CARTON-DEMO",
+  "status": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+  "notice": "Trace transitions are pedagogical, not normative automaton transitions nor verified vendor calls. All source/claim links are context only. Source snapshot is 2026-12-27; no backdating to 2026-08-23.",
+  "steps": [
+    {
+      "id": "T01",
+      "label": "INTENT",
+      "title": "Request a stock-risk explanation for the next 72 hours.",
+      "example": "Synthetic user asks 'When will the sheets run out, and which options avoid it?' No permission to order anything.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": null,
+      "interface_context": [
+        "I01",
+        "I30"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-070",
+          "source_id": "S-084",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-091",
+          "source_id": "S-106",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-001",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [],
+      "own_design_context": [
+        "specs/execution/session.md",
+        "specs/execution/workflow.md"
+      ],
+      "failure_or_stop": "If horizon or unit ambiguous, clarify; no action.",
+      "production_write": false,
+      "title_ru": "Намерение",
+      "example_ru": "Пояснить риск на 72 часа, не заказывать материал.",
+      "scenario_unknown": "Real intent and horizon are not observed.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T02",
+      "label": "ACCESS_SCOPE",
+      "title": "Check purpose and relevant read access.",
+      "example": "Fictional reader role scoped to the five fixture records; no network or data export.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T01",
+      "interface_context": [
+        "I15",
+        "I16"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-051",
+          "source_id": "S-065",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-106",
+          "source_id": "S-122",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-107",
+          "source_id": "S-123",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-017",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [],
+      "own_design_context": [
+        "specs/control/data-use.md",
+        "specs/control/policy-decision.md"
+      ],
+      "failure_or_stop": "No permission means stop; no implicit grant from a prompt.",
+      "production_write": false,
+      "title_ru": "Область доступа",
+      "example_ru": "Читатель видит только условные записи; реальных полномочий нет.",
+      "scenario_unknown": "Actual identity, authorization and enforcement not assessed.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T03",
+      "label": "INGEST_FIXTURES",
+      "title": "Read current and superseded source records.",
+      "example": "F-001 stock, F-002 old delivery promise, F-003 delay notice, F-004 demand, F-005 split assumption. All synthetic inputs, not evidence about real inventory.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T02",
+      "interface_context": [
+        "I01",
+        "I02"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-067",
+          "source_id": "S-081",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-069",
+          "source_id": "S-083",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-070",
+          "source_id": "S-084",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-001",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [],
+      "own_design_context": [
+        "specs/domain/evidence.md",
+        "architecture/data/evidence-ingestion-versioning.md"
+      ],
+      "failure_or_stop": "Missing notice or unsupported unit means mark input UNKNOWN.",
+      "production_write": false,
+      "title_ru": "Чтение входов",
+      "example_ru": "Прочитать F-001–F-005; все данные вымышлены.",
+      "scenario_unknown": "Real stock and delivery notice unavailable.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T04",
+      "label": "VERSION_OBSERVATION",
+      "title": "Keep both delivery revisions with provenance.",
+      "example": "F-003 supersedes F-002 in the example; old promise is retained. The assumed ETA is not a delivered quantity.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T03",
+      "interface_context": [
+        "I02"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-069",
+          "source_id": "S-083",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-072",
+          "source_id": "S-086",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-001",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [
+        "U-04"
+      ],
+      "own_design_context": [
+        "specs/domain/observation.md",
+        "specs/domain/temporal-version.md",
+        "architecture/data/temporal-consistency.md"
+      ],
+      "failure_or_stop": "No valid-time or source version means do not overwrite as known.",
+      "production_write": false,
+      "title_ru": "Версия наблюдения",
+      "example_ru": "F-003 заменяет обещание F-002; старую запись сохраняем.",
+      "scenario_unknown": "Actual timing and cross-store atomicity unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T05",
+      "label": "VALIDATE",
+      "title": "Convert units and check availability and quantities.",
+      "example": "720 and 960 nonnegative integer sheets; demand 10/h; split quantities sum to 960. The F-004 rate is an assumption, not measured.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T04",
+      "interface_context": [
+        "I03",
+        "I19"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-070",
+          "source_id": "S-084",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-080",
+          "source_id": "S-094",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-010",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [],
+      "own_design_context": [
+        "specs/domain/world-state-quality.md",
+        "architecture/data/world-state-quality.md"
+      ],
+      "failure_or_stop": "Failed checks block calculation rather than coerce missing values to zero.",
+      "production_write": false,
+      "title_ru": "Проверка данных",
+      "example_ru": "Единицы — листы; 720 и 960, расход 10/ч; сумма частей 960.",
+      "scenario_unknown": "Demand and unit assumptions not measured.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T06",
+      "label": "LINK_OBJECTS",
+      "title": "Relate synthetic stock item, purchase promise and planned demand.",
+      "example": "One typed stock item, one 960-sheet order and a demand assumption; no private ontology model inferred.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T05",
+      "interface_context": [
+        "I05",
+        "I33"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-001",
+          "source_id": "S-061",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-009",
+          "source_id": "S-014",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-085",
+          "source_id": "S-099",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-004",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "claim_id": "C-005",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [
+        "U-11"
+      ],
+      "own_design_context": [
+        "specs/domain/entity.md",
+        "specs/domain/relationship.md",
+        "architecture/data/entity-resolution.md"
+      ],
+      "failure_or_stop": "Ambiguous item identity requires reconciliation.",
+      "production_write": false,
+      "title_ru": "Связь объектов",
+      "example_ru": "Связать остаток, заказ и допущение о потребности.",
+      "scenario_unknown": "Actual entity matching unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T07",
+      "label": "PROJECTION",
+      "title": "Derive a queryable view without making it the source of truth.",
+      "example": "Fictional view shows current count and current ETA, plus historical promise retained.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T06",
+      "interface_context": [
+        "I04",
+        "I06"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-002",
+          "source_id": "S-103",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-085",
+          "source_id": "S-099",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-087",
+          "source_id": "S-101",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-006",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "claim_id": "C-009",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [
+        "U-02"
+      ],
+      "own_design_context": [
+        "specs/execution/projection-state.md",
+        "architecture/data/materialization-query-plane.md"
+      ],
+      "failure_or_stop": "If view stale or not ready, show unavailable or read verified fixture; no hidden cutover claim.",
+      "production_write": false,
+      "title_ru": "Представление",
+      "example_ru": "Показать актуальный срок и историю; представление не источник истины.",
+      "scenario_unknown": "Private indexing/cutover mechanism unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T08",
+      "label": "QUERY",
+      "title": "Read the scoped snapshot for the question.",
+      "example": "All five fixture records at known hour 0; a complete fixture list, not proof of actual complete retrieval.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T07",
+      "interface_context": [
+        "I07",
+        "I30"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-085",
+          "source_id": "S-099",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-091",
+          "source_id": "S-106",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-007",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "claim_id": "C-010",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [
+        "U-03"
+      ],
+      "own_design_context": [
+        "specs/execution/query.md",
+        "architecture/data/temporal-consistency.md"
+      ],
+      "failure_or_stop": "Partial result requires remaining pages or explicit incompleteness.",
+      "production_write": false,
+      "title_ru": "Запрос",
+      "example_ru": "Получить условный снимок на час 0; полнота только внутри заданного набора.",
+      "scenario_unknown": "Actual retrieval completeness and optimizer unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T09",
+      "label": "CONTEXT",
+      "title": "Assemble the bounded reasoning input.",
+      "example": "Snapshot references quantities, unit, horizon, ETA revision and assumptions. No actual model call in this test.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T08",
+      "interface_context": [
+        "I08",
+        "I09",
+        "I10"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-003",
+          "source_id": "S-054",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-061",
+          "source_id": "S-075",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-112",
+          "source_id": "S-129",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-015",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "claim_id": "C-016",
+          "status": "UNKNOWN",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [
+        "U-05",
+        "U-07"
+      ],
+      "own_design_context": [
+        "specs/execution/context-snapshot.md",
+        "architecture/intelligence/context-retrieval.md"
+      ],
+      "failure_or_stop": "Missing required input yields abstention; no generic vendor memory/router claim.",
+      "production_write": false,
+      "title_ru": "Контекст",
+      "example_ru": "Собрать значения, версии, горизонт, допущения; модель не вызывается.",
+      "scenario_unknown": "Private context assembly and durable memory unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T10",
+      "label": "FORECAST",
+      "title": "Compute baseline depletion deterministically.",
+      "example": "720 / 10 = 72 hours. Zero sheets at hour 72 without receipts; next-hour demand cannot be served. This is a toy forecast under assumptions.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T09",
+      "interface_context": [
+        "I29"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-044",
+          "source_id": "S-057",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-096",
+          "source_id": "S-111",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-015",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [],
+      "own_design_context": [
+        "specs/domain/prediction.md",
+        "architecture/intelligence/foresight-governor.md"
+      ],
+      "failure_or_stop": "A changed demand rate or ETA changes the result; no calibrated probability.",
+      "production_write": false,
+      "title_ru": "Прогноз",
+      "example_ru": "720 / 10 = 72; при ожидании на час 72 остаток нулевой.",
+      "scenario_unknown": "Future demand, arrival and forecast error unmeasured.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T11",
+      "label": "OPTIONS",
+      "title": "Enumerate permitted hypothetical alternatives.",
+      "example": "WAIT (960 at hour 96) vs SIMULATED_SPLIT (480 at hour 48 and 480 at 96). No new order or additional quantity.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T10",
+      "interface_context": [
+        "I29"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-096",
+          "source_id": "S-111",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-015",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "claim_id": "C-023",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [
+        "U-04"
+      ],
+      "own_design_context": [
+        "specs/execution/world-branch.md",
+        "specs/execution/robust-decision-record.md"
+      ],
+      "failure_or_stop": "No assumed split feasibility means recommendation conditional only.",
+      "production_write": false,
+      "title_ru": "Варианты",
+      "example_ru": "Ожидание 960 на час 96 или две части того же заказа по 480.",
+      "scenario_unknown": "Supplier feasibility, price and capacity unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T12",
+      "label": "SIMULATE",
+      "title": "Compare independent synthetic branches.",
+      "example": "WAIT leaves zero at hour 72, 240 demand unmet by hour 96. Split leaves 480 at hour 72 and no unmet demand by hour 96.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T11",
+      "interface_context": [
+        "I29"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-044",
+          "source_id": "S-057",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-096",
+          "source_id": "S-111",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-015",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "claim_id": "C-023",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [],
+      "own_design_context": [
+        "architecture/execution/world-branching-scenarios.md",
+        "specs/execution/world-branch.md"
+      ],
+      "failure_or_stop": "Simulation never changes production state or demonstrates vendor performance.",
+      "production_write": false,
+      "title_ru": "Симуляция",
+      "example_ru": "При ожидании 240 листов спроса не удовлетворены к часу 96; при разделении остаток на час 72 — 480.",
+      "scenario_unknown": "Real outcome and simulation fidelity unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T13",
+      "label": "DECISION_PROPOSAL",
+      "title": "Recommend a conditional next step, record alternatives.",
+      "example": "Suggest considering split only if feasible. No economic optimum claimed; objective was modeled unmet sheet demand.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T12",
+      "interface_context": [
+        "I08",
+        "I29"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-003",
+          "source_id": "S-054",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-096",
+          "source_id": "S-111",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-015",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [
+        "U-05"
+      ],
+      "own_design_context": [
+        "specs/execution/decision-record.md",
+        "specs/execution/robust-decision-record.md"
+      ],
+      "failure_or_stop": "Unresolved cost or feasibility is reported, not invented; may abstain.",
+      "production_write": false,
+      "title_ru": "Предложение",
+      "example_ru": "Предложить рассмотреть условное разделение, если оно реально окажется доступным.",
+      "scenario_unknown": "Economic optimum and actual decision quality unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T14",
+      "label": "REVIEW",
+      "title": "Model a review of the proposed simulation only.",
+      "example": "Fictional reviewer accepts exact scenario version and scope for a local mock run. Not a real approval or permission to contact supplier.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T13",
+      "interface_context": [
+        "I17",
+        "I31"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-001",
+          "source_id": "S-061",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-093",
+          "source_id": "S-108",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-106",
+          "source_id": "S-122",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-017",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [
+        "U-04"
+      ],
+      "own_design_context": [
+        "specs/execution/action.md",
+        "architecture/execution/state-machines.md"
+      ],
+      "failure_or_stop": "A changed quantity, scope or snapshot invalidates review.",
+      "production_write": false,
+      "title_ru": "Согласование",
+      "example_ru": "Отдельный вымышленный согласующий разрешает только локальную симуляцию.",
+      "scenario_unknown": "Real permission and commit behavior unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T15",
+      "label": "SIM_INTENT",
+      "title": "Commit the local scenario intent.",
+      "example": "Record normalized mock intent and input version in the scenario branch only; no actual dispatcher or business write.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T14",
+      "interface_context": [
+        "I11",
+        "I31"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-093",
+          "source_id": "S-108",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-094",
+          "source_id": "S-109",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-017",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [
+        "U-04"
+      ],
+      "own_design_context": [
+        "specs/execution/world-branch.md",
+        "architecture/execution/functions-actions.md"
+      ],
+      "failure_or_stop": "Unauthorized or stale scenario version blocks the run.",
+      "production_write": false,
+      "title_ru": "Условное намерение",
+      "example_ru": "Записать условное намерение в ветку сценария без внешнего действия.",
+      "scenario_unknown": "Real execution and durable action recovery unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T16",
+      "label": "SIM_RECEIPT",
+      "title": "Produce the synthetic split receipt.",
+      "example": "At virtual hour 48, 480 sheets credited to simulation; at hour 96, second 480. Tagged SIMULATED and incompatible with real effect receipt.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T15",
+      "interface_context": [
+        "I12",
+        "I18"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-084",
+          "source_id": "S-098",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-054",
+          "source_id": "S-068",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-055",
+          "source_id": "S-069",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-023",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [
+        "U-04"
+      ],
+      "own_design_context": [
+        "specs/execution/world-branch.md",
+        "specs/execution/action.md"
+      ],
+      "failure_or_stop": "Missing receipt is unknown; no retry or external mutation.",
+      "production_write": false,
+      "title_ru": "Условное получение",
+      "example_ru": "Два условных поступления, на часах 48 и 96, не реальные подтверждения доставки.",
+      "scenario_unknown": "Actual delivery and external effect unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T17",
+      "label": "EVALUATE",
+      "title": "Check modeled result and preserve trace.",
+      "example": "Hour 72 stock=480; hour 96 after receipt=720, unmet=0. Compare with WAIT and retain assumptions; association/simulation not causal effect.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T16",
+      "interface_context": [
+        "I19",
+        "I29"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-044",
+          "source_id": "S-057",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-072",
+          "source_id": "S-086",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-090",
+          "source_id": "S-105",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-002",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "claim_id": "C-015",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [],
+      "own_design_context": [
+        "architecture/assurance/evaluation.md",
+        "specs/domain/outcome.md"
+      ],
+      "failure_or_stop": "No synthetic result may enter real Outcome Ledger; no model promotion.",
+      "production_write": false,
+      "title_ru": "Оценка",
+      "example_ru": "Сравнить обе ветки и сохранить допущения.",
+      "scenario_unknown": "Real causal effect and measured KPI unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    },
+    {
+      "id": "T18",
+      "label": "KNOWLEDGE_UPDATE",
+      "title": "Persist example conclusion with status and replay links.",
+      "example": "Append a synthetic scenario conclusion 'under these inputs, the split avoids modeled unmet demand'; keep F-002/F-003 and alternate result. Production knowledge remains unchanged.",
+      "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+      "predecessor": "T17",
+      "interface_context": [
+        "I19"
+      ],
+      "documented_context": [
+        {
+          "observation_id": "O-072",
+          "source_id": "S-086",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-090",
+          "source_id": "S-105",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "observation_id": "O-108",
+          "source_id": "S-124",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "hypothesis_context": [
+        {
+          "claim_id": "C-002",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        },
+        {
+          "claim_id": "C-001",
+          "status": "HYPOTHESIS",
+          "relation": "CONTEXT_ONLY"
+        }
+      ],
+      "unknowns": [],
+      "own_design_context": [
+        "architecture/core/temporal-epistemic-kernel.md",
+        "specs/domain/claim.md",
+        "specs/domain/outcome.md"
+      ],
+      "failure_or_stop": "No actual receipt means real inventory UNKNOWN; later real evidence would be separate and cannot be fabricated.",
+      "production_write": false,
+      "title_ru": "Обновление знания",
+      "example_ru": "Добавить условный вывод; реальный остаток и история свидетельств не изменяются.",
+      "scenario_unknown": "Real inventory and future evidence unknown.",
+      "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+    }
+  ]
+}

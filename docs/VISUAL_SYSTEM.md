@@ -22,3 +22,5 @@ python3 scripts/validate-atlas.py
 ```
 
 The Python entry point `python3 scripts/generate-atlas.py` also runs the generator. The validator regenerates in a temporary directory, compares bytes and checks relative paths, publication entry point anchors, figure references and accessibility metadata. The [older reference-design assets](assets/) retain their [original generator](../scripts/generate-readme-figures.mjs).
+
+The original overview map plates preserve the historical maintenance example; the reader’s current path uses [CARTON-DEMO](reader-paths/scenario.md). The art is not relabelled as a different case.

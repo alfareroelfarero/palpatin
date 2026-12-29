@@ -1,0 +1,3475 @@
+{
+  "schema_version": 1,
+  "contract_id": "PALPATINE-STAGE10-TOOL-SUBSET",
+  "scope": "OWN_DESIGN / ILLUSTRATIVE_LOCAL_ONLY; not authenticated Palantir APIs, not canonical implementation, no vendor proof and no production authority.",
+  "scenario_id": "CARTON-DEMO",
+  "baseline_fixture_path": "docs/reader-paths/scenario_fixtures.json",
+  "fixture_sha256": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d",
+  "stage09_trace_path": "docs/reader-paths/scenario_trace.json",
+  "tools": [
+    {
+      "tool_id": "fixture.read",
+      "tool_version": "1",
+      "schema_version": 1,
+      "stage09_transitions": [
+        "T03",
+        "T04"
+      ],
+      "owner_in_reference_design": "Evidence Registry (fixture adapter, not actual canonical owner)",
+      "permitted_fixture_roles": [
+        "DEMO-READER"
+      ],
+      "required_local_permissions": [
+        "READ:RES-INPUTS"
+      ],
+      "side_effect_class": "READ_ONLY",
+      "production_side_effect_authority": false,
+      "network_access": false,
+      "filesystem_access": false,
+      "secret_bindings": [],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "record_ids": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "F-001",
+                "F-002",
+                "F-003",
+                "F-004",
+                "F-005"
+              ]
+            },
+            "minItems": 5,
+            "maxItems": 5,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "record_ids"
+        ],
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "record_ids": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "F-001",
+                "F-002",
+                "F-003",
+                "F-004",
+                "F-005"
+              ]
+            },
+            "minItems": 5,
+            "maxItems": 5,
+            "uniqueItems": true
+          },
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "complete": {
+            "const": true
+          },
+          "supersedes": {
+            "type": "object",
+            "properties": {
+              "current": {
+                "const": "F-003"
+              },
+              "previous": {
+                "const": "F-002"
+              }
+            },
+            "required": [
+              "current",
+              "previous"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "record_ids",
+          "fixture_sha256",
+          "complete",
+          "supersedes"
+        ],
+        "additionalProperties": false
+      },
+      "preconditions": [
+        "Policy scope permits all requested ids; snapshot is exact fixture version; complete requested set present; no external ingestion."
+      ],
+      "postconditions": [
+        "Returns only authorized fictional ids with retained ancestry; caller must resolve exact local pinned fixture bytes; missing/contradictory data blocks next transition."
+      ],
+      "reference_scope": "ILLUSTRATIVE_LOCAL_SUBSET_NOT_CANONICAL_CONTRACT_OR_VENDOR_CALL",
+      "canonical_design_refs": [
+        "specs/execution/tool.md",
+        "specs/execution/tool-call.md",
+        "specs/domain/evidence.md",
+        "specs/domain/observation.md"
+      ],
+      "context_only": [
+        {
+          "step_id": "T03",
+          "source_context": [
+            {
+              "observation_id": "O-067",
+              "source_id": "S-081",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-069",
+              "source_id": "S-083",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-070",
+              "source_id": "S-084",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-001",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [],
+          "unknown_detail": "Real stock and delivery notice unavailable.",
+          "own_design_context": [
+            "specs/domain/evidence.md",
+            "architecture/data/evidence-ingestion-versioning.md"
+          ]
+        },
+        {
+          "step_id": "T04",
+          "source_context": [
+            {
+              "observation_id": "O-069",
+              "source_id": "S-083",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-072",
+              "source_id": "S-086",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-001",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [
+            "U-04"
+          ],
+          "unknown_detail": "Actual timing and cross-store atomicity unknown.",
+          "own_design_context": [
+            "specs/domain/observation.md",
+            "specs/domain/temporal-version.md",
+            "architecture/data/temporal-consistency.md"
+          ]
+        }
+      ],
+      "manifest_digest": "4f458468b4ad46223f8044497d6f976c8acededa114dd8a68e24bae3dd7cbe9f"
+    },
+    {
+      "tool_id": "fixture.validate",
+      "tool_version": "1",
+      "schema_version": 1,
+      "stage09_transitions": [
+        "T05",
+        "T06"
+      ],
+      "owner_in_reference_design": "World-State Quality and Entity Resolution (derived local check)",
+      "permitted_fixture_roles": [
+        "DEMO-CALCULATOR"
+      ],
+      "required_local_permissions": [
+        "RUN:RES-CALC"
+      ],
+      "side_effect_class": "DETERMINISTIC_COMPUTE",
+      "production_side_effect_authority": false,
+      "network_access": false,
+      "filesystem_access": false,
+      "secret_bindings": [],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "record_ids": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "F-001",
+                "F-002",
+                "F-003",
+                "F-004",
+                "F-005"
+              ]
+            },
+            "minItems": 5,
+            "maxItems": 5,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "fixture_sha256",
+          "record_ids"
+        ],
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "valid": {
+            "const": true
+          },
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "units": {
+            "const": "cardboard sheets"
+          },
+          "object_ids": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "OBJ-PLANT",
+                "OBJ-STOCK",
+                "OBJ-ORDER",
+                "OBJ-DEMAND",
+                "OBJ-BRANCH"
+              ]
+            },
+            "minItems": 5,
+            "maxItems": 5,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "valid",
+          "fixture_sha256",
+          "units",
+          "object_ids"
+        ],
+        "additionalProperties": false
+      },
+      "preconditions": [
+        "F-001..005 all available at same pinned snapshot; quantities nonnegative integers; one order sum conserved; identities unambiguous or stop."
+      ],
+      "postconditions": [
+        "Validation result is derived, not source observation."
+      ],
+      "reference_scope": "ILLUSTRATIVE_LOCAL_SUBSET_NOT_CANONICAL_CONTRACT_OR_VENDOR_CALL",
+      "canonical_design_refs": [
+        "specs/execution/tool.md",
+        "specs/execution/tool-call.md",
+        "specs/domain/world-state-quality.md",
+        "specs/domain/entity.md"
+      ],
+      "context_only": [
+        {
+          "step_id": "T05",
+          "source_context": [
+            {
+              "observation_id": "O-070",
+              "source_id": "S-084",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-080",
+              "source_id": "S-094",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-010",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [],
+          "unknown_detail": "Demand and unit assumptions not measured.",
+          "own_design_context": [
+            "specs/domain/world-state-quality.md",
+            "architecture/data/world-state-quality.md"
+          ]
+        },
+        {
+          "step_id": "T06",
+          "source_context": [
+            {
+              "observation_id": "O-001",
+              "source_id": "S-061",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-009",
+              "source_id": "S-014",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-085",
+              "source_id": "S-099",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-004",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "claim_id": "C-005",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [
+            "U-11"
+          ],
+          "unknown_detail": "Actual entity matching unknown.",
+          "own_design_context": [
+            "specs/domain/entity.md",
+            "specs/domain/relationship.md",
+            "architecture/data/entity-resolution.md"
+          ]
+        }
+      ],
+      "manifest_digest": "3e1da73bdbc36bf221dd60bae12028ae5348fb304b38a8770ff84264be0b4acf"
+    },
+    {
+      "tool_id": "projection.query",
+      "tool_version": "1",
+      "schema_version": 1,
+      "stage09_transitions": [
+        "T07",
+        "T08",
+        "T09"
+      ],
+      "owner_in_reference_design": "Query Gateway / Context Compiler (derived)",
+      "permitted_fixture_roles": [
+        "DEMO-READER"
+      ],
+      "required_local_permissions": [
+        "READ:RES-INPUTS"
+      ],
+      "side_effect_class": "READ_ONLY",
+      "production_side_effect_authority": false,
+      "network_access": false,
+      "filesystem_access": false,
+      "secret_bindings": [],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "record_ids": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "F-001",
+                "F-002",
+                "F-003",
+                "F-004",
+                "F-005"
+              ]
+            },
+            "minItems": 5,
+            "maxItems": 5,
+            "uniqueItems": true
+          },
+          "as_of_known_hour": {
+            "const": 0
+          }
+        },
+        "required": [
+          "fixture_sha256",
+          "record_ids",
+          "as_of_known_hour"
+        ],
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "record_ids": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "F-001",
+                "F-002",
+                "F-003",
+                "F-004",
+                "F-005"
+              ]
+            },
+            "minItems": 5,
+            "maxItems": 5,
+            "uniqueItems": true
+          },
+          "t0_stock": {
+            "const": 720
+          },
+          "demand_sheets_per_hour": {
+            "const": 10
+          },
+          "eta_hour": {
+            "const": 96
+          },
+          "quantity": {
+            "const": 960
+          },
+          "context_class": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "complete": {
+            "const": true
+          },
+          "ready": {
+            "const": true
+          },
+          "old_eta_retained": {
+            "const": 48
+          }
+        },
+        "required": [
+          "fixture_sha256",
+          "record_ids",
+          "t0_stock",
+          "demand_sheets_per_hour",
+          "eta_hour",
+          "quantity",
+          "context_class",
+          "complete",
+          "ready",
+          "old_eta_retained"
+        ],
+        "additionalProperties": false
+      },
+      "preconditions": [
+        "Authorized reader; exact known-hour 0 fixture snapshot; all five records; no fresh/stale mixed version; no projection claim about actual vendor."
+      ],
+      "postconditions": [
+        "Explicit completeness and pinned snapshot; stale or partial is error not success; exact fixture only."
+      ],
+      "reference_scope": "ILLUSTRATIVE_LOCAL_SUBSET_NOT_CANONICAL_CONTRACT_OR_VENDOR_CALL",
+      "canonical_design_refs": [
+        "specs/execution/tool.md",
+        "specs/execution/tool-call.md",
+        "specs/execution/query.md",
+        "specs/execution/context-snapshot.md"
+      ],
+      "context_only": [
+        {
+          "step_id": "T07",
+          "source_context": [
+            {
+              "observation_id": "O-002",
+              "source_id": "S-103",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-085",
+              "source_id": "S-099",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-087",
+              "source_id": "S-101",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-006",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "claim_id": "C-009",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [
+            "U-02"
+          ],
+          "unknown_detail": "Private indexing/cutover mechanism unknown.",
+          "own_design_context": [
+            "specs/execution/projection-state.md",
+            "architecture/data/materialization-query-plane.md"
+          ]
+        },
+        {
+          "step_id": "T08",
+          "source_context": [
+            {
+              "observation_id": "O-085",
+              "source_id": "S-099",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-091",
+              "source_id": "S-106",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-007",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "claim_id": "C-010",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [
+            "U-03"
+          ],
+          "unknown_detail": "Actual retrieval completeness and optimizer unknown.",
+          "own_design_context": [
+            "specs/execution/query.md",
+            "architecture/data/temporal-consistency.md"
+          ]
+        },
+        {
+          "step_id": "T09",
+          "source_context": [
+            {
+              "observation_id": "O-003",
+              "source_id": "S-054",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-061",
+              "source_id": "S-075",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-112",
+              "source_id": "S-129",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-015",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "claim_id": "C-016",
+              "status": "UNKNOWN",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [
+            "U-05",
+            "U-07"
+          ],
+          "unknown_detail": "Private context assembly and durable memory unknown.",
+          "own_design_context": [
+            "specs/execution/context-snapshot.md",
+            "architecture/intelligence/context-retrieval.md"
+          ]
+        }
+      ],
+      "manifest_digest": "db66ecc9f6b9354b7c2d2fffd9ef719d8b2feb51210fb10fc8b95374432b6a41"
+    },
+    {
+      "tool_id": "forecast.compare",
+      "tool_version": "1",
+      "schema_version": 1,
+      "stage09_transitions": [
+        "T10",
+        "T11",
+        "T12"
+      ],
+      "owner_in_reference_design": "Scenario Runtime Store (pure derivative comparison)",
+      "permitted_fixture_roles": [
+        "DEMO-CALCULATOR"
+      ],
+      "required_local_permissions": [
+        "RUN:RES-CALC"
+      ],
+      "side_effect_class": "DETERMINISTIC_COMPUTE",
+      "production_side_effect_authority": false,
+      "network_access": false,
+      "filesystem_access": false,
+      "secret_bindings": [],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "planning_horizon_hours": {
+            "const": 72
+          },
+          "comparison_horizon_hours": {
+            "const": 96
+          },
+          "alternatives": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "WAIT",
+                "SIMULATED_SPLIT"
+              ]
+            },
+            "minItems": 2,
+            "maxItems": 2,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "fixture_sha256",
+          "planning_horizon_hours",
+          "comparison_horizon_hours",
+          "alternatives"
+        ],
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "comparison": {
+            "type": "object",
+            "properties": {
+              "WAIT": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "hour": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 96
+                    },
+                    "stock_before_receipt": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 1680
+                    },
+                    "receipt": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 960
+                    },
+                    "stock_after_receipt": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 1680
+                    },
+                    "unmet_demand_cumulative": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 960
+                    }
+                  },
+                  "required": [
+                    "hour",
+                    "stock_before_receipt",
+                    "receipt",
+                    "stock_after_receipt",
+                    "unmet_demand_cumulative"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 5,
+                "maxItems": 5,
+                "uniqueItems": true
+              },
+              "SIMULATED_SPLIT": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "hour": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 96
+                    },
+                    "stock_before_receipt": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 1680
+                    },
+                    "receipt": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 960
+                    },
+                    "stock_after_receipt": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 1680
+                    },
+                    "unmet_demand_cumulative": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 960
+                    }
+                  },
+                  "required": [
+                    "hour",
+                    "stock_before_receipt",
+                    "receipt",
+                    "stock_after_receipt",
+                    "unmet_demand_cumulative"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 5,
+                "maxItems": 5,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "WAIT",
+              "SIMULATED_SPLIT"
+            ],
+            "additionalProperties": false
+          },
+          "scope": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "real_arrival_known": {
+            "const": false
+          },
+          "feasibility_known": {
+            "const": false
+          },
+          "production_write": {
+            "const": false
+          }
+        },
+        "required": [
+          "comparison",
+          "scope",
+          "real_arrival_known",
+          "feasibility_known",
+          "production_write"
+        ],
+        "additionalProperties": false
+      },
+      "preconditions": [
+        "Pinned complete context; no unresolved contradiction; WAIT and SIMULATED_SPLIT conserve same 960 sheets; horizon <=96."
+      ],
+      "postconditions": [
+        "Deterministic arithmetic only, no effects or decision/approval; caller records result as simulated."
+      ],
+      "reference_scope": "ILLUSTRATIVE_LOCAL_SUBSET_NOT_CANONICAL_CONTRACT_OR_VENDOR_CALL",
+      "canonical_design_refs": [
+        "specs/execution/tool.md",
+        "specs/execution/tool-call.md",
+        "specs/execution/world-branch.md",
+        "specs/execution/robust-decision-record.md"
+      ],
+      "context_only": [
+        {
+          "step_id": "T10",
+          "source_context": [
+            {
+              "observation_id": "O-044",
+              "source_id": "S-057",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-096",
+              "source_id": "S-111",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-015",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [],
+          "unknown_detail": "Future demand, arrival and forecast error unmeasured.",
+          "own_design_context": [
+            "specs/domain/prediction.md",
+            "architecture/intelligence/foresight-governor.md"
+          ]
+        },
+        {
+          "step_id": "T11",
+          "source_context": [
+            {
+              "observation_id": "O-096",
+              "source_id": "S-111",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-015",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "claim_id": "C-023",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [
+            "U-04"
+          ],
+          "unknown_detail": "Supplier feasibility, price and capacity unknown.",
+          "own_design_context": [
+            "specs/execution/world-branch.md",
+            "specs/execution/robust-decision-record.md"
+          ]
+        },
+        {
+          "step_id": "T12",
+          "source_context": [
+            {
+              "observation_id": "O-044",
+              "source_id": "S-057",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-096",
+              "source_id": "S-111",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-015",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "claim_id": "C-023",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [],
+          "unknown_detail": "Real outcome and simulation fidelity unknown.",
+          "own_design_context": [
+            "architecture/execution/world-branching-scenarios.md",
+            "specs/execution/world-branch.md"
+          ]
+        }
+      ],
+      "manifest_digest": "9fd8b9f44f1d6c7205ba0a002ed9c500c049026afa7951aeddd39693f84ebebc"
+    },
+    {
+      "tool_id": "simulation.apply",
+      "tool_version": "1",
+      "schema_version": 1,
+      "stage09_transitions": [
+        "T15",
+        "T16"
+      ],
+      "owner_in_reference_design": "Scenario Runtime Store (local-only branch, Action Coordinator conceptually separate)",
+      "permitted_fixture_roles": [
+        "DEMO-CALCULATOR"
+      ],
+      "required_local_permissions": [
+        "RUN:RES-CALC",
+        "WRITE:RES-TRACE:LOCAL_ONLY"
+      ],
+      "side_effect_class": "LOCAL_MOCK_BRANCH_WRITE",
+      "production_side_effect_authority": false,
+      "network_access": false,
+      "filesystem_access": false,
+      "secret_bindings": [],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "branch_id": {
+            "const": "OBJ-BRANCH"
+          },
+          "proposal_digest": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "approval_ref": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "expected_branch_head": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "schedule": {
+            "const": "SIMULATED_SPLIT"
+          }
+        },
+        "required": [
+          "branch_id",
+          "proposal_digest",
+          "approval_ref",
+          "expected_branch_head",
+          "schedule"
+        ],
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "branch_id": {
+            "const": "OBJ-BRANCH"
+          },
+          "schedule": {
+            "const": "SIMULATED_SPLIT"
+          },
+          "receipt_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "mock_commit_digest": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "receipt_class": {
+            "const": "MOCK_ONLY"
+          },
+          "stock_h72": {
+            "const": 480
+          },
+          "unmet_h96": {
+            "const": 0
+          },
+          "production_write": {
+            "const": false
+          }
+        },
+        "required": [
+          "branch_id",
+          "schedule",
+          "receipt_id",
+          "mock_commit_digest",
+          "receipt_class",
+          "stock_h72",
+          "unmet_h96",
+          "production_write"
+        ],
+        "additionalProperties": false
+      },
+      "preconditions": [
+        "Separate DEMO-REVIEWER review bound to exact proposal, scope, snapshot, versions, branch head, manifest and expiry; revalidate actor policy and resource budget before mock commit; no unresolved contradiction.",
+        "Prior matching logical operation absent or resolved; uncertain mock receipt forbids blind re-execution."
+      ],
+      "postconditions": [
+        "At most one local mock commit for exact caller key+fingerprint in retained in-memory registry; return MOCK_ONLY receipt or explicit unknown; no external effects; no canonical domain mutation."
+      ],
+      "reference_scope": "ILLUSTRATIVE_LOCAL_SUBSET_NOT_CANONICAL_CONTRACT_OR_VENDOR_CALL",
+      "canonical_design_refs": [
+        "specs/execution/tool.md",
+        "specs/execution/tool-call.md",
+        "specs/execution/world-branch.md",
+        "specs/execution/action.md",
+        "architecture/execution/functions-actions.md"
+      ],
+      "context_only": [
+        {
+          "step_id": "T15",
+          "source_context": [
+            {
+              "observation_id": "O-093",
+              "source_id": "S-108",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-094",
+              "source_id": "S-109",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-017",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [
+            "U-04"
+          ],
+          "unknown_detail": "Real execution and durable action recovery unknown.",
+          "own_design_context": [
+            "specs/execution/world-branch.md",
+            "architecture/execution/functions-actions.md"
+          ]
+        },
+        {
+          "step_id": "T16",
+          "source_context": [
+            {
+              "observation_id": "O-084",
+              "source_id": "S-098",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-054",
+              "source_id": "S-068",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-055",
+              "source_id": "S-069",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-023",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [
+            "U-04"
+          ],
+          "unknown_detail": "Actual delivery and external effect unknown.",
+          "own_design_context": [
+            "specs/execution/world-branch.md",
+            "specs/execution/action.md"
+          ]
+        }
+      ],
+      "manifest_digest": "7183f57ff0291bc2150f66d1beecc7acaf29e1dd2f221b06486bca59dd71bc96"
+    },
+    {
+      "tool_id": "simulation.reconcile",
+      "tool_version": "1",
+      "schema_version": 1,
+      "stage09_transitions": [
+        "T16",
+        "T17"
+      ],
+      "owner_in_reference_design": "Scenario Runtime Store (read-only lookup)",
+      "permitted_fixture_roles": [
+        "DEMO-READER"
+      ],
+      "required_local_permissions": [
+        "READ:RES-TRACE"
+      ],
+      "side_effect_class": "READ_ONLY",
+      "production_side_effect_authority": false,
+      "network_access": false,
+      "filesystem_access": false,
+      "secret_bindings": [],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "branch_id": {
+            "const": "OBJ-BRANCH"
+          },
+          "logical_operation_key": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "required": [
+          "branch_id",
+          "logical_operation_key",
+          "request_fingerprint"
+        ],
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "branch_id": {
+            "const": "OBJ-BRANCH"
+          },
+          "receipt": {
+            "type": "object",
+            "properties": {
+              "branch_id": {
+                "const": "OBJ-BRANCH"
+              },
+              "schedule": {
+                "const": "SIMULATED_SPLIT"
+              },
+              "receipt_id": {
+                "type": "string",
+                "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+              },
+              "mock_commit_digest": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "receipt_class": {
+                "const": "MOCK_ONLY"
+              },
+              "stock_h72": {
+                "const": 480
+              },
+              "unmet_h96": {
+                "const": 0
+              },
+              "production_write": {
+                "const": false
+              }
+            },
+            "required": [
+              "branch_id",
+              "schedule",
+              "receipt_id",
+              "mock_commit_digest",
+              "receipt_class",
+              "stock_h72",
+              "unmet_h96",
+              "production_write"
+            ],
+            "additionalProperties": false
+          },
+          "classification": {
+            "const": "MOCK_RECEIPT_RECOVERED"
+          },
+          "real_arrival_known": {
+            "const": false
+          }
+        },
+        "required": [
+          "branch_id",
+          "receipt",
+          "classification",
+          "real_arrival_known"
+        ],
+        "additionalProperties": false
+      },
+      "preconditions": [
+        "Fresh authorization for receipt release; exact scope/key/fingerprint; owner authoritative mock registry must have matching receipt; if unavailable or inconclusive retain MOCK_RECEIPT_UNKNOWN."
+      ],
+      "postconditions": [
+        "Recovery only observes known matching local commit; no dispatch or hidden retry."
+      ],
+      "reference_scope": "ILLUSTRATIVE_LOCAL_SUBSET_NOT_CANONICAL_CONTRACT_OR_VENDOR_CALL",
+      "canonical_design_refs": [
+        "specs/execution/tool.md",
+        "specs/execution/tool-call.md",
+        "specs/execution/world-branch.md",
+        "specs/execution/action.md",
+        "architecture/execution/functions-actions.md"
+      ],
+      "context_only": [
+        {
+          "step_id": "T16",
+          "source_context": [
+            {
+              "observation_id": "O-084",
+              "source_id": "S-098",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-054",
+              "source_id": "S-068",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-055",
+              "source_id": "S-069",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-023",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [
+            "U-04"
+          ],
+          "unknown_detail": "Actual delivery and external effect unknown.",
+          "own_design_context": [
+            "specs/execution/world-branch.md",
+            "specs/execution/action.md"
+          ]
+        },
+        {
+          "step_id": "T17",
+          "source_context": [
+            {
+              "observation_id": "O-044",
+              "source_id": "S-057",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-072",
+              "source_id": "S-086",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-090",
+              "source_id": "S-105",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-002",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "claim_id": "C-015",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [],
+          "unknown_detail": "Real causal effect and measured KPI unknown.",
+          "own_design_context": [
+            "architecture/assurance/evaluation.md",
+            "specs/domain/outcome.md"
+          ]
+        }
+      ],
+      "manifest_digest": "d3153bb5509fb1f83dd8d059d225a513293eaf563e1e740f13bc022718b73798"
+    },
+    {
+      "tool_id": "knowledge.append",
+      "tool_version": "1",
+      "schema_version": 1,
+      "stage09_transitions": [
+        "T17",
+        "T18"
+      ],
+      "owner_in_reference_design": "Execution Memory / Scenario Runtime Store (local conditional record only)",
+      "permitted_fixture_roles": [
+        "DEMO-CALCULATOR"
+      ],
+      "required_local_permissions": [
+        "WRITE:RES-TRACE:LOCAL_ONLY"
+      ],
+      "side_effect_class": "LOCAL_MOCK_BRANCH_WRITE",
+      "production_side_effect_authority": false,
+      "network_access": false,
+      "filesystem_access": false,
+      "secret_bindings": [],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "branch_id": {
+            "const": "OBJ-BRANCH"
+          },
+          "verified_mock_receipt_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "expected_branch_head": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "required": [
+          "branch_id",
+          "verified_mock_receipt_id",
+          "expected_branch_head"
+        ],
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "conclusion": {
+            "const": "CONDITIONAL_SPLIT_AVOIDS_MODELED_UNMET_DEMAND"
+          },
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "origin": {
+            "const": "AUTHOR_CREATED_SYNTHETIC_FIXTURE"
+          },
+          "registry_admission": {
+            "const": false
+          },
+          "production_knowledge_changed": {
+            "const": false
+          },
+          "real_arrival_known": {
+            "const": false
+          }
+        },
+        "required": [
+          "conclusion",
+          "fixture_sha256",
+          "origin",
+          "registry_admission",
+          "production_knowledge_changed",
+          "real_arrival_known"
+        ],
+        "additionalProperties": false
+      },
+      "preconditions": [
+        "Mock receipt confirmed/reconciled by exact local record; consistent fixture and current head; fresh authority to append mock trace only; no unknown effect."
+      ],
+      "postconditions": [
+        "Append trace conclusion conditional on assumptions; no canonical evidence, belief/state or genuine long-term memory modification; preserve history."
+      ],
+      "reference_scope": "ILLUSTRATIVE_LOCAL_SUBSET_NOT_CANONICAL_CONTRACT_OR_VENDOR_CALL",
+      "canonical_design_refs": [
+        "specs/execution/tool.md",
+        "specs/execution/tool-call.md",
+        "specs/execution/execution-memory.md",
+        "specs/domain/outcome.md",
+        "specs/domain/claim.md",
+        "architecture/core/temporal-epistemic-kernel.md"
+      ],
+      "context_only": [
+        {
+          "step_id": "T17",
+          "source_context": [
+            {
+              "observation_id": "O-044",
+              "source_id": "S-057",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-072",
+              "source_id": "S-086",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-090",
+              "source_id": "S-105",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-002",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "claim_id": "C-015",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [],
+          "unknown_detail": "Real causal effect and measured KPI unknown.",
+          "own_design_context": [
+            "architecture/assurance/evaluation.md",
+            "specs/domain/outcome.md"
+          ]
+        },
+        {
+          "step_id": "T18",
+          "source_context": [
+            {
+              "observation_id": "O-072",
+              "source_id": "S-086",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-090",
+              "source_id": "S-105",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "observation_id": "O-108",
+              "source_id": "S-124",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "claim_context": [
+            {
+              "claim_id": "C-002",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            },
+            {
+              "claim_id": "C-001",
+              "status": "HYPOTHESIS",
+              "relation": "CONTEXT_ONLY"
+            }
+          ],
+          "unknown_ids": [],
+          "unknown_detail": "Real inventory and future evidence unknown.",
+          "own_design_context": [
+            "architecture/core/temporal-epistemic-kernel.md",
+            "specs/domain/claim.md",
+            "specs/domain/outcome.md"
+          ]
+        }
+      ],
+      "manifest_digest": "07db0f3f315a53e358c1988dc36c5947aa964a05a43d006a6f779241e4ba9af4"
+    }
+  ],
+  "request_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "oneOf": [
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "causation_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "tool_version": {
+            "const": "1"
+          },
+          "actor": {
+            "enum": [
+              "DEMO-READER"
+            ]
+          },
+          "purpose": {
+            "const": "READ_AND_SIMULATE_CARTON_DEMO"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "policy_epoch": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "idempotency_key": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "attempt": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "production_write": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "fixture.read"
+          },
+          "tool_manifest_digest": {
+            "const": "4f458468b4ad46223f8044497d6f976c8acededa114dd8a68e24bae3dd7cbe9f"
+          },
+          "step_id": {
+            "enum": [
+              "T03",
+              "T04"
+            ]
+          },
+          "arguments": {
+            "type": "object",
+            "properties": {
+              "record_ids": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "F-001",
+                    "F-002",
+                    "F-003",
+                    "F-004",
+                    "F-005"
+                  ]
+                },
+                "minItems": 5,
+                "maxItems": 5,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "record_ids"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "request_id",
+          "trace_id",
+          "causation_id",
+          "tool_version",
+          "actor",
+          "purpose",
+          "scenario_id",
+          "fixture_sha256",
+          "policy_epoch",
+          "idempotency_key",
+          "request_fingerprint",
+          "attempt",
+          "classification",
+          "production_write",
+          "tool_id",
+          "tool_manifest_digest",
+          "step_id",
+          "arguments"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "causation_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "tool_version": {
+            "const": "1"
+          },
+          "actor": {
+            "enum": [
+              "DEMO-CALCULATOR"
+            ]
+          },
+          "purpose": {
+            "const": "READ_AND_SIMULATE_CARTON_DEMO"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "policy_epoch": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "idempotency_key": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "attempt": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "production_write": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "fixture.validate"
+          },
+          "tool_manifest_digest": {
+            "const": "3e1da73bdbc36bf221dd60bae12028ae5348fb304b38a8770ff84264be0b4acf"
+          },
+          "step_id": {
+            "enum": [
+              "T05",
+              "T06"
+            ]
+          },
+          "arguments": {
+            "type": "object",
+            "properties": {
+              "fixture_sha256": {
+                "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+              },
+              "record_ids": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "F-001",
+                    "F-002",
+                    "F-003",
+                    "F-004",
+                    "F-005"
+                  ]
+                },
+                "minItems": 5,
+                "maxItems": 5,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "fixture_sha256",
+              "record_ids"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "request_id",
+          "trace_id",
+          "causation_id",
+          "tool_version",
+          "actor",
+          "purpose",
+          "scenario_id",
+          "fixture_sha256",
+          "policy_epoch",
+          "idempotency_key",
+          "request_fingerprint",
+          "attempt",
+          "classification",
+          "production_write",
+          "tool_id",
+          "tool_manifest_digest",
+          "step_id",
+          "arguments"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "causation_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "tool_version": {
+            "const": "1"
+          },
+          "actor": {
+            "enum": [
+              "DEMO-READER"
+            ]
+          },
+          "purpose": {
+            "const": "READ_AND_SIMULATE_CARTON_DEMO"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "policy_epoch": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "idempotency_key": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "attempt": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "production_write": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "projection.query"
+          },
+          "tool_manifest_digest": {
+            "const": "db66ecc9f6b9354b7c2d2fffd9ef719d8b2feb51210fb10fc8b95374432b6a41"
+          },
+          "step_id": {
+            "enum": [
+              "T07",
+              "T08",
+              "T09"
+            ]
+          },
+          "arguments": {
+            "type": "object",
+            "properties": {
+              "fixture_sha256": {
+                "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+              },
+              "record_ids": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "F-001",
+                    "F-002",
+                    "F-003",
+                    "F-004",
+                    "F-005"
+                  ]
+                },
+                "minItems": 5,
+                "maxItems": 5,
+                "uniqueItems": true
+              },
+              "as_of_known_hour": {
+                "const": 0
+              }
+            },
+            "required": [
+              "fixture_sha256",
+              "record_ids",
+              "as_of_known_hour"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "request_id",
+          "trace_id",
+          "causation_id",
+          "tool_version",
+          "actor",
+          "purpose",
+          "scenario_id",
+          "fixture_sha256",
+          "policy_epoch",
+          "idempotency_key",
+          "request_fingerprint",
+          "attempt",
+          "classification",
+          "production_write",
+          "tool_id",
+          "tool_manifest_digest",
+          "step_id",
+          "arguments"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "causation_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "tool_version": {
+            "const": "1"
+          },
+          "actor": {
+            "enum": [
+              "DEMO-CALCULATOR"
+            ]
+          },
+          "purpose": {
+            "const": "READ_AND_SIMULATE_CARTON_DEMO"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "policy_epoch": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "idempotency_key": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "attempt": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "production_write": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "forecast.compare"
+          },
+          "tool_manifest_digest": {
+            "const": "9fd8b9f44f1d6c7205ba0a002ed9c500c049026afa7951aeddd39693f84ebebc"
+          },
+          "step_id": {
+            "enum": [
+              "T10",
+              "T11",
+              "T12"
+            ]
+          },
+          "arguments": {
+            "type": "object",
+            "properties": {
+              "fixture_sha256": {
+                "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+              },
+              "planning_horizon_hours": {
+                "const": 72
+              },
+              "comparison_horizon_hours": {
+                "const": 96
+              },
+              "alternatives": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "WAIT",
+                    "SIMULATED_SPLIT"
+                  ]
+                },
+                "minItems": 2,
+                "maxItems": 2,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "fixture_sha256",
+              "planning_horizon_hours",
+              "comparison_horizon_hours",
+              "alternatives"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "request_id",
+          "trace_id",
+          "causation_id",
+          "tool_version",
+          "actor",
+          "purpose",
+          "scenario_id",
+          "fixture_sha256",
+          "policy_epoch",
+          "idempotency_key",
+          "request_fingerprint",
+          "attempt",
+          "classification",
+          "production_write",
+          "tool_id",
+          "tool_manifest_digest",
+          "step_id",
+          "arguments"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "causation_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "tool_version": {
+            "const": "1"
+          },
+          "actor": {
+            "enum": [
+              "DEMO-CALCULATOR"
+            ]
+          },
+          "purpose": {
+            "const": "READ_AND_SIMULATE_CARTON_DEMO"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "policy_epoch": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "idempotency_key": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "attempt": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 1
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "production_write": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "simulation.apply"
+          },
+          "tool_manifest_digest": {
+            "const": "7183f57ff0291bc2150f66d1beecc7acaf29e1dd2f221b06486bca59dd71bc96"
+          },
+          "step_id": {
+            "enum": [
+              "T15",
+              "T16"
+            ]
+          },
+          "arguments": {
+            "type": "object",
+            "properties": {
+              "branch_id": {
+                "const": "OBJ-BRANCH"
+              },
+              "proposal_digest": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "approval_ref": {
+                "type": "string",
+                "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+              },
+              "expected_branch_head": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "schedule": {
+                "const": "SIMULATED_SPLIT"
+              }
+            },
+            "required": [
+              "branch_id",
+              "proposal_digest",
+              "approval_ref",
+              "expected_branch_head",
+              "schedule"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "request_id",
+          "trace_id",
+          "causation_id",
+          "tool_version",
+          "actor",
+          "purpose",
+          "scenario_id",
+          "fixture_sha256",
+          "policy_epoch",
+          "idempotency_key",
+          "request_fingerprint",
+          "attempt",
+          "classification",
+          "production_write",
+          "tool_id",
+          "tool_manifest_digest",
+          "step_id",
+          "arguments"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "causation_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "tool_version": {
+            "const": "1"
+          },
+          "actor": {
+            "enum": [
+              "DEMO-READER"
+            ]
+          },
+          "purpose": {
+            "const": "READ_AND_SIMULATE_CARTON_DEMO"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "policy_epoch": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "idempotency_key": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "attempt": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "production_write": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "simulation.reconcile"
+          },
+          "tool_manifest_digest": {
+            "const": "d3153bb5509fb1f83dd8d059d225a513293eaf563e1e740f13bc022718b73798"
+          },
+          "step_id": {
+            "enum": [
+              "T16",
+              "T17"
+            ]
+          },
+          "arguments": {
+            "type": "object",
+            "properties": {
+              "branch_id": {
+                "const": "OBJ-BRANCH"
+              },
+              "logical_operation_key": {
+                "type": "string",
+                "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+              },
+              "request_fingerprint": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "required": [
+              "branch_id",
+              "logical_operation_key",
+              "request_fingerprint"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "request_id",
+          "trace_id",
+          "causation_id",
+          "tool_version",
+          "actor",
+          "purpose",
+          "scenario_id",
+          "fixture_sha256",
+          "policy_epoch",
+          "idempotency_key",
+          "request_fingerprint",
+          "attempt",
+          "classification",
+          "production_write",
+          "tool_id",
+          "tool_manifest_digest",
+          "step_id",
+          "arguments"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "causation_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "tool_version": {
+            "const": "1"
+          },
+          "actor": {
+            "enum": [
+              "DEMO-CALCULATOR"
+            ]
+          },
+          "purpose": {
+            "const": "READ_AND_SIMULATE_CARTON_DEMO"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "fixture_sha256": {
+            "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+          },
+          "policy_epoch": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "idempotency_key": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "attempt": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 1
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "production_write": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "knowledge.append"
+          },
+          "tool_manifest_digest": {
+            "const": "07db0f3f315a53e358c1988dc36c5947aa964a05a43d006a6f779241e4ba9af4"
+          },
+          "step_id": {
+            "enum": [
+              "T17",
+              "T18"
+            ]
+          },
+          "arguments": {
+            "type": "object",
+            "properties": {
+              "branch_id": {
+                "const": "OBJ-BRANCH"
+              },
+              "verified_mock_receipt_id": {
+                "type": "string",
+                "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+              },
+              "expected_branch_head": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "required": [
+              "branch_id",
+              "verified_mock_receipt_id",
+              "expected_branch_head"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "request_id",
+          "trace_id",
+          "causation_id",
+          "tool_version",
+          "actor",
+          "purpose",
+          "scenario_id",
+          "fixture_sha256",
+          "policy_epoch",
+          "idempotency_key",
+          "request_fingerprint",
+          "attempt",
+          "classification",
+          "production_write",
+          "tool_id",
+          "tool_manifest_digest",
+          "step_id",
+          "arguments"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  },
+  "receipt_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "oneOf": [
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "receipt_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "external_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "production_write": {
+            "const": false
+          },
+          "registry_admission": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "fixture.read"
+          },
+          "status": {
+            "const": "SUCCEEDED"
+          },
+          "mock_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "result": {
+            "type": "object",
+            "properties": {
+              "record_ids": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "F-001",
+                    "F-002",
+                    "F-003",
+                    "F-004",
+                    "F-005"
+                  ]
+                },
+                "minItems": 5,
+                "maxItems": 5,
+                "uniqueItems": true
+              },
+              "fixture_sha256": {
+                "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+              },
+              "complete": {
+                "const": true
+              },
+              "supersedes": {
+                "type": "object",
+                "properties": {
+                  "current": {
+                    "const": "F-003"
+                  },
+                  "previous": {
+                    "const": "F-002"
+                  }
+                },
+                "required": [
+                  "current",
+                  "previous"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "record_ids",
+              "fixture_sha256",
+              "complete",
+              "supersedes"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "receipt_id",
+          "request_id",
+          "trace_id",
+          "scenario_id",
+          "request_fingerprint",
+          "classification",
+          "external_effect_status",
+          "production_write",
+          "registry_admission",
+          "tool_id",
+          "status",
+          "mock_effect_status",
+          "result"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "receipt_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "external_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "production_write": {
+            "const": false
+          },
+          "registry_admission": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "fixture.validate"
+          },
+          "status": {
+            "const": "SUCCEEDED"
+          },
+          "mock_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "result": {
+            "type": "object",
+            "properties": {
+              "valid": {
+                "const": true
+              },
+              "fixture_sha256": {
+                "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+              },
+              "units": {
+                "const": "cardboard sheets"
+              },
+              "object_ids": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "OBJ-PLANT",
+                    "OBJ-STOCK",
+                    "OBJ-ORDER",
+                    "OBJ-DEMAND",
+                    "OBJ-BRANCH"
+                  ]
+                },
+                "minItems": 5,
+                "maxItems": 5,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "valid",
+              "fixture_sha256",
+              "units",
+              "object_ids"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "receipt_id",
+          "request_id",
+          "trace_id",
+          "scenario_id",
+          "request_fingerprint",
+          "classification",
+          "external_effect_status",
+          "production_write",
+          "registry_admission",
+          "tool_id",
+          "status",
+          "mock_effect_status",
+          "result"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "receipt_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "external_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "production_write": {
+            "const": false
+          },
+          "registry_admission": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "projection.query"
+          },
+          "status": {
+            "const": "SUCCEEDED"
+          },
+          "mock_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "result": {
+            "type": "object",
+            "properties": {
+              "fixture_sha256": {
+                "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+              },
+              "record_ids": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "F-001",
+                    "F-002",
+                    "F-003",
+                    "F-004",
+                    "F-005"
+                  ]
+                },
+                "minItems": 5,
+                "maxItems": 5,
+                "uniqueItems": true
+              },
+              "t0_stock": {
+                "const": 720
+              },
+              "demand_sheets_per_hour": {
+                "const": 10
+              },
+              "eta_hour": {
+                "const": 96
+              },
+              "quantity": {
+                "const": 960
+              },
+              "context_class": {
+                "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+              },
+              "complete": {
+                "const": true
+              },
+              "ready": {
+                "const": true
+              },
+              "old_eta_retained": {
+                "const": 48
+              }
+            },
+            "required": [
+              "fixture_sha256",
+              "record_ids",
+              "t0_stock",
+              "demand_sheets_per_hour",
+              "eta_hour",
+              "quantity",
+              "context_class",
+              "complete",
+              "ready",
+              "old_eta_retained"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "receipt_id",
+          "request_id",
+          "trace_id",
+          "scenario_id",
+          "request_fingerprint",
+          "classification",
+          "external_effect_status",
+          "production_write",
+          "registry_admission",
+          "tool_id",
+          "status",
+          "mock_effect_status",
+          "result"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "receipt_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "external_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "production_write": {
+            "const": false
+          },
+          "registry_admission": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "forecast.compare"
+          },
+          "status": {
+            "const": "SUCCEEDED"
+          },
+          "mock_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "result": {
+            "type": "object",
+            "properties": {
+              "comparison": {
+                "type": "object",
+                "properties": {
+                  "WAIT": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "hour": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 96
+                        },
+                        "stock_before_receipt": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 1680
+                        },
+                        "receipt": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 960
+                        },
+                        "stock_after_receipt": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 1680
+                        },
+                        "unmet_demand_cumulative": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 960
+                        }
+                      },
+                      "required": [
+                        "hour",
+                        "stock_before_receipt",
+                        "receipt",
+                        "stock_after_receipt",
+                        "unmet_demand_cumulative"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 5,
+                    "maxItems": 5,
+                    "uniqueItems": true
+                  },
+                  "SIMULATED_SPLIT": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "hour": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 96
+                        },
+                        "stock_before_receipt": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 1680
+                        },
+                        "receipt": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 960
+                        },
+                        "stock_after_receipt": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 1680
+                        },
+                        "unmet_demand_cumulative": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 960
+                        }
+                      },
+                      "required": [
+                        "hour",
+                        "stock_before_receipt",
+                        "receipt",
+                        "stock_after_receipt",
+                        "unmet_demand_cumulative"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 5,
+                    "maxItems": 5,
+                    "uniqueItems": true
+                  }
+                },
+                "required": [
+                  "WAIT",
+                  "SIMULATED_SPLIT"
+                ],
+                "additionalProperties": false
+              },
+              "scope": {
+                "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+              },
+              "real_arrival_known": {
+                "const": false
+              },
+              "feasibility_known": {
+                "const": false
+              },
+              "production_write": {
+                "const": false
+              }
+            },
+            "required": [
+              "comparison",
+              "scope",
+              "real_arrival_known",
+              "feasibility_known",
+              "production_write"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "receipt_id",
+          "request_id",
+          "trace_id",
+          "scenario_id",
+          "request_fingerprint",
+          "classification",
+          "external_effect_status",
+          "production_write",
+          "registry_admission",
+          "tool_id",
+          "status",
+          "mock_effect_status",
+          "result"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "receipt_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "external_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "production_write": {
+            "const": false
+          },
+          "registry_admission": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "simulation.apply"
+          },
+          "status": {
+            "const": "SUCCEEDED"
+          },
+          "mock_effect_status": {
+            "const": "MOCK_COMMITTED"
+          },
+          "result": {
+            "type": "object",
+            "properties": {
+              "branch_id": {
+                "const": "OBJ-BRANCH"
+              },
+              "schedule": {
+                "const": "SIMULATED_SPLIT"
+              },
+              "receipt_id": {
+                "type": "string",
+                "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+              },
+              "mock_commit_digest": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "receipt_class": {
+                "const": "MOCK_ONLY"
+              },
+              "stock_h72": {
+                "const": 480
+              },
+              "unmet_h96": {
+                "const": 0
+              },
+              "production_write": {
+                "const": false
+              }
+            },
+            "required": [
+              "branch_id",
+              "schedule",
+              "receipt_id",
+              "mock_commit_digest",
+              "receipt_class",
+              "stock_h72",
+              "unmet_h96",
+              "production_write"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "receipt_id",
+          "request_id",
+          "trace_id",
+          "scenario_id",
+          "request_fingerprint",
+          "classification",
+          "external_effect_status",
+          "production_write",
+          "registry_admission",
+          "tool_id",
+          "status",
+          "mock_effect_status",
+          "result"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "receipt_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "external_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "production_write": {
+            "const": false
+          },
+          "registry_admission": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "simulation.reconcile"
+          },
+          "status": {
+            "const": "SUCCEEDED"
+          },
+          "mock_effect_status": {
+            "const": "MOCK_COMMITTED"
+          },
+          "result": {
+            "type": "object",
+            "properties": {
+              "branch_id": {
+                "const": "OBJ-BRANCH"
+              },
+              "receipt": {
+                "type": "object",
+                "properties": {
+                  "branch_id": {
+                    "const": "OBJ-BRANCH"
+                  },
+                  "schedule": {
+                    "const": "SIMULATED_SPLIT"
+                  },
+                  "receipt_id": {
+                    "type": "string",
+                    "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+                  },
+                  "mock_commit_digest": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
+                  },
+                  "receipt_class": {
+                    "const": "MOCK_ONLY"
+                  },
+                  "stock_h72": {
+                    "const": 480
+                  },
+                  "unmet_h96": {
+                    "const": 0
+                  },
+                  "production_write": {
+                    "const": false
+                  }
+                },
+                "required": [
+                  "branch_id",
+                  "schedule",
+                  "receipt_id",
+                  "mock_commit_digest",
+                  "receipt_class",
+                  "stock_h72",
+                  "unmet_h96",
+                  "production_write"
+                ],
+                "additionalProperties": false
+              },
+              "classification": {
+                "const": "MOCK_RECEIPT_RECOVERED"
+              },
+              "real_arrival_known": {
+                "const": false
+              }
+            },
+            "required": [
+              "branch_id",
+              "receipt",
+              "classification",
+              "real_arrival_known"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "receipt_id",
+          "request_id",
+          "trace_id",
+          "scenario_id",
+          "request_fingerprint",
+          "classification",
+          "external_effect_status",
+          "production_write",
+          "registry_admission",
+          "tool_id",
+          "status",
+          "mock_effect_status",
+          "result"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "receipt_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "external_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "production_write": {
+            "const": false
+          },
+          "registry_admission": {
+            "const": false
+          },
+          "tool_id": {
+            "const": "knowledge.append"
+          },
+          "status": {
+            "const": "SUCCEEDED"
+          },
+          "mock_effect_status": {
+            "const": "MOCK_COMMITTED"
+          },
+          "result": {
+            "type": "object",
+            "properties": {
+              "conclusion": {
+                "const": "CONDITIONAL_SPLIT_AVOIDS_MODELED_UNMET_DEMAND"
+              },
+              "fixture_sha256": {
+                "const": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+              },
+              "origin": {
+                "const": "AUTHOR_CREATED_SYNTHETIC_FIXTURE"
+              },
+              "registry_admission": {
+                "const": false
+              },
+              "production_knowledge_changed": {
+                "const": false
+              },
+              "real_arrival_known": {
+                "const": false
+              }
+            },
+            "required": [
+              "conclusion",
+              "fixture_sha256",
+              "origin",
+              "registry_admission",
+              "production_knowledge_changed",
+              "real_arrival_known"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "receipt_id",
+          "request_id",
+          "trace_id",
+          "scenario_id",
+          "request_fingerprint",
+          "classification",
+          "external_effect_status",
+          "production_write",
+          "registry_admission",
+          "tool_id",
+          "status",
+          "mock_effect_status",
+          "result"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "receipt_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "external_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "production_write": {
+            "const": false
+          },
+          "registry_admission": {
+            "const": false
+          },
+          "tool_id": {
+            "enum": [
+              "fixture.read",
+              "fixture.validate",
+              "projection.query",
+              "forecast.compare",
+              "simulation.apply",
+              "simulation.reconcile",
+              "knowledge.append"
+            ]
+          },
+          "status": {
+            "const": "REJECTED_OR_STOPPED"
+          },
+          "mock_effect_status": {
+            "enum": [
+              "NOT_APPLICABLE",
+              "NOT_COMMITTED"
+            ]
+          },
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "enum": [
+                  "INVALID",
+                  "DENIED",
+                  "CONFLICT",
+                  "INSUFFICIENT_SUPPORT",
+                  "DEGRADED",
+                  "FAILED",
+                  "TIMED_OUT",
+                  "CANCELLED",
+                  "BUDGET_EXHAUSTED"
+                ]
+              },
+              "stage": {
+                "enum": [
+                  "PREVALIDATION",
+                  "AUTHORIZATION",
+                  "PRECOMMIT",
+                  "POSTCOMMIT",
+                  "RECONCILIATION"
+                ]
+              },
+              "message": {
+                "enum": [
+                  "REQUEST_REJECTED",
+                  "POLICY_DENIED",
+                  "VERSION_CONFLICT",
+                  "MISSING_SUPPORT",
+                  "LOCAL_UNAVAILABLE",
+                  "LOCAL_FAILURE",
+                  "DEADLINE_EXCEEDED",
+                  "CANCELLED",
+                  "BUDGET_EXHAUSTED",
+                  "MOCK_RECEIPT_UNAVAILABLE"
+                ]
+              },
+              "retry_allowed": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "code",
+              "stage",
+              "message",
+              "retry_allowed"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "receipt_id",
+          "request_id",
+          "trace_id",
+          "scenario_id",
+          "request_fingerprint",
+          "classification",
+          "external_effect_status",
+          "production_write",
+          "registry_admission",
+          "tool_id",
+          "status",
+          "mock_effect_status",
+          "error"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "receipt_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "trace_id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9][A-Z0-9_-]{0,95}$"
+          },
+          "scenario_id": {
+            "const": "CARTON-DEMO"
+          },
+          "request_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "classification": {
+            "const": "ILLUSTRATIVE_SYNTHETIC_ONLY"
+          },
+          "external_effect_status": {
+            "const": "NOT_APPLICABLE"
+          },
+          "production_write": {
+            "const": false
+          },
+          "registry_admission": {
+            "const": false
+          },
+          "tool_id": {
+            "enum": [
+              "simulation.apply",
+              "simulation.reconcile",
+              "knowledge.append"
+            ]
+          },
+          "status": {
+            "const": "MOCK_RECEIPT_UNKNOWN"
+          },
+          "mock_effect_status": {
+            "const": "UNKNOWN"
+          },
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "const": "MOCK_RECEIPT_UNKNOWN"
+              },
+              "stage": {
+                "enum": [
+                  "PREVALIDATION",
+                  "AUTHORIZATION",
+                  "PRECOMMIT",
+                  "POSTCOMMIT",
+                  "RECONCILIATION"
+                ]
+              },
+              "message": {
+                "enum": [
+                  "REQUEST_REJECTED",
+                  "POLICY_DENIED",
+                  "VERSION_CONFLICT",
+                  "MISSING_SUPPORT",
+                  "LOCAL_UNAVAILABLE",
+                  "LOCAL_FAILURE",
+                  "DEADLINE_EXCEEDED",
+                  "CANCELLED",
+                  "BUDGET_EXHAUSTED",
+                  "MOCK_RECEIPT_UNAVAILABLE"
+                ]
+              },
+              "retry_allowed": {
+                "const": false
+              }
+            },
+            "required": [
+              "code",
+              "stage",
+              "message",
+              "retry_allowed"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "schema_version",
+          "receipt_id",
+          "request_id",
+          "trace_id",
+          "scenario_id",
+          "request_fingerprint",
+          "classification",
+          "external_effect_status",
+          "production_write",
+          "registry_admission",
+          "tool_id",
+          "status",
+          "mock_effect_status",
+          "error"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  },
+  "semantics": {
+    "manifest_digest": "SHA-256 of each tool declaration excluding manifest_digest; canonical UTF-8 sorted keys, compact JSON separators, ensure_ascii=False.",
+    "request_fingerprint": "SHA-256 canonical sorted compact UTF-8 JSON of tool_id, tool_version, tool_manifest_digest, scenario_id, fixture_sha256, actor, purpose, policy_epoch, arguments. Exclude request_id/trace_id/causation_id/attempt/idempotency_key; those are not semantics. Epoch changes are material to this toy fingerprint, not a way to mint another caller key.",
+    "idempotency_namespace": "Stable caller principal, purpose, scenario_id and idempotency_key; tool_id/version/manifest/arguments are fingerprint, not namespace. One logical operation per namespace while retained; exact-key changed fingerprint yields CONFLICT; matching key does not bypass fresh authorization to release prior result. Only explicit new operation with distinct key and reauthorization may start a new mock commit.",
+    "review": "DEMO-REVIEWER's separate fictional approval binds proposal digest, fixture digest, branch head, manifest, role/purpose, policy epoch, budget, expiry and local-only effect. Approval comes from trusted local control state; cannot be injected into model-visible arguments. Policy denial or drift blocks dispatch.",
+    "retry": "At most 3 read/compute attempts per logical call including first (2 retries), at most 2 reconciliation status probes, and one mock mutation attempt in this narrower exercise; new attempt id, prior trace retained. Charge before attempt; no retry on invalid, denied, conflict or unknown mock receipt. Reconciliation is a separate read-only call, fresh authorized. simulation.reconcile is scoped to the mock split receipt only; unknown knowledge-append receipt requires owner trace lookup beyond this exercised subset, remains unknown and cannot be retried automatically. No real exactly-once claim. Local idempotency guarantee explicitly limited to single-process retained registry, no crash/restart/concurrent durability claims.",
+    "mock_effect": "Only simulation.apply or knowledge.append may write in-memory branch/trace. All other calls are reads/computation. No filesystem/network/production mutation or credentials; setup may load exact fixture from local repository before simulator runs, not a tool parameter.",
+    "receipt": "Success requires retained local owner receipt for mock mutation. Unknown receipt remains UNKNOWN, never success or known failure. No external effect exists in this simulator; external_effect_status always NOT_APPLICABLE. Production EFFECT_UNKNOWN and canonical ToolCall UO-066 enum question remain outside the toy.",
+    "model_result": "Tool output is an untrusted synthetic derivative, not a canonical public observation/real state. Verify receipt, context provenance and owner checks before appending local branch conclusion.",
+    "schemas": "JSON Schema Draft 2020-12 fully closed envelopes and tool-specific payloads. Runtime must additionally enforce hash comparisons, identity, authorization, exact record resolution, semantic quantities, fresh branch head, budget, review, status/receipt invariants. Schemas alone do not authenticate or prove full implementation."
+  },
+  "typed_errors": [
+    {
+      "code": "INVALID",
+      "condition": "closed schema, unknown field/tool or malformed payload",
+      "disposition": "stop before ownership/authorization; never coerce"
+    },
+    {
+      "code": "DENIED",
+      "condition": "role, purpose, scope, capability, explicit local review absent/expired/revoked",
+      "disposition": "no mutation; fresh authorization required"
+    },
+    {
+      "code": "CONFLICT",
+      "condition": "expected version/head/manifest stale, caller key reused with changed fingerprint, contradictory input",
+      "disposition": "no new mutation; re-read and re-review not implicit retry"
+    },
+    {
+      "code": "INSUFFICIENT_SUPPORT",
+      "condition": "required fixture/record missing, incomplete or unresolved contradiction",
+      "disposition": "abstain; no zero imputation"
+    },
+    {
+      "code": "DEGRADED",
+      "condition": "projection unavailable or nonauthoritative mock registry",
+      "disposition": "no dependent step; mark unknown"
+    },
+    {
+      "code": "FAILED",
+      "condition": "authoritatively known precommit local failure only (no mock effect)",
+      "disposition": "stop or bounded safe retry with prior history retained"
+    },
+    {
+      "code": "TIMED_OUT",
+      "condition": "deadline expired, no known mock commit; if may have committed use MOCK_RECEIPT_UNKNOWN instead",
+      "disposition": "stop/retry only provably safe or reconciled"
+    },
+    {
+      "code": "CANCELLED",
+      "condition": "abort before commit; a prior committed mock result never undone by cancel",
+      "disposition": "stop; preserve audit"
+    },
+    {
+      "code": "BUDGET_EXHAUSTED",
+      "condition": "hard call/attempt budget reached",
+      "disposition": "stop; no implicit grant"
+    },
+    {
+      "code": "MOCK_RECEIPT_UNKNOWN",
+      "condition": "postcommit receipt lost or no authoritative evidence of exact mock commit outcome",
+      "disposition": "do not declare success/failure or retry; reconcile exact local key; may remain unknown"
+    }
+  ],
+  "limits": {
+    "max_read_compute_attempts_per_call": 3,
+    "max_reconciliation_probes": 2,
+    "max_mock_mutation_attempts": 1,
+    "max_tool_calls_per_run": 24,
+    "max_mock_commit_per_key": 1,
+    "max_external_requests": 0,
+    "max_real_model_calls": 0,
+    "deadline": "modeled logical budget, not wall-clock guarantee",
+    "production_side_effect_authority": false
+  },
+  "unresolved_canonical_review_candidates": [
+    "UO-017 stable caller key/fingerprint alignment",
+    "UO-066 ToolCall EFFECT_UNKNOWN enum compatibility",
+    "UO-059/060/062 exposure/settlement semantics; toy budget does not establish distributed resource accounting"
+  ]
+}

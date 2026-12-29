@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "scenario_id": "CARTON-DEMO",
+  "status": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+  "description": "Fictional office carton producer; example of a delayed cardboard delivery, not an actual facility, connected system, or vendor implementation.",
+  "units": "cardboard sheets",
+  "t0_stock": 720,
+  "demand_sheets_per_hour": 10,
+  "planning_horizon_hours": 72,
+  "comparison_horizon_hours": 96,
+  "original_promise": {
+    "quantity": 960,
+    "arrival_hour": 48,
+    "status": "SUPERSEDED_BY_SYNTHETIC_NOTICE"
+  },
+  "delay_notice": {
+    "eta_hour": 96,
+    "quantity": 960,
+    "status": "ASSUMED_FOR_BASELINE"
+  },
+  "alternative_schedules": [
+    {
+      "id": "WAIT",
+      "receipts": [
+        {
+          "hour": 96,
+          "quantity": 960
+        }
+      ]
+    },
+    {
+      "id": "SIMULATED_SPLIT",
+      "receipts": [
+        {
+          "hour": 48,
+          "quantity": 480
+        },
+        {
+          "hour": 96,
+          "quantity": 480
+        }
+      ]
+    }
+  ],
+  "simulation_only": true,
+  "production_side_effect_authority": false,
+  "assumptions": [
+    "Demand is deterministic and constant; no losses or units of different type.",
+    "Receipts occur at the stated hour boundary, after demand for the previous hour has been processed and before the following hour.",
+    "Unmet demand is counted, not a negative physical stock; it is not automatically fulfilled retroactively.",
+    "The split reallocates the same 960-sheet order, so no additional material is created.",
+    "The split is hypothetical and requires no real order, transport, contact, or approval.",
+    "No economic cost, probability, supplier feasibility, forecast calibration, or causal efficacy is estimated."
+  ],
+  "fixture_records": [
+    {
+      "id": "F-001",
+      "type": "SYNTHETIC_STOCK_COUNT",
+      "as_known_hour": 0,
+      "quantity": 720
+    },
+    {
+      "id": "F-002",
+      "type": "SYNTHETIC_ORIGINAL_PROMISE",
+      "as_known_hour": 0,
+      "eta_hour": 48,
+      "quantity": 960
+    },
+    {
+      "id": "F-003",
+      "type": "SYNTHETIC_DELAY_NOTICE",
+      "as_known_hour": 0,
+      "supersedes": "F-002",
+      "eta_hour": 96,
+      "quantity": 960
+    },
+    {
+      "id": "F-004",
+      "type": "SYNTHETIC_DEMAND_ASSUMPTION",
+      "as_known_hour": 0,
+      "sheets_per_hour": 10
+    },
+    {
+      "id": "F-005",
+      "type": "SYNTHETIC_SPLIT_ASSUMPTION",
+      "as_known_hour": 0,
+      "receipts": [
+        {
+          "hour": 48,
+          "quantity": 480
+        },
+        {
+          "hour": 96,
+          "quantity": 480
+        }
+      ]
+    }
+  ],
+  "checkpoint_results": {
+    "WAIT": [
+      {
+        "hour": 0,
+        "stock_before_receipt": 720,
+        "receipt": 0,
+        "stock_after_receipt": 720,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 24,
+        "stock_before_receipt": 480,
+        "receipt": 0,
+        "stock_after_receipt": 480,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 48,
+        "stock_before_receipt": 240,
+        "receipt": 0,
+        "stock_after_receipt": 240,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 72,
+        "stock_before_receipt": 0,
+        "receipt": 0,
+        "stock_after_receipt": 0,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 96,
+        "stock_before_receipt": 0,
+        "receipt": 960,
+        "stock_after_receipt": 960,
+        "unmet_demand_cumulative": 240
+      }
+    ],
+    "SIMULATED_SPLIT": [
+      {
+        "hour": 0,
+        "stock_before_receipt": 720,
+        "receipt": 0,
+        "stock_after_receipt": 720,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 24,
+        "stock_before_receipt": 480,
+        "receipt": 0,
+        "stock_after_receipt": 480,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 48,
+        "stock_before_receipt": 240,
+        "receipt": 480,
+        "stock_after_receipt": 720,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 72,
+        "stock_before_receipt": 480,
+        "receipt": 0,
+        "stock_after_receipt": 480,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 96,
+        "stock_before_receipt": 240,
+        "receipt": 480,
+        "stock_after_receipt": 720,
+        "unmet_demand_cumulative": 0
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "OBJ-PLANT",
+      "type": "fictional_packaging_workshop"
+    },
+    {
+      "id": "OBJ-STOCK",
+      "type": "cardboard_stock",
+      "unit": "sheets"
+    },
+    {
+      "id": "OBJ-ORDER",
+      "type": "existing_order",
+      "quantity": 960
+    },
+    {
+      "id": "OBJ-DEMAND",
+      "type": "assumption",
+      "sheets_per_hour": 10
+    },
+    {
+      "id": "OBJ-BRANCH",
+      "type": "local_scenario"
+    }
+  ],
+  "resources": [
+    {
+      "id": "RES-INPUTS",
+      "type": "local_fixture",
+      "records": [
+        "F-001",
+        "F-002",
+        "F-003",
+        "F-004",
+        "F-005"
+      ]
+    },
+    {
+      "id": "RES-CALC",
+      "type": "deterministic_local_calculator"
+    },
+    {
+      "id": "RES-TRACE",
+      "type": "local_mock_trace"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R-01",
+      "from": "OBJ-PLANT",
+      "to": "OBJ-STOCK",
+      "kind": "holds"
+    },
+    {
+      "id": "R-02",
+      "from": "OBJ-ORDER",
+      "to": "OBJ-STOCK",
+      "kind": "would_replenish"
+    },
+    {
+      "id": "R-03",
+      "from": "OBJ-DEMAND",
+      "to": "OBJ-STOCK",
+      "kind": "assumed_consumption"
+    },
+    {
+      "id": "R-04",
+      "from": "OBJ-BRANCH",
+      "to": "OBJ-ORDER",
+      "kind": "models_timing_only"
+    }
+  ],
+  "provenance": [
+    {
+      "record": "F-001",
+      "origin": "AUTHOR_CREATED_SYNTHETIC_FIXTURE",
+      "scope": "CARTON-DEMO",
+      "as_known_hour": 0,
+      "registry_admission": false
+    },
+    {
+      "record": "F-002",
+      "origin": "AUTHOR_CREATED_SYNTHETIC_FIXTURE",
+      "scope": "CARTON-DEMO",
+      "as_known_hour": 0,
+      "registry_admission": false
+    },
+    {
+      "record": "F-003",
+      "origin": "AUTHOR_CREATED_SYNTHETIC_FIXTURE",
+      "scope": "CARTON-DEMO",
+      "as_known_hour": 0,
+      "registry_admission": false
+    },
+    {
+      "record": "F-004",
+      "origin": "AUTHOR_CREATED_SYNTHETIC_FIXTURE",
+      "scope": "CARTON-DEMO",
+      "as_known_hour": 0,
+      "registry_admission": false
+    },
+    {
+      "record": "F-005",
+      "origin": "AUTHOR_CREATED_SYNTHETIC_FIXTURE",
+      "scope": "CARTON-DEMO",
+      "as_known_hour": 0,
+      "registry_admission": false
+    }
+  ],
+  "authority": [
+    {
+      "role": "DEMO-READER",
+      "permit": [
+        "READ:RES-INPUTS",
+        "READ:RES-TRACE"
+      ],
+      "production_write": false
+    },
+    {
+      "role": "DEMO-REVIEWER",
+      "permit": [
+        "APPROVE:OBJ-BRANCH:LOCAL_SIMULATION_ONLY"
+      ],
+      "production_write": false
+    },
+    {
+      "role": "DEMO-CALCULATOR",
+      "permit": [
+        "RUN:RES-CALC",
+        "WRITE:RES-TRACE:LOCAL_ONLY"
+      ],
+      "production_write": false
+    }
+  ],
+  "events": [
+    {
+      "id": "EV-01",
+      "hour": 0,
+      "kind": "SYNTHETIC_DELAY_NOTICE",
+      "fixture_ref": "F-003",
+      "transition": "T04"
+    },
+    {
+      "id": "EV-02",
+      "hour": 0,
+      "kind": "SIMULATED_REVIEW",
+      "transition": "T14",
+      "fixture_ref": "F-005"
+    },
+    {
+      "id": "EV-03",
+      "hour": 48,
+      "kind": "SIMULATED_RECEIPT",
+      "transition": "T16",
+      "fixture_ref": "F-005",
+      "quantity": 480
+    },
+    {
+      "id": "EV-04",
+      "hour": 96,
+      "kind": "SIMULATED_RECEIPT",
+      "transition": "T16",
+      "fixture_ref": "F-005",
+      "quantity": 480
+    },
+    {
+      "id": "EV-05",
+      "hour": 96,
+      "kind": "SYNTHETIC_KNOWLEDGE_UPDATE",
+      "transition": "T18",
+      "fixture_ref": "F-005"
+    }
+  ]
+}

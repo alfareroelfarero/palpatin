@@ -34,3 +34,7 @@ The original reference diagrams remain in [docs/assets/](assets/); they describe
 ## Verification boundary
 
 The repository has two separate verification surfaces: source/record/model integrity and public-presentation coherence. Neither one verifies proprietary runtime behavior. Private dialogues and archival documents are deliberately excluded; earlier historical material not included here is not available for public replication.
+
+[Seven readership levels and unified scenario](reader-paths/reader_journeys.md) (1.10).
+
+[Agent lifecycle, local simulator and proposed contracts](agent-lifecycle/agent_lifecycle.md) (1.11).

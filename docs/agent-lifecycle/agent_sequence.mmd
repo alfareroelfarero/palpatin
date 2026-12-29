@@ -1,0 +1,61 @@
+sequenceDiagram
+    autonumber
+    actor R as Fictional reader
+    participant A as Local demo coordinator
+    participant F as Pinned synthetic fixture
+    participant C as Local deterministic calculator
+    actor V as Simulated reviewer
+    participant M as In-memory mock ledger
+    Note over R,M: OWN_DESIGN · CARTON-DEMO · no real supplier, model, vendor runtime or production effect
+    R->>A: T01 Intent: risk in 72 hours
+    A->>A: T02 Check purpose and read scope
+    alt Read permission denied or indeterminate
+        A-->>R: Stop, no fixture read
+    else Read permitted
+        A->>F: T03 Read F-001 to F-005
+        Note over A,F: Bounded retries for local reads only; exhaustion stops
+        F-->>A: T04 Current and superseded delivery assumptions
+        A->>A: T05 Validate completeness, units and versions
+        alt Incomplete, contradictory or stale input
+            A-->>R: Stop; unknown is not zero
+        else Valid fixture
+            A->>A: T06 Link fictional objects
+            A->>A: T07 Derive queryable projection
+            A->>F: T08 Read scoped snapshot
+            A->>A: T09 Compile permitted context; no LLM
+            A->>C: T10 Forecast baseline shortage
+            A->>C: T11 Compare hypothetical alternatives
+            C-->>A: T12 Local arithmetic for WAIT and SPLIT
+            A->>A: T13 Conditional proposal, not authority
+            A->>V: T14 Independent simulated review of exact input and proposal
+            alt Review denied, timed out, stale, revoked or aborted
+                A-->>R: Stop before mock dispatch
+            else Review and current guards valid
+                A->>M: T15 Record scoped mock intent
+                M->>M: T16 Apply local receipt at most once per identical key in this run
+                alt Matching receipt visible
+                    M-->>A: SIMULATED receipt
+                else Mock receipt missing
+                    M-->>A: Receipt visibility UNKNOWN
+                    loop At most two permitted status probes; never reapply
+                        A->>M: Reconcile exact local key and fingerprint
+                    end
+                    M-->>A: Matching receipt or unresolved UNKNOWN
+                else Reused key with conflicting payload
+                    M-->>A: Reject duplicate only; original receipt remains intact
+                end
+                alt Matching simulated receipt confirmed
+                    A->>C: T17 Compare result with modeled prediction
+                    alt Current visibility and synthetic scope valid
+                        A->>A: T18 Append branch-local synthetic conclusion
+                        A-->>R: Scoped modeled result only
+                    else Revoked or attempted canonical admission
+                        A-->>R: Stop, no knowledge append
+                    end
+                else Original receipt unknown, or request denied
+                    A-->>R: Stop; no success or canonical knowledge claim
+                end
+            end
+        end
+    end
+    Note over A,M: No production writes; no evidence or durable-memory admission. Not exactly-once external delivery.

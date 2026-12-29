@@ -1,0 +1,4866 @@
+{
+  "schema_version": 1,
+  "origin": "OWN_DESIGN",
+  "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY Executable negative branches explicitly enumerated; proposed_additional_rules are non-executed design alternatives, not covered by runtime tests.",
+  "scenario_id": "CARTON-DEMO",
+  "status": "DRAFT_LOCAL_REFERENCE_REFINEMENT_NOT_VENDOR_IMPLEMENTATION",
+  "source_baseline": {
+    "candidate": "PALPATINE 1.10 (local)",
+    "published_parent": "1f09a1279a355d935df4d31e19e3c9b80d7f33dd",
+    "trace": "docs/reader-paths/scenario_trace.json",
+    "trace_sha256": "09c61154a254880b464c3bcc5b48b45e83f0bba9c682bd04b2d05353dd05f856",
+    "fixture": "docs/reader-paths/scenario_fixtures.json",
+    "fixture_sha256": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d"
+  },
+  "initial_state": "START",
+  "success_state": "COMPLETED",
+  "states": [
+    "START",
+    "INTENT_READY",
+    "ACCESS_GRANTED",
+    "FIXTURES_READ",
+    "OBSERVATION_VERSIONED",
+    "DATA_VALIDATED",
+    "OBJECTS_LINKED",
+    "VIEW_READY",
+    "QUERY_READY",
+    "CONTEXT_READY",
+    "FORECAST_READY",
+    "OPTIONS_READY",
+    "SIMULATION_READY",
+    "PROPOSAL_READY",
+    "APPROVED",
+    "MOCK_INTENT_COMMITTED",
+    "MOCK_RECEIPT_CONFIRMED",
+    "EVALUATED",
+    "COMPLETED",
+    "RECEIPT_UNKNOWN",
+    "RECONCILING",
+    "DENIED",
+    "INSUFFICIENT_DATA",
+    "STALE_DATA",
+    "TIMED_OUT",
+    "RETRY_EXHAUSTED",
+    "ABORTED",
+    "CONFLICT",
+    "FAILED",
+    "UNKNOWN_RECEIPT"
+  ],
+  "terminal_states": [
+    "COMPLETED",
+    "DENIED",
+    "INSUFFICIENT_DATA",
+    "STALE_DATA",
+    "TIMED_OUT",
+    "RETRY_EXHAUSTED",
+    "ABORTED",
+    "CONFLICT",
+    "FAILED",
+    "UNKNOWN_RECEIPT"
+  ],
+  "limits": {
+    "read_retries_max": 2,
+    "read_attempts_max": 3,
+    "receipt_status_probes_max": 2,
+    "mock_redispatch_max": 0,
+    "all_external_dispatch_max": 0,
+    "approval_wait_ticks_max": 10,
+    "overall_run_ticks_max": 100,
+    "time_basis": "relative illustrative local monotonic ticks from review request / run start, not wall-clock seconds or actual vendor timing"
+  },
+  "authority": {
+    "production_side_effect_authority": false,
+    "network": false,
+    "real_model_invocation": false,
+    "canonical_state_write": false,
+    "canonical_evidence_admission": false,
+    "review_required_for_mock_commit": true,
+    "fresh_revalidation_before_mock_application": true
+  },
+  "global_guards": [
+    "No unlisted transition; typed INVALID and no change beyond permitted local audit metadata.",
+    "Fail closed on unknown schema, policy, authority, scope, stale fence or incomplete required inputs.",
+    "All evidence/claim references are CONTEXT_ONLY and preserve Stage09 labels; contextual S/O pairs never imply vendor implementation.",
+    "Each actual transition records local trace; no implicit distributed commit, outbox, broker, persistence or operational guarantee.",
+    "All receipts, tool calls, effects and approvals strictly simulated; no physical action.",
+    "Read-only retries use same scoped logical call and consume budget; cannot alter semantic fingerprint.",
+    "Same scoped idempotency key and different fingerprint -> typed CONFLICT, no second application. Exact duplicate can read prior status only after current authorization. Terminal duplicate read is not a state mutation.",
+    "After committed mock intent, lost acknowledgment/timeout/cancel cannot become success or definite failure without authoritative local evidence. No mock redispatch; unresolved after 2 probes -> UNKNOWN_RECEIPT.",
+    "A known simulated receipt never becomes real EffectReceipt or OutcomeObservation. T18 is local append only.",
+    "Terminal states immutable: authorized duplicate status read returns prior state only, all other attempted transitions rejected."
+  ],
+  "transitions": [
+    {
+      "id": "T01",
+      "label": "INTENT",
+      "from_state": "START",
+      "to_state": "INTENT_READY",
+      "inputs": [
+        "synthetic user question",
+        "72h horizon",
+        "cardboard-sheet unit"
+      ],
+      "preconditions": [
+        "exact fictional scenario identifier",
+        "no request for production order",
+        "purpose inventory-risk explanation"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Agent Runtime",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row Session",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "normalized intent",
+        "horizon=72",
+        "local session id"
+      ],
+      "control_boundary": "DEMO-READER only; not a procurement request",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/0",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-070",
+            "source_id": "S-084",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-091",
+            "source_id": "S-106",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Real intent and horizon are not observed.",
+        "interface_context": [
+          "I01",
+          "I30"
+        ],
+        "own_design_refs": [
+          "specs/execution/session.md",
+          "specs/execution/workflow.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "clarify scope; halt if ambiguous"
+      ],
+      "failure": {
+        "codes": [
+          "INVALID",
+          "ABORTED"
+        ],
+        "source_trace_stop": "If horizon or unit ambiguous, clarify; no action."
+      },
+      "audit_event": {
+        "kind": "INTENT_ACCEPTED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T02",
+      "label": "ACCESS_SCOPE",
+      "from_state": "INTENT_READY",
+      "to_state": "ACCESS_GRANTED",
+      "inputs": [
+        "intent",
+        "local role",
+        "purpose",
+        "fixture resource IDs"
+      ],
+      "preconditions": [
+        "role permits read of RES-INPUTS",
+        "deny overrides grant",
+        "no export/no external authority"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Policy Decision Point",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row PolicyDecision",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "local allow decision",
+        "policy version",
+        "read scope"
+      ],
+      "control_boundary": "scope constrained to named fixture/read-only; authority never inferred from intent",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/1",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-051",
+            "source_id": "S-065",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-106",
+            "source_id": "S-122",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-107",
+            "source_id": "S-123",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Actual identity, authorization and enforcement not assessed.",
+        "interface_context": [
+          "I15",
+          "I16"
+        ],
+        "own_design_refs": [
+          "specs/control/data-use.md",
+          "specs/control/policy-decision.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "DENIED",
+        "ask for clarification outside demo; do not broaden"
+      ],
+      "failure": {
+        "codes": [
+          "DENIED",
+          "INDETERMINATE"
+        ],
+        "source_trace_stop": "No permission means stop; no implicit grant from a prompt."
+      },
+      "audit_event": {
+        "kind": "LOCAL_SCOPE_ALLOWED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T03",
+      "label": "INGEST_FIXTURES",
+      "from_state": "ACCESS_GRANTED",
+      "to_state": "FIXTURES_READ",
+      "inputs": [
+        "F-001..F-005",
+        "local allow decision",
+        "fixture version digest"
+      ],
+      "preconditions": [
+        "complete fixed record set",
+        "schema and version match",
+        "bounded local read"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Evidence Ledger",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row Evidence",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "read receipt",
+        "immutable five records",
+        "input manifest"
+      ],
+      "control_boundary": "copy only synthetic fixture; no real source ingestion",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/2",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-067",
+            "source_id": "S-081",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-069",
+            "source_id": "S-083",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-070",
+            "source_id": "S-084",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Real stock and delivery notice unavailable.",
+        "interface_context": [
+          "I01",
+          "I02"
+        ],
+        "own_design_refs": [
+          "specs/domain/evidence.md",
+          "architecture/data/evidence-ingestion-versioning.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "retry safe local read within budget",
+        "mark missing input UNKNOWN"
+      ],
+      "failure": {
+        "codes": [
+          "DATA_UNAVAILABLE",
+          "TIMED_OUT",
+          "RETRY_EXHAUSTED"
+        ],
+        "source_trace_stop": "Missing notice or unsupported unit means mark input UNKNOWN."
+      },
+      "audit_event": {
+        "kind": "FIXTURES_READ",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T04",
+      "label": "VERSION_OBSERVATION",
+      "from_state": "FIXTURES_READ",
+      "to_state": "OBSERVATION_VERSIONED",
+      "inputs": [
+        "F-002 old promise",
+        "F-003 delay notice",
+        "input manifest"
+      ],
+      "preconditions": [
+        "F-003 explicitly supersedes F-002",
+        "retain both source-like records",
+        "as-known hour present"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Observation Ledger",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row Observation",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "synthetic version lineage",
+        "active ETA 96h"
+      ],
+      "control_boundary": "append local history only; never promote notice to actual arrival or canonical observation",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/3",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-069",
+            "source_id": "S-083",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-072",
+            "source_id": "S-086",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual timing and cross-store atomicity unknown.",
+        "interface_context": [
+          "I02"
+        ],
+        "own_design_refs": [
+          "specs/domain/observation.md",
+          "specs/domain/temporal-version.md",
+          "architecture/data/temporal-consistency.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "conflicting revision→UNKNOWN and reconcile inputs"
+      ],
+      "failure": {
+        "codes": [
+          "CONFLICT",
+          "INSUFFICIENT_DATA"
+        ],
+        "source_trace_stop": "No valid-time or source version means do not overwrite as known."
+      },
+      "audit_event": {
+        "kind": "VERSION_LINKED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T05",
+      "label": "VALIDATE",
+      "from_state": "OBSERVATION_VERSIONED",
+      "to_state": "DATA_VALIDATED",
+      "inputs": [
+        "versioned records",
+        "quantity/units",
+        "F-004 demand assumption"
+      ],
+      "preconditions": [
+        "unit cardboard sheets",
+        "nonnegative integer quantity",
+        "split parts sum exactly 960",
+        "required fields known"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Evidence Assurance Registry",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row EvidenceDependency",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "validated local values",
+        "assumptions list",
+        "quality result"
+      ],
+      "control_boundary": "unknown is not zero; invalid data blocks calculation",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/4",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-070",
+            "source_id": "S-084",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-080",
+            "source_id": "S-094",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-010",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Demand and unit assumptions not measured.",
+        "interface_context": [
+          "I03",
+          "I19"
+        ],
+        "own_design_refs": [
+          "specs/domain/world-state-quality.md",
+          "architecture/data/world-state-quality.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "retain error and stop"
+      ],
+      "failure": {
+        "codes": [
+          "INVALID",
+          "INSUFFICIENT_DATA"
+        ],
+        "source_trace_stop": "Failed checks block calculation rather than coerce missing values to zero."
+      },
+      "audit_event": {
+        "kind": "FIXTURE_VALIDATED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T06",
+      "label": "LINK_OBJECTS",
+      "from_state": "DATA_VALIDATED",
+      "to_state": "OBJECTS_LINKED",
+      "inputs": [
+        "typed OBJ-STOCK/OBJ-ORDER/OBJ-DEMAND",
+        "relationships R-01..R-04"
+      ],
+      "preconditions": [
+        "explicit fixture identity",
+        "unique stable local object references",
+        "no ambiguous join"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Canonical Ontology State",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row Entity",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "typed local object graph",
+        "edge provenance"
+      ],
+      "control_boundary": "scenario projection only; no canonical ontology mutation",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/5",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-001",
+            "source_id": "S-061",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-009",
+            "source_id": "S-014",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-085",
+            "source_id": "S-099",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-004",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-005",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-11"
+        ],
+        "scenario_unknown": "Actual entity matching unknown.",
+        "interface_context": [
+          "I05",
+          "I33"
+        ],
+        "own_design_refs": [
+          "specs/domain/entity.md",
+          "specs/domain/relationship.md",
+          "architecture/data/entity-resolution.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "identity conflict→stop"
+      ],
+      "failure": {
+        "codes": [
+          "CONFLICT"
+        ],
+        "source_trace_stop": "Ambiguous item identity requires reconciliation."
+      },
+      "audit_event": {
+        "kind": "OBJECT_LINKS_READY",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T07",
+      "label": "PROJECTION",
+      "from_state": "OBJECTS_LINKED",
+      "to_state": "VIEW_READY",
+      "inputs": [
+        "local object graph",
+        "input/version manifest"
+      ],
+      "preconditions": [
+        "view source digest equals current fixture digest",
+        "projection ready",
+        "historical version preserved"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Materialization Manager, DERIVED",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row search/graph/state/vector projections",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "queryable local view",
+        "view version"
+      ],
+      "control_boundary": "derived view is not truth owner; no hidden cutover mechanism inferred",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/6",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-002",
+            "source_id": "S-103",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-085",
+            "source_id": "S-099",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-087",
+            "source_id": "S-101",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-006",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-009",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-02"
+        ],
+        "scenario_unknown": "Private indexing/cutover mechanism unknown.",
+        "interface_context": [
+          "I04",
+          "I06"
+        ],
+        "own_design_refs": [
+          "specs/execution/projection-state.md",
+          "architecture/data/materialization-query-plane.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "read verified immutable fixture instead only if same version",
+        "otherwise stale stop"
+      ],
+      "failure": {
+        "codes": [
+          "STALE_DATA",
+          "DATA_UNAVAILABLE"
+        ],
+        "source_trace_stop": "If view stale or not ready, show unavailable or read verified fixture; no hidden cutover claim."
+      },
+      "audit_event": {
+        "kind": "VIEW_READY",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T08",
+      "label": "QUERY",
+      "from_state": "VIEW_READY",
+      "to_state": "QUERY_READY",
+      "inputs": [
+        "view",
+        "local authorization",
+        "query",
+        "read fence"
+      ],
+      "preconditions": [
+        "version read fence matches current approved fixture",
+        "all five records or explicit incomplete",
+        "within local read budget"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Query Gateway, DERIVED",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row query plan/result receipt",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "query result",
+        "read fence",
+        "coverage=fixture only"
+      ],
+      "control_boundary": "read only, deterministic, no network retrieval; no unbounded pagination",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/7",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-085",
+            "source_id": "S-099",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-091",
+            "source_id": "S-106",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-007",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-010",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-03"
+        ],
+        "scenario_unknown": "Actual retrieval completeness and optimizer unknown.",
+        "interface_context": [
+          "I07",
+          "I30"
+        ],
+        "own_design_refs": [
+          "specs/execution/query.md",
+          "architecture/data/temporal-consistency.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "bounded read-only retry",
+        "abstain on partial result"
+      ],
+      "failure": {
+        "codes": [
+          "DATA_UNAVAILABLE",
+          "TIMED_OUT",
+          "STALE_DATA",
+          "RETRY_EXHAUSTED"
+        ],
+        "source_trace_stop": "Partial result requires remaining pages or explicit incompleteness."
+      },
+      "audit_event": {
+        "kind": "QUERY_READY",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T09",
+      "label": "CONTEXT",
+      "from_state": "QUERY_READY",
+      "to_state": "CONTEXT_READY",
+      "inputs": [
+        "query result",
+        "coverage",
+        "manifest",
+        "intent"
+      ],
+      "preconditions": [
+        "required data present",
+        "scope and source labels retained",
+        "read fence fresh"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Context Compiler, DERIVED",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row ContextSnapshot",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "immutable context snapshot",
+        "assumptions and unknowns",
+        "snapshot digest"
+      ],
+      "control_boundary": "no actual LLM invocation; no inference about private memory/router",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/8",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-003",
+            "source_id": "S-054",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-061",
+            "source_id": "S-075",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-112",
+            "source_id": "S-129",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-015",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-016",
+            "status": "UNKNOWN",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-05",
+          "U-07"
+        ],
+        "scenario_unknown": "Private context assembly and durable memory unknown.",
+        "interface_context": [
+          "I08",
+          "I09",
+          "I10"
+        ],
+        "own_design_refs": [
+          "specs/execution/context-snapshot.md",
+          "architecture/intelligence/context-retrieval.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "abstain if context incomplete"
+      ],
+      "failure": {
+        "codes": [
+          "INSUFFICIENT_DATA",
+          "STALE_DATA"
+        ],
+        "source_trace_stop": "Missing required input yields abstention; no generic vendor memory/router claim."
+      },
+      "audit_event": {
+        "kind": "CONTEXT_READY",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T10",
+      "label": "FORECAST",
+      "from_state": "CONTEXT_READY",
+      "to_state": "FORECAST_READY",
+      "inputs": [
+        "720 starting sheets",
+        "10 sheets/h",
+        "ETA 96h",
+        "horizon 72h"
+      ],
+      "preconditions": [
+        "validated context",
+        "constant demand assumption",
+        "no receipts before h96 in WAIT"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Epistemic Ledger",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row Prediction",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "WAIT depletion h72",
+        "WAIT counterfactual trace"
+      ],
+      "control_boundary": "finite deterministic arithmetic only; assumption not a calibrated forecast",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/9",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-044",
+            "source_id": "S-057",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-096",
+            "source_id": "S-111",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-015",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Future demand, arrival and forecast error unmeasured.",
+        "interface_context": [
+          "I29"
+        ],
+        "own_design_refs": [
+          "specs/domain/prediction.md",
+          "architecture/intelligence/foresight-governor.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "recalculate only from new validated context in a new run"
+      ],
+      "failure": {
+        "codes": [
+          "INVALID",
+          "STALE_DATA"
+        ],
+        "source_trace_stop": "A changed demand rate or ETA changes the result; no calibrated probability."
+      },
+      "audit_event": {
+        "kind": "FORECAST_COMPUTED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T11",
+      "label": "OPTIONS",
+      "from_state": "FORECAST_READY",
+      "to_state": "OPTIONS_READY",
+      "inputs": [
+        "existing 960-sheet order",
+        "WAIT schedule",
+        "SIMULATED_SPLIT schedule"
+      ],
+      "preconditions": [
+        "alternatives explicit",
+        "both total receipts exactly 960",
+        "no extra order",
+        "supplier feasibility unknown"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Decision Ledger",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row DecisionRecord",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "two candidate schedules",
+        "shared constraints"
+      ],
+      "control_boundary": "conditional hypothetical options; no actual ordering",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/10",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-096",
+            "source_id": "S-111",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-015",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Supplier feasibility, price and capacity unknown.",
+        "interface_context": [
+          "I29"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/robust-decision-record.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "WAIT or abstain; no recommendation without bounds"
+      ],
+      "failure": {
+        "codes": [
+          "INVALID",
+          "INSUFFICIENT_DATA"
+        ],
+        "source_trace_stop": "No assumed split feasibility means recommendation conditional only."
+      },
+      "audit_event": {
+        "kind": "OPTIONS_LISTED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T12",
+      "label": "SIMULATE",
+      "from_state": "OPTIONS_READY",
+      "to_state": "SIMULATION_READY",
+      "inputs": [
+        "validated fixture",
+        "two schedules",
+        "96h comparison horizon"
+      ],
+      "preconditions": [
+        "branch-only effect scope",
+        "known integer assumptions",
+        "no production side effect authority"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row ScenarioState",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "WAIT and SIMULATED_SPLIT projections",
+        "checkpoint arithmetic",
+        "scenario assumptions"
+      ],
+      "control_boundary": "pure deterministic calculation of both branches; comparison is not dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/11",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-044",
+            "source_id": "S-057",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-096",
+            "source_id": "S-111",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-015",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Real outcome and simulation fidelity unknown.",
+        "interface_context": [
+          "I29"
+        ],
+        "own_design_refs": [
+          "architecture/execution/world-branching-scenarios.md",
+          "specs/execution/world-branch.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "invalid fixture, abort, no real-world assertion"
+      ],
+      "failure": {
+        "codes": [
+          "INVALID",
+          "ABORTED"
+        ],
+        "source_trace_stop": "Simulation never changes production state or demonstrates vendor performance."
+      },
+      "audit_event": {
+        "kind": "BRANCHES_COMPARED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T13",
+      "label": "DECISION_PROPOSAL",
+      "from_state": "SIMULATION_READY",
+      "to_state": "PROPOSAL_READY",
+      "inputs": [
+        "branch results",
+        "limits",
+        "objective modeled unmet demand"
+      ],
+      "preconditions": [
+        "support validated",
+        "proposal cites snapshot and alternatives",
+        "no feasibility/economic claim"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Decision Ledger",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row DecisionRecord",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "conditional proposal",
+        "normalized proposal digest",
+        "selected hypothetical split"
+      ],
+      "control_boundary": "proposal is not authority, targets only OBJ-BRANCH",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/12",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-003",
+            "source_id": "S-054",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-096",
+            "source_id": "S-111",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-015",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-05"
+        ],
+        "scenario_unknown": "Economic optimum and actual decision quality unknown.",
+        "interface_context": [
+          "I08",
+          "I29"
+        ],
+        "own_design_refs": [
+          "specs/execution/decision-record.md",
+          "specs/execution/robust-decision-record.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "abstain, retain alternatives"
+      ],
+      "failure": {
+        "codes": [
+          "INSUFFICIENT_DATA",
+          "DENIED"
+        ],
+        "source_trace_stop": "Unresolved cost or feasibility is reported, not invented; may abstain."
+      },
+      "audit_event": {
+        "kind": "MOCK_PROPOSAL_PREPARED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T14",
+      "label": "REVIEW",
+      "from_state": "PROPOSAL_READY",
+      "to_state": "APPROVED",
+      "inputs": [
+        "proposal digest",
+        "fixture/version/read fence",
+        "role DEMO-REVIEWER",
+        "local review fixture"
+      ],
+      "preconditions": [
+        "reviewer separate from runtime",
+        "exact immutable proposal bound",
+        "fresh policy and version",
+        "approval unexpired",
+        "human approval concept; only simulated reviewer in demo"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Policy Decision Point",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row PolicyDecision",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "mock approval token",
+        "scope LOCAL_SIMULATION_ONLY",
+        "review provenance"
+      ],
+      "control_boundary": "no real human consent asserted; independent local reviewer only, approval cannot authorize supplier contact",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/13",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-001",
+            "source_id": "S-061",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-093",
+            "source_id": "S-108",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-106",
+            "source_id": "S-122",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Real permission and commit behavior unknown.",
+        "interface_context": [
+          "I17",
+          "I31"
+        ],
+        "own_design_refs": [
+          "specs/execution/action.md",
+          "architecture/execution/state-machines.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "denial",
+        "expiry",
+        "change requires new review in new run"
+      ],
+      "failure": {
+        "codes": [
+          "DENIED",
+          "TIMED_OUT",
+          "STALE_DATA",
+          "CONFLICT"
+        ],
+        "source_trace_stop": "A changed quantity, scope or snapshot invalidates review."
+      },
+      "audit_event": {
+        "kind": "MOCK_REVIEW_APPROVED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T15",
+      "label": "SIM_INTENT",
+      "from_state": "APPROVED",
+      "to_state": "MOCK_INTENT_COMMITTED",
+      "inputs": [
+        "approved mock proposal",
+        "review digest",
+        "local scenario id",
+        "idempotency key",
+        "request fingerprint"
+      ],
+      "preconditions": [
+        "same exact digest/fence/role/policy/branch",
+        "fresh recheck before commit",
+        "same key/same fingerprint maps same intent; different fingerprint conflict"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row ScenarioState",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "local mock intent",
+        "intent id",
+        "frozen digest",
+        "local attempt metadata"
+      ],
+      "control_boundary": "Scenario Runtime Store only; Action Coordinator normative external action is not entered",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/14",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-093",
+            "source_id": "S-108",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-094",
+            "source_id": "S-109",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Real execution and durable action recovery unknown.",
+        "interface_context": [
+          "I11",
+          "I31"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "architecture/execution/functions-actions.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "exact duplicate returns prior intent reference, subject to read authorization",
+        "conflict or lack of fresh approval stops"
+      ],
+      "failure": {
+        "codes": [
+          "DENIED",
+          "CONFLICT",
+          "STALE_DATA",
+          "ABORTED"
+        ],
+        "source_trace_stop": "Unauthorized or stale scenario version blocks the run."
+      },
+      "audit_event": {
+        "kind": "MOCK_INTENT_RECORDED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T16",
+      "label": "SIM_RECEIPT",
+      "from_state": "MOCK_INTENT_COMMITTED",
+      "to_state": "MOCK_RECEIPT_CONFIRMED",
+      "inputs": [
+        "committed mock intent",
+        "idempotency scope",
+        "scenario projection",
+        "tool attempt"
+      ],
+      "preconditions": [
+        "role permits local mock run",
+        "fresh exact version and review",
+        "not previously applied for this logical key",
+        "negative path preserves intent"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row simulated receipts",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "SIMULATED receipt refs at h48,h96",
+        "local receipt trace",
+        "no external EffectReceipt"
+      ],
+      "control_boundary": "only in-memory scenario ledger; lost delivery acknowledgment is receipt UNKNOWN, cannot infer failure or re-dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/15",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/action.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "exact duplicate returns existing local result if authorized",
+        "timeout/lost receipt→RECEIPT_UNKNOWN; status probes only"
+      ],
+      "failure": {
+        "codes": [
+          "DENIED",
+          "CONFLICT",
+          "RECEIPT_UNKNOWN"
+        ],
+        "source_trace_stop": "Missing receipt is unknown; no retry or external mutation."
+      },
+      "audit_event": {
+        "kind": "MOCK_RECEIPT_RECORDED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T17",
+      "label": "EVALUATE",
+      "from_state": "MOCK_RECEIPT_CONFIRMED",
+      "to_state": "EVALUATED",
+      "inputs": [
+        "confirmed simulated receipts",
+        "checkpoint traces",
+        "assumptions"
+      ],
+      "preconditions": [
+        "receipt explicitly SIMULATED",
+        "sum local simulated receipts 960",
+        "hourly conservation checks",
+        "compare against WAIT"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Evaluation Service",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row evaluation datasets/runs/results",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "synthetic evaluation",
+        "WAIT h96 unmet 240",
+        "split h96 unmet 0"
+      ],
+      "control_boundary": "local evaluation only; no real outcome or causal evidence asserted",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/16",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-044",
+            "source_id": "S-057",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-072",
+            "source_id": "S-086",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-090",
+            "source_id": "S-105",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-002",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-015",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Real causal effect and measured KPI unknown.",
+        "interface_context": [
+          "I19",
+          "I29"
+        ],
+        "own_design_refs": [
+          "architecture/assurance/evaluation.md",
+          "specs/domain/outcome.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "unconfirmed receipt→status probe or UNKNOWN",
+        "failed consistency→stop"
+      ],
+      "failure": {
+        "codes": [
+          "CONFLICT",
+          "INSUFFICIENT_DATA"
+        ],
+        "source_trace_stop": "No synthetic result may enter real Outcome Ledger; no model promotion."
+      },
+      "audit_event": {
+        "kind": "LOCAL_EVALUATION_RECORDED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "T18",
+      "label": "KNOWLEDGE_UPDATE",
+      "from_state": "EVALUATED",
+      "to_state": "COMPLETED",
+      "inputs": [
+        "synthetic evaluation",
+        "snapshot and receipt provenance",
+        "assumptions and limits"
+      ],
+      "preconditions": [
+        "all 18-step predecessor requirements met",
+        "known mock receipts",
+        "scope stays ILLUSTRATIVE_SYNTHETIC_ONLY",
+        "no canonical admission"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row ScenarioState",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "local trace conclusion",
+        "replay identifiers",
+        "preserved alternative and history"
+      ],
+      "control_boundary": "append local illustrative conclusion only; do not commit real MemoryItem, OutcomeObservation, Claim or procedure promotion",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/17",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-072",
+            "source_id": "S-086",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-090",
+            "source_id": "S-105",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-108",
+            "source_id": "S-124",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-002",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Real inventory and future evidence unknown.",
+        "interface_context": [
+          "I19"
+        ],
+        "own_design_refs": [
+          "architecture/core/temporal-epistemic-kernel.md",
+          "specs/domain/claim.md",
+          "specs/domain/outcome.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "abstain or stop without durable learning"
+      ],
+      "failure": {
+        "codes": [
+          "INSUFFICIENT_DATA",
+          "DENIED",
+          "ABORTED"
+        ],
+        "source_trace_stop": "No actual receipt means real inventory UNKNOWN; later real evidence would be separate and cannot be fabricated."
+      },
+      "audit_event": {
+        "kind": "SYNTHETIC_CONCLUSION_APPENDED",
+        "owner": "local mock trace only",
+        "fields": [
+          "session_id",
+          "transition_id",
+          "attempt",
+          "from_state",
+          "to_state",
+          "input_digest",
+          "result_status",
+          "policy_scope",
+          "parent_event_id",
+          "idempotency_key_if_applicable"
+        ],
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    }
+  ],
+  "normative_compatibility_notes": [
+    {
+      "reference": "architecture/execution/state-machines.md",
+      "note": "Demo states are orchestration-level projections, not replacements of canonical Session, Action, Workflow, ScenarioState automata; actual normative ScenarioState has no transition to canonical world."
+    },
+    {
+      "reference": "specs/execution/action.md",
+      "note": "Timeout/uncertainty/review/reconciliation inspired by own contract; mock receipt uncertainty is local only; no external Action dispatch. Scoped fingerprint mismatch is explicitly a review candidate UO-017, not promoted by this draft."
+    },
+    {
+      "reference": "specs/execution/tool-call.md",
+      "note": "EFFECT_UNKNOWN is a review candidate UO-066 in ToolCall, while State Machines documents it; demo uses RECEIPT_UNKNOWN for possible mock result rather than silently resolving canonical enum discrepancy."
+    },
+    {
+      "reference": "specs/execution/world-branch.md",
+      "note": "SIMULATED ScenarioActionReceipt is incompatible with real EffectReceipt. T18 uses no actual knowledge/memory promotion."
+    }
+  ],
+  "proposed_additional_rules": [
+    {
+      "id": "N01",
+      "from_states": [
+        "START",
+        "INTENT_READY",
+        "ACCESS_GRANTED",
+        "FIXTURES_READ",
+        "OBSERVATION_VERSIONED",
+        "DATA_VALIDATED",
+        "OBJECTS_LINKED",
+        "VIEW_READY",
+        "QUERY_READY",
+        "CONTEXT_READY",
+        "FORECAST_READY",
+        "OPTIONS_READY",
+        "SIMULATION_READY",
+        "PROPOSAL_READY",
+        "APPROVED"
+      ],
+      "to_state": "ABORTED",
+      "trigger": "abort",
+      "preconditions": [
+        "explicit local stop before T15"
+      ],
+      "outputs": [
+        "local terminal without committed mock intent"
+      ],
+      "audit_event": "LOCAL_N01",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "N02",
+      "from_states": [
+        "INTENT_READY",
+        "PROPOSAL_READY",
+        "APPROVED"
+      ],
+      "to_state": "DENIED",
+      "trigger": "policy_deny",
+      "preconditions": [
+        "policy deny or role mismatch; deny overrides allow"
+      ],
+      "outputs": [
+        "typed DENIED; no dispatch"
+      ],
+      "audit_event": "LOCAL_N02",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "N03",
+      "from_states": [
+        "ACCESS_GRANTED",
+        "VIEW_READY"
+      ],
+      "to_state": "INSUFFICIENT_DATA",
+      "trigger": "required_fixture_missing",
+      "preconditions": [
+        "required record absent or incomplete result"
+      ],
+      "outputs": [
+        "typed incomplete; no zero coercion"
+      ],
+      "audit_event": "LOCAL_N03",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "N04",
+      "from_states": [
+        "FIXTURES_READ",
+        "OBSERVATION_VERSIONED",
+        "DATA_VALIDATED",
+        "SIMULATION_READY"
+      ],
+      "to_state": "CONFLICT",
+      "trigger": "contradiction",
+      "preconditions": [
+        "fixture conflict or invalid quantity/identity"
+      ],
+      "outputs": [
+        "typed conflict; preserve history"
+      ],
+      "audit_event": "LOCAL_N04",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "N05",
+      "from_states": [
+        "OBJECTS_LINKED",
+        "VIEW_READY",
+        "QUERY_READY",
+        "CONTEXT_READY",
+        "PROPOSAL_READY",
+        "APPROVED",
+        "MOCK_INTENT_COMMITTED"
+      ],
+      "to_state": "STALE_DATA",
+      "trigger": "stale_read_fence_or_review",
+      "preconditions": [
+        "version mismatch before mock application; if intent committed, authoritative local proof dispatch has not begun; otherwise stop with UNKNOWN"
+      ],
+      "outputs": [
+        "invalidate approval; no new run until revalidation"
+      ],
+      "audit_event": "LOCAL_N05",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "N06",
+      "from_states": [
+        "PROPOSAL_READY"
+      ],
+      "to_state": "TIMED_OUT",
+      "trigger": "approval_timeout",
+      "preconditions": [
+        "local review deadline expired"
+      ],
+      "outputs": [
+        "no approval; no dispatch"
+      ],
+      "audit_event": "LOCAL_N06",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N07",
+      "from_states": [
+        "ACCESS_GRANTED"
+      ],
+      "to_state": "ACCESS_GRANTED",
+      "trigger": "local_read_timeout_retry",
+      "preconditions": [
+        "T03 safe read; same digest; still authorized; fewer than 2 retries used"
+      ],
+      "outputs": [
+        "same logical read, new attempt audit"
+      ],
+      "audit_event": "LOCAL_N07",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 2
+    },
+    {
+      "id": "N08",
+      "from_states": [
+        "VIEW_READY"
+      ],
+      "to_state": "VIEW_READY",
+      "trigger": "local_read_timeout_retry",
+      "preconditions": [
+        "T08 safe read; same digest; still authorized; fewer than 2 retries used"
+      ],
+      "outputs": [
+        "same logical read, new attempt audit"
+      ],
+      "audit_event": "LOCAL_N08",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 2
+    },
+    {
+      "id": "N09",
+      "from_states": [
+        "ACCESS_GRANTED",
+        "VIEW_READY"
+      ],
+      "to_state": "RETRY_EXHAUSTED",
+      "trigger": "read_retry_limit",
+      "preconditions": [
+        "2 retries already used; 3 attempts total failed"
+      ],
+      "outputs": [
+        "terminal local read failure; no mock effect"
+      ],
+      "audit_event": "LOCAL_N09",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 2
+    },
+    {
+      "id": "N10",
+      "from_states": [
+        "APPROVED"
+      ],
+      "to_state": "CONFLICT",
+      "trigger": "idempotency_key_reused_different_fingerprint",
+      "preconditions": [
+        "same scoped key with differing semantic fingerprint at intent admission; no new intent committed"
+      ],
+      "outputs": [
+        "retain original intent; reject conflicting invocation without second effect"
+      ],
+      "audit_event": "LOCAL_N10",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "N11",
+      "from_states": [
+        "MOCK_INTENT_COMMITTED"
+      ],
+      "to_state": "MOCK_INTENT_COMMITTED",
+      "trigger": "exact_duplicate",
+      "preconditions": [
+        "same scoped key and same immutable fingerprint",
+        "fresh independent read authority to release refs",
+        "return only known prior status; no execution and no new logical intent"
+      ],
+      "outputs": [
+        "prior authorized local reference; unknown remains unknown"
+      ],
+      "audit_event": "LOCAL_N11",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N12",
+      "from_states": [
+        "MOCK_RECEIPT_CONFIRMED"
+      ],
+      "to_state": "MOCK_RECEIPT_CONFIRMED",
+      "trigger": "exact_duplicate",
+      "preconditions": [
+        "same scoped key and same immutable fingerprint",
+        "fresh independent read authority to release refs",
+        "return only known prior status; no execution and no new logical intent"
+      ],
+      "outputs": [
+        "prior authorized local reference; unknown remains unknown"
+      ],
+      "audit_event": "LOCAL_N12",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N13",
+      "from_states": [
+        "RECEIPT_UNKNOWN"
+      ],
+      "to_state": "RECEIPT_UNKNOWN",
+      "trigger": "exact_duplicate",
+      "preconditions": [
+        "same scoped key and same immutable fingerprint",
+        "fresh independent read authority to release refs",
+        "return only known prior status; no execution and no new logical intent"
+      ],
+      "outputs": [
+        "prior authorized local reference; unknown remains unknown"
+      ],
+      "audit_event": "LOCAL_N13",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N14",
+      "from_states": [
+        "RECONCILING"
+      ],
+      "to_state": "RECONCILING",
+      "trigger": "exact_duplicate",
+      "preconditions": [
+        "same scoped key and same immutable fingerprint",
+        "fresh independent read authority to release refs",
+        "return only known prior status; no execution and no new logical intent"
+      ],
+      "outputs": [
+        "prior authorized local reference; unknown remains unknown"
+      ],
+      "audit_event": "LOCAL_N14",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N15",
+      "from_states": [
+        "EVALUATED"
+      ],
+      "to_state": "EVALUATED",
+      "trigger": "exact_duplicate",
+      "preconditions": [
+        "same scoped key and same immutable fingerprint",
+        "fresh independent read authority to release refs",
+        "return only known prior status; no execution and no new logical intent"
+      ],
+      "outputs": [
+        "prior authorized local reference; unknown remains unknown"
+      ],
+      "audit_event": "LOCAL_N15",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N16",
+      "from_states": [
+        "COMPLETED"
+      ],
+      "to_state": "COMPLETED",
+      "trigger": "exact_duplicate",
+      "preconditions": [
+        "same scoped key and same immutable fingerprint",
+        "fresh independent read authority to release refs",
+        "return only known prior status; no execution and no new logical intent"
+      ],
+      "outputs": [
+        "prior authorized local reference; unknown remains unknown"
+      ],
+      "audit_event": "LOCAL_N16",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N17",
+      "from_states": [
+        "MOCK_INTENT_COMMITTED"
+      ],
+      "to_state": "RECEIPT_UNKNOWN",
+      "trigger": "lost_receipt_or_timeout",
+      "preconditions": [
+        "possible local simulation application; response missing"
+      ],
+      "outputs": [
+        "receipt status UNKNOWN, not failure; preserve intent and attempt ID"
+      ],
+      "audit_event": "LOCAL_N17",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N18",
+      "from_states": [
+        "MOCK_INTENT_COMMITTED"
+      ],
+      "to_state": "RECEIPT_UNKNOWN",
+      "trigger": "abort_after_intent",
+      "preconditions": [
+        "cancellation after commit is not evidence of no application"
+      ],
+      "outputs": [
+        "stop new dispatch; unknown until reconciliation"
+      ],
+      "audit_event": "LOCAL_N18",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N19",
+      "from_states": [
+        "RECEIPT_UNKNOWN"
+      ],
+      "to_state": "RECONCILING",
+      "trigger": "begin_status_reconciliation",
+      "preconditions": [
+        "only a read-only local status lookup authorized; same intent ID/digest"
+      ],
+      "outputs": [
+        "status query; no redispatch"
+      ],
+      "audit_event": "LOCAL_N19",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 2
+    },
+    {
+      "id": "N20",
+      "from_states": [
+        "RECONCILING"
+      ],
+      "to_state": "MOCK_RECEIPT_CONFIRMED",
+      "trigger": "matching_simulated_receipt_found",
+      "preconditions": [
+        "authoritative local record matches intent fingerprint/version/receipt digest; labelled SIMULATED"
+      ],
+      "outputs": [
+        "known local mock result; continue T17"
+      ],
+      "audit_event": "LOCAL_N20",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 2
+    },
+    {
+      "id": "N21",
+      "from_states": [
+        "RECONCILING"
+      ],
+      "to_state": "RECONCILING",
+      "trigger": "status_unresolved_retry",
+      "preconditions": [
+        "no authoritative local receipt found yet; fewer than 2 status probes made"
+      ],
+      "outputs": [
+        "unknown status retained; one bounded status-only retry"
+      ],
+      "audit_event": "LOCAL_N21",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 2
+    },
+    {
+      "id": "N22",
+      "from_states": [
+        "RECONCILING"
+      ],
+      "to_state": "UNKNOWN_RECEIPT",
+      "trigger": "status_probe_limit",
+      "preconditions": [
+        "2 total status probes without authoritative matching receipt"
+      ],
+      "outputs": [
+        "terminal UNKNOWN; no evaluation success; no second dispatch"
+      ],
+      "audit_event": "LOCAL_N22",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 2
+    },
+    {
+      "id": "N23",
+      "from_states": [
+        "RECEIPT_UNKNOWN",
+        "RECONCILING"
+      ],
+      "to_state": "UNKNOWN_RECEIPT",
+      "trigger": "reconciliation_denied_or_abort",
+      "preconditions": [
+        "read authority denied or stop requested"
+      ],
+      "outputs": [
+        "terminal unknown; no redispatch"
+      ],
+      "audit_event": "LOCAL_N23",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N24",
+      "from_states": [
+        "MOCK_RECEIPT_CONFIRMED",
+        "EVALUATED"
+      ],
+      "to_state": "ABORTED",
+      "trigger": "stop_after_known_mock_receipt",
+      "preconditions": [
+        "explicit stop before conclusion; retain known simulated receipt"
+      ],
+      "outputs": [
+        "stop run only; neither receipt rollback nor evidence of absence"
+      ],
+      "audit_event": "LOCAL_N24",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "N25",
+      "from_states": [
+        "START",
+        "INTENT_READY",
+        "ACCESS_GRANTED",
+        "FIXTURES_READ",
+        "OBSERVATION_VERSIONED",
+        "DATA_VALIDATED",
+        "OBJECTS_LINKED",
+        "VIEW_READY",
+        "QUERY_READY",
+        "CONTEXT_READY",
+        "FORECAST_READY",
+        "OPTIONS_READY",
+        "SIMULATION_READY",
+        "PROPOSAL_READY",
+        "APPROVED"
+      ],
+      "to_state": "TIMED_OUT",
+      "trigger": "deadline_before_intent",
+      "preconditions": [
+        "overall local deadline passed before commit"
+      ],
+      "outputs": [
+        "terminal local timeout; no new intent"
+      ],
+      "audit_event": "LOCAL_N25",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "N26",
+      "from_states": [
+        "MOCK_INTENT_COMMITTED"
+      ],
+      "to_state": "RECEIPT_UNKNOWN",
+      "trigger": "deadline_after_intent",
+      "preconditions": [
+        "overall deadline passed after intent; receipt not confirmed"
+      ],
+      "outputs": [
+        "unknown receipt retained; no further dispatch"
+      ],
+      "audit_event": "LOCAL_N26",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "N27",
+      "from_states": [
+        "MOCK_INTENT_COMMITTED"
+      ],
+      "to_state": "DENIED",
+      "trigger": "fresh_policy_deny_before_application",
+      "preconditions": [
+        "authoritative proof mock dispatch has not started; fresh auth or policy denied"
+      ],
+      "outputs": [
+        "no application, intent/audit preserved"
+      ],
+      "audit_event": "LOCAL_N27",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "N28",
+      "from_states": [
+        "MOCK_INTENT_COMMITTED"
+      ],
+      "to_state": "RECEIPT_UNKNOWN",
+      "trigger": "fresh_policy_deny_after_possible_application",
+      "preconditions": [
+        "fresh auth denied; cannot establish whether local simulation applied"
+      ],
+      "outputs": [
+        "unknown status retained; no dispatch or unauthorized receipt read"
+      ],
+      "audit_event": "LOCAL_N28",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "N29",
+      "from_states": [
+        "MOCK_INTENT_COMMITTED"
+      ],
+      "to_state": "MOCK_INTENT_COMMITTED",
+      "trigger": "conflicting_duplicate_rejected",
+      "preconditions": [
+        "same scoped key with differing semantic fingerprint; reject new request and retain original status and intent"
+      ],
+      "outputs": [
+        "typed CONFLICT for rejected new request; original operation not changed"
+      ],
+      "audit_event": "LOCAL_N29",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N30",
+      "from_states": [
+        "MOCK_RECEIPT_CONFIRMED"
+      ],
+      "to_state": "MOCK_RECEIPT_CONFIRMED",
+      "trigger": "conflicting_duplicate_rejected",
+      "preconditions": [
+        "same scoped key with differing semantic fingerprint; reject new request and retain original status and intent"
+      ],
+      "outputs": [
+        "typed CONFLICT for rejected new request; original operation not changed"
+      ],
+      "audit_event": "LOCAL_N30",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N31",
+      "from_states": [
+        "RECEIPT_UNKNOWN"
+      ],
+      "to_state": "RECEIPT_UNKNOWN",
+      "trigger": "conflicting_duplicate_rejected",
+      "preconditions": [
+        "same scoped key with differing semantic fingerprint; reject new request and retain original status and intent"
+      ],
+      "outputs": [
+        "typed CONFLICT for rejected new request; original operation not changed"
+      ],
+      "audit_event": "LOCAL_N31",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N32",
+      "from_states": [
+        "RECONCILING"
+      ],
+      "to_state": "RECONCILING",
+      "trigger": "conflicting_duplicate_rejected",
+      "preconditions": [
+        "same scoped key with differing semantic fingerprint; reject new request and retain original status and intent"
+      ],
+      "outputs": [
+        "typed CONFLICT for rejected new request; original operation not changed"
+      ],
+      "audit_event": "LOCAL_N32",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N33",
+      "from_states": [
+        "EVALUATED"
+      ],
+      "to_state": "EVALUATED",
+      "trigger": "conflicting_duplicate_rejected",
+      "preconditions": [
+        "same scoped key with differing semantic fingerprint; reject new request and retain original status and intent"
+      ],
+      "outputs": [
+        "typed CONFLICT for rejected new request; original operation not changed"
+      ],
+      "audit_event": "LOCAL_N33",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    },
+    {
+      "id": "N34",
+      "from_states": [
+        "COMPLETED"
+      ],
+      "to_state": "COMPLETED",
+      "trigger": "conflicting_duplicate_rejected",
+      "preconditions": [
+        "same scoped key with differing semantic fingerprint; reject new request and retain original status and intent"
+      ],
+      "outputs": [
+        "typed CONFLICT for rejected new request; original operation not changed"
+      ],
+      "audit_event": "LOCAL_N34",
+      "source_observation_relation": "CONTEXT_ONLY",
+      "design_refs": [
+        "architecture/execution/state-machines.md",
+        "architecture/core/canonical-state-ownership.md"
+      ],
+      "unknown": "No actual vendor state machine, network delivery or external action tested.",
+      "production_side_effect_authority": false,
+      "attempt_cap": 0
+    }
+  ],
+  "negative_transitions": [
+    {
+      "id": "NEG_DENY_READ",
+      "from_state": "INTENT_READY",
+      "to_state": "DENIED",
+      "trigger": "deny or indeterminate read",
+      "inputs": [
+        "intent",
+        "local role",
+        "purpose",
+        "fixture resource IDs"
+      ],
+      "preconditions": [
+        "local state INTENT_READY",
+        "deny or indeterminate read"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Policy Decision Point",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row PolicyDecision",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "DENIED"
+      ],
+      "control_boundary": "scope constrained to named fixture/read-only; authority never inferred from intent",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/1",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-051",
+            "source_id": "S-065",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-106",
+            "source_id": "S-122",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-107",
+            "source_id": "S-123",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Actual identity, authorization and enforcement not assessed.",
+        "interface_context": [
+          "I15",
+          "I16"
+        ],
+        "own_design_refs": [
+          "specs/control/data-use.md",
+          "specs/control/policy-decision.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "DENIED",
+        "description": "deny or indeterminate read"
+      },
+      "audit_event": {
+        "kind": "NEG_DENY_READ",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "READ_TIMEOUT",
+      "from_state": "ACCESS_GRANTED",
+      "to_state": "ACCESS_GRANTED",
+      "trigger": "bounded read timeout",
+      "inputs": [
+        "F-001..F-005",
+        "local allow decision",
+        "fixture version digest"
+      ],
+      "preconditions": [
+        "local state ACCESS_GRANTED",
+        "bounded read timeout"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Evidence Ledger",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row Evidence",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "ACCESS_GRANTED"
+      ],
+      "control_boundary": "copy only synthetic fixture; no real source ingestion",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/2",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-067",
+            "source_id": "S-081",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-069",
+            "source_id": "S-083",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-070",
+            "source_id": "S-084",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Real stock and delivery notice unavailable.",
+        "interface_context": [
+          "I01",
+          "I02"
+        ],
+        "own_design_refs": [
+          "specs/domain/evidence.md",
+          "architecture/data/evidence-ingestion-versioning.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "ACCESS_GRANTED",
+        "description": "bounded read timeout"
+      },
+      "audit_event": {
+        "kind": "READ_TIMEOUT",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_READ_EXHAUSTED",
+      "from_state": "ACCESS_GRANTED",
+      "to_state": "RETRY_EXHAUSTED",
+      "trigger": "read budget exhausted",
+      "inputs": [
+        "F-001..F-005",
+        "local allow decision",
+        "fixture version digest"
+      ],
+      "preconditions": [
+        "local state ACCESS_GRANTED",
+        "read budget exhausted"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Evidence Ledger",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row Evidence",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "RETRY_EXHAUSTED"
+      ],
+      "control_boundary": "copy only synthetic fixture; no real source ingestion",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/2",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-067",
+            "source_id": "S-081",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-069",
+            "source_id": "S-083",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-070",
+            "source_id": "S-084",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Real stock and delivery notice unavailable.",
+        "interface_context": [
+          "I01",
+          "I02"
+        ],
+        "own_design_refs": [
+          "specs/domain/evidence.md",
+          "architecture/data/evidence-ingestion-versioning.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "RETRY_EXHAUSTED",
+        "description": "read budget exhausted"
+      },
+      "audit_event": {
+        "kind": "NEG_READ_EXHAUSTED",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_INSUFFICIENT",
+      "from_state": "ACCESS_GRANTED",
+      "to_state": "INSUFFICIENT_DATA",
+      "trigger": "missing fixture or evidence",
+      "inputs": [
+        "F-001..F-005",
+        "local allow decision",
+        "fixture version digest"
+      ],
+      "preconditions": [
+        "local state ACCESS_GRANTED",
+        "missing fixture or evidence"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Evidence Ledger",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row Evidence",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "INSUFFICIENT_DATA"
+      ],
+      "control_boundary": "copy only synthetic fixture; no real source ingestion",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/2",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-067",
+            "source_id": "S-081",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-069",
+            "source_id": "S-083",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-070",
+            "source_id": "S-084",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Real stock and delivery notice unavailable.",
+        "interface_context": [
+          "I01",
+          "I02"
+        ],
+        "own_design_refs": [
+          "specs/domain/evidence.md",
+          "architecture/data/evidence-ingestion-versioning.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "INSUFFICIENT_DATA",
+        "description": "missing fixture or evidence"
+      },
+      "audit_event": {
+        "kind": "NEG_INSUFFICIENT",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_STALE",
+      "from_state": "FIXTURES_READ",
+      "to_state": "STALE_DATA",
+      "trigger": "stale read",
+      "inputs": [
+        "F-002 old promise",
+        "F-003 delay notice",
+        "input manifest"
+      ],
+      "preconditions": [
+        "local state FIXTURES_READ",
+        "stale read"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Observation Ledger",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row Observation",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "STALE_DATA"
+      ],
+      "control_boundary": "append local history only; never promote notice to actual arrival or canonical observation",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/3",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-069",
+            "source_id": "S-083",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-072",
+            "source_id": "S-086",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual timing and cross-store atomicity unknown.",
+        "interface_context": [
+          "I02"
+        ],
+        "own_design_refs": [
+          "specs/domain/observation.md",
+          "specs/domain/temporal-version.md",
+          "architecture/data/temporal-consistency.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "STALE_DATA",
+        "description": "stale read"
+      },
+      "audit_event": {
+        "kind": "NEG_STALE",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_CONFLICT",
+      "from_state": "OBSERVATION_VERSIONED",
+      "to_state": "CONFLICT",
+      "trigger": "contradictory fixture",
+      "inputs": [
+        "versioned records",
+        "quantity/units",
+        "F-004 demand assumption"
+      ],
+      "preconditions": [
+        "local state OBSERVATION_VERSIONED",
+        "contradictory fixture"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Evidence Assurance Registry",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row EvidenceDependency",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "CONFLICT"
+      ],
+      "control_boundary": "unknown is not zero; invalid data blocks calculation",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/4",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-070",
+            "source_id": "S-084",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-080",
+            "source_id": "S-094",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-010",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Demand and unit assumptions not measured.",
+        "interface_context": [
+          "I03",
+          "I19"
+        ],
+        "own_design_refs": [
+          "specs/domain/world-state-quality.md",
+          "architecture/data/world-state-quality.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "CONFLICT",
+        "description": "contradictory fixture"
+      },
+      "audit_event": {
+        "kind": "NEG_CONFLICT",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_REVIEW_TIMEOUT",
+      "from_state": "PROPOSAL_READY",
+      "to_state": "TIMED_OUT",
+      "trigger": "approval deadline",
+      "inputs": [
+        "proposal digest",
+        "fixture/version/read fence",
+        "role DEMO-REVIEWER",
+        "local review fixture"
+      ],
+      "preconditions": [
+        "local state PROPOSAL_READY",
+        "approval deadline"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Policy Decision Point",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row PolicyDecision",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "TIMED_OUT"
+      ],
+      "control_boundary": "no real human consent asserted; independent local reviewer only, approval cannot authorize supplier contact",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/13",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-001",
+            "source_id": "S-061",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-093",
+            "source_id": "S-108",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-106",
+            "source_id": "S-122",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Real permission and commit behavior unknown.",
+        "interface_context": [
+          "I17",
+          "I31"
+        ],
+        "own_design_refs": [
+          "specs/execution/action.md",
+          "architecture/execution/state-machines.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "TIMED_OUT",
+        "description": "approval deadline"
+      },
+      "audit_event": {
+        "kind": "NEG_REVIEW_TIMEOUT",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_DENY_REVIEW",
+      "from_state": "PROPOSAL_READY",
+      "to_state": "DENIED",
+      "trigger": "review denied",
+      "inputs": [
+        "proposal digest",
+        "fixture/version/read fence",
+        "role DEMO-REVIEWER",
+        "local review fixture"
+      ],
+      "preconditions": [
+        "local state PROPOSAL_READY",
+        "review denied"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Policy Decision Point",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row PolicyDecision",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "DENIED"
+      ],
+      "control_boundary": "no real human consent asserted; independent local reviewer only, approval cannot authorize supplier contact",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/13",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-001",
+            "source_id": "S-061",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-093",
+            "source_id": "S-108",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-106",
+            "source_id": "S-122",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Real permission and commit behavior unknown.",
+        "interface_context": [
+          "I17",
+          "I31"
+        ],
+        "own_design_refs": [
+          "specs/execution/action.md",
+          "architecture/execution/state-machines.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "DENIED",
+        "description": "review denied"
+      },
+      "audit_event": {
+        "kind": "NEG_DENY_REVIEW",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_ABORT",
+      "from_state": "APPROVED",
+      "to_state": "ABORTED",
+      "trigger": "aborted before intent",
+      "inputs": [
+        "approved mock proposal",
+        "review digest",
+        "local scenario id",
+        "idempotency key",
+        "request fingerprint"
+      ],
+      "preconditions": [
+        "local state APPROVED",
+        "aborted before intent"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row ScenarioState",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "ABORTED"
+      ],
+      "control_boundary": "Scenario Runtime Store only; Action Coordinator normative external action is not entered",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/14",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-093",
+            "source_id": "S-108",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-094",
+            "source_id": "S-109",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Real execution and durable action recovery unknown.",
+        "interface_context": [
+          "I11",
+          "I31"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "architecture/execution/functions-actions.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "ABORTED",
+        "description": "aborted before intent"
+      },
+      "audit_event": {
+        "kind": "NEG_ABORT",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_PRECOMMIT_TIMEOUT",
+      "from_state": "APPROVED",
+      "to_state": "TIMED_OUT",
+      "trigger": "timeout before intent",
+      "inputs": [
+        "approved mock proposal",
+        "review digest",
+        "local scenario id",
+        "idempotency key",
+        "request fingerprint"
+      ],
+      "preconditions": [
+        "local state APPROVED",
+        "timeout before intent"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row ScenarioState",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "TIMED_OUT"
+      ],
+      "control_boundary": "Scenario Runtime Store only; Action Coordinator normative external action is not entered",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/14",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-093",
+            "source_id": "S-108",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-094",
+            "source_id": "S-109",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Real execution and durable action recovery unknown.",
+        "interface_context": [
+          "I11",
+          "I31"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "architecture/execution/functions-actions.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "TIMED_OUT",
+        "description": "timeout before intent"
+      },
+      "audit_event": {
+        "kind": "NEG_PRECOMMIT_TIMEOUT",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_REVOKED",
+      "from_state": "APPROVED",
+      "to_state": "DENIED",
+      "trigger": "revoked before intent",
+      "inputs": [
+        "approved mock proposal",
+        "review digest",
+        "local scenario id",
+        "idempotency key",
+        "request fingerprint"
+      ],
+      "preconditions": [
+        "local state APPROVED",
+        "revoked before intent"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row ScenarioState",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "DENIED"
+      ],
+      "control_boundary": "Scenario Runtime Store only; Action Coordinator normative external action is not entered",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/14",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-093",
+            "source_id": "S-108",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-094",
+            "source_id": "S-109",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Real execution and durable action recovery unknown.",
+        "interface_context": [
+          "I11",
+          "I31"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "architecture/execution/functions-actions.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "DENIED",
+        "description": "revoked before intent"
+      },
+      "audit_event": {
+        "kind": "NEG_REVOKED",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_STALE_APPROVAL",
+      "from_state": "APPROVED",
+      "to_state": "STALE_DATA",
+      "trigger": "stale or expired approval",
+      "inputs": [
+        "approved mock proposal",
+        "review digest",
+        "local scenario id",
+        "idempotency key",
+        "request fingerprint"
+      ],
+      "preconditions": [
+        "local state APPROVED",
+        "stale or expired approval"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row ScenarioState",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "STALE_DATA"
+      ],
+      "control_boundary": "Scenario Runtime Store only; Action Coordinator normative external action is not entered",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/14",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-093",
+            "source_id": "S-108",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-094",
+            "source_id": "S-109",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Real execution and durable action recovery unknown.",
+        "interface_context": [
+          "I11",
+          "I31"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "architecture/execution/functions-actions.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "STALE_DATA",
+        "description": "stale or expired approval"
+      },
+      "audit_event": {
+        "kind": "NEG_STALE_APPROVAL",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_TOOL_REQUEST",
+      "from_state": "MOCK_INTENT_COMMITTED",
+      "to_state": "DENIED",
+      "trigger": "invalid authority or external write",
+      "inputs": [
+        "committed mock intent",
+        "idempotency scope",
+        "scenario projection",
+        "tool attempt"
+      ],
+      "preconditions": [
+        "local state MOCK_INTENT_COMMITTED",
+        "invalid authority or external write"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row simulated receipts",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "DENIED"
+      ],
+      "control_boundary": "only in-memory scenario ledger; lost delivery acknowledgment is receipt UNKNOWN, cannot infer failure or re-dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/15",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/action.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "DENIED",
+        "description": "invalid authority or external write"
+      },
+      "audit_event": {
+        "kind": "NEG_TOOL_REQUEST",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_TOOL_REQUEST",
+      "from_state": "MOCK_INTENT_COMMITTED",
+      "to_state": "FAILED",
+      "trigger": "malformed manifest/request before simulated effect",
+      "inputs": [
+        "committed mock intent",
+        "idempotency scope",
+        "scenario projection",
+        "tool attempt"
+      ],
+      "preconditions": [
+        "local state MOCK_INTENT_COMMITTED",
+        "malformed manifest/request before simulated effect"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row simulated receipts",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "FAILED"
+      ],
+      "control_boundary": "only in-memory scenario ledger; lost delivery acknowledgment is receipt UNKNOWN, cannot infer failure or re-dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/15",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/action.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "FAILED",
+        "description": "malformed manifest/request before simulated effect"
+      },
+      "audit_event": {
+        "kind": "NEG_TOOL_REQUEST",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "DUPLICATE_REPLAY",
+      "from_state": "MOCK_INTENT_COMMITTED",
+      "to_state": "MOCK_INTENT_COMMITTED",
+      "trigger": "identical local duplicate returns same receipt",
+      "inputs": [
+        "committed mock intent",
+        "idempotency scope",
+        "scenario projection",
+        "tool attempt"
+      ],
+      "preconditions": [
+        "local state MOCK_INTENT_COMMITTED",
+        "identical local duplicate returns same receipt"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row simulated receipts",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "MOCK_INTENT_COMMITTED"
+      ],
+      "control_boundary": "only in-memory scenario ledger; lost delivery acknowledgment is receipt UNKNOWN, cannot infer failure or re-dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/15",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/action.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "MOCK_INTENT_COMMITTED",
+        "description": "identical local duplicate returns same receipt"
+      },
+      "audit_event": {
+        "kind": "DUPLICATE_REPLAY",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_DUPLICATE_CONFLICT",
+      "from_state": "MOCK_INTENT_COMMITTED",
+      "to_state": "MOCK_INTENT_COMMITTED",
+      "trigger": "same key changed payload conflict; previous local receipt kept",
+      "inputs": [
+        "committed mock intent",
+        "idempotency scope",
+        "scenario projection",
+        "tool attempt"
+      ],
+      "preconditions": [
+        "local state MOCK_INTENT_COMMITTED",
+        "same key changed payload conflict; previous local receipt kept"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row simulated receipts",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "CONFLICT for duplicate only; original state/receipt preserved"
+      ],
+      "control_boundary": "only in-memory scenario ledger; lost delivery acknowledgment is receipt UNKNOWN, cannot infer failure or re-dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/15",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/action.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "CONFLICT_FOR_DUPLICATE_ONLY",
+        "description": "same key changed payload conflict; previous local receipt kept"
+      },
+      "audit_event": {
+        "kind": "NEG_DUPLICATE_CONFLICT",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_LOST_RECEIPT",
+      "from_state": "MOCK_INTENT_COMMITTED",
+      "to_state": "RECEIPT_UNKNOWN",
+      "trigger": "receipt loss/stop after possible local commit",
+      "inputs": [
+        "committed mock intent",
+        "idempotency scope",
+        "scenario projection",
+        "tool attempt"
+      ],
+      "preconditions": [
+        "local state MOCK_INTENT_COMMITTED",
+        "receipt loss/stop after possible local commit"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row simulated receipts",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "RECEIPT_UNKNOWN"
+      ],
+      "control_boundary": "only in-memory scenario ledger; lost delivery acknowledgment is receipt UNKNOWN, cannot infer failure or re-dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/15",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/action.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "RECEIPT_UNKNOWN",
+        "description": "receipt loss/stop after possible local commit"
+      },
+      "audit_event": {
+        "kind": "NEG_LOST_RECEIPT",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_ABORT_AFTER_COMMIT",
+      "from_state": "RECEIPT_UNKNOWN",
+      "to_state": "UNKNOWN_RECEIPT",
+      "trigger": "abort stops reconciliation, no effect assumption",
+      "inputs": [
+        "committed mock intent",
+        "idempotency scope",
+        "scenario projection",
+        "tool attempt"
+      ],
+      "preconditions": [
+        "local state RECEIPT_UNKNOWN",
+        "abort stops reconciliation, no effect assumption"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row simulated receipts",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "UNKNOWN_RECEIPT"
+      ],
+      "control_boundary": "only in-memory scenario ledger; lost delivery acknowledgment is receipt UNKNOWN, cannot infer failure or re-dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/15",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/action.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "UNKNOWN_RECEIPT",
+        "description": "abort stops reconciliation, no effect assumption"
+      },
+      "audit_event": {
+        "kind": "NEG_ABORT_AFTER_COMMIT",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "RECONCILE_START",
+      "from_state": "RECEIPT_UNKNOWN",
+      "to_state": "RECONCILING",
+      "trigger": "bounded local status lookup",
+      "inputs": [
+        "committed mock intent",
+        "idempotency scope",
+        "scenario projection",
+        "tool attempt"
+      ],
+      "preconditions": [
+        "local state RECEIPT_UNKNOWN",
+        "bounded local status lookup"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row simulated receipts",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "RECONCILING"
+      ],
+      "control_boundary": "only in-memory scenario ledger; lost delivery acknowledgment is receipt UNKNOWN, cannot infer failure or re-dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/15",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/action.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "RECONCILING",
+        "description": "bounded local status lookup"
+      },
+      "audit_event": {
+        "kind": "RECONCILE_START",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "RECONCILE_PROBE_UNKNOWN",
+      "from_state": "RECONCILING",
+      "to_state": "RECONCILING",
+      "trigger": "local status unresolved",
+      "inputs": [
+        "committed mock intent",
+        "idempotency scope",
+        "scenario projection",
+        "tool attempt"
+      ],
+      "preconditions": [
+        "local state RECONCILING",
+        "local status unresolved"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row simulated receipts",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "RECONCILING"
+      ],
+      "control_boundary": "only in-memory scenario ledger; lost delivery acknowledgment is receipt UNKNOWN, cannot infer failure or re-dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/15",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/action.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "RECONCILING",
+        "description": "local status unresolved"
+      },
+      "audit_event": {
+        "kind": "RECONCILE_PROBE_UNKNOWN",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_RECONCILE_DENIED",
+      "from_state": "RECONCILING",
+      "to_state": "UNKNOWN_RECEIPT",
+      "trigger": "reconcile authorization denied",
+      "inputs": [
+        "committed mock intent",
+        "idempotency scope",
+        "scenario projection",
+        "tool attempt"
+      ],
+      "preconditions": [
+        "local state RECONCILING",
+        "reconcile authorization denied"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row simulated receipts",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "UNKNOWN_RECEIPT"
+      ],
+      "control_boundary": "only in-memory scenario ledger; lost delivery acknowledgment is receipt UNKNOWN, cannot infer failure or re-dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/15",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/action.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "UNKNOWN_RECEIPT",
+        "description": "reconcile authorization denied"
+      },
+      "audit_event": {
+        "kind": "NEG_RECONCILE_DENIED",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_RECONCILE_EXHAUSTED",
+      "from_state": "RECONCILING",
+      "to_state": "UNKNOWN_RECEIPT",
+      "trigger": "probe budget exhausted",
+      "inputs": [
+        "committed mock intent",
+        "idempotency scope",
+        "scenario projection",
+        "tool attempt"
+      ],
+      "preconditions": [
+        "local state RECONCILING",
+        "probe budget exhausted"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row simulated receipts",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "UNKNOWN_RECEIPT"
+      ],
+      "control_boundary": "only in-memory scenario ledger; lost delivery acknowledgment is receipt UNKNOWN, cannot infer failure or re-dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/15",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/action.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "UNKNOWN_RECEIPT",
+        "description": "probe budget exhausted"
+      },
+      "audit_event": {
+        "kind": "NEG_RECONCILE_EXHAUSTED",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "RECONCILE_CONFIRMED",
+      "from_state": "RECONCILING",
+      "to_state": "MOCK_RECEIPT_CONFIRMED",
+      "trigger": "matching local receipt found",
+      "inputs": [
+        "committed mock intent",
+        "idempotency scope",
+        "scenario projection",
+        "tool attempt"
+      ],
+      "preconditions": [
+        "local state RECONCILING",
+        "matching local receipt found"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row simulated receipts",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "MOCK_RECEIPT_CONFIRMED"
+      ],
+      "control_boundary": "only in-memory scenario ledger; lost delivery acknowledgment is receipt UNKNOWN, cannot infer failure or re-dispatch",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/15",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "specs/execution/action.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "MOCK_RECEIPT_CONFIRMED",
+        "description": "matching local receipt found"
+      },
+      "audit_event": {
+        "kind": "RECONCILE_CONFIRMED",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_KNOWLEDGE_DENIED",
+      "from_state": "EVALUATED",
+      "to_state": "DENIED",
+      "trigger": "revoked before knowledge append",
+      "inputs": [
+        "synthetic evaluation",
+        "snapshot and receipt provenance",
+        "assumptions and limits"
+      ],
+      "preconditions": [
+        "local state EVALUATED",
+        "revoked before knowledge append"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row ScenarioState",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "DENIED"
+      ],
+      "control_boundary": "append local illustrative conclusion only; do not commit real MemoryItem, OutcomeObservation, Claim or procedure promotion",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/17",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-072",
+            "source_id": "S-086",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-090",
+            "source_id": "S-105",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-108",
+            "source_id": "S-124",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-002",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Real inventory and future evidence unknown.",
+        "interface_context": [
+          "I19"
+        ],
+        "own_design_refs": [
+          "architecture/core/temporal-epistemic-kernel.md",
+          "specs/domain/claim.md",
+          "specs/domain/outcome.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "DENIED",
+        "description": "revoked before knowledge append"
+      },
+      "audit_event": {
+        "kind": "NEG_KNOWLEDGE_DENIED",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_ADMISSION_DENIED",
+      "from_state": "EVALUATED",
+      "to_state": "DENIED",
+      "trigger": "reject canonical admission or real receipt label",
+      "inputs": [
+        "synthetic evaluation",
+        "snapshot and receipt provenance",
+        "assumptions and limits"
+      ],
+      "preconditions": [
+        "local state EVALUATED",
+        "revoked before knowledge append"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row ScenarioState",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "DENIED; no knowledge append"
+      ],
+      "control_boundary": "append local illustrative conclusion only; do not commit real MemoryItem, OutcomeObservation, Claim or procedure promotion",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/17",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-072",
+            "source_id": "S-086",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-090",
+            "source_id": "S-105",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-108",
+            "source_id": "S-124",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-002",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [],
+        "scenario_unknown": "Real inventory and future evidence unknown.",
+        "interface_context": [
+          "I19"
+        ],
+        "own_design_refs": [
+          "architecture/core/temporal-epistemic-kernel.md",
+          "specs/domain/claim.md",
+          "specs/domain/outcome.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "DENIED",
+        "description": "revoked before knowledge append"
+      },
+      "audit_event": {
+        "kind": "NEG_ADMISSION_DENIED",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_MANIFEST_PRECOMMIT",
+      "from_state": "APPROVED",
+      "to_state": "STALE_DATA",
+      "trigger": "changed mock manifest; precommit reject",
+      "inputs": [
+        "approved mock proposal",
+        "review digest",
+        "local scenario id",
+        "idempotency key",
+        "request fingerprint"
+      ],
+      "preconditions": [
+        "local approved state",
+        "changed mock manifest; precommit reject"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row ScenarioState",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "STALE_DATA"
+      ],
+      "control_boundary": "Scenario Runtime Store only; Action Coordinator normative external action is not entered",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/14",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-093",
+            "source_id": "S-108",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-094",
+            "source_id": "S-109",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Real execution and durable action recovery unknown.",
+        "interface_context": [
+          "I11",
+          "I31"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "architecture/execution/functions-actions.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "STALE_DATA",
+        "description": "changed mock manifest; precommit reject"
+      },
+      "audit_event": {
+        "kind": "NEG_MANIFEST_PRECOMMIT",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    },
+    {
+      "id": "NEG_SCOPE_PRECOMMIT",
+      "from_state": "APPROVED",
+      "to_state": "DENIED",
+      "trigger": "wrong actor, purpose, branch, or production request; precommit reject",
+      "inputs": [
+        "approved mock proposal",
+        "review digest",
+        "local scenario id",
+        "idempotency key",
+        "request fingerprint"
+      ],
+      "preconditions": [
+        "local approved state",
+        "wrong actor, purpose, branch, or production request; precommit reject"
+      ],
+      "state_owner": {
+        "local": "SyntheticWorkflow/Scenario Runtime Store (illustrative)",
+        "normative_reference_owner": "Scenario Runtime Store",
+        "normative_owner_locator": "architecture/core/canonical-state-ownership.md#table row ScenarioState",
+        "owner_ref": "architecture/core/canonical-state-ownership.md",
+        "vendor_runtime_claim": false
+      },
+      "outputs": [
+        "DENIED"
+      ],
+      "control_boundary": "Scenario Runtime Store only; Action Coordinator normative external action is not entered",
+      "evidence_location": {
+        "trace_path": "docs/reader-paths/scenario_trace.json",
+        "json_pointer": "/steps/14",
+        "source_observation_pairs": [
+          {
+            "observation_id": "O-093",
+            "source_id": "S-108",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-094",
+            "source_id": "S-109",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "claim_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "unknown_ids": [
+          "U-04"
+        ],
+        "scenario_unknown": "Real execution and durable action recovery unknown.",
+        "interface_context": [
+          "I11",
+          "I31"
+        ],
+        "own_design_refs": [
+          "specs/execution/world-branch.md",
+          "architecture/execution/functions-actions.md"
+        ],
+        "epistemic_status": "OWN_DESIGN / ILLUSTRATIVE",
+        "relation": "CONTEXT_ONLY"
+      },
+      "alternatives": [
+        "stop with typed status; no real effect"
+      ],
+      "failure": {
+        "type": "DENIED",
+        "description": "wrong actor, purpose, branch, or production request; precommit reject"
+      },
+      "audit_event": {
+        "kind": "NEG_SCOPE_PRECOMMIT",
+        "production_write": false
+      },
+      "production_side_effect_authority": false
+    }
+  ]
+}

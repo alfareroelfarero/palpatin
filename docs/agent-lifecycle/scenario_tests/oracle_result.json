@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "scope": "independent arithmetic only",
+  "fixture_sha256": "549ecab1e62e972fb1461ae6174149cd244f4499d70333849a1a06af66b8ef3d",
+  "hourly_states": 194,
+  "checkpoint_field_values": 50,
+  "checkpoint_results": {
+    "WAIT": [
+      {
+        "hour": 0,
+        "stock_before_receipt": 720,
+        "receipt": 0,
+        "stock_after_receipt": 720,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 24,
+        "stock_before_receipt": 480,
+        "receipt": 0,
+        "stock_after_receipt": 480,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 48,
+        "stock_before_receipt": 240,
+        "receipt": 0,
+        "stock_after_receipt": 240,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 72,
+        "stock_before_receipt": 0,
+        "receipt": 0,
+        "stock_after_receipt": 0,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 96,
+        "stock_before_receipt": 0,
+        "receipt": 960,
+        "stock_after_receipt": 960,
+        "unmet_demand_cumulative": 240
+      }
+    ],
+    "SIMULATED_SPLIT": [
+      {
+        "hour": 0,
+        "stock_before_receipt": 720,
+        "receipt": 0,
+        "stock_after_receipt": 720,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 24,
+        "stock_before_receipt": 480,
+        "receipt": 0,
+        "stock_after_receipt": 480,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 48,
+        "stock_before_receipt": 240,
+        "receipt": 480,
+        "stock_after_receipt": 720,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 72,
+        "stock_before_receipt": 480,
+        "receipt": 0,
+        "stock_after_receipt": 480,
+        "unmet_demand_cumulative": 0
+      },
+      {
+        "hour": 96,
+        "stock_before_receipt": 240,
+        "receipt": 480,
+        "stock_after_receipt": 720,
+        "unmet_demand_cumulative": 0
+      }
+    ]
+  }
+}

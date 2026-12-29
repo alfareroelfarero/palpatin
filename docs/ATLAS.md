@@ -8,6 +8,8 @@ Read the status labels next to each diagram. Blue identifies published interface
 
 [Browse the evidence map](EVIDENCE_MAP.md) · [O = observations](../evidence/observations.json) · [C = claim register](../reconstruction/CLAIMS.json) · [U = unknown register](../reconstruction/UNKNOWNS.md).
 
+> The earlier maintenance figures (01–02) preserve historical illustrative examples; for the current unified fictional carton scenario see [CARTON-DEMO](reader-paths/scenario.md). Figures are not runtime evidence.
+
 ## I. The machine as a whole / Система целиком
 
 ### 01 — System map

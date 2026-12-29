@@ -27,4 +27,6 @@ python reconstruction/system/test_system_guards.py
 
 ## Example: an office supply count (illustrative, not a reconstruction of actual deployment)
 
+Historical illustration only; [the current unified fictional scenario](../../docs/reader-paths/scenario.md) is the reader route.
+
 An office worker records the count of paper packs (fictional item P-001, 12 packs). A configured report presents the count. An assistant can suggest a request, but the suggestion is not evidence that a request was accepted. An authorized person may review a simulated update. A mock outcome is only a mock: if the result is missing, the outcome remains UNKNOWN. The diagram does not identify a real call graph. Separately, a software maintainer may propose a form revision; a release plan and a reported deployment state never establish that the stock count changed. The operation and delivery loops have separate version scopes, with no global transaction assumption.

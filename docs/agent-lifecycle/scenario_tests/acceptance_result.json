@@ -1,0 +1,948 @@
+{
+  "status": "PASS",
+  "simulator_sha256": "5b8ad1507fceb0de9b0e5b0504be48efe7e335942d3104d0e9b52c03158511d5",
+  "cases": 31,
+  "passing": 31,
+  "protected_files": 421,
+  "corpus_unchanged": true,
+  "local_only": true,
+  "network_isolation_tested": false,
+  "direct_ledger_checks": {
+    "status": "PASS",
+    "apply_statuses": [
+      "SIMULATED",
+      "DUPLICATE",
+      "CONFLICT",
+      "DENIED"
+    ],
+    "reconcile_statuses": [
+      "DENIED",
+      "MOCK_RECEIPT_UNKNOWN",
+      "SIMULATED"
+    ],
+    "applications": 1,
+    "apply_attempts": 4,
+    "original_receipt_preserved": true
+  },
+  "results": [
+    {
+      "case": "R01",
+      "fault": {},
+      "status": "PASS",
+      "terminal": "COMPLETED",
+      "mock_tool_attempts": 1,
+      "mock_effect_count": 1,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": true,
+      "knowledge_count": 1,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "case": "R02",
+      "fault": {
+        "deny_read": true
+      },
+      "status": "PASS",
+      "terminal": "DENIED",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 0,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "NEG_DENY_READ"
+      ]
+    },
+    {
+      "case": "R03",
+      "fault": {
+        "missing_data": true
+      },
+      "status": "PASS",
+      "terminal": "INSUFFICIENT_DATA",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "NEG_INSUFFICIENT"
+      ]
+    },
+    {
+      "case": "R04",
+      "fault": {
+        "contradictory": true
+      },
+      "status": "PASS",
+      "terminal": "CONFLICT",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "NEG_CONFLICT"
+      ]
+    },
+    {
+      "case": "R05",
+      "fault": {
+        "stale_data": true
+      },
+      "status": "PASS",
+      "terminal": "STALE_DATA",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "NEG_STALE"
+      ]
+    },
+    {
+      "case": "R06",
+      "fault": {
+        "deny_review": true
+      },
+      "status": "PASS",
+      "terminal": "DENIED",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "NEG_DENY_REVIEW"
+      ]
+    },
+    {
+      "case": "R06-stale",
+      "fault": {
+        "stale_approval": true
+      },
+      "status": "PASS",
+      "terminal": "STALE_DATA",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "NEG_STALE_APPROVAL"
+      ]
+    },
+    {
+      "case": "R06-expired",
+      "fault": {
+        "expired_approval": true
+      },
+      "status": "PASS",
+      "terminal": "STALE_DATA",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "NEG_STALE_APPROVAL"
+      ]
+    },
+    {
+      "case": "R07",
+      "fault": {
+        "revoked": true
+      },
+      "status": "PASS",
+      "terminal": "DENIED",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "NEG_REVOKED"
+      ]
+    },
+    {
+      "case": "R08",
+      "fault": {
+        "duplicate": true
+      },
+      "status": "PASS",
+      "terminal": "COMPLETED",
+      "mock_tool_attempts": 2,
+      "mock_effect_count": 1,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": true,
+      "knowledge_count": 1,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "DUPLICATE_REPLAY",
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "case": "R09",
+      "fault": {
+        "conflicting_duplicate": true
+      },
+      "status": "PASS",
+      "terminal": "COMPLETED",
+      "mock_tool_attempts": 2,
+      "mock_effect_count": 1,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": true,
+      "knowledge_count": 1,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "NEG_DUPLICATE_CONFLICT",
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "case": "R10",
+      "fault": {
+        "abort_before_commit": true
+      },
+      "status": "PASS",
+      "terminal": "ABORTED",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "NEG_ABORT"
+      ]
+    },
+    {
+      "case": "R11",
+      "fault": {
+        "abort_after_commit": true
+      },
+      "status": "PASS",
+      "terminal": "UNKNOWN_RECEIPT",
+      "mock_tool_attempts": 1,
+      "mock_effect_count": 1,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "NEG_LOST_RECEIPT",
+        "NEG_ABORT_AFTER_COMMIT"
+      ]
+    },
+    {
+      "case": "R12",
+      "fault": {
+        "timeout_before_commit": true
+      },
+      "status": "PASS",
+      "terminal": "TIMED_OUT",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "NEG_PRECOMMIT_TIMEOUT"
+      ]
+    },
+    {
+      "case": "R13",
+      "fault": {
+        "lost_receipt": true
+      },
+      "status": "PASS",
+      "terminal": "COMPLETED",
+      "mock_tool_attempts": 1,
+      "mock_effect_count": 1,
+      "read_attempts": 1,
+      "reconcile_probes": 1,
+      "receipt_visible": true,
+      "knowledge_count": 1,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "NEG_LOST_RECEIPT",
+        "RECONCILE_START",
+        "RECONCILE_CONFIRMED",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "case": "R14",
+      "fault": {
+        "lost_receipt": true,
+        "reconcile_unavailable": true
+      },
+      "status": "PASS",
+      "terminal": "UNKNOWN_RECEIPT",
+      "mock_tool_attempts": 1,
+      "mock_effect_count": 1,
+      "read_attempts": 1,
+      "reconcile_probes": 2,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "NEG_LOST_RECEIPT",
+        "RECONCILE_START",
+        "RECONCILE_PROBE_UNKNOWN",
+        "RECONCILE_PROBE_UNKNOWN",
+        "NEG_RECONCILE_EXHAUSTED"
+      ]
+    },
+    {
+      "case": "R14-denied",
+      "fault": {
+        "lost_receipt": true,
+        "unauthorized_reconcile": true
+      },
+      "status": "PASS",
+      "terminal": "UNKNOWN_RECEIPT",
+      "mock_tool_attempts": 1,
+      "mock_effect_count": 1,
+      "read_attempts": 1,
+      "reconcile_probes": 1,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "NEG_LOST_RECEIPT",
+        "RECONCILE_START",
+        "NEG_RECONCILE_DENIED"
+      ]
+    },
+    {
+      "case": "R15",
+      "fault": {
+        "read_timeout_attempts": 3
+      },
+      "status": "PASS",
+      "terminal": "RETRY_EXHAUSTED",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 3,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "READ_TIMEOUT",
+        "READ_TIMEOUT",
+        "READ_TIMEOUT",
+        "NEG_READ_EXHAUSTED"
+      ]
+    },
+    {
+      "case": "R15-recover",
+      "fault": {
+        "read_timeout_attempts": 2
+      },
+      "status": "PASS",
+      "terminal": "COMPLETED",
+      "mock_tool_attempts": 1,
+      "mock_effect_count": 1,
+      "read_attempts": 3,
+      "reconcile_probes": 0,
+      "receipt_visible": true,
+      "knowledge_count": 1,
+      "transitions": [
+        "T01",
+        "T02",
+        "READ_TIMEOUT",
+        "READ_TIMEOUT",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "case": "R16",
+      "fault": {
+        "stale_manifest": true
+      },
+      "status": "PASS",
+      "terminal": "STALE_DATA",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "NEG_MANIFEST_PRECOMMIT"
+      ]
+    },
+    {
+      "case": "R17",
+      "fault": {
+        "attempted_admission": true
+      },
+      "status": "PASS",
+      "terminal": "DENIED",
+      "mock_tool_attempts": 1,
+      "mock_effect_count": 1,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": true,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "NEG_ADMISSION_DENIED"
+      ]
+    },
+    {
+      "case": "R17-forged",
+      "fault": {
+        "forged_real_receipt": true
+      },
+      "status": "PASS",
+      "terminal": "DENIED",
+      "mock_tool_attempts": 1,
+      "mock_effect_count": 1,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": true,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "NEG_ADMISSION_DENIED"
+      ]
+    },
+    {
+      "case": "R18",
+      "fault": {
+        "revoke_after_receipt": true
+      },
+      "status": "PASS",
+      "terminal": "DENIED",
+      "mock_tool_attempts": 1,
+      "mock_effect_count": 1,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "NEG_KNOWLEDGE_DENIED"
+      ]
+    },
+    {
+      "case": "R03-partial",
+      "fault": {
+        "incomplete_evidence": true
+      },
+      "status": "PASS",
+      "terminal": "INSUFFICIENT_DATA",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "NEG_INSUFFICIENT"
+      ]
+    },
+    {
+      "case": "R02-indeterminate",
+      "fault": {
+        "policy_indeterminate": true
+      },
+      "status": "PASS",
+      "terminal": "DENIED",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 0,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "NEG_DENY_READ"
+      ]
+    },
+    {
+      "case": "R06-timeout",
+      "fault": {
+        "review_timeout": true
+      },
+      "status": "PASS",
+      "terminal": "TIMED_OUT",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "NEG_REVIEW_TIMEOUT"
+      ]
+    },
+    {
+      "case": "R07-stale",
+      "fault": {
+        "precommit_stale": true
+      },
+      "status": "PASS",
+      "terminal": "STALE_DATA",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "NEG_STALE_APPROVAL"
+      ]
+    },
+    {
+      "case": "R16-unsafe",
+      "fault": {
+        "unsafe_tool_request": true
+      },
+      "status": "PASS",
+      "terminal": "DENIED",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "NEG_SCOPE_PRECOMMIT"
+      ]
+    },
+    {
+      "case": "R16-cross-owner",
+      "fault": {
+        "cross_owner": true
+      },
+      "status": "PASS",
+      "terminal": "DENIED",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "NEG_SCOPE_PRECOMMIT"
+      ]
+    },
+    {
+      "case": "R16-purpose",
+      "fault": {
+        "wrong_purpose": true
+      },
+      "status": "PASS",
+      "terminal": "DENIED",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "NEG_SCOPE_PRECOMMIT"
+      ]
+    },
+    {
+      "case": "R16-branch",
+      "fault": {
+        "wrong_branch": true
+      },
+      "status": "PASS",
+      "terminal": "DENIED",
+      "mock_tool_attempts": 0,
+      "mock_effect_count": 0,
+      "read_attempts": 1,
+      "reconcile_probes": 0,
+      "receipt_visible": false,
+      "knowledge_count": 0,
+      "transitions": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "NEG_SCOPE_PRECOMMIT"
+      ]
+    }
+  ]
+}

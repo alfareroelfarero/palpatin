@@ -27,3 +27,17 @@ The terms below distinguish published concepts, analytical abstractions and inde
 | Bounded replay | Repeatable finite experiment over explicit domains, not proof of unbounded correctness. |
 
 [Observation register](../evidence/observations.json) · [Claim register](../reconstruction/CLAIMS.json) · [Unknowns](../reconstruction/UNKNOWNS.md)
+
+## Case vocabulary / Словарь сценария
+
+| EN | Русский | Boundary |
+|---|---|---|
+| stock on hand | текущий остаток | Synthetic fixture F-001, not a real observation |
+| expected arrival | ожидаемое поступление | Forecast / estimate, not receipt |
+| proposal | предложение | Does not grant authority / не разрешение |
+| simulated review | условное согласование | Local example only / только пример |
+| mock receipt | условное получение | Not an actual external outcome / не внешнее действие |
+| unknown | неизвестное | Not false, zero or absent / не ложь, ноль или отсутствие |
+| own design | собственная архитектура | Not vendor internals / не закрытая реализация |
+
+[Current unified case](reader-paths/scenario.md).

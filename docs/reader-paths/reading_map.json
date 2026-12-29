@@ -1,0 +1,211 @@
+{
+  "scope": "Reader map for the single illustrative CARTON-DEMO scenario, not measured reading times.",
+  "route_contract": "Every level is a self-contained summary and optional deeper trail. L means reader depth, not architecture topology.",
+  "levels": [
+    {
+      "id": "L0",
+      "target_duration": "15–30 seconds",
+      "audience_primary": "ordinary visitor",
+      "question": "What is PALPATINE and what happened?",
+      "baseline_references": [
+        "README.md",
+        "README.ru.md",
+        "docs/ATLAS.md#13--three-research-layers"
+      ],
+      "minimum_navigation": {
+        "home": "L0",
+        "next": "L1",
+        "previous": null
+      },
+      "entry": "docs/reader-paths/reader_journeys.md#l0",
+      "scenario": "docs/reader-paths/scenario.md",
+      "time_measured": false
+    },
+    {
+      "id": "L1",
+      "target_duration": "2–3 minutes",
+      "audience_primary": "entrepreneur",
+      "question": "What decision does the example support, and who approves it?",
+      "baseline_references": [
+        "docs/READING_GUIDE.md",
+        "docs/ATLAS.md#01--system-map",
+        "docs/ATLAS.md#06--agent-and-decision",
+        "docs/ATLAS.md#09--authority"
+      ],
+      "minimum_navigation": {
+        "home": "L0",
+        "next": "L2",
+        "previous": "L0"
+      },
+      "entry": "docs/reader-paths/reader_journeys.md#l1",
+      "scenario": "docs/reader-paths/scenario.md",
+      "time_measured": false
+    },
+    {
+      "id": "L2",
+      "target_duration": "5–10 minutes",
+      "audience_primary": "junior developer",
+      "question": "Which artifacts and stages connect records to effects?",
+      "baseline_references": [
+        "docs/GLOSSARY.md",
+        "docs/ATLAS.md#02--four-graphs",
+        "docs/ATLAS.md#04--ontology",
+        "docs/ATLAS.md#05--osv2-and-funnel",
+        "reconstruction/system/component_catalog.md",
+        "reconstruction/system/interface_matrix.md"
+      ],
+      "minimum_navigation": {
+        "home": "L0",
+        "next": "L3",
+        "previous": "L1"
+      },
+      "entry": "docs/reader-paths/reader_journeys.md#l2",
+      "scenario": "docs/reader-paths/scenario.md",
+      "time_measured": false
+    },
+    {
+      "id": "L3",
+      "target_duration": "15–30 minutes",
+      "audience_primary": "AI engineer",
+      "question": "How do tool authority, model context and observed outcome differ?",
+      "baseline_references": [
+        "docs/ATLAS.md#06--agent-and-decision",
+        "docs/EVIDENCE_MAP.md#o-003",
+        "docs/EVIDENCE_MAP.md#c-015",
+        "reconstruction/UNKNOWNS.md#u-05--agent-context-compiler",
+        "reconstruction/UNKNOWNS.md#u-06--model-router",
+        "reconstruction/UNKNOWNS.md#u-07--generic-agent-memory",
+        "ARCHITECTURE.md#7-путь-запроса-и-reasoning",
+        "ARCHITECTURE.md#8-действия-и-внешние-эффекты"
+      ],
+      "minimum_navigation": {
+        "home": "L0",
+        "next": "L4",
+        "previous": "L2"
+      },
+      "entry": "docs/reader-paths/reader_journeys.md#l3",
+      "scenario": "docs/reader-paths/scenario.md",
+      "time_measured": false
+    },
+    {
+      "id": "L4",
+      "target_duration": "30–120 minutes",
+      "audience_primary": "system architect",
+      "question": "What logical boundaries, alternatives and constraints exist?",
+      "baseline_references": [
+        "reconstruction/system/README.md",
+        "reconstruction/system/system_map.json",
+        "reconstruction/system/interface_matrix.json",
+        "reconstruction/system/reference_design_boundary.md",
+        "reconstruction/README.md#boundary-model",
+        "docs/ATLAS.md#03--five-control-loops",
+        "docs/ATLAS.md#07--apollo-delivery",
+        "docs/ATLAS.md#08--peering-and-edge"
+      ],
+      "minimum_navigation": {
+        "home": "L0",
+        "next": "L5",
+        "previous": "L3"
+      },
+      "entry": "docs/reader-paths/reader_journeys.md#l4",
+      "scenario": "docs/reader-paths/scenario.md",
+      "time_measured": false
+    },
+    {
+      "id": "L5",
+      "target_duration": "deep engineering; duration unspecified",
+      "audience_primary": "scientist",
+      "question": "Can independent design assumptions and finite models be inspected or rerun?",
+      "baseline_references": [
+        "architecture/README.md",
+        "architecture/core/formal-system-model.md",
+        "architecture/core/canonical-state-ownership.md",
+        "specs/README.md",
+        "research/FOUNDATIONS.md",
+        "research/formal-audit/README.md",
+        "docs/RESEARCH_RESULTS.md",
+        "research/REPRODUCTION.md"
+      ],
+      "minimum_navigation": {
+        "home": "L0",
+        "next": "L6",
+        "previous": "L4"
+      },
+      "entry": "docs/reader-paths/reader_journeys.md#l5",
+      "scenario": "docs/reader-paths/scenario.md",
+      "time_measured": false
+    },
+    {
+      "id": "L6",
+      "target_duration": "independent verification; duration unspecified",
+      "audience_primary": "Palantir specialist",
+      "question": "Which assertions can be checked, challenged, falsified, or reproduced?",
+      "baseline_references": [
+        "methodology/EWTAR_SPEC.md",
+        "methodology/benchmark-control/README.md",
+        "reconstruction/provenance/README.md",
+        "reconstruction/falsification/README.md",
+        "evidence/source-index.json",
+        "evidence/observations.json",
+        "reconstruction/CLAIMS.json",
+        "reconstruction/UNKNOWNS.md",
+        "docs/EVIDENCE_MAP.md#c-009",
+        "docs/EVIDENCE_MAP.md#o-002",
+        "CONTRIBUTING.md",
+        "scripts/validate-investigation.py"
+      ],
+      "minimum_navigation": {
+        "home": "L0",
+        "next": null,
+        "previous": "L5"
+      },
+      "entry": "docs/reader-paths/reader_journeys.md#l6",
+      "scenario": "docs/reader-paths/scenario.md",
+      "time_measured": false
+    }
+  ],
+  "audiences": [
+    {
+      "audience": "ordinary visitor",
+      "entry": "L0",
+      "optional_next": "L1",
+      "home": "L0"
+    },
+    {
+      "audience": "entrepreneur",
+      "entry": "L1",
+      "optional_next": "L2",
+      "home": "L0"
+    },
+    {
+      "audience": "junior developer",
+      "entry": "L2",
+      "optional_next": "L3",
+      "home": "L0"
+    },
+    {
+      "audience": "AI engineer",
+      "entry": "L3",
+      "optional_next": "L4",
+      "home": "L0"
+    },
+    {
+      "audience": "system architect",
+      "entry": "L4",
+      "optional_next": "L5",
+      "home": "L0"
+    },
+    {
+      "audience": "scientist",
+      "entry": "L5",
+      "optional_next": "L6",
+      "home": "L0"
+    },
+    {
+      "audience": "Palantir specialist",
+      "entry": "L6",
+      "optional_next": null,
+      "home": "L0"
+    }
+  ]
+}

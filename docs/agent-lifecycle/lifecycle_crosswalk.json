@@ -1,0 +1,994 @@
+{
+  "schema_version": 1,
+  "scope": "Technical proposal derived from stage09 synthetic trace; conceptual progress states only, not canonical PALPATINE automata, not vendor implementation. No actual model call, system write, procurement or contact. Audit names are mock labels only.",
+  "scenario_id": "CARTON-DEMO",
+  "source_trace": "docs/reader-paths/scenario_trace.json",
+  "fixture": "docs/reader-paths/scenario_fixtures.json",
+  "historical_cutoff": "2026-08-23",
+  "source_review_date": "2026-12-27",
+  "reviewed_local_baseline": "1.10",
+  "transition_rows": [
+    {
+      "transition_id": "T01",
+      "label": "INTENT",
+      "from_state": "CREATED",
+      "to_state": "INTENT_BOUND",
+      "inputs": "Synthetic intent: explain stock risk over h0–h72, compare h0–h96",
+      "preconditions": "Purpose and horizon explicit; no request to order; local fixture only",
+      "state_owner": "Agent Runtime (Session Command API), local mock session",
+      "outputs": "Purpose-bound intent + horizon",
+      "control_boundary": "No action or authority derived from intent text",
+      "alternatives": "Clarify ambiguous horizon / read-only answer",
+      "failure": "INVALID_INTENT → stop",
+      "audit_event": "MOCK_INTENT_BOUND",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-070",
+            "source_id": "S-084",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-091",
+            "source_id": "S-106",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I01",
+          "I30"
+        ],
+        "unknowns": [],
+        "scenario_unknown": "Real intent and horizon are not observed.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/execution/session.md",
+        "specs/execution/workflow.md"
+      ]
+    },
+    {
+      "transition_id": "T02",
+      "label": "ACCESS_SCOPE",
+      "from_state": "INTENT_BOUND",
+      "to_state": "READ_AUTHORIZED",
+      "inputs": "Intent, DEMO-READER, RES-INPUTS scope",
+      "preconditions": "Purpose-binding reviewed; read scope is explicit; deny on expired or indeterminate authorization",
+      "state_owner": "Privacy/Data-use Control and Policy Decision Point, separate mock decisions; session records refs only",
+      "outputs": "Read decision scoped to F-001–F-005",
+      "control_boundary": "No implicit delegation/export; non-read grants absent",
+      "alternatives": "Deny, or narrow read scope with explicit incompleteness",
+      "failure": "DENIED/REVOKED → stop; no data read",
+      "audit_event": "MOCK_READ_SCOPE_CHECKED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-051",
+            "source_id": "S-065",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-106",
+            "source_id": "S-122",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-107",
+            "source_id": "S-123",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I15",
+          "I16"
+        ],
+        "unknowns": [],
+        "scenario_unknown": "Actual identity, authorization and enforcement not assessed.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/control/data-use.md",
+        "specs/control/policy-decision.md"
+      ]
+    },
+    {
+      "transition_id": "T03",
+      "label": "INGEST_FIXTURES",
+      "from_state": "READ_AUTHORIZED",
+      "to_state": "FIXTURES_READ",
+      "inputs": "Read grant + pinned local records F-001–F-005",
+      "preconditions": "Authorized data access; pinned file identity; no network; fixture completeness required",
+      "state_owner": "Artifact Store/Evidence Ledger are reference roles; immutable input fixture, no real Evidence Commit API",
+      "outputs": "Fixture read receipt with version/digest and explicit synthetic label",
+      "control_boundary": "No source instruction is executable; no canonical evidence writes",
+      "alternatives": "Unavailable record causes abstention, do not invent",
+      "failure": "DATA_UNAVAILABLE or INSUFFICIENT_SUPPORT → stop after bounded safe read retry",
+      "audit_event": "MOCK_FIXTURES_READ",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-067",
+            "source_id": "S-081",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-069",
+            "source_id": "S-083",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-070",
+            "source_id": "S-084",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I01",
+          "I02"
+        ],
+        "unknowns": [],
+        "scenario_unknown": "Real stock and delivery notice unavailable.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/domain/evidence.md",
+        "architecture/data/evidence-ingestion-versioning.md"
+      ]
+    },
+    {
+      "transition_id": "T04",
+      "label": "VERSION_OBSERVATION",
+      "from_state": "FIXTURES_READ",
+      "to_state": "VERSIONS_RESOLVED",
+      "inputs": "F-002 old promise, F-003 revised ETA, references and known time",
+      "preconditions": "F-003 explicitly supersedes F-002; retain both; unresolvable contradiction not silently overwritten",
+      "state_owner": "Observation Ledger reference owner; local version map only",
+      "outputs": "Synthetic version map: F-002 historical, F-003 applicable ETA=96",
+      "control_boundary": "Use source and system time as distinct concepts; source timestamp never substitutes for auth or commit order",
+      "alternatives": "If incomparable conflicting notices, branch scenario or abstain rather than choose",
+      "failure": "CONFLICT → stop/review; no latest-wins by timestamp alone",
+      "audit_event": "MOCK_VERSION_RESOLVED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-069",
+            "source_id": "S-083",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-072",
+            "source_id": "S-086",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I02"
+        ],
+        "unknowns": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual timing and cross-store atomicity unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/domain/observation.md",
+        "specs/domain/temporal-version.md",
+        "architecture/data/temporal-consistency.md"
+      ]
+    },
+    {
+      "transition_id": "T05",
+      "label": "VALIDATE",
+      "from_state": "VERSIONS_RESOLVED",
+      "to_state": "DATA_VALIDATED",
+      "inputs": "F-001 720, F-003 960 at h96, F-004 10/hour, F-005 split assumptions",
+      "preconditions": "Values present, nonnegative integer sheets, time unit hours; same order quantity; explicit supersession; no work beyond fixture horizon",
+      "state_owner": "Evidence Assurance Registry/Metric Registry reference owners; local quality result",
+      "outputs": "Validation summary + unknown/contradiction flags",
+      "control_boundary": "Absent ≠ zero; unit consistency and quantity preservation required",
+      "alternatives": "Request missing inputs; disclose conditional assumptions; no forced completion",
+      "failure": "INVALID/INSUFFICIENT_SUPPORT → abstain, no branch run",
+      "audit_event": "MOCK_INPUTS_VALIDATED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-070",
+            "source_id": "S-084",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-080",
+            "source_id": "S-094",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-010",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I03",
+          "I19"
+        ],
+        "unknowns": [],
+        "scenario_unknown": "Demand and unit assumptions not measured.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/domain/world-state-quality.md",
+        "architecture/data/world-state-quality.md"
+      ]
+    },
+    {
+      "transition_id": "T06",
+      "label": "LINK_OBJECTS",
+      "from_state": "DATA_VALIDATED",
+      "to_state": "OBJECTS_LINKED",
+      "inputs": "Validated synthetic item, plant, existing order, demand assumption",
+      "preconditions": "Identifiers and relationships resolve; references are local and synthetic; no real entity matching",
+      "state_owner": "Canonical Ontology State (Ontology Mutation API) is reference owner; local fixture projection, no mutation",
+      "outputs": "Linked view: item/order/demand and version refs",
+      "control_boundary": "No unstated equivalence or identity resolution; projection cannot become truth owner",
+      "alternatives": "Keep ambiguous IDs separate; request clarification",
+      "failure": "AMBIGUOUS_ID → stop/review",
+      "audit_event": "MOCK_OBJECTS_LINKED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-001",
+            "source_id": "S-061",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-009",
+            "source_id": "S-014",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-085",
+            "source_id": "S-099",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-004",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-005",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I05",
+          "I33"
+        ],
+        "unknowns": [
+          "U-11"
+        ],
+        "scenario_unknown": "Actual entity matching unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/domain/entity.md",
+        "specs/domain/relationship.md",
+        "architecture/data/entity-resolution.md"
+      ]
+    },
+    {
+      "transition_id": "T07",
+      "label": "PROJECTION",
+      "from_state": "OBJECTS_LINKED",
+      "to_state": "PROJECTION_READY",
+      "inputs": "Linked records + version map + fixture digest",
+      "preconditions": "View built from exact versions and completeness; no mixed snapshots",
+      "state_owner": "Materialization Manager, DERIVED; local view only",
+      "outputs": "Derived queryable projection plus manifest/digest",
+      "control_boundary": "No write-back from projection; stale view not authoritative",
+      "alternatives": "Recompute from fixture if safe; otherwise abstain",
+      "failure": "STALE_DATA / DEGRADE → explicit stop or bounded fresh read",
+      "audit_event": "MOCK_PROJECTION_READY",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-002",
+            "source_id": "S-103",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-085",
+            "source_id": "S-099",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-087",
+            "source_id": "S-101",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-006",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-009",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I04",
+          "I06"
+        ],
+        "unknowns": [
+          "U-02"
+        ],
+        "scenario_unknown": "Private indexing/cutover mechanism unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/execution/projection-state.md",
+        "architecture/data/materialization-query-plane.md"
+      ]
+    },
+    {
+      "transition_id": "T08",
+      "label": "QUERY",
+      "from_state": "PROJECTION_READY",
+      "to_state": "SNAPSHOT_READ",
+      "inputs": "Purpose/policy ref, view manifest, F-001–F-005",
+      "preconditions": "Read decision still valid; expected fixture/view version matches; sample complete",
+      "state_owner": "Query Gateway, DERIVED; local read fence receipt",
+      "outputs": "Pinned read snapshot/fence with all five records and exact known hour",
+      "control_boundary": "No cross-store atomic guarantee; no partial query disguised as complete",
+      "alternatives": "Read exact validated fixture directly or return explicit incomplete state",
+      "failure": "STALE_READ / DENIED / INCOMPLETE → stop; never proceed with stale fence",
+      "audit_event": "MOCK_SNAPSHOT_READ",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-085",
+            "source_id": "S-099",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-091",
+            "source_id": "S-106",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-007",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-010",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I07",
+          "I30"
+        ],
+        "unknowns": [
+          "U-03"
+        ],
+        "scenario_unknown": "Actual retrieval completeness and optimizer unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/execution/query.md",
+        "architecture/data/temporal-consistency.md"
+      ]
+    },
+    {
+      "transition_id": "T09",
+      "label": "CONTEXT",
+      "from_state": "SNAPSHOT_READ",
+      "to_state": "CONTEXT_VALIDATED",
+      "inputs": "Pinned snapshot, intent and read decision, source/version labels",
+      "preconditions": "Only allowed records included; preserve unknowns/contradictions; bounded context; no real model call",
+      "state_owner": "Context Compiler, DERIVED; Agent Runtime references immutable local snapshot",
+      "outputs": "ContextSnapshot-like deterministic artifact + references/limits",
+      "control_boundary": "No hidden model memory assumed; no prompt-provided access escalation",
+      "alternatives": "Shorter context only if mandatory facts preserved, otherwise insufficient support",
+      "failure": "INSUFFICIENT_SUPPORT / CONTEXT_INVALID → abstain",
+      "audit_event": "MOCK_CONTEXT_VALIDATED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-003",
+            "source_id": "S-054",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-061",
+            "source_id": "S-075",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-112",
+            "source_id": "S-129",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-015",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-016",
+            "status": "UNKNOWN",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I08",
+          "I09",
+          "I10"
+        ],
+        "unknowns": [
+          "U-05",
+          "U-07"
+        ],
+        "scenario_unknown": "Private context assembly and durable memory unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/execution/context-snapshot.md",
+        "architecture/intelligence/context-retrieval.md"
+      ]
+    },
+    {
+      "transition_id": "T10",
+      "label": "FORECAST",
+      "from_state": "CONTEXT_VALIDATED",
+      "to_state": "FORECAST_READY",
+      "inputs": "Validated context: t0=720, rate=10/h; current ETA=96",
+      "preconditions": "Demand/receipt assumptions explicit; no confidence calibration; unit and horizon fixed",
+      "state_owner": "Epistemic Ledger reference owner for prediction; local synthetic calculation, no real claim commit",
+      "outputs": "WAIT arithmetic: h72=0, h96 unmet=240; under assumptions",
+      "control_boundary": "Prediction is not observed stock or causal effect; no economic inference",
+      "alternatives": "Scenario envelopes under alternative demand/ETA, or abstain",
+      "failure": "INVALID_ASSUMPTIONS / CALC_ERROR → stop",
+      "audit_event": "MOCK_FORECAST_COMPUTED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-044",
+            "source_id": "S-057",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-096",
+            "source_id": "S-111",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-015",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I29"
+        ],
+        "unknowns": [],
+        "scenario_unknown": "Future demand, arrival and forecast error unmeasured.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/domain/prediction.md",
+        "architecture/intelligence/foresight-governor.md"
+      ]
+    },
+    {
+      "transition_id": "T11",
+      "label": "OPTIONS",
+      "from_state": "FORECAST_READY",
+      "to_state": "OPTIONS_READY",
+      "inputs": "WAIT and conditional SIMULATED_SPLIT schedules",
+      "preconditions": "Alternatives enumerated from fixture; 960 conserved; no actual supplier contact",
+      "state_owner": "World Branch Registry/Scenario Runtime Store reference owners; local hypothetical input only",
+      "outputs": "Two isolated scenario branches + assumptions",
+      "control_boundary": "No branch merge into world; procurement feasibility/cost remain unknown",
+      "alternatives": "WAIT, conditional split, or abstain; not exhaustive real options",
+      "failure": "INVALID_SCENARIO / UNSUPPORTED_OPTION → stop",
+      "audit_event": "MOCK_OPTIONS_LISTED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-096",
+            "source_id": "S-111",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-015",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I29"
+        ],
+        "unknowns": [
+          "U-04"
+        ],
+        "scenario_unknown": "Supplier feasibility, price and capacity unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/execution/world-branch.md",
+        "specs/execution/robust-decision-record.md"
+      ]
+    },
+    {
+      "transition_id": "T12",
+      "label": "SIMULATE",
+      "from_state": "OPTIONS_READY",
+      "to_state": "SCENARIOS_COMPARED",
+      "inputs": "Two valid alternative schedules, same context and horizon",
+      "preconditions": "Independent local rolls; no canonical state mutation; complete arithmetic",
+      "state_owner": "Scenario Runtime Store local mock; Evaluation Service reference owner for comparison",
+      "outputs": "WAIT/SPLIT results and checks: h72=0/480; h96 unmet=240/0",
+      "control_boundary": "All hypothetical; do not claim efficacy in actual plant",
+      "alternatives": "Abstain on inconsistent results or report both without preference",
+      "failure": "CALC_ERROR / BUDGET_EXHAUSTED → stop",
+      "audit_event": "MOCK_SCENARIOS_COMPARED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-044",
+            "source_id": "S-057",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-096",
+            "source_id": "S-111",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-015",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I29"
+        ],
+        "unknowns": [],
+        "scenario_unknown": "Real outcome and simulation fidelity unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "architecture/execution/world-branching-scenarios.md",
+        "specs/execution/world-branch.md"
+      ]
+    },
+    {
+      "transition_id": "T13",
+      "label": "DECISION_PROPOSAL",
+      "from_state": "SCENARIOS_COMPARED",
+      "to_state": "PROPOSAL_READY",
+      "inputs": "Comparison and unknown feasibility/cost",
+      "preconditions": "Proposal scoped only to local evaluation; support and assumptions included; no authority by utility",
+      "state_owner": "Decision Ledger reference owner; local proposed record only",
+      "outputs": "Conditional proposal with alternatives, assumptions and digest",
+      "control_boundary": "Proposal is not permission or action; not actual supply-order recommendation",
+      "alternatives": "Recommend no decision until feasibility known; report wait branch",
+      "failure": "INSUFFICIENT_SUPPORT → abstain",
+      "audit_event": "MOCK_PROPOSAL_PREPARED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-003",
+            "source_id": "S-054",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-096",
+            "source_id": "S-111",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-015",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I08",
+          "I29"
+        ],
+        "unknowns": [
+          "U-05"
+        ],
+        "scenario_unknown": "Economic optimum and actual decision quality unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/execution/decision-record.md",
+        "specs/execution/robust-decision-record.md"
+      ]
+    },
+    {
+      "transition_id": "T14",
+      "label": "REVIEW",
+      "from_state": "PROPOSAL_READY",
+      "to_state": "SIM_REVIEWED",
+      "inputs": "Exact proposal digest + simulated reviewer scoped to local branch",
+      "preconditions": "Separate synthetic review, matching branch/input/tool/policy version and expiry; demo grant cannot cross scope",
+      "state_owner": "Agent Runtime records review ref; World Branch Registry reference review owner; local mock review only",
+      "outputs": "Conditional SIM_REVIEWED token for exact local simulation; no real approval",
+      "control_boundary": "Deny/revoke/no review/stale digest blocks mock intent; authority never expands",
+      "alternatives": "Review rejection/no decision; amend proposal and require new review",
+      "failure": "DENIED / REVIEW_REQUIRED / STALE_APPROVAL → stop",
+      "audit_event": "MOCK_SIM_REVIEWED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-001",
+            "source_id": "S-061",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-093",
+            "source_id": "S-108",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-106",
+            "source_id": "S-122",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I17",
+          "I31"
+        ],
+        "unknowns": [
+          "U-04"
+        ],
+        "scenario_unknown": "Real permission and commit behavior unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/execution/action.md",
+        "architecture/execution/state-machines.md"
+      ]
+    },
+    {
+      "transition_id": "T15",
+      "label": "SIM_INTENT",
+      "from_state": "SIM_REVIEWED",
+      "to_state": "SIM_INTENT_COMMITTED",
+      "inputs": "Exact reviewed digest, branch/input versions, local request identity",
+      "preconditions": "Fresh simulated scope and digest checked immediately; no actual Action dispatch; stable idempotency key scoped to mock branch",
+      "state_owner": "Scenario Runtime Store local intent; Action Coordinator reference only and not invoked",
+      "outputs": "Immutable local mock intent + operation ID, separate from receipt",
+      "control_boundary": "Duplicate same intent returns same operation; mismatch conflicts; no production action or outbox",
+      "alternatives": "Abort before commit; new review if changed branch",
+      "failure": "CONFLICT / REVOKED / CANCELLED → stop",
+      "audit_event": "MOCK_SIM_INTENT_COMMITTED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-093",
+            "source_id": "S-108",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-094",
+            "source_id": "S-109",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-017",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I11",
+          "I31"
+        ],
+        "unknowns": [
+          "U-04"
+        ],
+        "scenario_unknown": "Real execution and durable action recovery unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/execution/world-branch.md",
+        "architecture/execution/functions-actions.md"
+      ]
+    },
+    {
+      "transition_id": "T16",
+      "label": "SIM_RECEIPT",
+      "from_state": "SIM_INTENT_COMMITTED",
+      "to_state": "SIM_RECEIPT_AVAILABLE",
+      "inputs": "Local mock intent + permitted synthetic split schedule",
+      "preconditions": "Correct scope and intent identity; tool digest and data fence match; run local only; dedup by logical operation",
+      "state_owner": "Scenario Runtime Store local mock receipt owner; Tool Mediator reference only",
+      "outputs": "SIMULATED receipt (480 at h48, 480 at h96), never production EffectReceipt",
+      "control_boundary": "Lost receipt = mock outcome UNKNOWN, do not infer failed or re-execute blindly; reconcile local operation ID",
+      "alternatives": "Return same cached receipt for duplicate; reconciliation if receipt unavailable",
+      "failure": "MOCK_RECEIPT_UNKNOWN → bounded reconciliation or remain unknown; no extra effects",
+      "audit_event": "MOCK_SIM_RECEIPT_RECORDED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-084",
+            "source_id": "S-098",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-054",
+            "source_id": "S-068",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-055",
+            "source_id": "S-069",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-023",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I12",
+          "I18"
+        ],
+        "unknowns": [
+          "U-04"
+        ],
+        "scenario_unknown": "Actual delivery and external effect unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "specs/execution/world-branch.md",
+        "specs/execution/action.md"
+      ]
+    },
+    {
+      "transition_id": "T17",
+      "label": "EVALUATE",
+      "from_state": "SIM_RECEIPT_AVAILABLE",
+      "to_state": "SIM_EVALUATED",
+      "inputs": "Verified mock receipt, immutable inputs, independent comparison",
+      "preconditions": "Synthetic marker, matching intent/digest, conservation verified; no real-world outcome ledger",
+      "state_owner": "Evaluation Service reference owner; local synthetic assessment",
+      "outputs": "Modeled comparison and replay refs; no causal observation",
+      "control_boundary": "A missing receipt cannot be evaluated as observed success/failure; no data admission",
+      "alternatives": "Reconcile or preserve unknown; compare branch predictions only",
+      "failure": "INSUFFICIENT_SUPPORT / MOCK_RECEIPT_UNKNOWN → stop without success",
+      "audit_event": "MOCK_RESULT_EVALUATED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-044",
+            "source_id": "S-057",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-072",
+            "source_id": "S-086",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-090",
+            "source_id": "S-105",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-002",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-015",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I19",
+          "I29"
+        ],
+        "unknowns": [],
+        "scenario_unknown": "Real causal effect and measured KPI unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "architecture/assurance/evaluation.md",
+        "specs/domain/outcome.md"
+      ]
+    },
+    {
+      "transition_id": "T18",
+      "label": "KNOWLEDGE_UPDATE",
+      "from_state": "SIM_EVALUATED",
+      "to_state": "COMPLETED",
+      "inputs": "Local assessment + provenance + original assumptions",
+      "preconditions": "Trace complete; synthetic label; no real inventory or canonical knowledge mutation",
+      "state_owner": "Scenario Runtime Store owns local conclusion; Epistemic Ledger & Memory Write Gate reference roles not invoked",
+      "outputs": "Append local scoped conclusion: under toy assumptions split avoids modeled unmet demand; replay link; unknown real stock",
+      "control_boundary": "Execution history, durable world memory, and context remain distinct; no self-certifying MemoryItem/Procedure promotion",
+      "alternatives": "Preserve abstention/unknown in trace; reopen with new synthetic inputs under new version",
+      "failure": "INVALID_SCOPE / MISSING_TRACE → stop; branch conclusion not authoritative",
+      "audit_event": "MOCK_CONCLUSION_APPENDED",
+      "epistemic_scope": "OWN_DESIGN_PEDAGOGICAL_PROJECTION",
+      "simulated_only": true,
+      "production_write": false,
+      "context_only": {
+        "documented_context": [
+          {
+            "observation_id": "O-072",
+            "source_id": "S-086",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-090",
+            "source_id": "S-105",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "observation_id": "O-108",
+            "source_id": "S-124",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "hypothesis_context": [
+          {
+            "claim_id": "C-002",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          },
+          {
+            "claim_id": "C-001",
+            "status": "HYPOTHESIS",
+            "relation": "CONTEXT_ONLY"
+          }
+        ],
+        "interface_context": [
+          "I19"
+        ],
+        "unknowns": [],
+        "scenario_unknown": "Real inventory and future evidence unknown.",
+        "vendor_boundary": "No private runtime or deployment claim; contextual references only."
+      },
+      "own_design_context": [
+        "architecture/core/temporal-epistemic-kernel.md",
+        "specs/domain/claim.md",
+        "specs/domain/outcome.md"
+      ]
+    }
+  ]
+}

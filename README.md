@@ -7,7 +7,11 @@
   <a href="README.ru.md">Русский</a> · <a href="docs/ATLAS.md">Architecture atlas</a> · <a href="docs/EVIDENCE_MAP.md">Evidence map</a> · <a href="#experiment">Experiment</a> · <a href="#reproduce">Reproduce</a>
 </p>
 
-**Palpatine** investigates how Palantir connects data, decisions and software delivery across Foundry, AIP and Apollo. Follow a single maintenance request from a sensor to an authorized action, then inspect the sources behind each step.
+**PALPATINE** studies Palantir's public descriptions of Foundry, AIP and Apollo, then separates what we found, what we infer, and what we designed independently. It is not a clone or proof of private internals.
+
+**One fictional case:** a packaging workshop may run out of cardboard after 72 hours. [Follow the entire 18-step story](docs/reader-paths/scenario.md) or [choose your reading level](docs/reader-paths/reader_journeys.md). All case records and outcomes are synthetic.
+
+[**Follow the agent lifecycle**](docs/agent-lifecycle/agent_lifecycle.md): intent → scoped access → validated context → options → separate simulated review → mock receipt or unknown → conditional knowledge. The local example exercises a synthetic chain, not a working vendor system. A request, approval and receipt are distinct; an unknown receipt is never silently treated as failure or re-applied.
 
 [**13 diagrams**](docs/ATLAS.md) · [**5 reviewed + 107 proposed observations**](docs/EVIDENCE_MAP.md#public-observations) · [**22 hypotheses**](docs/EVIDENCE_MAP.md#hypotheses) · [**12 open questions**](reconstruction/UNKNOWNS.md)
 
@@ -20,6 +24,11 @@
 [**EWTAR external control comparison — exploratory results**](methodology/benchmark-control/README.md)
 
 ## Architecture
+
+Read the [seven levels](docs/reader-paths/reader_journeys.md): evidence → reconstruction → independent design. [CARTON-DEMO](docs/reader-paths/scenario.md) shows the whole illustrative chain: inputs, forecast, separate review, simulated receipt, updated conditional knowledge.
+
+<details>
+<summary>Historical illustrative example: maintenance (not the current reading route)</summary>
 
 A pump starts running hot. Which sensor reported the change? Which pump does it belong to? Who can open a work order? Each question calls for a different view of the same event.
 
@@ -36,6 +45,8 @@ This fictional example separates the operational loop from the software delivery
 | Operations | How equipment, readings and work orders relate | [Ontology](docs/ATLAS.md#04--ontology) |
 | Dependencies | How the reading reached the object | [OSv2 and Funnel](docs/ATLAS.md#05--osv2-and-funnel) |
 | Execution | Who proposed, approved and recorded the action | [Agents](docs/ATLAS.md#06--agent-and-decision) · [Authority](docs/ATLAS.md#09--authority) |
+
+</details>
 
 ## Where the evidence ends
 

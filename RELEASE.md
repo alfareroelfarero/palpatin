@@ -1,16 +1,26 @@
-# PALPATINE — Public Research Edition 1.9 / Exploratory EWTAR control
+# PALPATINE — Public Research Edition 1.11 / Agent lifecycle and research stages 01–10
 
 **Release dated 2026-12-29.** Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
 
 ## Presentation
 
-The [evidence map](docs/EVIDENCE_MAP.md) links five reviewed and 107 proposed source observations to the research register. The two overviews explain an illustrative maintenance case and a finite support-retraction experiment. All 13 diagrams include light and dark variants.
+The [evidence map](docs/EVIDENCE_MAP.md) links five reviewed and 107 proposed source observations to the research register. The two overviews introduce a [single fictional carton shortage](docs/reader-paths/scenario.md) and a finite support-retraction experiment; older maintenance art is archived. All 13 diagrams include light and dark variants.
 
 - English-first [README](README.md), complete [Russian overview](README.ru.md), [reading guide](docs/READING_GUIDE.md), [glossary](docs/GLOSSARY.md) and [repository map](docs/REPOSITORY_MAP.md).
 - [13 editable block diagrams](docs/ATLAS.md) with a consistent O/H/U/M legend and explicit record references; deterministic generator and validator.
 - Public evidence and reconstruction are clearly separated from our independent mathematical reference design.
 - 129 public source pointers (126 original classified, three new); five reviewed and 107 proposed scoped observations; 24 registered hypotheses/unknowns; 12 open architectural questions.
 - 17 bounded models, original model sources and replay retained.
+
+## Agent lifecycle
+
+- [Lifecycle](docs/agent-lifecycle/agent_lifecycle.md): 18 own-design illustrative transitions and executable negative branches, proposed seven-tool schemas, and a bounded in-memory simulation using the single fictional case. No actual model call, external effects, platform deployment or canonical writes.
+- [Cumulative checkpoint](docs/agent-lifecycle/stages-01-10.md): progress, evidence, remaining limits.
+
+## Reader architecture
+
+- [Seven levels](docs/reader-paths/reader_journeys.md), seven audience routes, 18 illustrative transitions and an explicit fictional fixture. Deterministic stock accounting is local only.
+- Reader test protocol is prospective; no human tests or timed usability studies took place.
 
 ## External EWTAR control
 - [Marquez 0.50.0 comparison](methodology/benchmark-control/README.md), pinned commit 4984ca939b3a6f59e1092c6397702eb1e53ff1cc, Apache-2.0. Packet-constrained NOT_BLIND, no OSS runtime execution.
@@ -47,7 +57,7 @@ The [evidence map](docs/EVIDENCE_MAP.md) links five reviewed and 107 proposed so
 - [Operational specification](methodology/EWTAR_SPEC.md), [source admission](methodology/source_admission.md), [machine-readable schema](methodology/epistemic_schema.json) and [guarded transitions](methodology/claim_transition_rules.json).
 - Five epistemic kinds, seven assessment statuses and separate origins; 49 conditional status pairs, not 49 unconditional promotions. Explicit modality, quantifier, scope, temporal witness and append-only review history.
 - [Schema migration and validator instructions](methodology/validator_tests/README.md): the public 1.3 source/observation/claim records are mapped losslessly without a new real review event. Synthetic positive and negative controls test the represented guard semantics only.
-- Existing provenance guards now reject inconsistent root aliases/observation roots and historical backdating. No claim has been promoted. A future blinded method benchmark is still required.
+- Existing provenance guards now reject inconsistent root aliases/observation roots and historical backdating. No claim has been promoted. A fully blinded method benchmark remains required; the exploratory control did not establish superiority.
 
 ## Audit results
 

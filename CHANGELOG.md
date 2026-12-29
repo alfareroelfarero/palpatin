@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.11 — 2026-12-29 — Agent lifecycle and cumulative stages 01–10
+
+- Added own-design 18-step agent lifecycle, bounded local simulator, negative-path states and proposed seven-tool interface schemas.
+- Typed mock receipt uncertainty, separate review and revalidation, bounded reconciliation and local idempotency; no external effects or canonical admission.
+- Included Stage09 reader edition and verified cumulative research artifacts. All historical evidence and model results unchanged.
+
+## 1.10 — 2026-12-29 — Seven levels and one narrative
+
+- Added seven audience routes and seven reader levels, with target times not measured.
+- Unified fictional CARTON-DEMO trace (18 illustrative steps), deterministic accounting and explicit evidence/design boundaries; archived earlier presentation examples.
+- Added reader-validation protocol (human tests NOT_RUN). No canonical evidence, hypothesis, mathematical result or benchmark changed.
+
 ## 1.9 — 2026-12-29 — Exploratory EWTAR control
 
 - Added preregistered packet-constrained comparison on pinned Marquez 0.50.0, frozen predictions, static key, scores, separate synthetic fixture and validation.
