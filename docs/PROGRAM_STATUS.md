@@ -1,6 +1,6 @@
 # PALPATINE 2.0 — checkpoint 01–15 / Сверка 15 этапов
 
-29 December 2026. Cumulative editorial/engineering checkpoint through local candidate 1.16; not the final independent Stage 16 audit. The public predecessor at the beginning of the stage was main commit 417b90586fbae7a7ae41c461e974e2668f7adbdf (1.11). Publication of the candidate requires the owner's separate approval and an exact tree check. This report does not certify Palantir internals, scientific superiority, private archive completeness, or a deployed alternative platform.
+29 December 2026. Cumulative editorial/engineering checkpoint through local candidate 1.16; not the final independent Stage 16 audit. The public predecessor at the beginning of the stage was main commit 417b90586fbae7a7ae41c461e974e2668f7adbdf (1.11). The cumulative 1.16 edition was subsequently published and the exact 701-file tree was verified at main commit 17b2b22f21099f2b7150dbc08284edc71f0a4942. The checkpoint numbers refer to that edition; 1.16.1 is repository cleanup only. This report does not certify Palantir internals, scientific superiority, private archive completeness, or a deployed alternative platform.
 
 | Этап | Результат и проверяемые материалы | Что осталось неизвестным |
 |---|---|---|

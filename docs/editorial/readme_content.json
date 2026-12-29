@@ -670,8 +670,8 @@
       "id": "B20",
       "heading_en": "Authorship and citation",
       "heading_ru": "Авторство и цитирование",
-      "en": "Cite PALPATINE using the public repository handle alfareroelfarero, the title and the exact published Git revision used. At the time this editorial draft was prepared, the last verified public commit was 417b90586fbae7a7ae41c461e974e2668f7adbdf (1.11). This draft does not claim that later local work is already public. The investigation, the cited public materials and the independently authored designs are distinct; public availability does not itself imply a reuse license. No open-source license has been assigned. Suggested citation: alfareroelfarero, PALPATINE — architecture research, repository revision actually consulted.",
-      "ru": "При цитировании PALPATINE указывайте учётное имя владельца публичного репозитория alfareroelfarero, название и точную опубликованную Git-ревизию, которой вы пользовались. На момент подготовки этой редакции последним проверенным публичным коммитом был 417b90586fbae7a7ae41c461e974e2668f7adbdf (1.11). Эта редакция не утверждает, что более поздние локальные работы уже опубликованы. Исследование, цитируемые публичные материалы и независимо разработанные проектные решения различны; публичная доступность сама по себе не означает наличия лицензии на повторное использование. Открытая лицензия не назначена. Рекомендуемое цитирование: alfareroelfarero, PALPATINE — исследование архитектуры, фактически использованная ревизия репозитория.",
+      "en": "Cite PALPATINE using the public repository handle alfareroelfarero, the title and the exact published Git revision used. The source edition 1.16 was verified on main at commit 17b2b22f21099f2b7150dbc08284edc71f0a4942; the historical 1.11 baseline is retained in the stage records. Repository availability does not constitute external scholarly publication. The investigation, the cited public materials and the independently authored designs are distinct; public availability does not itself imply a reuse license. No open-source license has been assigned. Suggested citation: alfareroelfarero, PALPATINE — architecture research, repository revision actually consulted.",
+      "ru": "При цитировании PALPATINE указывайте учётное имя владельца публичного репозитория alfareroelfarero, название и точную опубликованную Git-ревизию, которой вы пользовались. Редакция 1.16 проверена в main по коммиту 17b2b22f21099f2b7150dbc08284edc71f0a4942; историческая база 1.11 сохранена в отчётах этапов. Доступность репозитория не означает внешнюю научную публикацию. Исследование, цитируемые публичные материалы и независимо разработанные проектные решения различны; публичная доступность сама по себе не означает наличия лицензии на повторное использование. Открытая лицензия не назначена. Рекомендуемое цитирование: alfareroelfarero, PALPATINE — исследование архитектуры, фактически использованная ревизия репозитория.",
       "links": [
         {
           "path": "RELEASE.md",
@@ -687,11 +687,6 @@
           "path": "evidence/README.md",
           "en": "Public evidence and source use",
           "ru": "Публичные свидетельства и использование источников"
-        },
-        {
-          "path": "docs/editorial/archive/README.md",
-          "en": "Preserved previous edition",
-          "ru": "Архив прежней редакции"
         },
         {
           "path": "docs/editorial/editorial_review.md",

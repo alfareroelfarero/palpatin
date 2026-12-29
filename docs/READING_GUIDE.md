@@ -38,4 +38,4 @@ We distinguish facts, indirect traces, logical reconstructions, hypotheses and u
 
 [Evidence map / Карта свидетельств](EVIDENCE_MAP.md) · [EWTAR method / Метод EWTAR](../methodology/EWTAR_SPEC.md) · [Provenance / Происхождение выводов](../reconstruction/provenance/README.md) · [Unknowns / Неизвестное](../reconstruction/UNKNOWNS.md) · [Reader test protocol / Протокол проверки понимания](reader-paths/reader_test_protocol.md) (human testing not run / проверка с людьми не проводилась).
 
-[Earlier reading guide / Предыдущая редакция](reader-paths/archive/reading-guide.md) · [Atlas / Атлас](ATLAS.md) · [Glossary / Словарь](GLOSSARY.md) · [Repository map / Карта репозитория](REPOSITORY_MAP.md)
+[Earlier reading guide / Предыдущая редакция](https://github.com/alfareroelfarero/palpatin/blob/17b2b22f21099f2b7150dbc08284edc71f0a4942/docs/reader-paths/archive/reading-guide.md) · [Atlas / Атлас](ATLAS.md) · [Glossary / Словарь](GLOSSARY.md) · [Repository map / Карта репозитория](REPOSITORY_MAP.md)

@@ -95,7 +95,7 @@ def render(repo, catalog=None):
     top = ("# PALPATINE — Scientific atlas / Научный атлас\n\n"
            "[Repository overview](../../README.md) · [Русский](../../README.ru.md) · [Reader levels](../reader-paths/reader_journeys.md) · [Agent lifecycle](../agent-lifecycle/agent_lifecycle.md) · [Legacy atlas: 13 preserved figures](../ATLAS.md)\n\n"
            f"**{len(figures)} new substantive exhibits, {len(categories)} categories.** This is a new reading layer, not a reconstruction of actual deployment. The original 13 figures are preserved, not recounted as new figures. Dates and statuses remain visible; every reference resolves to the public registry or our independently authored artifacts.\n\n"
-           "**General architecture / Генеральная схема:** [G01 — full diagram and transcript](general.md#g01), [SVG light](general_architecture.svg), [SVG dark](general_architecture-dark.svg).\n\n"
+           "**General architecture / Генеральная схема:** [G01 — full diagram and transcript](general.md#g01), [SVG light](atlas_light_dark/G01.svg), [SVG dark](atlas_light_dark/G01-dark.svg).\n\n"
            + LEGEND + "\n## Contents / Содержание\n\n")
     for cat in categories:
         page = cat['id'].lower() + '.md'

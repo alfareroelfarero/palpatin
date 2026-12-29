@@ -41,6 +41,13 @@ POLICY = {
     'normalization': 'content bytes only; ZIP names POSIX, time 1980-01-01 00:00:00, mode 0644, stored (uncompressed), lexical order',
 }
 
+
+# Reviewed 1.16.1 archival migration; not a general deletion permission.
+ARCHIVE_PARENT = '17b2b22f21099f2b7150dbc08284edc71f0a4942'
+ARCHIVE_BASELINE_CONTENT = '6c0b27b0085a982be3508d679bb45f6ebf6cb9a2c83344c89188b81566d67bff'
+ARCHIVE_BASELINE_FULL = 'd59601bdf42aa20d49e0bf794886a77ea3bca500cbeefbf20dbd88958c914208'
+ARCHIVE_REMOVALS = ['docs/editorial/archive/README.1.13.en.txt', 'docs/editorial/archive/README.1.13.ru.txt', 'docs/editorial/archive/README.md', 'docs/reader-paths/archive/README.md', 'docs/reader-paths/archive/maintenance-en.md', 'docs/reader-paths/archive/maintenance-ru.md', 'docs/reader-paths/archive/reading-guide.md', 'docs/visual-atlas/general_architecture-dark.svg', 'docs/visual-atlas/general_architecture.svg']
+
 class ManifestError(ValueError):
     pass
 
@@ -168,10 +175,10 @@ def load_baseline(path: Path, expected_digest: str) -> tuple[dict, str, str]:
 def delta(entries, baseline):
     current = {p: r['sha256'] for p, r in entries.items()}
     deleted = sorted(set(baseline) - set(current))
-    require(not deleted, f'prior tracked paths removed ({len(deleted)}): {", ".join(deleted[:10])}')
+    require(not deleted or (deleted == ARCHIVE_REMOVALS and content_digest(baseline) == ARCHIVE_BASELINE_CONTENT), f'prior tracked paths removed without exact archival approval ({len(deleted)}): {", ".join(deleted[:10])}')
     changed = [{'path': p, 'old_sha256': baseline[p], 'new_sha256': current[p]} for p in sorted(set(baseline) & set(current)) if baseline[p] != current[p]]
     created = sorted(set(current) - set(baseline))
-    return {'created': created, 'changed': changed, 'unchanged_count': len(baseline) - len(changed), 'deleted': []}
+    return {'created': created, 'changed': changed, 'unchanged_count': len(baseline) - len(changed) - len(deleted), 'deleted': deleted}
 
 
 def validate_manifest(m):
@@ -194,7 +201,7 @@ def validate_manifest(m):
     require(isinstance(m['content'], dict) and type(m['content'].get('file_count')) is int and type(m['content'].get('total_bytes')) is int, 'invalid content count types')
     require(m['content'] == {'file_count':len(files), 'total_bytes':sum(r['size_bytes'] for r in files.values()), 'sha256':content_digest(files)}, 'content metadata mismatch')
     d = m['delta']; require(isinstance(d, dict) and set(d) == {'created','changed','unchanged_count','deleted'}, 'bad delta')
-    require(d['deleted'] == [], 'deletions forbidden')
+    require(d['deleted'] == [] or (d['deleted'] == ARCHIVE_REMOVALS and m['candidate_version'] == '1.16.1' and m['public_main_at_stage_start'] == ARCHIVE_PARENT and prev['version'] == '1.16' and prev['inventory_sha256'] in (ARCHIVE_BASELINE_CONTENT, ARCHIVE_BASELINE_FULL) and not set(d['deleted']) & set(files)), 'deletions forbidden outside exact reviewed 1.16.1 archival migration')
     require(type(d['unchanged_count']) is int and d['unchanged_count'] >= 0, 'bad unchanged count')
     require(isinstance(d['created'], list) and all(isinstance(p, str) and p in files for p in d['created']) and d['created'] == sorted(set(d['created'])), 'bad created list')
     require(isinstance(d['changed'], list), 'bad changed list')
@@ -205,7 +212,7 @@ def validate_manifest(m):
         require(isinstance(x['old_sha256'], str) and HEX64.fullmatch(x['old_sha256']) and x['new_sha256'] == files[x['path']]['sha256'] and x['old_sha256'] != x['new_sha256'], 'bad changed digest')
         seen.append(x['path'])
     require(seen == sorted(set(seen)), 'bad changed ordering/duplicates')
-    require(d['unchanged_count'] + len(d['changed']) == prev['content_paths_count'], 'baseline count equation mismatch')
+    require(d['unchanged_count'] + len(d['changed']) + len(d['deleted']) == prev['content_paths_count'], 'baseline count equation mismatch')
     require(d['unchanged_count'] + len(d['changed']) + len(d['created']) == len(files), 'current count equation mismatch')
 
 

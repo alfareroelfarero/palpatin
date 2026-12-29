@@ -1,6 +1,10 @@
-# PALPATINE — Public Research Edition 1.16 / Offline research exhibition
+# PALPATINE — Public Research Edition 1.16.1 / Clean repository
 
-**Candidate prepared 2026-12-29; no external publication asserted.** Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
+**Clean source edition prepared 2026-12-29 from verified GitHub main 1.16 (17b2b22f21099f2b7150dbc08284edc71f0a4942).** Repository distribution is not an external journal publication or DOI deposit. Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
+
+## Cleanup / Очистка
+
+Seven superseded editorial/reader snapshots were removed from the current tree, not erased from Git history. Their exact original bytes are preserved in [the prior public edition](https://github.com/alfareroelfarero/palpatin/tree/17b2b22f21099f2b7150dbc08284edc71f0a4942). Two byte-identical G01 aliases were consolidated into the canonical light/dark SVGs. No canonical source, claim, observation, model, research result, diagram content or historical replay was removed. The protected empty stderr streams are intentional execution records, rather than caches or unfinished files. See the [editorial review](docs/editorial/editorial_review.md) for historical snapshots. Stage 16 independent scientific audit is still separate.
 
 ## Presentation
 

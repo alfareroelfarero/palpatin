@@ -47,8 +47,8 @@ for p in svgs:
  assert r.tag==ns+'svg' and r.get('role')=='img' and r.findtext(ns+'title') and r.findtext(ns+'desc')
  assert not any(e.tag in {ns+'script',ns+'foreignObject',ns+'image'} for e in r.iter())
  assert not any('href' in k and isinstance(v,str) and not v.startswith('#') for e in r.iter() for k,v in e.attrib.items())
-assert (D/'general_architecture.svg').read_bytes()==(D/g['svg_light']).read_bytes()
-assert (D/'general_architecture-dark.svg').read_bytes()==(D/g['svg_dark']).read_bytes()
+assert g['svg_light']=='atlas_light_dark/G01.svg' and g['svg_dark']=='atlas_light_dark/G01-dark.svg'
+assert not (D/'general_architecture.svg').exists() and not (D/'general_architecture-dark.svg').exists()
 with tempfile.TemporaryDirectory() as t:
  subprocess.run([sys.executable,str(D/'atlas_sources/generate_visual_atlas.py'),str(D/'atlas_catalog.json'),t],check=True,capture_output=True)
  assert {p.name for p in Path(t).glob('*.svg')}=={p.name for p in svgs}
@@ -58,4 +58,4 @@ for p in D.glob('*.md'):
   check_link(p,href);counts['local_link_occurrences']+=1
 legacy=json.loads((ROOT/'docs/atlas/index.json').read_text())['figures']
 for l,x in zip(c['legacy_figures'],legacy):assert all(l[k]==v for k,v in x.items())
-print(json.dumps({'status':'PASS','figures':40,'categories':10,'svg':80,'general_aliases':2,'legacy':13,**counts,'deterministic':True,'scope':'static evidence reference integrity; no new canonical admission or vendor truth'},indent=2))
+print(json.dumps({'status':'PASS','figures':40,'categories':10,'svg':80,'general_aliases':0,'legacy':13,**counts,'deterministic':True,'scope':'static evidence reference integrity; no new canonical admission or vendor truth'},indent=2))

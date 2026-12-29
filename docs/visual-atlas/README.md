@@ -4,7 +4,7 @@
 
 **40 new substantive exhibits, 10 categories.** This is a new reading layer, not a reconstruction of actual deployment. The original 13 figures are preserved, not recounted as new figures. Dates and statuses remain visible; every reference resolves to the public registry or our independently authored artifacts.
 
-**General architecture / Генеральная схема:** [G01 — full diagram and transcript](general.md#g01), [SVG light](general_architecture.svg), [SVG dark](general_architecture-dark.svg).
+**General architecture / Генеральная схема:** [G01 — full diagram and transcript](general.md#g01), [SVG light](atlas_light_dark/G01.svg), [SVG dark](atlas_light_dark/G01-dark.svg).
 
 **Epistemic kind / вид знания:** F = fact (bounded artifact statement), I = indirect trace / косвенный след, R = reconstruction / реконструкция, H = hypothesis / гипотеза, U = unknown / неизвестное. F alone does not mean a reviewed or confirmed private mechanism.
 

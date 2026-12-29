@@ -1,6 +1,6 @@
 # CARTON-DEMO — one fictional story / Один условный сценарий
 
-[Seven reading levels](reader_journeys.md) · [Fixture](scenario_fixtures.json) · [18-step machine-readable trace](scenario_trace.json) · [Earlier examples](archive/README.md)
+[Seven reading levels](reader_journeys.md) · [Fixture](scenario_fixtures.json) · [18-step machine-readable trace](scenario_trace.json) · [Earlier examples](https://github.com/alfareroelfarero/palpatin/blob/17b2b22f21099f2b7150dbc08284edc71f0a4942/docs/reader-paths/archive/README.md)
 
 **ILLUSTRATIVE SYNTHETIC ONLY.** All quantities, parties, events, review and receipts below are fictional. No actual facility, connected system, order, model invocation or external effect. This is a pedagogical sequence, not a normative automaton or private Palantir call graph.
 

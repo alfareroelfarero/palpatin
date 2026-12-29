@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.16.1 — 2026-12-29 — Clean repository
+
+- Removed seven superseded archive snapshots from the active tree (preserved in pinned 1.16 Git history) and two redundant G01 SVG aliases. Updated links, deterministic generators, and narrow release manifest migration guard.
+- Prevent accidental commits of local caches and build outputs; no scientific inputs or executable model files removed. Stage 16 remains separate.
+
 ## 1.16 — 2026-12-29 — Offline research exhibition
 
 - Added reproducible local standalone prototype, immutable public-record display projection, conditional civilian stock timeline, provenance inspector, all 18 steps, two interface languages and themes, full no-JS fallback.
