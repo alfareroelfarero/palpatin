@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Editorial structural regression controls on copied inputs; not a language model evaluator."""
-import copy,json,importlib.util,sys,tempfile,shutil
+import re,copy,json,importlib.util,sys,tempfile,shutil
 from pathlib import Path
 sys.dont_write_bytecode=True
 ROOT=Path(__file__).resolve().parents[1]
@@ -22,7 +22,19 @@ def check_walkthrough():
   assert "node research/unified-core-epistemic-model.mjs" in page.splitlines()
   lines=run('scripts/quickstart.py','--lang',lang).splitlines()
   assert '\n'.join(lines[2:4]) in page
-  assert page.index("docs/atlas-v2/interfaces") < page.index("docs/editorial/architecture/public-flow") < page.index("docs/atlas-v2/decision-map") < page.index("python3 scripts/quickstart.py")
+  assert page.index("python3 scripts/quickstart.py") < page.index("docs/editorial/architecture/public-flow") < page.index("docs/atlas-v2/interfaces") < page.index("docs/atlas-v2/decision-map")
+  visible=page.split('<details>')[0]
+  assert len(re.findall(r'component_catalog\.md#v\d\d--',visible))==28
+  assert len(set(re.findall(r'runs/([a-z]+)\.stdout\.json',visible)))==17
+  assert len(set(re.findall(r'\(https://github.com/([^/)]+/[^)]+)\)',visible)))==8
+  assert all(f'T{i:02}' in visible for i in range(1,19))
+  assert len(re.findall(r'<picture>',page))==8
+  for pic in re.findall(r'<picture>(.*?)</picture>',page,re.S):
+   dark,light=re.findall(r'<source media="\(prefers-color-scheme: (?:dark|light)\)" srcset="([^"]+)">',pic)
+   assert 'dark.' in dark and 'dark.' not in light and f'<img src="{light}"' in pic
+   assert (ROOT/dark).is_file() and (ROOT/light).is_file()
+  lab,=re.findall(r'```python\n(.*?)\n```',page,re.S)
+  assert run('-B','-c',lab).splitlines()==['48 0','72 0','73 10','84 120']
  for fault in ('deny_review','lost_receipt','abort_after_commit'):
   assert all(f'python3 {simulator} --fault {fault}' in page for page in published)
   case=next(x for x in cases if x['fault']=={fault:True})

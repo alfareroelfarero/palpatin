@@ -1,81 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title description"><title id="title">Selected functional connections</title><desc id="description">A possible logical composition of public contracts with exact relation IDs and statuses. Not an observed runtime sequence.</desc>
-<rect x="1" y="1" width="1198" height="878" rx="16" fill="#0C121A" stroke="#394857"/>
-<text x="42" y="43" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#77BEFF" font-weight="700" text-anchor="start">01 / PUBLIC RECONSTRUCTION</text>
-<text x="42" y="91" font-family="Arial, Liberation Sans, sans-serif" font-size="37" fill="#F3F6FB" font-weight="700" text-anchor="start">How data can become an action</text>
-<text x="42" y="127" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Selected relations from the 36-interface catalogue; no universal execution sequence.</text>
-<text x="42" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#77BEFF" font-weight="700" text-anchor="start">D</text>
-<text x="72" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="400" text-anchor="start">Description</text>
-<text x="324" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#FFBF70" font-weight="700" text-anchor="start">H</text>
-<text x="354" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="400" text-anchor="start">Hypothesis</text>
-<text x="606" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#71DDBF" font-weight="700" text-anchor="start">I</text>
-<text x="636" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="400" text-anchor="start">Illustration</text>
-<text x="888" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#ACBCCC" font-weight="700" text-anchor="start">U</text>
-<text x="918" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="400" text-anchor="start">Unknown</text>
-<rect x="42" y="205" width="252" height="120" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="60" y="233" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">V01 / G01</text>
-<text x="60" y="268" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F3F6FB" font-weight="700" text-anchor="start">Connectors</text>
-<text x="60" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#ACBCCC" font-weight="400" text-anchor="start">Acquire records</text>
-<rect x="330" y="205" width="252" height="120" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="348" y="233" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">V02 / G01</text>
-<text x="348" y="268" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F3F6FB" font-weight="700" text-anchor="start">Dataset</text>
-<text x="348" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#ACBCCC" font-weight="400" text-anchor="start">Versioned data</text>
-<rect x="618" y="205" width="252" height="120" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="636" y="233" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">V03 / G01</text>
-<text x="636" y="268" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F3F6FB" font-weight="700" text-anchor="start">Pipeline</text>
-<text x="636" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#ACBCCC" font-weight="400" text-anchor="start">Transform / check</text>
-<rect x="906" y="205" width="252" height="120" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="924" y="233" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">V05 / G02</text>
-<text x="924" y="268" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F3F6FB" font-weight="700" text-anchor="start">Index</text>
-<text x="924" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#ACBCCC" font-weight="400" text-anchor="start">Coordinate index</text>
-<rect x="906" y="395" width="252" height="120" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="924" y="423" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">V22 / G02</text>
-<text x="924" y="458" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F3F6FB" font-weight="700" text-anchor="start">Object backend</text>
-<text x="924" y="488" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#ACBCCC" font-weight="400" text-anchor="start">Object representation</text>
-<rect x="618" y="395" width="252" height="120" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="636" y="423" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">V06 / G02</text>
-<text x="636" y="458" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F3F6FB" font-weight="700" text-anchor="start">Object query</text>
-<text x="636" y="488" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#ACBCCC" font-weight="400" text-anchor="start">Read permitted view</text>
-<rect x="330" y="395" width="252" height="120" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="348" y="423" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">V10 / G03</text>
-<text x="348" y="458" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F3F6FB" font-weight="700" text-anchor="start">AIP assistant</text>
-<text x="348" y="488" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#ACBCCC" font-weight="400" text-anchor="start">Configured context</text>
-<rect x="42" y="395" width="252" height="120" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="60" y="423" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">V12 / G03</text>
-<text x="60" y="458" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F3F6FB" font-weight="700" text-anchor="start">Tools</text>
-<text x="60" y="488" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#ACBCCC" font-weight="400" text-anchor="start">Configured function</text>
-<rect x="42" y="585" width="252" height="120" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="60" y="613" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">V07 / G02</text>
-<text x="60" y="648" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F3F6FB" font-weight="700" text-anchor="start">Object action</text>
-<text x="60" y="678" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#ACBCCC" font-weight="400" text-anchor="start">Scoped effects</text>
-<path d="M294 265.0L330 265.0" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
-<path d="M321.3 270.0L330 265.0L321.3 260.0" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="312.0" y="253.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#FFBF70" font-weight="700" text-anchor="middle">I02 H</text>
-<path d="M582 265.0L618 265.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M609.3 270.0L618 265.0L609.3 260.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="600.0" y="253.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#77BEFF" font-weight="700" text-anchor="middle">I03 D</text>
-<path d="M870 265.0L906 265.0" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
-<path d="M897.3 270.0L906 265.0L897.3 260.0" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="888.0" y="253.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#FFBF70" font-weight="700" text-anchor="middle">I04 H</text>
-<path d="M1032.0 325L1032.0 395" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1027.0 386.3L1032.0 395L1037.0 386.3" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1032.0" y="348.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#77BEFF" font-weight="700" text-anchor="middle">I06 D</text>
-<path d="M906 455.0L870 455.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M878.7 450.0L870 455.0L878.7 460.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="888.0" y="443.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#77BEFF" font-weight="700" text-anchor="middle">I07 D</text>
-<path d="M618 455.0L582 455.0" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
-<path d="M590.7 450.0L582 455.0L590.7 460.0" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="600.0" y="443.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#FFBF70" font-weight="700" text-anchor="middle">I08 H</text>
-<path d="M330 455.0L294 455.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M302.7 450.0L294 455.0L302.7 460.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="312.0" y="443.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#77BEFF" font-weight="700" text-anchor="middle">I10 D</text>
-<path d="M168.0 515L168.0 585" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M163.0 576.3L168.0 585L173.0 576.3" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="168.0" y="538.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#77BEFF" font-weight="700" text-anchor="middle">I11 D</text>
-<rect x="330" y="585" width="828" height="120" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="350" y="620" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#F3F6FB" font-weight="700" text-anchor="start">Cross-cutting contracts</text>
-<text x="350" y="652" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#ACBCCC" font-weight="400" text-anchor="start">I13 D  V08→V05  •  stream updates      I16 H  V15→V06  •  permission scope</text>
-<text x="350" y="683" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#ACBCCC" font-weight="400" text-anchor="start">I12 D  V07→V05  •  edits in indexed view; no global transaction</text>
-<rect x="42" y="745" width="1116" height="91" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="62" y="775" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="700" text-anchor="start">SEPARATE SOFTWARE DELIVERY LOOP</text>
-<text x="62" y="809" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#F3F6FB" font-weight="400" text-anchor="start">V18 release workflow   ·   I22 U (unidentified bridge)   ·   V19 Apollo Hub/Spoke</text>
+<rect x="1" y="1" width="1198" height="878" rx="8" fill="#0D1117" stroke="#3D444D"/>
+<text x="42" y="43" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#79C0FF" font-weight="700" text-anchor="start">PALPATINE    /    PUBLIC RECONSTRUCTION</text>
+<text x="42" y="91" font-family="Arial, Liberation Sans, sans-serif" font-size="37" fill="#F0F6FC" font-weight="700" text-anchor="start">How data can become an action</text>
+<text x="42" y="127" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#B1BAC4" font-weight="400" text-anchor="start">Selected relations from the 36-interface catalogue; no universal execution sequence.</text>
+<text x="42" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#79C0FF" font-weight="700" text-anchor="start">D</text>
+<text x="72" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#B1BAC4" font-weight="400" text-anchor="start">Description</text>
+<text x="324" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#FFB757" font-weight="700" text-anchor="start">H</text>
+<text x="354" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#B1BAC4" font-weight="400" text-anchor="start">Hypothesis</text>
+<text x="606" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#56D364" font-weight="700" text-anchor="start">I</text>
+<text x="636" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#B1BAC4" font-weight="400" text-anchor="start">Illustration</text>
+<text x="888" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#B1BAC4" font-weight="700" text-anchor="start">U</text>
+<text x="918" y="165" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#B1BAC4" font-weight="400" text-anchor="start">Unknown</text>
+<rect x="42" y="205" width="252" height="120" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="60" y="233" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#79C0FF" font-weight="700" text-anchor="start">V01 / G01</text>
+<text x="60" y="268" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F0F6FC" font-weight="700" text-anchor="start">Connectors</text>
+<text x="60" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Acquire records</text>
+<rect x="330" y="205" width="252" height="120" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="348" y="233" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#79C0FF" font-weight="700" text-anchor="start">V02 / G01</text>
+<text x="348" y="268" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F0F6FC" font-weight="700" text-anchor="start">Dataset</text>
+<text x="348" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Versioned data</text>
+<rect x="618" y="205" width="252" height="120" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="636" y="233" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#79C0FF" font-weight="700" text-anchor="start">V03 / G01</text>
+<text x="636" y="268" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F0F6FC" font-weight="700" text-anchor="start">Pipeline</text>
+<text x="636" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Transform / check</text>
+<rect x="906" y="205" width="252" height="120" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="924" y="233" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#79C0FF" font-weight="700" text-anchor="start">V05 / G02</text>
+<text x="924" y="268" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F0F6FC" font-weight="700" text-anchor="start">Index</text>
+<text x="924" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Coordinate index</text>
+<rect x="906" y="395" width="252" height="120" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="924" y="423" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#79C0FF" font-weight="700" text-anchor="start">V22 / G02</text>
+<text x="924" y="458" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F0F6FC" font-weight="700" text-anchor="start">Object backend</text>
+<text x="924" y="488" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Object representation</text>
+<rect x="618" y="395" width="252" height="120" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="636" y="423" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#79C0FF" font-weight="700" text-anchor="start">V06 / G02</text>
+<text x="636" y="458" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F0F6FC" font-weight="700" text-anchor="start">Object query</text>
+<text x="636" y="488" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Read permitted view</text>
+<rect x="330" y="395" width="252" height="120" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="348" y="423" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#79C0FF" font-weight="700" text-anchor="start">V10 / G03</text>
+<text x="348" y="458" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F0F6FC" font-weight="700" text-anchor="start">AIP assistant</text>
+<text x="348" y="488" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Configured context</text>
+<rect x="42" y="395" width="252" height="120" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="60" y="423" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#79C0FF" font-weight="700" text-anchor="start">V12 / G03</text>
+<text x="60" y="458" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F0F6FC" font-weight="700" text-anchor="start">Tools</text>
+<text x="60" y="488" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Configured function</text>
+<rect x="42" y="585" width="252" height="120" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="60" y="613" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#79C0FF" font-weight="700" text-anchor="start">V07 / G02</text>
+<text x="60" y="648" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#F0F6FC" font-weight="700" text-anchor="start">Object action</text>
+<text x="60" y="678" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Scoped effects</text>
+<path d="M294 265.0L330 265.0" fill="none" stroke="#FFB757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M321.3 270.0L330 265.0L321.3 260.0" fill="none" stroke="#FFB757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="312.0" y="253.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#FFB757" font-weight="700" text-anchor="middle">I02 H</text>
+<path d="M582 265.0L618 265.0" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M609.3 270.0L618 265.0L609.3 260.0" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600.0" y="253.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#79C0FF" font-weight="700" text-anchor="middle">I03 D</text>
+<path d="M870 265.0L906 265.0" fill="none" stroke="#FFB757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M897.3 270.0L906 265.0L897.3 260.0" fill="none" stroke="#FFB757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="888.0" y="253.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#FFB757" font-weight="700" text-anchor="middle">I04 H</text>
+<path d="M1032.0 325L1032.0 395" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1027.0 386.3L1032.0 395L1037.0 386.3" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1032.0" y="348.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#79C0FF" font-weight="700" text-anchor="middle">I06 D</text>
+<path d="M906 455.0L870 455.0" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M878.7 450.0L870 455.0L878.7 460.0" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="888.0" y="443.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#79C0FF" font-weight="700" text-anchor="middle">I07 D</text>
+<path d="M618 455.0L582 455.0" fill="none" stroke="#FFB757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M590.7 450.0L582 455.0L590.7 460.0" fill="none" stroke="#FFB757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600.0" y="443.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#FFB757" font-weight="700" text-anchor="middle">I08 H</text>
+<path d="M330 455.0L294 455.0" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M302.7 450.0L294 455.0L302.7 460.0" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="312.0" y="443.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#79C0FF" font-weight="700" text-anchor="middle">I10 D</text>
+<path d="M168.0 515L168.0 585" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M163.0 576.3L168.0 585L173.0 576.3" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="168.0" y="538.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#79C0FF" font-weight="700" text-anchor="middle">I11 D</text>
+<rect x="330" y="585" width="828" height="120" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="350" y="620" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#F0F6FC" font-weight="700" text-anchor="start">Cross-cutting contracts</text>
+<text x="350" y="652" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">I13 D  V08→V05  •  stream updates      I16 H  V15→V06  •  permission scope</text>
+<text x="350" y="683" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">I12 D  V07→V05  •  edits in indexed view; no global transaction</text>
+<rect x="42" y="745" width="1116" height="91" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="62" y="775" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#79C0FF" font-weight="700" text-anchor="start">SEPARATE SOFTWARE DELIVERY LOOP</text>
+<text x="62" y="809" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#F0F6FC" font-weight="400" text-anchor="start">V18 release workflow   ·   I22 U (unidentified bridge)   ·   V19 Apollo Hub/Spoke</text>
 </svg>

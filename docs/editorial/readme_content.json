@@ -20,10 +20,10 @@
   "blocks": [
     {
       "id": "B01",
-      "heading_en": "How Foundry, AIP and Apollo fit together",
-      "heading_ru": "Как связаны Foundry, AIP и Apollo",
-      "en": "**PALPATINE** is an independent study of Palantir’s public architecture. Foundry connects records to objects and actions. AIP lets an assistant call configured tools. Apollo manages software delivery.\n\nWe mapped **{{components}} capabilities and {{interfaces}} relationships** and built {{models}} finite models to test our own design. One experiment shows how an agent can keep a conclusion in memory after its only source disappears.\n\n**Where does the assistant get its context?** The documentation explains tool configuration. It leaves open how a particular query result reaches the assistant.",
-      "ru": "**PALPATINE** — независимое исследование архитектуры Palantir по открытой документации. Foundry связывает записи с объектами и действиями. AIP позволяет ассистенту вызывать настроенные инструменты. Apollo управляет поставкой ПО.\n\nМы нанесли на карту **{{components}} функций и {{interfaces}} связей** и построили {{models}} конечных моделей для проверки собственных решений. Один из экспериментов показал, как агент может сохранить в памяти вывод после исчезновения его единственного источника.\n\n**Откуда ассистент берёт контекст?** Документация объясняет, как настроить инструменты. Каким путём конкретный результат запроса попадает к ассистенту, остаётся открытым вопросом.",
+      "heading_en": "PALPATINE",
+      "heading_ru": "PALPATINE",
+      "en": "**An independent study of Palantir Foundry, AIP and Apollo, with a working simulation of how an agent makes a decision.**\n\nA workshop is about to run out of cardboard. An agent proposes splitting a delivery. A reviewer agrees, the tool changes the order, and the reply disappears. **Should the agent send the command again?**\n\nThe simulated agent asks for the original receipt before considering another dispatch. If it cannot verify the outcome, it stops and leaves success out of memory. You can inspect the order, the tool’s record and the agent’s view of the same event.\n\nThe research maps **{{components}} public capabilities and {{interfaces}} relationships**. We use a separate design and **{{models}} executable models** to test what can go wrong with timing, permissions and memory. The simulator runs locally with synthetic data. It has no access to Palantir or a real supplier.",
+      "ru": "**Независимое исследование архитектуры Palantir Foundry, AIP и Apollo и локальный симулятор, в котором можно проследить каждое решение агента.**\n\nВ мастерской заканчивается картон. Агент предлагает разделить поставку на две части. Диспетчер одобряет план, инструмент меняет заказ, но ответ теряется. **Отправить команду ещё раз?**\n\nВ симуляции агент сначала запрашивает подтверждение первой операции. Если результат выяснить не удалось, агент останавливается и не записывает успех в память. Можно увидеть одну и ту же операцию с трёх сторон — что было в заказе, что сделал инструмент и что узнал агент.\n\nПо открытым материалам мы составили карту из **{{components}} функций и {{interfaces}} связей**. Для проверки собственных решений мы построили **{{models}} исполняемых моделей**. Они показывают, что происходит, когда агент выбирает устаревшие данные, действует с отозванным разрешением или запоминает вывод без оснований. Симулятор работает локально на условных данных, без доступа к Palantir и реальному поставщику.",
       "links": [
         {
           "path": "docs/atlas-v2/comparison.md",
@@ -79,10 +79,10 @@
     },
     {
       "id": "B03",
-      "heading_en": "How to read the map",
-      "heading_ru": "Как читать карту",
-      "en": "**I08 is a hypothesis.** Object query results could supply the assistant’s context. **I10 is a description.** The assistant can use a configured tool. Both cite O-003 (reviewed) and O-063 (pending). Only the second relationship follows from the documented tool configuration.\n\n| Relationship | Total | At least one observation reviewed | All pending |\n|---|---:|---:|---:|\n| Description | 18 | 6 | 12 |\n| Hypothesis | 12 | 7 | 5 |\n| Illustration | 5 | 2 | 3 |\n| Unknown | 1 | 1 | 0 |\n\nA review can establish background alone. For instance, **I22** remains open because the Apollo documentation leaves a direct interface between the release workflow and Hub–Spoke unverified.",
-      "ru": "**I08 — гипотеза.** Результат запроса к объектам мог бы попасть в контекст ассистента. **I10 — описание.** Ассистент может вызвать настроенный инструмент. Обе связи ссылаются на O-003 (сверено) и O-063 (ожидает проверки). Проверенное наблюдение описывает настройку инструментов и оставляет путь данных открытым.\n\n| Статус связи | Всего | Сверено хотя бы одно наблюдение | Все ожидают проверки |\n|---|---:|---:|---:|\n| Описание | 18 | 6 | 12 |\n| Гипотеза | 12 | 7 | 5 |\n| Иллюстрация | 5 | 2 | 3 |\n| Неизвестно | 1 | 1 | 0 |\n\nПроверенное наблюдение иногда даёт только контекст. Так, для **I22** документация Apollo оставляет открытым вопрос, есть ли прямой интерфейс между процессом выпуска ПО и системой Hub–Spoke.",
+      "heading_en": "How Foundry, AIP and Apollo fit together",
+      "heading_ru": "Как связаны Foundry, AIP и Apollo",
+      "en": "**Foundry** gives records business meaning. A spreadsheet row and a late delivery notice may describe one order. An ontology defines the object, its properties, relationships and available actions. **AIP** can expose configured tools to an assistant working with those objects. **Apollo** manages software delivery across environments.\n\nThink about two different changes. Moving a delivery from hour 48 to hour 96 changes the business plan. Deploying a new version of the scheduling application changes the software. Each has a different owner, approval and outcome.\n\n### Where does the assistant get its context?\n\n**I08 is a hypothesis.** Object query results could supply the assistant’s context. **I10 is a description.** The assistant can use a configured tool. Both cite O-003 (reviewed) and O-063 (pending). Only the second relationship follows from the documented tool configuration.\n\n| Relationship | Total | At least one observation reviewed | All pending |\n|---|---:|---:|---:|\n| Description | 18 | 6 | 12 |\n| Hypothesis | 12 | 7 | 5 |\n| Illustration | 5 | 2 | 3 |\n| Unknown | 1 | 1 | 0 |\n\nA review can establish background alone. For instance, **I22** remains open because the Apollo documentation leaves a direct interface between the release workflow and Hub–Spoke unverified.",
+      "ru": "**Foundry** связывает записи с понятиями предметной области. Строка в таблице и уведомление о задержке могут описывать один заказ. Онтология задаёт объект, его свойства, связи и доступные действия. **AIP** позволяет подключить к ассистенту инструменты для работы с объектами. **Apollo** управляет поставкой программного обеспечения в разные среды.\n\nРассмотрим два изменения. Перенос поставки с 48-го на 96-й час меняет план работы мастерской. Развёртывание новой версии приложения меняет программу, в которой этот план ведут. У каждого изменения свои ответственные, порядок согласования и критерий успеха.\n\n### Откуда ассистент берёт контекст?\n\n**I08 — гипотеза.** Результат запроса к объектам мог бы попасть в контекст ассистента. **I10 — описание.** Ассистент может вызвать настроенный инструмент. Обе связи ссылаются на O-003 (сверено) и O-063 (ожидает проверки). Проверенное наблюдение описывает настройку инструментов и оставляет путь данных открытым.\n\n| Статус связи | Всего | Сверено хотя бы одно наблюдение | Все ожидают проверки |\n|---|---:|---:|---:|\n| Описание | 18 | 6 | 12 |\n| Гипотеза | 12 | 7 | 5 |\n| Иллюстрация | 5 | 2 | 3 |\n| Неизвестно | 1 | 1 | 0 |\n\nПроверенное наблюдение иногда даёт только контекст. Так, для **I22** документация Apollo оставляет открытым вопрос, есть ли прямой интерфейс между процессом выпуска ПО и системой Hub–Spoke.",
       "links": [
         {
           "path": "reconstruction/system/component_catalog.md",
@@ -209,8 +209,8 @@
       "id": "B07",
       "heading_en": "Memory",
       "heading_ru": "Память",
-      "en": "A session holds the current question. A log records attempts. A separate admission rule determines which verified outcomes may inform future decisions.",
-      "ru": "Сессия хранит текущий вопрос, журнал фиксирует попытки. Отдельное правило определяет, какие проверенные результаты можно использовать в будущих решениях.",
+      "en": "A session holds the current question. A log records attempts. A separate admission rule determines which verified outcomes may inform future decisions.\n\nImagine a later shift asking whether the supplier agreed. A proposed schedule answers what we wanted. A receipt answers what a particular tool recorded. The next shift should also know where that record came from, when it was valid and whether access is still permitted.",
+      "ru": "Сессия хранит текущий вопрос, журнал фиксирует попытки. Отдельное правило определяет, какие проверенные результаты можно использовать в будущих решениях.\n\nПредставьте, что следующая смена спрашивает, согласился ли поставщик. Предложенный график показывает, чего мы хотели. Подтверждение показывает, что зафиксировал конкретный инструмент. Следующей смене также важно знать источник записи, время её действия и сохранилось ли право её читать.",
       "links": [
         {
           "path": "docs/visual-atlas/memory.md#m01",
@@ -237,8 +237,8 @@
       "id": "B08",
       "heading_en": "Ontology",
       "heading_ru": "Онтология",
-      "en": "The original promise and the delay notice refer to the same order. Keeping both versions explains why a plan changed without counting the order twice.",
-      "ru": "Первоначальный срок и уведомление о задержке относятся к одному заказу. Обе версии объясняют смену плана и позволяют избежать двойного учёта.",
+      "en": "The original promise and the delay notice refer to the same order. Keeping both versions explains why a plan changed without counting the order twice.\n\nA useful identity test is to count the expected sheets. Adding the old promise and the delay notice would give 1,920 sheets. Matching both to the same order leaves 960. The change concerns timing, so the earlier promise remains useful for explaining the delay.",
+      "ru": "Первоначальный срок и уведомление о задержке относятся к одному заказу. Обе версии объясняют смену плана и позволяют избежать двойного учёта.\n\nПроверить идентичность объекта можно простым подсчётом. Если сложить первоначальное обещание и уведомление о задержке, получится 1 920 листов. Если связать их с одним заказом, останется 960. Изменился срок. Старое обещание пригодится, когда потребуется объяснить задержку.",
       "links": [
         {
           "path": "architecture/semantic/ontology-engine.md",
@@ -264,8 +264,8 @@
       "id": "B09",
       "heading_en": "Planning",
       "heading_ru": "Планирование",
-      "en": "The planner compares options using only permitted context. In the demo both schedules are fixed and arithmetic determines the forecast.",
-      "ru": "Планировщик сравнивает варианты по доступным ему данным. В демо оба графика заданы заранее, а прогноз строится на арифметическом расчёте.",
+      "en": "The planner compares options using only permitted context. In the demo both schedules are fixed and arithmetic determines the forecast.\n\nThe choice depends on the objective. Minimizing unmet demand favors an early partial delivery. Adding a second delivery fee or an uncertain supplier response would require new input and a different objective. The current fixture has neither.",
+      "ru": "Планировщик сравнивает варианты по доступным ему данным. В демо оба графика заданы заранее, а прогноз строится на арифметическом расчёте.\n\nВыбор зависит от цели. Если важно сократить дефицит, выгодно получить часть партии раньше. Если ввести отдельную плату за второй рейс или вероятность отказа поставщика, понадобятся новые данные и другой критерий выбора. В текущем примере этих условий нет.",
       "links": [
         {
           "path": "architecture/intelligence/agent-runtime.md",
@@ -291,8 +291,8 @@
       "id": "B10",
       "heading_en": "Execution",
       "heading_ru": "Исполнение",
-      "en": "The demo allows at most two authorized status queries after a lost receipt. An unresolved result stops the run. This local rule cannot guarantee exactly-once delivery to an external system.",
-      "ru": "При потере подтверждения демо допускает до двух разрешённых запросов статуса. Если результат неизвестен, выполнение останавливается. Это локальное правило не гарантирует однократное исполнение во внешней системе.",
+      "en": "The demo allows at most two authorized status queries after a lost receipt. An unresolved result stops the run. This local rule cannot guarantee exactly-once delivery to an external system.\n\nThe mock ledger binds a request key to its payload. The same key and matching contents return an existing receipt. Reusing the key for a changed schedule creates a conflict. The ledger exists only inside one Python process.",
+      "ru": "При потере подтверждения демо допускает до двух разрешённых запросов статуса. Если результат неизвестен, выполнение останавливается. Это локальное правило не гарантирует однократное исполнение во внешней системе.\n\nУсловный журнал связывает ключ запроса с содержимым команды. При совпадении обоих полей он возвращает уже созданное подтверждение. Попытка использовать тот же ключ для другого графика вызывает конфликт. Журнал существует в пределах одного процесса Python.",
       "links": [
         {
           "path": "docs/visual-atlas/agent.md#a05",
@@ -318,8 +318,8 @@
       "id": "B11",
       "heading_en": "Feedback",
       "heading_ru": "Обратная связь",
-      "en": "Only a verified, visible receipt permits the simulated conclusion. Revoking visibility blocks the append. No run updates a persistent knowledge base.",
-      "ru": "Симулятор сохраняет вывод, только если подтверждение проверено и доступно. Отзыв доступа блокирует запись. Постоянная база знаний не меняется.",
+      "en": "Only a verified, visible receipt permits the simulated conclusion. Revoking visibility blocks the append. No run updates a persistent knowledge base.\n\nAt hour 96, the waiting plan actually ends with more stock. Training a planner to maximize only the final balance would reward the schedule that left the workshop idle. The two counters to retain together are final stock and cumulative unmet demand.",
+      "ru": "Симулятор сохраняет вывод, только если подтверждение проверено и доступно. Отзыв доступа блокирует запись. Постоянная база знаний не меняется.\n\nК 96-му часу у варианта с ожиданием на складе даже больше картона. Если поощрять планировщик только за конечный запас, он получит награду за простой. Поэтому итоговый остаток стоит хранить вместе с накопленным дефицитом.",
       "links": [
         {
           "path": "architecture/assurance/feedback-loops.md",
@@ -345,8 +345,8 @@
       "id": "B12",
       "heading_en": "Software delivery",
       "heading_ru": "Поставка ПО",
-      "en": "A software deployment and a change to an order have different owners and receipts. Apollo documentation describes rollout plans and constraints. The private rollback algorithm remains unknown.",
-      "ru": "За развёртывание ПО и изменение заказа отвечают разные участники. У каждого своё подтверждение. Документация Apollo описывает планы и ограничения развёртывания. Внутренний алгоритм отката неизвестен.",
+      "en": "A software deployment and a change to an order have different owners and receipts. Apollo documentation describes rollout plans and constraints. The private rollback algorithm remains unknown.\n\nA successful application deployment can establish which software version is available. Whether a particular order changed requires a separate business record. This distinction also limits what can be inferred from Apollo documentation.",
+      "ru": "За развёртывание ПО и изменение заказа отвечают разные участники. У каждого своё подтверждение. Документация Apollo описывает планы и ограничения развёртывания. Внутренний алгоритм отката неизвестен.\n\nУспешное развёртывание может подтвердить, какая версия приложения доступна. Для проверки изменения заказа нужна отдельная запись о самом заказе. Это ограничивает и выводы, которые можно сделать из документации Apollo.",
       "links": [
         {
           "path": "docs/visual-atlas/infrastructure.md#i01",
@@ -371,8 +371,8 @@
       "id": "B13",
       "heading_en": "Authority",
       "heading_ru": "Полномочия",
-      "en": "The mock reviewer approves one proposal against a specific snapshot. Revocation or stale approval blocks dispatch. The local acceptance suite passed {{mock_passed}} of {{mock_cases}} cases within the simulator.",
-      "ru": "Условный диспетчер одобряет конкретный вариант для определённой версии данных. Устаревшее или отозванное разрешение блокирует отправку. Результат локальных тестов симулятора — {{mock_passed}} из {{mock_cases}}.",
+      "en": "The mock reviewer approves one proposal against a specific snapshot. Revocation or stale approval blocks dispatch. The local acceptance suite passed {{mock_passed}} of {{mock_cases}} cases within the simulator.\n\nThe approval includes a snapshot, the proposed payload, the tool description and the current policy version. If any of these changes, old consent may refer to a different decision. The demo also checks access before admitting the outcome.",
+      "ru": "Условный диспетчер одобряет конкретный вариант для определённой версии данных. Устаревшее или отозванное разрешение блокирует отправку. Результат локальных тестов симулятора — {{mock_passed}} из {{mock_cases}}.\n\nСогласование привязано к версии данных, содержимому предложения, описанию инструмента и версии правил доступа. Если что-то изменилось, прежнее согласие может относиться уже к другому решению. Перед сохранением результата демо ещё раз проверяет доступ.",
       "links": [
         {
           "path": "docs/visual-atlas/security.md",
@@ -548,8 +548,8 @@
       "id": "B19",
       "heading_en": "Reproduce",
       "heading_ru": "Воспроизведение",
-      "en": "In this demo, a workshop compares two delivery schedules for a single order of cardboard. You need Python 3.12 and the standard library. After cloning, the demo runs offline without an API key, database or language model.",
-      "ru": "В демо мастерская выбирает график поставки картона. Достаточно Python 3.12 и стандартной библиотеки. После клонирования всё работает офлайн, без ключей API, базы данных и языковой модели.",
+      "en": "Clone the repository and run the workshop example with Python 3.12. The demo needs only the standard library. Once downloaded it works offline, without API keys, a database or a language model.",
+      "ru": "Склонируйте репозиторий и запустите пример с мастерской на Python 3.12. Достаточно стандартной библиотеки. После клонирования демо работает офлайн, без ключей API, базы данных и языковой модели.",
       "links": [
         {
           "path": "scripts/quickstart.py",

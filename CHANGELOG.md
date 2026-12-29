@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2 — 2026-12-30 — From a delayed delivery to a verified decision
+
+- Lead with the runnable example and a delivery-time experiment. Expose the 18 transitions, seven design choices, eight related projects and every model with its recorded output in both languages.
+- Match diagram palettes to GitHub light and dark backgrounds and check responsive sources, model coverage and the Python example.
+
 ## 2.1 — 2026-12-30 — Evidence guide
 
 - Trace all 36 relationships to their observations in English and Russian. Show review coverage separately from relationship type.

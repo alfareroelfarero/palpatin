@@ -1,47 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="492" viewBox="0 0 1200 492" role="img" aria-labelledby="title description"><title id="title">Циклическая поддержка</title><desc id="description">A и B поддерживают друг друга. После отзыва источника расчёт с нуля снимает оба утверждения.</desc>
-<rect x="1" y="1" width="1198" height="490" rx="16" fill="#0C121A" stroke="#394857"/>
-<text x="40" y="50" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#77BEFF" font-weight="700" text-anchor="start">PALPATINE   /   МОДЕЛЬ   ·   EPISTEMIC</text>
-<text x="40" y="106" font-family="Arial, Liberation Sans, sans-serif" font-size="41" fill="#F3F6FB" font-weight="700" text-anchor="start">Что останется после отзыва источника?</text>
-<text x="210" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="middle">До отзыва</text>
-<text x="112" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#77BEFF" font-weight="700" text-anchor="middle">Источник</text>
-<path d="M112 241L112 273" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M106.0 262.6L112 273L118.0 262.6" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="112" cy="315" r="38" stroke="#77BEFF" stroke-width="3" fill="#77BEFF"/>
-<text x="112" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#0C121A" font-weight="700" text-anchor="middle">A</text>
-<circle cx="308" cy="315" r="38" stroke="#77BEFF" stroke-width="3" fill="#77BEFF"/>
-<text x="308" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#0C121A" font-weight="700" text-anchor="middle">B</text>
-<path d="M154 301L266 301" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M255.6 307.0L266 301L255.6 295.0" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M266 329L154 329" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M164.4 323.0L154 329L164.4 335.0" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="210" y="409" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#77BEFF" font-weight="700" text-anchor="middle">Есть основание</text>
-<text x="210" y="448" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="400" text-anchor="middle">Источник даёт A</text>
-<path d="M405 150V452" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="600" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="middle">Из старого состояния</text>
-<text x="502" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#FFBF70" font-weight="700" text-anchor="middle">Источник</text>
-<path d="M440 223H564" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="502" cy="315" r="38" stroke="#FFBF70" stroke-width="3" fill="#FFBF70"/>
-<text x="502" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#0C121A" font-weight="700" text-anchor="middle">A</text>
-<circle cx="698" cy="315" r="38" stroke="#FFBF70" stroke-width="3" fill="#FFBF70"/>
-<text x="698" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#0C121A" font-weight="700" text-anchor="middle">B</text>
-<path d="M544 301L656 301" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M645.6 307.0L656 301L645.6 295.0" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M656 329L544 329" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M554.4 323.0L544 329L554.4 335.0" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="600" y="409" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#FFBF70" font-weight="700" text-anchor="middle">Оба остаются</text>
-<text x="600" y="448" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="400" text-anchor="middle">Внешней опоры нет</text>
-<path d="M795 150V452" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="990" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F3F6FB" font-weight="700" text-anchor="middle">Расчёт с нуля</text>
-<text x="892" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#71DDBF" font-weight="700" text-anchor="middle">Источник</text>
-<path d="M830 223H954" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="892" cy="315" r="38" stroke="#71DDBF" stroke-width="3" fill="#14202C"/>
-<text x="892" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#ACBCCC" font-weight="700" text-anchor="middle">A</text>
-<circle cx="1088" cy="315" r="38" stroke="#71DDBF" stroke-width="3" fill="#14202C"/>
-<text x="1088" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#ACBCCC" font-weight="700" text-anchor="middle">B</text>
-<path d="M934 301L1046 301" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1035.6 307.0L1046 301L1035.6 295.0" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1046 329L934 329" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M944.4 323.0L934 329L944.4 335.0" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="990" y="409" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#71DDBF" font-weight="700" text-anchor="middle">Оба исчезают</text>
-<text x="990" y="448" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#ACBCCC" font-weight="400" text-anchor="middle">Нет активных выводов</text>
+<rect x="1" y="1" width="1198" height="490" rx="8" fill="#0D1117" stroke="#3D444D"/>
+<text x="40" y="50" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#79C0FF" font-weight="700" text-anchor="start">PALPATINE   /   МОДЕЛЬ   ·   EPISTEMIC</text>
+<text x="40" y="106" font-family="Arial, Liberation Sans, sans-serif" font-size="41" fill="#F0F6FC" font-weight="700" text-anchor="start">Что останется после отзыва источника?</text>
+<text x="210" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F0F6FC" font-weight="700" text-anchor="middle">До отзыва</text>
+<text x="112" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#79C0FF" font-weight="700" text-anchor="middle">Источник</text>
+<path d="M112 241L112 273" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106.0 262.6L112 273L118.0 262.6" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="112" cy="315" r="38" stroke="#79C0FF" stroke-width="3" fill="#79C0FF"/>
+<text x="112" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#0D1117" font-weight="700" text-anchor="middle">A</text>
+<circle cx="308" cy="315" r="38" stroke="#79C0FF" stroke-width="3" fill="#79C0FF"/>
+<text x="308" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#0D1117" font-weight="700" text-anchor="middle">B</text>
+<path d="M154 301L266 301" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255.6 307.0L266 301L255.6 295.0" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M266 329L154 329" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164.4 323.0L154 329L164.4 335.0" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="210" y="409" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#79C0FF" font-weight="700" text-anchor="middle">Есть основание</text>
+<text x="210" y="448" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#B1BAC4" font-weight="400" text-anchor="middle">Источник даёт A</text>
+<path d="M405 150V452" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F0F6FC" font-weight="700" text-anchor="middle">Из старого состояния</text>
+<text x="502" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#FFB757" font-weight="700" text-anchor="middle">Источник</text>
+<path d="M440 223H564" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="502" cy="315" r="38" stroke="#FFB757" stroke-width="3" fill="#FFB757"/>
+<text x="502" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#0D1117" font-weight="700" text-anchor="middle">A</text>
+<circle cx="698" cy="315" r="38" stroke="#FFB757" stroke-width="3" fill="#FFB757"/>
+<text x="698" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#0D1117" font-weight="700" text-anchor="middle">B</text>
+<path d="M544 301L656 301" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M645.6 307.0L656 301L645.6 295.0" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M656 329L544 329" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M554.4 323.0L544 329L554.4 335.0" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="409" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#FFB757" font-weight="700" text-anchor="middle">Оба остаются</text>
+<text x="600" y="448" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#B1BAC4" font-weight="400" text-anchor="middle">Внешней опоры нет</text>
+<path d="M795 150V452" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="990" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#F0F6FC" font-weight="700" text-anchor="middle">Расчёт с нуля</text>
+<text x="892" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#56D364" font-weight="700" text-anchor="middle">Источник</text>
+<path d="M830 223H954" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="892" cy="315" r="38" stroke="#56D364" stroke-width="3" fill="#151B23"/>
+<text x="892" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#B1BAC4" font-weight="700" text-anchor="middle">A</text>
+<circle cx="1088" cy="315" r="38" stroke="#56D364" stroke-width="3" fill="#151B23"/>
+<text x="1088" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#B1BAC4" font-weight="700" text-anchor="middle">B</text>
+<path d="M934 301L1046 301" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1035.6 307.0L1046 301L1035.6 295.0" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1046 329L934 329" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M944.4 323.0L934 329L944.4 335.0" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="990" y="409" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#56D364" font-weight="700" text-anchor="middle">Оба исчезают</text>
+<text x="990" y="448" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#B1BAC4" font-weight="400" text-anchor="middle">Нет активных выводов</text>
 </svg>

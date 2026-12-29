@@ -1,98 +1,98 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1160" viewBox="0 0 1200 1160" role="img" aria-labelledby="title description"><title id="title">Собственная архитектура PALPATINE</title><desc id="description">Пять собственных логических блоков, отдельная внешняя модель и сквозной контроль. Спецификация, не развёрнутая система.</desc>
-<rect x="1" y="1" width="1198" height="1158" rx="16" fill="#0C121A" stroke="#394857"/>
-<text x="42" y="43" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#77BEFF" font-weight="700" text-anchor="start">04 / OWN DESIGN</text>
-<text x="42" y="91" font-family="Arial, Liberation Sans, sans-serif" font-size="37" fill="#F3F6FB" font-weight="700" text-anchor="start">Наша собственная архитектура</text>
-<text x="42" y="127" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">5 логических блоков · 14 проектных плоскостей · не реализованная платформа</text>
-<rect x="42" y="160" width="260" height="92" rx="8" fill="#14202C" stroke="#394857"/>
-<text x="60" y="194" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#F3F6FB" font-weight="700" text-anchor="start">Пользователи</text>
-<text x="60" y="225" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="400" text-anchor="start">Запрос по цели</text>
-<rect x="327" y="160" width="260" height="92" rx="8" fill="#14202C" stroke="#394857"/>
-<text x="345" y="194" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#F3F6FB" font-weight="700" text-anchor="start">Источники</text>
-<text x="345" y="225" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#77BEFF" font-weight="400" text-anchor="start">Данные и свидетельства</text>
-<rect x="612" y="160" width="260" height="92" rx="8" fill="#14202C" stroke="#394857"/>
-<text x="630" y="194" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#F3F6FB" font-weight="700" text-anchor="start">Внешняя модель</text>
-<text x="630" y="225" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#FFBF70" font-weight="400" text-anchor="start">Нет прав записи</text>
-<rect x="897" y="160" width="260" height="92" rx="8" fill="#14202C" stroke="#394857"/>
-<text x="915" y="194" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#F3F6FB" font-weight="700" text-anchor="start">Инструменты</text>
-<text x="915" y="225" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#ACBCCC" font-weight="400" text-anchor="start">Разрешённый вызов</text>
-<rect x="42" y="300" width="260" height="332" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="60" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#77BEFF" font-weight="700" text-anchor="start">01 / SPEC</text>
-<text x="60" y="378" font-family="Arial, Liberation Sans, sans-serif" font-size="31" fill="#F3F6FB" font-weight="700" text-anchor="start">Интерфейс</text>
-<text x="60" y="419" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Приложения</text>
-<path d="M60 436H284" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="60" y="463" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">API-контракты</text>
-<path d="M60 480H284" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="60" y="507" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">SDK / схемы</text>
-<path d="M60 524H284" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="327" y="300" width="260" height="332" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="345" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#77BEFF" font-weight="700" text-anchor="start">02 / SPEC</text>
-<text x="345" y="378" font-family="Arial, Liberation Sans, sans-serif" font-size="31" fill="#F3F6FB" font-weight="700" text-anchor="start">Знание</text>
-<text x="345" y="419" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Данные / наблюдения</text>
-<path d="M345 436H569" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="345" y="463" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Свидетельства</text>
-<path d="M345 480H569" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="345" y="507" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Утверждения / оценки</text>
-<path d="M345 524H569" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="345" y="551" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Онтология / запросы</text>
-<path d="M345 568H569" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="345" y="595" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Проекции</text>
-<path d="M345 612H569" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="612" y="300" width="260" height="332" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="630" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#77BEFF" font-weight="700" text-anchor="start">03 / SPEC</text>
-<text x="630" y="378" font-family="Arial, Liberation Sans, sans-serif" font-size="31" fill="#F3F6FB" font-weight="700" text-anchor="start">Интеллект</text>
-<text x="630" y="419" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Сборка контекста</text>
-<path d="M630 436H854" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="630" y="463" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Среда агента</text>
-<path d="M630 480H854" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="630" y="507" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Шлюз моделей</text>
-<path d="M630 524H854" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="630" y="551" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Планировщик</text>
-<path d="M630 568H854" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="897" y="300" width="260" height="332" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="915" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#77BEFF" font-weight="700" text-anchor="start">04 / SPEC</text>
-<text x="915" y="378" font-family="Arial, Liberation Sans, sans-serif" font-size="31" fill="#F3F6FB" font-weight="700" text-anchor="start">Исполнение</text>
-<text x="915" y="419" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Процессы</text>
-<path d="M915 436H1139" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="915" y="463" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Инструменты</text>
-<path d="M915 480H1139" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="915" y="507" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Координатор действий</text>
-<path d="M915 524H1139" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="915" y="551" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F3F6FB" font-weight="400" text-anchor="start">Ветки / сценарии</text>
-<path d="M915 568H1139" fill="none" stroke="#394857" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M302 466L327 466" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M316.6 472.0L327 466L316.6 460.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M587 466L612 466" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M601.6 472.0L612 466L601.6 460.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M872 466L897 466" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M886.6 472.0L897 466L886.6 460.0" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M172 252L172 298" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M166.0 287.6L172 298L178.0 287.6" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M457 252L457 298" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M451.0 287.6L457 298L463.0 287.6" fill="none" stroke="#77BEFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M715 298L715 252" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M721.0 262.4L715 252L709.0 262.4" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M766 252L766 298" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M760.0 287.6L766 298L772.0 287.6" fill="none" stroke="#FFBF70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="615" y="282" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#FFBF70" font-weight="400" text-anchor="start">Контекст</text>
-<text x="780" y="282" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#FFBF70" font-weight="400" text-anchor="start">Кандидат</text>
-<path d="M1008 298L1008 252" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1014.0 262.4L1008 252L1002.0 262.4" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1045 252L1045 298" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1039.0 287.6L1045 298L1051.0 287.6" fill="none" stroke="#ACBCCC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1027 632V655H457V632" fill="none" stroke="#71DDBF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
-<text x="742" y="688" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#71DDBF" font-weight="700" text-anchor="middle">Проверенный исход может уточнить знание; UNKNOWN блокирует допуск</text>
-<rect x="42" y="715" width="1116" height="168" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="62" y="750" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#FFBF70" font-weight="700" text-anchor="start">05 / SPEC  ·  КОНТРОЛЬ И ПРОВЕРКА</text>
-<text x="62" y="790" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#F3F6FB" font-weight="400" text-anchor="start">IAM / политики / приватность</text>
-<text x="617" y="790" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#F3F6FB" font-weight="400" text-anchor="start">Бюджет / ресурсы</text>
-<text x="62" y="838" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#F3F6FB" font-weight="400" text-anchor="start">Аудит / оценка / восстановление</text>
-<text x="617" y="838" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#F3F6FB" font-weight="400" text-anchor="start">Поставка / федерация</text>
-<text x="42" y="930" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Права, версии и владение ограничивают все блоки. У модели нет прямой записи.</text>
-<rect x="42" y="955" width="1116" height="112" rx="10" fill="#14202C" stroke="#394857"/>
-<text x="62" y="988" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#F3F6FB" font-weight="700" text-anchor="start">Четыре параллельных представления — не четыре базы</text>
-<text x="62" y="1035" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#77BEFF" font-weight="700" text-anchor="start">Ресурсы</text>
-<text x="334" y="1035" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#77BEFF" font-weight="700" text-anchor="start">Объекты / действия</text>
-<text x="606" y="1035" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#77BEFF" font-weight="700" text-anchor="start">Зависимости</text>
-<text x="878" y="1035" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#77BEFF" font-weight="700" text-anchor="start">Исполнение / исходы</text>
-<text x="42" y="1117" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#ACBCCC" font-weight="400" text-anchor="start">Исполняемый срез: конечные модели и локальная условная трасса. Полный проект не реализован.</text>
+<rect x="1" y="1" width="1198" height="1158" rx="8" fill="#0D1117" stroke="#3D444D"/>
+<text x="42" y="43" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#79C0FF" font-weight="700" text-anchor="start">PALPATINE    /    ПРОЕКТ АРХИТЕКТУРЫ</text>
+<text x="42" y="91" font-family="Arial, Liberation Sans, sans-serif" font-size="37" fill="#F0F6FC" font-weight="700" text-anchor="start">Пять блоков PALPATINE</text>
+<text x="42" y="127" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#B1BAC4" font-weight="400" text-anchor="start">Как распределены обязанности в проекте системы</text>
+<rect x="42" y="160" width="260" height="92" rx="8" fill="#151B23" stroke="#3D444D"/>
+<text x="60" y="194" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#F0F6FC" font-weight="700" text-anchor="start">Пользователи</text>
+<text x="60" y="225" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#79C0FF" font-weight="400" text-anchor="start">Запрос по цели</text>
+<rect x="327" y="160" width="260" height="92" rx="8" fill="#151B23" stroke="#3D444D"/>
+<text x="345" y="194" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#F0F6FC" font-weight="700" text-anchor="start">Источники</text>
+<text x="345" y="225" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#79C0FF" font-weight="400" text-anchor="start">Данные и свидетельства</text>
+<rect x="612" y="160" width="260" height="92" rx="8" fill="#151B23" stroke="#3D444D"/>
+<text x="630" y="194" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#F0F6FC" font-weight="700" text-anchor="start">Внешняя модель</text>
+<text x="630" y="225" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#FFB757" font-weight="400" text-anchor="start">Нет прав записи</text>
+<rect x="897" y="160" width="260" height="92" rx="8" fill="#151B23" stroke="#3D444D"/>
+<text x="915" y="194" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#F0F6FC" font-weight="700" text-anchor="start">Инструменты</text>
+<text x="915" y="225" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#B1BAC4" font-weight="400" text-anchor="start">Разрешённый вызов</text>
+<rect x="42" y="300" width="260" height="332" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="60" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#79C0FF" font-weight="700" text-anchor="start">01 / SPEC</text>
+<text x="60" y="378" font-family="Arial, Liberation Sans, sans-serif" font-size="31" fill="#F0F6FC" font-weight="700" text-anchor="start">Интерфейс</text>
+<text x="60" y="419" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Приложения</text>
+<path d="M60 436H284" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="463" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">API-контракты</text>
+<path d="M60 480H284" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="507" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">SDK / схемы</text>
+<path d="M60 524H284" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="327" y="300" width="260" height="332" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="345" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#79C0FF" font-weight="700" text-anchor="start">02 / SPEC</text>
+<text x="345" y="378" font-family="Arial, Liberation Sans, sans-serif" font-size="31" fill="#F0F6FC" font-weight="700" text-anchor="start">Знание</text>
+<text x="345" y="419" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Данные / наблюдения</text>
+<path d="M345 436H569" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="345" y="463" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Свидетельства</text>
+<path d="M345 480H569" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="345" y="507" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Утверждения / оценки</text>
+<path d="M345 524H569" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="345" y="551" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Онтология / запросы</text>
+<path d="M345 568H569" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="345" y="595" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Проекции</text>
+<path d="M345 612H569" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="612" y="300" width="260" height="332" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="630" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#79C0FF" font-weight="700" text-anchor="start">03 / SPEC</text>
+<text x="630" y="378" font-family="Arial, Liberation Sans, sans-serif" font-size="31" fill="#F0F6FC" font-weight="700" text-anchor="start">Интеллект</text>
+<text x="630" y="419" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Сборка контекста</text>
+<path d="M630 436H854" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="630" y="463" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Среда агента</text>
+<path d="M630 480H854" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="630" y="507" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Шлюз моделей</text>
+<path d="M630 524H854" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="630" y="551" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Планировщик</text>
+<path d="M630 568H854" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="897" y="300" width="260" height="332" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="915" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#79C0FF" font-weight="700" text-anchor="start">04 / SPEC</text>
+<text x="915" y="378" font-family="Arial, Liberation Sans, sans-serif" font-size="31" fill="#F0F6FC" font-weight="700" text-anchor="start">Исполнение</text>
+<text x="915" y="419" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Процессы</text>
+<path d="M915 436H1139" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="915" y="463" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Инструменты</text>
+<path d="M915 480H1139" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="915" y="507" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Координатор действий</text>
+<path d="M915 524H1139" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="915" y="551" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#F0F6FC" font-weight="400" text-anchor="start">Ветки / сценарии</text>
+<path d="M915 568H1139" fill="none" stroke="#3D444D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M302 466L327 466" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.6 472.0L327 466L316.6 460.0" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M587 466L612 466" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M601.6 472.0L612 466L601.6 460.0" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M872 466L897 466" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M886.6 472.0L897 466L886.6 460.0" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M172 252L172 298" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166.0 287.6L172 298L178.0 287.6" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M457 252L457 298" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M451.0 287.6L457 298L463.0 287.6" fill="none" stroke="#79C0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M715 298L715 252" fill="none" stroke="#FFB757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M721.0 262.4L715 252L709.0 262.4" fill="none" stroke="#FFB757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M766 252L766 298" fill="none" stroke="#FFB757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M760.0 287.6L766 298L772.0 287.6" fill="none" stroke="#FFB757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="615" y="282" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#FFB757" font-weight="400" text-anchor="start">Контекст</text>
+<text x="780" y="282" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#FFB757" font-weight="400" text-anchor="start">Кандидат</text>
+<path d="M1008 298L1008 252" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1014.0 262.4L1008 252L1002.0 262.4" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1045 252L1045 298" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1039.0 287.6L1045 298L1051.0 287.6" fill="none" stroke="#B1BAC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1027 632V655H457V632" fill="none" stroke="#56D364" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="742" y="688" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#56D364" font-weight="700" text-anchor="middle">В память попадает только проверенный результат</text>
+<rect x="42" y="715" width="1116" height="168" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="62" y="750" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#FFB757" font-weight="700" text-anchor="start">05 / SPEC  ·  КОНТРОЛЬ И ПРОВЕРКА</text>
+<text x="62" y="790" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#F0F6FC" font-weight="400" text-anchor="start">IAM / политики / приватность</text>
+<text x="617" y="790" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#F0F6FC" font-weight="400" text-anchor="start">Бюджет / ресурсы</text>
+<text x="62" y="838" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#F0F6FC" font-weight="400" text-anchor="start">Аудит / оценка / восстановление</text>
+<text x="617" y="838" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#F0F6FC" font-weight="400" text-anchor="start">Поставка / федерация</text>
+<text x="42" y="930" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#B1BAC4" font-weight="400" text-anchor="start">Права, версии и владение ограничивают все блоки. У модели нет прямой записи.</text>
+<rect x="42" y="955" width="1116" height="112" rx="10" fill="#151B23" stroke="#3D444D"/>
+<text x="62" y="988" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#F0F6FC" font-weight="700" text-anchor="start">Четыре представления состояния системы</text>
+<text x="62" y="1035" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#79C0FF" font-weight="700" text-anchor="start">Ресурсы</text>
+<text x="334" y="1035" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#79C0FF" font-weight="700" text-anchor="start">Объекты / действия</text>
+<text x="606" y="1035" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#79C0FF" font-weight="700" text-anchor="start">Зависимости</text>
+<text x="878" y="1035" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#79C0FF" font-weight="700" text-anchor="start">Исполнение / исходы</text>
+<text x="42" y="1117" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#B1BAC4" font-weight="400" text-anchor="start">Локально работают математические модели и симулятор. Полная система описана в спецификации.</text>
 </svg>

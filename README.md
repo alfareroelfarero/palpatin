@@ -1,230 +1,37 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/plates/palpatine-banner-dark.webp">
-  <img src="docs/plates/palpatine-banner-light.webp" width="100%" alt="PALPATINE. A sculptural throne framed by radial passages.">
+  <source media="(prefers-color-scheme: light)" srcset="docs/plates/palpatine-banner-light.webp">
+  <img src="docs/plates/palpatine-banner-light.webp" width="100%" alt="PALPATINE. A sculptural throne in a radial gallery.">
 </picture>
 
-<p align="center">
-  <a href="README.ru.md">Русский</a> · <a href="docs/atlas-v2/relations.md">36 relationships</a> · <a href="docs/atlas-v2/walk.md">Explore decisions</a> · <a href="docs/atlas-v2/gallery.md">17 models</a> · <a href="#experiment">Findings</a> · <a href="#reproduce">Run demo</a> · <a href="#research-scope">Evidence</a>
-</p>
+**[Русский](README.ru.md)** · [Run](#reproduce) · [Palantir map](#how-foundry-aip-and-apollo-fit-together) · [Design](#architecture) · [Related projects](#how-eight-related-projects-approach-the-problem) · [17 models](#all-17-experiments-with-code-and-outputs) · [Evidence](#research-scope)
 
 <a id="b01"></a>
 <a id="palpatine--architecture-research"></a>
 <a id="how-does-an-ai-agent-know-what-actually-happened"></a>
+<a id="inside-palantirs-public-architecture"></a>
 
-# How Foundry, AIP and Apollo fit together
+# PALPATINE
 
-**PALPATINE** is an independent study of Palantir’s public architecture. Foundry connects records to objects and actions. AIP lets an assistant call configured tools. Apollo manages software delivery.
+**An independent study of Palantir Foundry, AIP and Apollo, with a working simulation of how an agent makes a decision.**
 
-We mapped **28 capabilities and 36 relationships** and built 17 finite models to test our own design. One experiment shows how an agent can keep a conclusion in memory after its only source disappears.
+A workshop is about to run out of cardboard. An agent proposes splitting a delivery. A reviewer agrees, the tool changes the order, and the reply disappears. **Should the agent send the command again?**
 
-**Where does the assistant get its context?** The documentation explains tool configuration. It leaves open how a particular query result reaches the assistant.
+The simulated agent asks for the original receipt before considering another dispatch. If it cannot verify the outcome, it stops and leaves success out of memory. You can inspect the order, the tool’s record and the agent’s view of the same event.
 
-<a href="docs/atlas-v2/relations.md"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/interfaces-dark.svg">
-  <img src="docs/atlas-v2/interfaces.svg" width="100%" alt="Object query to AIP assistant is hypothetical. Configured tool use is described. Both cite O-003 and O-063.">
-</picture></a>
+The research maps **28 public capabilities and 36 relationships**. We use a separate design and **17 executable models** to test what can go wrong with timing, permissions and memory. The simulator runs locally with synthetic data. It has no access to Palantir or a real supplier.
 
-**[Trace all 36 relationships to sources](docs/atlas-v2/relations.md)** · [Compare approaches](docs/atlas-v2/comparison.md) · [Manuscript](docs/monograph/README.md) · [Scientific atlas](docs/visual-atlas/README.md)
-
-<a id="b03"></a>
-<a id="what-system-are-we-studying"></a>
-<a id="what-the-palantir-documentation-establishes"></a>
-
-## How to read the map
-
-**I08 is a hypothesis.** Object query results could supply the assistant’s context. **I10 is a description.** The assistant can use a configured tool. Both cite O-003 (reviewed) and O-063 (pending). Only the second relationship follows from the documented tool configuration.
-
-| Relationship | Total | At least one observation reviewed | All pending |
-|---|---:|---:|---:|
-| Description | 18 | 6 | 12 |
-| Hypothesis | 12 | 7 | 5 |
-| Illustration | 5 | 2 | 3 |
-| Unknown | 1 | 1 | 0 |
-
-A review can establish background alone. For instance, **I22** remains open because the Apollo documentation leaves a direct interface between the release workflow and Hub–Spoke unverified.
-
-[O-003](docs/EVIDENCE_MAP.md#o-003) · [O-063](docs/EVIDENCE_MAP.md#o-063) · [Apollo](docs/EVIDENCE_MAP.md#o-004)
-
-<details>
-<summary>Trace a possible route from data to actions. Read the second row right to left.</summary>
-
-<a href="docs/editorial/architecture/public-flow.svg"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/public-flow-dark.svg">
-  <img src="docs/editorial/architecture/public-flow.svg" width="100%" alt="Possible public route. Apollo delivery is separate.">
-</picture></a>
-
-[Capability catalogue](reconstruction/system/component_catalog.md) · [Interface matrix](reconstruction/system/interface_matrix.md) · [Design boundary](reconstruction/system/reference_design_boundary.md)
-
-</details>
-
-<details>
-<summary>Explore all capabilities and relationships</summary>
-
-<a href="docs/editorial/architecture/public-landscape.svg"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/public-landscape-dark.svg">
-  <img src="docs/editorial/architecture/public-landscape.svg" width="100%" alt="All 28 capabilities grouped by function.">
-</picture></a>
-
-<a href="docs/editorial/architecture/interface-index.svg"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/interface-index-dark.svg">
-  <img src="docs/editorial/architecture/interface-index.svg" width="100%" alt="The 36 relationships with identifiers, status and payload.">
-</picture></a>
-
-</details>
-
-<a id="b05"></a>
-
-## Architecture
-
-**What should an agent do if a tool acts but its reply never arrives?** In our independent design, permission to act and evidence of an outcome are separate. Before retrying, the agent checks the status of the original operation. If the outcome stays unknown, it stops and keeps success out of memory.
-
-The ten stages below span five responsibilities. The interface receives a request, the knowledge layer retrieves a versioned record, the planner compares options and the execution layer checks the receipt. Access controls and an audit trail apply throughout. The complete architecture and V0 advisory service are specifications. You can run the local simulator and 17 finite models.
-
-<a href="docs/atlas-v2/walk.md"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/decision-map-dark.svg">
-  <img src="docs/atlas-v2/decision-map.svg" width="100%" alt="Read data and object context, plan, authorize, execute, verify the receipt and evaluate before updating memory. If unresolved, stop.">
-</picture></a>
-
-[Explore the ten stages and choose an outcome](docs/atlas-v2/walk.md) · [Compare approaches](docs/atlas-v2/comparison.md) · [Manuscript](docs/monograph/README.md) · [Scientific atlas](docs/visual-atlas/README.md)
-
-<details>
-<summary>Five logical blocks and their responsibilities</summary>
-
-<a href="docs/editorial/architecture/reference-design.svg"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/reference-design-dark.svg">
-  <img src="docs/editorial/architecture/reference-design.svg" width="100%" alt="Control spans interface, knowledge, intelligence and execution. Only verified outcomes feed back into knowledge.">
-</picture></a>
-
-</details>
-
-[Design specification (RU)](ARCHITECTURE.md) · [Contracts](specs/README.md) · [Proposed V0](architecture/implementation/v0-profile.md)
-
-<details>
-<summary>Seven design decisions, from memory to permissions</summary>
-
-<a id="b07"></a>
-<a id="memory-and-context"></a>
-
-### Memory
-
-A session holds the current question. A log records attempts. A separate admission rule determines which verified outcomes may inform future decisions.
-
-[What memory remains unknown](docs/visual-atlas/memory.md#m01) · [Own procedural-memory design](architecture/data/execution-procedural-memory.md)
-
-<a id="b08"></a>
-<a id="ontology-giving-data-meaning"></a>
-
-### Ontology
-
-The original promise and the delay notice refer to the same order. Keeping both versions explains why a plan changed without counting the order twice.
-
-[Own ontology engine design](architecture/semantic/ontology-engine.md) · [Reviewed ontology observation](docs/EVIDENCE_MAP.md#o-001)
-
-<a id="b09"></a>
-<a id="intelligence-from-context-to-options"></a>
-
-### Planning
-
-The planner compares options using only permitted context. In the demo both schedules are fixed and arithmetic determines the forecast.
-
-[Own agent runtime design](architecture/intelligence/agent-runtime.md) · [Own planner design](architecture/intelligence/active-intelligence-planner.md)
-
-<a id="b10"></a>
-<a id="execution-from-proposal-to-receipt"></a>
-
-### Execution
-
-The demo allows at most two authorized status queries after a lost receipt. An unresolved result stops the run. This local rule cannot guarantee exactly-once delivery to an external system.
-
-[Unknown receipt is not failure](docs/visual-atlas/agent.md#a05) · [Local mock tool contracts](docs/agent-lifecycle/tool_contracts.json)
-
-<a id="b11"></a>
-<a id="feedback-outcomes-become-bounded-knowledge"></a>
-
-### Feedback
-
-Only a verified, visible receipt permits the simulated conclusion. Revoking visibility blocks the append. No run updates a persistent knowledge base.
-
-[Own feedback-loop design](architecture/assurance/feedback-loops.md) · [Memory admission boundary](docs/visual-atlas/memory.md#m03)
-
-<a id="b12"></a>
-<a id="infrastructure-a-separate-delivery-loop"></a>
-
-### Software delivery
-
-A software deployment and a change to an order have different owners and receipts. Apollo documentation describes rollout plans and constraints. The private rollback algorithm remains unknown.
-
-[Software delivery versus business action](docs/visual-atlas/infrastructure.md#i01) · [Reviewed Apollo observation](docs/EVIDENCE_MAP.md#o-004)
-
-<a id="b13"></a>
-<a id="safety-and-authority"></a>
-
-### Authority
-
-The mock reviewer approves one proposal against a specific snapshot. Revocation or stale approval blocks dispatch. The local acceptance suite passed 31 of 31 cases within the simulator.
-
-[Security and policy boundaries](docs/visual-atlas/security.md) · [Own trust boundaries](architecture/core/trust-boundaries.md)
-
-</details>
-
-<a id="b18"></a>
-
-## Experiment
-
-**Can a system keep believing something after its only source disappears?** Suppose A supports B and B supports A. Remove the only external reason to believe A. Starting from the previous result can keep both alive. Recomputing from the remaining sources drops both.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/cycle-dark.svg">
-  <img src="docs/atlas-v2/cycle.svg" width="100%" alt="After the source of A is withdrawn, A and B support each other only when the previous result is reused.">
-</picture>
-
-We enumerated 4096 directed graphs on four vertices without self-loops. After 131072 single-source removals, the deliberately weakened restart retained unsupported conclusions in **17668 cases**. Fresh computation agreed with independent graph traversal in all 196608 checks, including 65536 initial cases.
-
-Two other models expose different ways to trust the wrong state.
-
-| Design question | Weakened rule | What changed |
-|---|---|---|
-| Can two operators both leave their shift? | Checking only the record being changed leaves the shift empty in **2 of 6** schedules. | Atomic validation of both records prevents both violations. |
-| Was the record usable at the cutoff? | Arrival time alone admits data too early in **10 of 40** cases. | Checking the commit time too matches the reference in all 40. |
-
-These counts describe separate finite domains. They do not estimate failure rates in deployed systems.
-
-**[Explore all 17 experiments](docs/atlas-v2/gallery.md)**
-
-Reproduce the graph example with Node.js or check all three results with the alternate Python implementation.
-
-```sh
-node research/unified-core-epistemic-model.mjs
-python3 scripts/recount_atlas.py
-```
-
-[Model source](research/unified-core-epistemic-model.mjs) · [Independent recount](research/formal-audit/README.md) · [All model results](docs/RESEARCH_RESULTS.md) · [Replication protocol](docs/atlas-v2/review.md)
-
-<details>
-<summary>Inspect the graph and reproduce all checks</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/retraction-dark.svg">
-  <img src="docs/plates/retraction.svg" width="100%" alt="Finite experiment on circular support after removing a seed.">
-</picture>
-
-Tested with Python 3.12.16 and Node.js 24.24.0. The suite uses Node alone. The full audit also needs jsonschema 4.26.0. In a virtual environment, choose a new log path outside the repository for each run.
-
-```sh
-node research/unified-core-run-suite.mjs
-python3 -m pip install -r methodology/validator_tests/requirements.txt
-python3 scripts/validate_all.py --log ../palpatine-check.json
-```
-
-[Verification guide](docs/repo-engineering/README.md) · [Reproduction notes](research/REPRODUCTION.md)
-
-</details>
+| Question | What you can verify here |
+|---|---|
+| Why might a full warehouse be a warning? | [Compare two delivery plans](#reproduce). The plan with more stock at the end left 240 sheets of demand unmet. |
+| Can a tool act without the agent knowing? | [Compare two failure cases](#what-the-tool-did-and-what-the-caller-knows). Both changed the order once. Only one recovered a receipt. |
+| Can a conclusion outlive its source? | [Remove a source](#experiment). Two claims can keep each other alive when the system reuses an old answer. |
 
 <a id="b19"></a>
 
 ## Reproduce
 
-In this demo, a workshop compares two delivery schedules for a single order of cardboard. You need Python 3.12 and the standard library. After cloning, the demo runs offline without an API key, database or language model.
+Clone the repository and run the workshop example with Python 3.12. The demo needs only the standard library. Once downloaded it works offline, without API keys, a database or a language model.
 
 ```sh
 git clone https://github.com/alfareroelfarero/palpatin.git
@@ -252,17 +59,40 @@ A workshop has 720 sheets and uses 10 per hour. A delivery of 960 sheets slips f
 
 **SPLIT** assumes 480 sheets arrive at each of the two dates. That covers all demand with the same order quantity. The simulator makes no prediction about supplier availability or cost.
 
-<details>
-<summary>Compare inventory over time</summary>
-
-<a href="docs/editorial/figures/decision.svg"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/decision-dark.svg">
-  <img src="docs/editorial/figures/decision.svg" width="100%" alt="WAIT runs out at hour 72. SPLIT has 480 sheets left at that point.">
-</picture></a>
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/figures/decision.svg">
+  <img src="docs/editorial/figures/decision.svg" width="100%" alt="The wait plan runs dry at hour 72. The split plan still has 480 sheets.">
+</picture>
 
 [Scenario](docs/reader-paths/scenario.md) · [Inputs and checkpoints](docs/reader-paths/scenario_fixtures.json)
 
-</details>
+### Try changing the first delivery date
+
+The warehouse can cover **720 ÷ 10 = 72 hours**. Over 96 hours the workshop needs 960 sheets. A first batch of at least 240 sheets by hour 72 covers the gap under constant demand. The proposed batch of 480 leaves a margin of 240. The simulator compares two fixed plans. It does not optimize batch size.
+
+Run this Python snippet from the repository root. Only the first arrival time changes. Each hour consumes stock before deliveries are added.
+
+```python
+from runpy import run_path
+
+demo = run_path("docs/agent-lifecycle/scenario_simulator/simulate.py")
+data = demo["fixture"]()
+for hour in (48, 72, 73, 84):
+    plan = {"receipts": [{"hour": hour, "quantity": 480},
+                         {"hour": 96, "quantity": 480}]}
+    last = demo["calculate"](data, plan)[-1]
+    print(hour, last["unmet_demand_cumulative"])
+```
+
+| First arrival, h | Unmet demand by hour 96, sheets |
+| --- | --- |
+| 48 | 0 |
+| 72 | 0 |
+| 73 | 10 |
+| 84 | 120 |
+
+The one-hour slip from 72 to 73 costs ten sheets of unserved demand. Looking only at the final stock hides the interruption. This experiment calls the inventory calculator directly. It never dispatches a change.
 
 <a id="b06"></a>
 <a id="the-complete-agent-lifecycle"></a>
@@ -271,13 +101,11 @@ A workshop has 720 sheets and uses 10 per hour. A delivery of 960 sheets slips f
 
 The simulator proposes SPLIT. The tool updates only an in-memory simulation. A fictional reviewer can reject it before the tool runs. Once the tool has acted, losing its receipt leaves two possibilities. A status check can recover the receipt, or the run can end with the outcome still unknown. **The simulator never sends the action again to recover a missing receipt.**
 
-<a href="docs/editorial/figures/receipts.svg"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/receipts-dark.svg">
-  <img src="docs/editorial/figures/receipts.svg" width="100%" alt="Review denied, zero calls. Lost receipt, one call and one lookup. Interrupted after commit, one call and no confirmed outcome.">
-</picture></a>
-
-<details>
-<summary>Replay the normal run and three failure cases</summary>
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/figures/receipts.svg">
+  <img src="docs/editorial/figures/receipts.svg" width="100%" alt="Denial stops dispatch. A lost reply prompts a lookup. An interruption can leave the outcome unknown.">
+</picture>
 
 ```sh
 python3 scripts/quickstart.py --json
@@ -286,12 +114,28 @@ python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault lost_receipt
 python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_commit
 ```
 
-Compare `state`, `mock_tool_attempts` and `reconcile_probes`. With `lost_receipt` the run ends in `COMPLETED` after one lookup. With `abort_after_commit` the mock records one effect, but the caller sees `UNKNOWN_RECEIPT` and `local_knowledge` stays empty.
+Compare the JSON fields for tool calls, effects, status checks and memory. The simulator can count effects even when the caller cannot see the receipt.
 
-</details>
+## What the tool did and what the caller knows
 
-<details>
-<summary>Follow all 18 steps of the normal run</summary>
+Read **R11** across the row. A simulated change happened once. The caller stopped before checking the receipt, so it has no basis for recording success. **R13** has the same number of effects. One lookup recovers the receipt and changes what the caller knows.
+
+| Case | Calls | Effects | Lookups | Final state | Memory entries |
+| --- | --- | --- | --- | --- | --- |
+| R01 · Normal run | 1 | 1 | 0 | `COMPLETED` | 1 |
+| R06 · `deny_review` | 0 | 0 | 0 | `DENIED` | 0 |
+| R06-expired · `expired_approval` | 0 | 0 | 0 | `STALE_DATA` | 0 |
+| R08 · `duplicate` | 2 | 1 | 0 | `COMPLETED` | 1 |
+| R11 · `abort_after_commit` | 1 | 1 | 0 | `UNKNOWN_RECEIPT` | 0 |
+| R13 · `lost_receipt` | 1 | 1 | 1 | `COMPLETED` | 1 |
+| R14 · `lost_receipt` + `reconcile_unavailable` | 1 | 1 | 2 | `UNKNOWN_RECEIPT` | 0 |
+| R18 · `revoke_after_receipt` | 1 | 1 | 0 | `DENIED` | 0 |
+
+**R08** sends the same request twice. The local ledger recognizes its key and payload, so there is one effect. **R18** loses access after a receipt arrives. A matching simulated receipt alone cannot authorize a new memory entry. All counters refer to one isolated run.
+
+[Inspect all 31 recorded cases](docs/agent-lifecycle/scenario_tests/acceptance_result.json) · [Read the local ledger](docs/agent-lifecycle/scenario_simulator/simulate.py)
+
+### The 18 transitions in a normal run
 
 | Phase | Normal path through the simulator |
 |---|---|
@@ -301,14 +145,257 @@ Compare `state`, `mock_tool_attempts` and `reconcile_probes`. With `lost_receipt
 | Approval | T14 bind approval to this snapshot and proposal → T15 record intent in memory. |
 | Outcome | T16 verify the mock receipt → T17 compare it with the forecast → T18 keep the conclusion in this run only. |
 
-<a href="docs/editorial/figures/architecture.svg"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/architecture-dark.svg">
-  <img src="docs/editorial/figures/architecture.svg" width="100%" alt="The normal simulated path from request to verified local result.">
-</picture></a>
-
 [Simulator](docs/agent-lifecycle/scenario_simulator/simulate.py) · [Implemented limits](docs/agent-lifecycle/executable_subset.json) · [All transitions](docs/agent-lifecycle/agent_lifecycle.md) · [Recorded cases](docs/agent-lifecycle/scenario_tests/acceptance_result.json)
 
-</details>
+<a id="b03"></a>
+<a id="what-system-are-we-studying"></a>
+<a id="what-the-palantir-documentation-establishes"></a>
+<a id="how-to-read-the-map"></a>
+
+## How Foundry, AIP and Apollo fit together
+
+**Foundry** gives records business meaning. A spreadsheet row and a late delivery notice may describe one order. An ontology defines the object, its properties, relationships and available actions. **AIP** can expose configured tools to an assistant working with those objects. **Apollo** manages software delivery across environments.
+
+Think about two different changes. Moving a delivery from hour 48 to hour 96 changes the business plan. Deploying a new version of the scheduling application changes the software. Each has a different owner, approval and outcome.
+
+Read the first row from left to right, then follow the arrows back along the second row. D marks a description, H a hypothesis, I an illustration and U an unresolved link.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/public-flow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/architecture/public-flow.svg">
+  <img src="docs/editorial/architecture/public-flow.svg" width="100%" alt="One possible path from records through queries to actions. Software delivery is separate.">
+</picture>
+
+[Capability catalogue](reconstruction/system/component_catalog.md) · [Interface matrix](reconstruction/system/interface_matrix.md) · [Design boundary](reconstruction/system/reference_design_boundary.md)
+
+### Where does the assistant get its context?
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/interfaces-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/atlas-v2/interfaces.svg">
+  <img src="docs/atlas-v2/interfaces.svg" width="100%" alt="An object query feeding the assistant is hypothetical. Tool configuration is described.">
+</picture>
+
+**I08 is a hypothesis.** Object query results could supply the assistant’s context. **I10 is a description.** The assistant can use a configured tool. Both cite O-003 (reviewed) and O-063 (pending). Only the second relationship follows from the documented tool configuration.
+
+| Relationship | Total | At least one observation reviewed | All pending |
+|---|---:|---:|---:|
+| Description | 18 | 6 | 12 |
+| Hypothesis | 12 | 7 | 5 |
+| Illustration | 5 | 2 | 3 |
+| Unknown | 1 | 1 | 0 |
+
+A review can establish background alone. For instance, **I22** remains open because the Apollo documentation leaves a direct interface between the release workflow and Hub–Spoke unverified.
+
+**[Trace all 36 relationships to sources](docs/atlas-v2/relations.md)** · [O-003](docs/EVIDENCE_MAP.md#o-003) · [O-063](docs/EVIDENCE_MAP.md#o-063) · [Apollo](docs/EVIDENCE_MAP.md#o-004)
+
+### 28 capabilities in six groups
+
+Start with a question. Each link opens a component card with inputs, outputs, a possible failure and evidence that could change the interpretation. A card names a logical capability. Several may share an implementation.
+
+| Group | Question | Open a component card |
+| --- | --- | --- |
+| Data & computation | How do records enter the system? | [Connectors](reconstruction/system/component_catalog.md#v01--data-connectivity) · [Datasets](reconstruction/system/component_catalog.md#v02--dataset-abstraction) · [Pipelines](reconstruction/system/component_catalog.md#v03--pipeline-computation) · [Stream contracts](reconstruction/system/component_catalog.md#v08--stream-data-contract) · [Compute allocation](reconstruction/system/component_catalog.md#v09--compute-resource-allocation) · [Transport interfaces](reconstruction/system/component_catalog.md#v24--public-transport-librariesinterfaces) |
+| Ontology | How do two dates refer to one order? | [Schema & metadata](reconstruction/system/component_catalog.md#v04--ontology-language-and-metadata) · [Index coordination](reconstruction/system/component_catalog.md#v05--object-data-indexing-orchestration) · [Object queries](reconstruction/system/component_catalog.md#v06--object-query-interface) · [Object actions](reconstruction/system/component_catalog.md#v07--ontology-actions-interface) · [Backend generation](reconstruction/system/component_catalog.md#v22--object-backend-generation) · [Object identity](reconstruction/system/component_catalog.md#v25--object-identity-and-reference-mapping) |
+| AI & workflows | Which tools can the assistant use? | [Configured assistant](reconstruction/system/component_catalog.md#v10--aip-configured-assistant) · [Retrieval & context](reconstruction/system/component_catalog.md#v11--retrieval-and-session-context) · [Tools & functions](reconstruction/system/component_catalog.md#v12--configured-tools-and-functions) · [Automation effects](reconstruction/system/component_catalog.md#v13--automation-effects) · [Evaluation surfaces](reconstruction/system/component_catalog.md#v23--evaluation-and-scenario-surfaces) · [Model development](reconstruction/system/component_catalog.md#v26--model-development) |
+| Governance | Who may see a record and trace its origin? | [Identity federation](reconstruction/system/component_catalog.md#v14--identity-federation) · [Authorization](reconstruction/system/component_catalog.md#v15--project-authorization) · [Lineage & telemetry](reconstruction/system/component_catalog.md#v16--lineage-and-observability) · [Retention & recovery](reconstruction/system/component_catalog.md#v17--retention-and-recovery) · [Resource catalog](reconstruction/system/component_catalog.md#v28--resource-catalog-and-project-boundary) |
+| Software delivery | How does a new software version reach an environment? | [Release workflow](reconstruction/system/component_catalog.md#v18--resource-release-workflow) · [Apollo Hub–Spoke](reconstruction/system/component_catalog.md#v19--apollo-hub-and-spoke-contracts) · [Developer tooling](reconstruction/system/component_catalog.md#v27--developer-and-product-tooling) |
+| Sharing & offline | What crosses environment boundaries? | [Ontology peering](reconstruction/system/component_catalog.md#v20--ontology-peering) · [Embedded/offline](reconstruction/system/component_catalog.md#v21--embeddedoffline-interaction) |
+
+<a id="b05"></a>
+
+## Architecture
+
+**What should an agent do if a tool acts but its reply never arrives?** In our independent design, permission to act and evidence of an outcome are separate. Before retrying, the agent checks the status of the original operation. If the outcome stays unknown, it stops and keeps success out of memory.
+
+The ten stages below span five responsibilities. The interface receives a request, the knowledge layer retrieves a versioned record, the planner compares options and the execution layer checks the receipt. Access controls and an audit trail apply throughout. The complete architecture and V0 advisory service are specifications. You can run the local simulator and 17 finite models.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/decision-map-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/atlas-v2/decision-map.svg">
+  <img src="docs/atlas-v2/decision-map.svg" width="100%" alt="Ten stages from intent to memory, including a stop when a receipt is missing.">
+</picture>
+
+**[Follow the ten stages and choose an outcome](docs/atlas-v2/walk.md)** · [Design specification (RU)](ARCHITECTURE.md) · [Contracts](specs/README.md) · [Proposed V0](architecture/implementation/v0-profile.md)
+
+The ten stages explain the design. The 18 transitions above are the simulator’s event log. For example, authorization and execution span proposal review, a record of intent and a mock tool call.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/reference-design-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/architecture/reference-design.svg">
+  <img src="docs/editorial/architecture/reference-design.svg" width="100%" alt="Five responsibilities, shared controls and feedback after verification.">
+</picture>
+
+<a id="b08"></a>
+<a id="ontology-giving-data-meaning"></a>
+
+### Ontology
+
+The original promise and the delay notice refer to the same order. Keeping both versions explains why a plan changed without counting the order twice.
+
+A useful identity test is to count the expected sheets. Adding the old promise and the delay notice would give 1,920 sheets. Matching both to the same order leaves 960. The change concerns timing, so the earlier promise remains useful for explaining the delay.
+
+[Own ontology engine design](architecture/semantic/ontology-engine.md) · [Reviewed ontology observation](docs/EVIDENCE_MAP.md#o-001)
+
+<a id="b09"></a>
+<a id="intelligence-from-context-to-options"></a>
+
+### Planning
+
+The planner compares options using only permitted context. In the demo both schedules are fixed and arithmetic determines the forecast.
+
+The choice depends on the objective. Minimizing unmet demand favors an early partial delivery. Adding a second delivery fee or an uncertain supplier response would require new input and a different objective. The current fixture has neither.
+
+[Own agent runtime design](architecture/intelligence/agent-runtime.md) · [Own planner design](architecture/intelligence/active-intelligence-planner.md)
+
+<a id="b13"></a>
+<a id="safety-and-authority"></a>
+
+### Authority
+
+The mock reviewer approves one proposal against a specific snapshot. Revocation or stale approval blocks dispatch. The local acceptance suite passed 31 of 31 cases within the simulator.
+
+The approval includes a snapshot, the proposed payload, the tool description and the current policy version. If any of these changes, old consent may refer to a different decision. The demo also checks access before admitting the outcome.
+
+[Security and policy boundaries](docs/visual-atlas/security.md) · [Own trust boundaries](architecture/core/trust-boundaries.md)
+
+<a id="b10"></a>
+<a id="execution-from-proposal-to-receipt"></a>
+
+### Execution
+
+The demo allows at most two authorized status queries after a lost receipt. An unresolved result stops the run. This local rule cannot guarantee exactly-once delivery to an external system.
+
+The mock ledger binds a request key to its payload. The same key and matching contents return an existing receipt. Reusing the key for a changed schedule creates a conflict. The ledger exists only inside one Python process.
+
+[Unknown receipt is not failure](docs/visual-atlas/agent.md#a05) · [Local mock tool contracts](docs/agent-lifecycle/tool_contracts.json)
+
+<a id="b11"></a>
+<a id="feedback-outcomes-become-bounded-knowledge"></a>
+
+### Feedback
+
+Only a verified, visible receipt permits the simulated conclusion. Revoking visibility blocks the append. No run updates a persistent knowledge base.
+
+At hour 96, the waiting plan actually ends with more stock. Training a planner to maximize only the final balance would reward the schedule that left the workshop idle. The two counters to retain together are final stock and cumulative unmet demand.
+
+[Own feedback-loop design](architecture/assurance/feedback-loops.md) · [Memory admission boundary](docs/visual-atlas/memory.md#m03)
+
+<a id="b07"></a>
+<a id="memory-and-context"></a>
+
+### Memory
+
+A session holds the current question. A log records attempts. A separate admission rule determines which verified outcomes may inform future decisions.
+
+Imagine a later shift asking whether the supplier agreed. A proposed schedule answers what we wanted. A receipt answers what a particular tool recorded. The next shift should also know where that record came from, when it was valid and whether access is still permitted.
+
+[What memory remains unknown](docs/visual-atlas/memory.md#m01) · [Own procedural-memory design](architecture/data/execution-procedural-memory.md)
+
+<a id="b12"></a>
+<a id="infrastructure-a-separate-delivery-loop"></a>
+
+### Software delivery
+
+A software deployment and a change to an order have different owners and receipts. Apollo documentation describes rollout plans and constraints. The private rollback algorithm remains unknown.
+
+A successful application deployment can establish which software version is available. Whether a particular order changed requires a separate business record. This distinction also limits what can be inferred from Apollo documentation.
+
+[Software delivery versus business action](docs/visual-atlas/infrastructure.md#i01) · [Reviewed Apollo observation](docs/EVIDENCE_MAP.md#o-004)
+
+## How eight related projects approach the problem
+
+Suppose the delivery date changes. Different projects help with different parts of that decision. The first link in each row opens the project’s own README. The last opens the corresponding question in PALPATINE. These are architectural comparisons drawn from documentation. We did not benchmark the products or connect them to the simulator.
+
+| Repository | Relevant mechanism | Question in PALPATINE |
+| --- | --- | --- |
+| [Palantir OSDK](https://github.com/palantir/osdk-ts) | TypeScript access to Ontology objects and actions | [Which order does a changed date belong to?](architecture/semantic/ontology-engine.md) |
+| [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | A graph of assets, relationships and governed context | [Which version could the planner see?](architecture/data/temporal-consistency.md) |
+| [DataHub](https://github.com/datahub-project/datahub) | Metadata and downstream dependencies for agents | [What else depends on the changed fact?](research/unified-core-epistemic-model.mjs) |
+| [OpenLineage](https://github.com/OpenLineage/OpenLineage) | Events linking jobs, runs and datasets | [Can a simulated event enter the observation history?](research/unified-core-composition-model.mjs) |
+| [Dagster](https://github.com/dagster-io/dagster) | Orchestration of data assets and pipelines | [Does a snapshot contain all prerequisites?](research/unified-core-geometry-model.mjs) |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | Stateful workflows with human intervention | [What happens if approval expires?](docs/agent-lifecycle/scenario_simulator/simulate.py) |
+| [Temporal](https://github.com/temporalio/temporal) | Durable workflows and retries after failure | [Is this the same request or a new one?](research/unified-core-contract-model.mjs) |
+| [Argo CD](https://github.com/argoproj/argo-cd) | Declarative software delivery to Kubernetes | [Which evidence concerns software deployment?](docs/EVIDENCE_MAP.md#o-004) |
+
+**A checkpoint and a receipt answer different questions.** A workflow may resume at the correct step while an external effect is still unknown. The next check is whether the original operation has a matching receipt. The local example lets you inspect both sides of that boundary.
+
+[Compare approval, retries and provenance](docs/atlas-v2/comparison.md) · [Compare the eight READMEs](docs/editorial/repository_comparison.md)
+
+<a id="b18"></a>
+
+## Experiment
+
+**Can a system keep believing something after its only source disappears?** Suppose A supports B and B supports A. Remove the only external reason to believe A. Starting from the previous result can keep both alive. Recomputing from the remaining sources drops both.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/cycle-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/atlas-v2/cycle.svg">
+  <img src="docs/atlas-v2/cycle.svg" width="100%" alt="After the source disappears, the previous result can keep A and B alive in a cycle.">
+</picture>
+
+We enumerated 4096 directed graphs on four vertices without self-loops. After 131072 single-source removals, the deliberately weakened restart retained unsupported conclusions in **17668 cases**. Fresh computation agreed with independent graph traversal in all 196608 checks, including 65536 initial cases.
+
+Two other models expose different ways to trust the wrong state.
+
+| Design question | Weakened rule | What changed |
+|---|---|---|
+| Can two operators both leave their shift? | Checking only the record being changed leaves the shift empty in **2 of 6** schedules. | Atomic validation of both records prevents both violations. |
+| Was the record usable at the cutoff? | Arrival time alone admits data too early in **10 of 40** cases. | Checking the commit time too matches the reference in all 40. |
+
+These counts describe separate finite domains. They do not estimate failure rates in deployed systems.
+
+Suppose a supplier is marked reliable because a plan assumes an on-time delivery. If that assumption came from the reliability label, neither record independently supports the other. The graph experiment isolates this pattern with four vertices.
+
+```sh
+node research/unified-core-epistemic-model.mjs
+python3 scripts/recount_atlas.py
+```
+
+[Model source](research/unified-core-epistemic-model.mjs) · [Independent recount](research/formal-audit/README.md) · [All model results](docs/RESEARCH_RESULTS.md) · [Replication protocol](docs/atlas-v2/review.md)
+
+## All 17 experiments, with code and outputs
+
+The left link opens the executable model. The number opens its recorded JSON output. Read the middle column before interpreting a fraction. Depending on the row, it counts schedules, weakened rules, pairs or transitions. There is no shared denominator.
+
+### Evidence and time
+
+| Question and code | What was counted | Output |
+| --- | --- | --- |
+| [Can a conclusion outlive its only source?](research/unified-core-epistemic-model.mjs) | Unsupported after retraction | [17,668 / 131,072](research/formal-audit/runs/epistemic.stdout.json) |
+| [When does a record become usable?](research/unified-core-normalization-model.mjs) | Premature inclusion by arrival time | [10 / 40](research/formal-audit/runs/normalization.stdout.json) |
+| [Is the available data a consistent snapshot?](research/unified-core-geometry-model.mjs) | Naive cuts that fail | [516 / 1,024](research/formal-audit/runs/geometry.stdout.json) |
+| [Can a simulated event become a fact by mistake?](research/unified-core-composition-model.mjs) | Weakened systems with a witness | [3 / 3](research/formal-audit/runs/composition.stdout.json) |
+| [Can different test examples share a source?](research/unified-core-evolution-model.mjs) | Splits with shared roots | [386 / 602](research/formal-audit/runs/evolution.stdout.json) |
+
+### Planning and constraints
+
+| Question and code | What was counted | Output |
+| --- | --- | --- |
+| [Can a second question change the value of the first?](research/unified-core-intelligence-model.mjs) | Cases where a greedy choice lost | [432 / 32,928](research/formal-audit/runs/intelligence.stdout.json) |
+| [What changes when tasks share inputs?](research/unified-core-optimization-model.mjs) | Joint selection wins | [38,961 / 296,352](research/formal-audit/runs/optimization.stdout.json) |
+| [Does a timeout release a reservation?](research/unified-core-resource-model.mjs) | Bad transitions with early release | [200 / 332](research/formal-audit/runs/resource.stdout.json) |
+
+### Execution and recovery
+
+| Question and code | What was counted | Output |
+| --- | --- | --- |
+| [Can two valid decisions leave nobody on duty?](research/unified-core-readset-model.mjs) | Violations with local checks | [2 / 6](research/formal-audit/runs/readset.stdout.json) |
+| [Can a blind retry duplicate work?](research/unified-core-bounded-model.mjs) | Weakened variants with a witness | [3 / 3](research/formal-audit/runs/bounded.stdout.json) |
+| [Is the same key always the same request?](research/unified-core-contract-model.mjs) | Mismatches when scope is omitted | [672 / 4,096](research/formal-audit/runs/contract.stdout.json) |
+| [When must the caller hear about uncertainty?](research/unified-core-liveness-model.mjs) | Traces failing without a deadline | [1,600 / 3,125](research/formal-audit/runs/liveness.stdout.json) |
+| [Can a committed update lose its event?](research/unified-core-physical-model.mjs) | Gaps in the split-commit variant | [67 / 275](research/formal-audit/runs/physical.stdout.json) |
+
+### Access and combined rules
+
+| Question and code | What was counted | Output |
+| --- | --- | --- |
+| [Can a delegated permission outlive its parent?](research/unified-core-authority-model.mjs) | Failing traces with child check alone | [154 / 32,768](research/formal-audit/runs/authority.stdout.json) |
+| [Can metadata distinguish two hidden states?](research/unified-core-privacy-model.mjs) | Distinguishable pairs with metadata | [3,706 / 14,043](research/formal-audit/runs/privacy.stdout.json) |
+| [Does one check make another redundant?](research/unified-core-independence-model.mjs) | Groups with an isolated violation | [7 / 7](research/formal-audit/runs/independence.stdout.json) |
+| [What breaks when checks interact?](research/unified-core-joint-model.mjs) | Variants with a failing trace | [10 / 10](research/formal-audit/runs/joint.stdout.json) |
+
+**[Open the assumptions and interpretation for each experiment](docs/atlas-v2/gallery.md)**
 
 <a id="b02"></a>
 
@@ -320,6 +407,14 @@ The hypotheses cover the period through 2026-08-23. The later document review on
 
 [Research protocol](methodology/PROTOCOL.md) · [Provenance and dates](reconstruction/provenance/README.md)
 
+<a id="b15"></a>
+
+### What is established
+
+The five reviewed descriptions cover ontology integration (O-001), index coordination (O-002), configured agents (O-003), software delivery plans (O-004) and ontology peering (O-005).
+
+[Reviewed sources](docs/EVIDENCE_MAP.md#public-observations) · [Source index](evidence/source-index.json) · [Observation status](evidence/observations.json)
+
 <a id="b16"></a>
 
 ### Where the evidence ends
@@ -327,6 +422,14 @@ The hypotheses cover the period through 2026-08-23. The later document review on
 **Do all readers see a replacement index at the same instant?** Source S-103 describes indexing coordination (O-002). Both an atomic switch and a phased rollout could explain the public description. To distinguish them, we need a guarantee about which version each reader sees during a switch or a failure. Claim C-009 remains a hypothesis.
 
 [Read O-002](docs/EVIDENCE_MAP.md#o-002) · [Test C-009](reconstruction/falsification/hypothesis_cards/C-009.md)
+
+<a id="b17"></a>
+
+### What remains unknown
+
+The 24 registered claims comprise 22 hypotheses and 2 entries marked UNKNOWN. A separate list tracks 12 open questions, including crash recovery and private agent memory.
+
+[Claim register](reconstruction/CLAIMS.json) · [Open questions](reconstruction/UNKNOWNS.md)
 
 <a id="b14"></a>
 <a id="ewtar-an-evidence-aware-reconstruction-method"></a>
@@ -339,36 +442,39 @@ In the exploratory Marquez control, ordinary reading and EWTAR gave identical an
 
 [Method](methodology/EWTAR_SPEC.md) · [Marquez control](methodology/benchmark-control/benchmark_report.md)
 
-<details>
-<summary>Reviewed observations and open questions</summary>
+## How to review the study
 
-<a id="b15"></a>
+1. **Check a claim.** Open [C-009](reconstruction/falsification/hypothesis_cards/C-009.md), read [O-002](docs/EVIDENCE_MAP.md#o-002) and look for a guarantee about what a reader sees during a failure.
+2. **Check a result.** Compare the [graph model](research/unified-core-epistemic-model.mjs) with the [separate Python calculation](scripts/recount_atlas.py). Check the denominator as well as the count.
+3. **Check the scope.** The [executable subset](docs/agent-lifecycle/executable_subset.json) describes what runs locally. The [V0 profile](architecture/implementation/v0-profile.md) describes proposed work. No production service or live integration is included.
 
-### What is established
+The model suite uses Node.js alone. For the full audit, use a clean checkout and a new log path outside the repository. Tested with Python 3.12.16, Node.js 24.24.0 and jsonschema 4.26.0.
 
-The five reviewed descriptions cover ontology integration (O-001), index coordination (O-002), configured agents (O-003), software delivery plans (O-004) and ontology peering (O-005).
+```sh
+node research/unified-core-run-suite.mjs
+python3 -m venv ../palpatine-env
+../palpatine-env/bin/python -m pip install -r methodology/validator_tests/requirements.txt
+../palpatine-env/bin/python scripts/validate_all.py --log ../palpatine-check.json
+```
 
-[Reviewed sources](docs/EVIDENCE_MAP.md#public-observations) · [Source index](evidence/source-index.json) · [Observation status](evidence/observations.json)
+[Setup including Windows](docs/repo-engineering/README.md) · [Reproduction notes](research/REPRODUCTION.md) · [Complete repository map](docs/REPOSITORY_MAP.md)
 
-<a id="b17"></a>
-
-### What remains unknown
-
-The 24 registered claims comprise 22 hypotheses and 2 entries marked UNKNOWN. A separate list tracks 12 open questions, including crash recovery and private agent memory.
-
-[Claim register](reconstruction/CLAIMS.json) · [Open questions](reconstruction/UNKNOWNS.md)
-
-<a href="docs/editorial/figures/evidence.svg"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/evidence-dark.svg">
-  <img src="docs/editorial/figures/evidence.svg" width="100%" alt="Public evidence and independent models answer different questions.">
-</picture></a>
-
-</details>
+[Compare approaches](docs/atlas-v2/comparison.md) · [Manuscript](docs/monograph/README.md) · [Scientific atlas](docs/visual-atlas/README.md)
 
 <details>
-<summary>Earlier maintenance example</summary>
+<summary>Additional figures and earlier examples</summary>
 
-[Light](docs/plates/map.svg) · [Dark](docs/plates/map-dark.svg)
+Maintenance example · [Light](docs/plates/map.svg) · [Dark](docs/plates/map-dark.svg)
+
+Retraction graph · [Light](docs/plates/retraction.svg) · [Dark](docs/plates/retraction-dark.svg)
+
+[Capability map](docs/editorial/architecture/public-landscape.svg)
+
+[Interface index](docs/editorial/architecture/interface-index.svg)
+
+[Simulation trace](docs/editorial/figures/architecture.svg)
+
+[Evidence and experiments](docs/editorial/figures/evidence.svg)
 
 </details>
 

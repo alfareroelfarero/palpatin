@@ -288,8 +288,8 @@
   "blocks": [
     {
       "id": "B01",
-      "heading_en": "How Foundry, AIP and Apollo fit together",
-      "heading_ru": "Как связаны Foundry, AIP и Apollo",
+      "heading_en": "PALPATINE",
+      "heading_ru": "PALPATINE",
       "metric_ids": {
         "components": 1,
         "interfaces": 1,
@@ -337,8 +337,8 @@
     },
     {
       "id": "B03",
-      "heading_en": "How to read the map",
-      "heading_ru": "Как читать карту",
+      "heading_en": "How Foundry, AIP and Apollo fit together",
+      "heading_ru": "Как связаны Foundry, AIP и Apollo",
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {
         "I08": 1,

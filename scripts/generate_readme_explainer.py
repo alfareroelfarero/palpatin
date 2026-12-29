@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Deterministic, local README plates from canonical scenario and registry data.
-Default check is read-only. --write explicitly refreshes the 16 directly used SVGs."""
+Default check is read-only. --write explicitly refreshes 16 explanatory SVGs."""
 from pathlib import Path
 import argparse, html, json, xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
@@ -14,10 +14,10 @@ class SVG:
  def __init__(self, h, dark, title,desc):
   self.h=h
   self.bg,self.fg,self.muted,self.rule,self.panel,self.blue,self.amber,self.green=(
-   ('#0C121A','#F3F6FB','#ACBCCC','#394857','#14202C','#77BEFF','#FFBF70','#71DDBF') if dark else
-   ('#F8FAFC','#101E30','#465B71','#B8C6D3','#FFFFFF','#075EAF','#9D4B0D','#00735C'))
+   ('#0D1117','#F0F6FC','#B1BAC4','#3D444D','#151B23','#79C0FF','#FFB757','#56D364') if dark else
+   ('#ffffff','#1F2328','#59636E','#D1D9E0','#F6F8FA','#0969DA','#953800','#116329'))
   self.a=[f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{h}" viewBox="0 0 1200 {h}" role="img" aria-labelledby="title description"><title id="title">{esc(title)}</title><desc id="description">{esc(desc)}</desc>']
-  self.rect(1,1,1198,h-2,self.bg,self.rule,16)
+  self.rect(1,1,1198,h-2,self.bg,self.rule,8)
  def rect(self,x,y,w,h,fill=None,stroke=None,r=8): self.a.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{fill or self.panel}" stroke="{stroke or self.rule}"/>')
  def text(self,x,y,s,size=25,fill=None,bold=400,anchor='start'):
   self.a.append(f'<text x="{x}" y="{y}" font-family="Arial, Liberation Sans, sans-serif" font-size="{size}" fill="{fill or self.fg}" font-weight="{bold}" text-anchor="{anchor}">{esc(s)}</text>')
@@ -64,7 +64,7 @@ if 'demand_per_hour' not in fixture: fixture['demand_per_hour']=fixture['demand_
 def chart(ru,dark):
  tr=lambda en,rus:rus if ru else en
  s=SVG(656,dark,'CARTON-DEMO / '+tr('Stock comparison','Сравнение запасов'),tr('WAIT reaches 0 at hour 72 and leaves 240 unmet by hour 96. SPLIT leaves 480 at hour 72, 720 after hour 96 and no unmet demand.','Ожидание обнуляет остаток к часу 72 и оставляет дефицит 240 к часу 96. Разделение оставляет 480 к часу 72, 720 после часа 96 и нулевой дефицит.'))
- s.head('02 / CARTON-DEMO',tr('One decision, two modeled outcomes','Одно решение, два условных исхода'),tr('Stock (sheets), synthetic arithmetic. Before/after receipts are shown separately.','Запас (листы), условный расчёт. Поступления показаны вертикальными скачками.'))
+ s.head('PALPATINE    /    CARTON-DEMO',tr('One decision, two modeled outcomes','Одно решение, два условных исхода'),tr('Stock (sheets), synthetic arithmetic. Before/after receipts are shown separately.','Запас (листы), условный расчёт. Поступления показаны вертикальными скачками.'))
  xx=lambda h:86+8.8*h;yy=lambda q:467-0.27*q
  for q in (0,240,480,720,960):
   y=yy(q);s.path(f'M86 {y}H931',s.rule,1,'4 7');s.text(72,y+7,q,20,s.muted,anchor='end')
@@ -81,8 +81,8 @@ def chart(ru,dark):
   assert rows[-1][3]==(240 if key=='WAIT' else 0)
  s.text(86,176,tr('WAIT — delayed receipt','ОЖИДАНИЕ — задержка'),22,s.amber,700)
  s.text(538,176,tr('SPLIT — two assumed receipts','РАЗДЕЛЕНИЕ — два поступления'),22,s.blue,700)
- s.box(42,535,540,95,tr('WAIT · h96','ОЖИДАНИЕ · 96 ч'),tr('240 unmet','240 не покрыто'),[],s.amber)
- s.box(618,535,540,95,tr('SPLIT · h96','РАЗДЕЛЕНИЕ · 96 ч'),tr('0 unmet','0 не покрыто'),[],s.blue)
+ s.box(42,535,540,95,tr('WAIT · h96','ОЖИДАНИЕ · 96 ч'),tr('240 unmet','Дефицит 240 листов'),[],s.amber)
+ s.box(618,535,540,95,tr('SPLIT · h96','РАЗДЕЛЕНИЕ · 96 ч'),tr('0 unmet','Спрос покрыт полностью'),[],s.blue)
  return s.finish()
 def evidence(ru,dark):
  tr=lambda en,rus:rus if ru else en

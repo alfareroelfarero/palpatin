@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-labelledby="title description"><title id="title">One proposal, three outcomes</title><desc id="description">Recorded mock calls and status checks for three fault injections.</desc>
-<rect x="1" y="1" width="1198" height="508" rx="16" fill="#F8FAFC" stroke="#B8C6D3"/>
-<text x="40" y="47" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#075EAF" font-weight="700" text-anchor="start">CARTON-DEMO    /    SIMULATOR</text>
-<text x="40" y="103" font-family="Arial, Liberation Sans, sans-serif" font-size="43" fill="#101E30" font-weight="700" text-anchor="start">One proposal, three outcomes</text>
-<text x="40" y="166" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#465B71" font-weight="700" text-anchor="start">Event</text>
-<text x="497" y="166" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#465B71" font-weight="700" text-anchor="middle">Calls</text>
-<text x="663" y="166" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#465B71" font-weight="700" text-anchor="middle">Lookups</text>
-<text x="806" y="166" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#465B71" font-weight="700" text-anchor="start">Caller sees</text>
-<path d="M40 189H1160" fill="none" stroke="#B8C6D3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="40" y="243" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Review denied</text>
-<text x="497" y="244" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#101E30" font-weight="700" text-anchor="middle">0</text>
-<text x="663" y="244" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#101E30" font-weight="700" text-anchor="middle">0</text>
-<text x="806" y="243" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#465B71" font-weight="700" text-anchor="start">DENIED</text>
-<path d="M40 275H1160" fill="none" stroke="#B8C6D3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="40" y="329" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Receipt lost</text>
-<text x="497" y="330" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#101E30" font-weight="700" text-anchor="middle">1</text>
-<text x="663" y="330" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#101E30" font-weight="700" text-anchor="middle">1</text>
-<text x="806" y="329" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#00735C" font-weight="700" text-anchor="start">COMPLETED</text>
-<path d="M40 361H1160" fill="none" stroke="#B8C6D3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="40" y="415" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="start">Stopped after commit</text>
-<text x="497" y="416" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#101E30" font-weight="700" text-anchor="middle">1</text>
-<text x="663" y="416" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#101E30" font-weight="700" text-anchor="middle">0</text>
-<text x="806" y="415" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#9D4B0D" font-weight="700" text-anchor="start">UNKNOWN_RECEIPT</text>
-<path d="M40 447H1160" fill="none" stroke="#B8C6D3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="40" y="485" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#465B71" font-weight="400" text-anchor="start">Calls apply the proposed change locally. Lookups only read its status.</text>
+<rect x="1" y="1" width="1198" height="508" rx="8" fill="#ffffff" stroke="#D1D9E0"/>
+<text x="40" y="47" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#0969DA" font-weight="700" text-anchor="start">CARTON-DEMO    /    SIMULATOR</text>
+<text x="40" y="103" font-family="Arial, Liberation Sans, sans-serif" font-size="43" fill="#1F2328" font-weight="700" text-anchor="start">One proposal, three outcomes</text>
+<text x="40" y="166" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#59636E" font-weight="700" text-anchor="start">Event</text>
+<text x="497" y="166" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#59636E" font-weight="700" text-anchor="middle">Calls</text>
+<text x="663" y="166" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#59636E" font-weight="700" text-anchor="middle">Lookups</text>
+<text x="806" y="166" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#59636E" font-weight="700" text-anchor="start">Caller sees</text>
+<path d="M40 189H1160" fill="none" stroke="#D1D9E0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="243" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#1F2328" font-weight="700" text-anchor="start">Review denied</text>
+<text x="497" y="244" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#1F2328" font-weight="700" text-anchor="middle">0</text>
+<text x="663" y="244" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#1F2328" font-weight="700" text-anchor="middle">0</text>
+<text x="806" y="243" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#59636E" font-weight="700" text-anchor="start">DENIED</text>
+<path d="M40 275H1160" fill="none" stroke="#D1D9E0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="329" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#1F2328" font-weight="700" text-anchor="start">Receipt lost</text>
+<text x="497" y="330" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#1F2328" font-weight="700" text-anchor="middle">1</text>
+<text x="663" y="330" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#1F2328" font-weight="700" text-anchor="middle">1</text>
+<text x="806" y="329" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#116329" font-weight="700" text-anchor="start">COMPLETED</text>
+<path d="M40 361H1160" fill="none" stroke="#D1D9E0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="415" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#1F2328" font-weight="700" text-anchor="start">Stopped after commit</text>
+<text x="497" y="416" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#1F2328" font-weight="700" text-anchor="middle">1</text>
+<text x="663" y="416" font-family="Arial, Liberation Sans, sans-serif" font-size="35" fill="#1F2328" font-weight="700" text-anchor="middle">0</text>
+<text x="806" y="415" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#953800" font-weight="700" text-anchor="start">UNKNOWN_RECEIPT</text>
+<path d="M40 447H1160" fill="none" stroke="#D1D9E0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="485" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#59636E" font-weight="400" text-anchor="start">Calls apply the proposed change locally. Lookups only read its status.</text>
 </svg>

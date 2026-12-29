@@ -90,7 +90,7 @@ def landscape(ru,dark):
 def public_flow(ru,dark):
  t=lambda e,r:r if ru else e
  s=SVG(880,dark,t('Selected functional connections','Выбранные функциональные связи'),t('A possible logical composition of public contracts with exact relation IDs and statuses. Not an observed runtime sequence.','Возможная логическая композиция публичных контрактов с точными ID и статусами связей. Не наблюдённая трасса.'))
- s.head('01 / '+t('PUBLIC RECONSTRUCTION','ПУБЛИЧНАЯ РЕКОНСТРУКЦИЯ'),t('How data can become an action','Как данные могут стать действием'),t('Selected relations from the 36-interface catalogue; no universal execution sequence.','Выборка из 36 связей; универсальная последовательность исполнения не доказана.'))
+ s.head('PALPATINE    /    '+t('PUBLIC RECONSTRUCTION','ПУБЛИЧНАЯ РЕКОНСТРУКЦИЯ'),t('How data can become an action','Как данные могут стать действием'),t('Selected relations from the 36-interface catalogue; no universal execution sequence.','Выборка из 36 связей; один из возможных путей данных.'))
  status_line(s,ru)
  positions={'V01':(42,205),'V02':(330,205),'V03':(618,205),'V05':(906,205),'V22':(906,395),'V06':(618,395),'V10':(330,395),'V12':(42,395),'V07':(42,585)}
  names={'V01':('Connectors','Подключения'),'V02':('Dataset','Набор данных'),'V03':('Pipeline','Конвейер'),'V05':('Index','Индекс'),'V22':('Object backend','Backend'),'V06':('Object query','Запрос'),'V10':('AIP assistant','Ассистент AIP'),'V12':('Tools','Инструменты'),'V07':('Object action','Действие')}
@@ -118,7 +118,7 @@ def public_flow(ru,dark):
 def own_design(ru,dark):
  t=lambda e,r:r if ru else e
  s=SVG(1160,dark,t('PALPATINE reference architecture','Собственная архитектура PALPATINE'),t('Our five logical blocks, separate external model and cross-cutting assurance. Specification only, not a deployed system.','Пять собственных логических блоков, отдельная внешняя модель и сквозной контроль. Спецификация, не развёрнутая система.'))
- s.head('04 / OWN DESIGN',t('Our independent architecture','Наша собственная архитектура'),t('Five logical blocks · 14 design planes · specified, not implemented as a platform','5 логических блоков · 14 проектных плоскостей · не реализованная платформа'))
+ s.head('PALPATINE    /    '+t('REFERENCE DESIGN','ПРОЕКТ АРХИТЕКТУРЫ'),t('Our independent architecture','Пять блоков PALPATINE'),t('Five logical blocks · 14 design planes · specified, not implemented as a platform','Как распределены обязанности в проекте системы'))
  # External interaction and model call; explicit trust boundary.
  # External participants and boundaries (software design, not vendor systems).
  for x,title,sub,col in [(42,t('Users & systems','Пользователи'),t('Scoped request','Запрос по цели'),s.blue),(327,t('Sources','Источники'),t('Data and evidence','Данные и свидетельства'),s.blue),(612,t('External model','Внешняя модель'),t('No write authority','Нет прав записи'),s.amber),(897,t('Tools / compute','Инструменты'),t('Scoped I/O','Разрешённый вызов'),s.muted)]:
@@ -135,16 +135,16 @@ def own_design(ru,dark):
  s.arrow(457,252,457,298,s.blue)
  s.arrow(715,298,715,252,s.amber);s.arrow(766,252,766,298,s.amber);s.text(615,282,t('Context','Контекст'),17,s.amber);s.text(780,282,t('Candidate','Кандидат'),17,s.amber)
  s.arrow(1008,298,1008,252,s.muted);s.arrow(1045,252,1045,298,s.muted)
- s.path('M1027 632V655H457V632',s.green,3,'7 5');s.text(742,688,t('Verified outcome may inform knowledge; UNKNOWN stops admission','Проверенный исход может уточнить знание; UNKNOWN блокирует допуск'),20,s.green,700,'middle')
+ s.path('M1027 632V655H457V632',s.green,3,'7 5');s.text(742,688,t('Verified outcome may inform knowledge; UNKNOWN stops admission','В память попадает только проверенный результат'),20,s.green,700,'middle')
  s.rect(42,715,1116,168,s.panel,s.rule,10)
  s.text(62,750,'05 / SPEC  ·  '+t('CONTROL & ASSURANCE','КОНТРОЛЬ И ПРОВЕРКА'),23,s.amber,700)
  for j,v in enumerate([t('IAM / policy / privacy','IAM / политики / приватность'),t('Budget / resource control','Бюджет / ресурсы'),t('Audit / evaluation / recovery','Аудит / оценка / восстановление'),t('Deployment / federation','Поставка / федерация')]):
   x=62+(j%2)*555;y=790+(j//2)*48;s.text(x,y,v,24,s.fg)
  s.text(42,930,t('Authority, versions and ownership constrain each block. No model writes to canonical state.','Права, версии и владение ограничивают все блоки. У модели нет прямой записи.'),23,s.muted)
  s.rect(42,955,1116,112,s.panel,s.rule,10)
- s.text(62,988,t('Four parallel views of our state — not four databases','Четыре параллельных представления — не четыре базы'),24,s.fg,700)
+ s.text(62,988,t('Four parallel views of our state — not four databases','Четыре представления состояния системы'),24,s.fg,700)
  for j,lab in enumerate([t('Resources','Ресурсы'),t('Objects / actions','Объекты / действия'),t('Dependencies','Зависимости'),t('Execution / outcomes','Исполнение / исходы')]):s.text(62+j*272,1035,lab,22,s.blue,700)
- s.text(42,1117,t('Executable subset: finite models + fixed local mock scenario. Full architecture remains a design.','Исполняемый срез: конечные модели и локальная условная трасса. Полный проект не реализован.'),23,s.muted)
+ s.text(42,1117,t('Executable subset: finite models + fixed local mock scenario. Full architecture remains a design.','Локально работают математические модели и симулятор. Полная система описана в спецификации.'),23,s.muted)
  return s.finish()
 
 PAYLOADS = {'I01': ('Sample stock record', 'Пример записи склада'), 'I02': ('Record → dataset', 'Запись → набор данных'), 'I03': ('Transform input', 'Вход преобразования'), 'I04': ('Derived datasource', 'Производные данные'), 'I05': ('Index schema/config', 'Схема / настройка индекса'), 'I06': ('Indexed representation', 'Индексированное представление'), 'I07': ('Query representation', 'Данные для запроса'), 'I08': ('Query context', 'Контекст запроса'), 'I09': ('Session/retrieval context', 'Контекст сессии / поиска'), 'I10': ('Configured tool inputs', 'Входы инструмента'), 'I11': ('Allowed object action', 'Разрешённое действие'), 'I12': ('Edits in index view', 'Изменения в индексе'), 'I13': ('Configured stream updates', 'Обновления потока'), 'I14': ('Project compute usage', 'Вычисления проекта'), 'I15': ('Identity/group information', 'Идентичность / группы'), 'I16': ('Query authorization scope', 'Доступ к запросу'), 'I17': ('Action permission scope', 'Полномочие действия'), 'I18': ('Effect/action request', 'Запрос действия'), 'I19': ('Build checks and lineage', 'Проверки / происхождение'), 'I20': ('Retention policy', 'Политика хранения'), 'I21': ('Sample config revision', 'Пример версии конфигурации'), 'I22': ('Unidentified bridge', 'Неизвестный мост'), 'I23': ('Sample plan/report', 'Пример плана / отчёта'), 'I24': ('Mapped source data', 'Сопоставленные данные'), 'I25': ('Configured action data sync', 'Синхронизация действий'), 'I26': ('Incoming action data', 'Входящие данные действий'), 'I27': ('Local subset on reconnect', 'Подмножество при подключении'), 'I28': ('Object subscription', 'Подписка на объекты'), 'I29': ('Evaluation context', 'Контекст оценки'), 'I30': ('Sample inventory query', 'Пример результата запроса'), 'I31': ('Sample reviewed request', 'Пример согласованного запроса'), 'I32': ('Possible automation', 'Возможная автоматизация'), 'I33': ('Typed identifier', 'Типизированный ID'), 'I34': ('Configured model asset', 'Настроенный ресурс модели'), 'I35': ('Versioned release package', 'Пакет версии выпуска'), 'I36': ('Project access boundary', 'Граница доступа проекта')}

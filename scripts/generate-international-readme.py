@@ -2,7 +2,9 @@
 """Read-only check or isolated projection of 20 semantic blocks and shared metrics.
 No network, no vendor implementation claims, no release lock or canonical data mutation."""
 from pathlib import Path
-import argparse,collections,html,json,re,hashlib
+import argparse,collections,html,json,re,hashlib,sys
+sys.dont_write_bytecode=True
+from readme_chapters import chapters
 ROOT=Path(__file__).resolve().parents[1]
 def load(root,p):return json.loads((root/p).read_text(encoding='utf-8'))
 def need(x,msg):
@@ -50,10 +52,6 @@ def subst(text,m):
   k=ma[1];need(k in m,'unknown metric '+k);return str(m[k]['value'])
  out=PAT.sub(f,text);need('{{' not in out and '}}' not in out,'unresolved metric');return out
 def anchor(title):return re.sub(r'[^\w -]','',title.lower()).replace(' ','-')
-def pic(key,lang,alt):
- if key=='cover':
-  return f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/palpatine-banner-dark.webp">\n  <img src="docs/plates/palpatine-banner-light.webp" width="100%" alt="{html.escape(alt,quote=True)}">\n</picture>\n'
- suffix='-ru' if lang=='ru' else '';return f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="docs/plates/{key}{suffix}-dark.svg">\n  <img src="docs/plates/{key}{suffix}.svg" width="100%" alt="{html.escape(alt,quote=True)}">\n</picture>\n'
 def render(root,c):
  m=metrics(root); blocks=c['blocks'];need([x['id'] for x in blocks]==[f'B{i:02d}' for i in range(1,21)],'20 stable blocks')
  results={};parity=[]
@@ -78,12 +76,6 @@ def render(root,c):
    return ' · '.join(f'[{x[lang]}]({x["path"]})' for x in blocks[i-1]['links'])
   def fold(title,content):
    return f'<details>\n<summary>{title}</summary>\n\n{content.strip()}\n\n</details>'
-  def figure(key,en,rus):
-   folder='architecture' if key in ('public-flow','public-landscape','reference-design','interface-index') else 'figures'
-   src=f'docs/editorial/{folder}/{key}'+tr('','-ru')
-   alt=html.escape(tr(en,rus),quote=True)
-   return (f'<a href="{src}.svg"><picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{src}-dark.svg">\n'
-           f'  <img src="{src}.svg" width="100%" alt="{alt}">\n</picture></a>')
   def code(body,kind='sh'):
    return f'```{kind}\n{body}\n```'
   def val(key):
@@ -91,18 +83,6 @@ def render(root,c):
   sections=[]
   def add(item):
    sections.append(item.strip())
-  add(pic('cover',lang,tr('PALPATINE. A sculptural throne framed by radial passages.','PALPATINE. Скульптурный трон в окружении радиальных галерей.')))
-  nav=[tr('<a href="README.ru.md">Русский</a>','<a href="README.md">English</a>')]
-  localized=tr('', '.ru')
-  walk=f'docs/atlas-v2/walk{localized}.md'
-  gallery=f'docs/atlas-v2/gallery{localized}.md'
-  guide=f'docs/atlas-v2/relations{localized}.md'
-  nav.append(f'<a href="{guide}">'+tr('36 relationships','36 связей')+'</a>')
-  nav.append(f'<a href="{walk}">'+tr('Explore decisions','Пройти путь решения')+'</a>')
-  nav.append(f'<a href="{gallery}">'+tr('17 models','17 моделей')+'</a>')
-  for i,label in [(18,tr('Findings','Результаты')),(19,tr('Run demo','Запуск')),(2,tr('Evidence','Источники'))]:
-   nav.append(f'<a href="#{anchor(blocks[i-1][heading])}">{label}</a>')
-  add('<p align="center">\n  '+' · '.join(nav)+'\n</p>')
   def section(i,level=2):
    row=blocks[i-1]
    ids=[row['id'].lower()]
@@ -110,49 +90,53 @@ def render(root,c):
     ids.append(row['alias_'+lang])
    if 'previous_'+lang in row:
     ids.append(row['previous_'+lang])
+   if i==3:
+    ids.append(tr('how-to-read-the-map','как-читать-карту'))
+   if i==1 and not ru:
+    ids.append('inside-palantirs-public-architecture')
    anchors='\n'.join(f'<a id="{a}"></a>' for a in ids)
    return f'{anchors}\n\n{"#"*level} {row[heading]}\n\n'+subst(row[lang],m).strip()
   def linked(i,level=2):
    return section(i,level)+'\n\n'+links(i)
 
+  book=chapters(ru)
+  def plate(src,alt,dark=None):
+   dark=dark or src.replace('.svg','-dark.svg')
+   return (f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{dark}">\n'
+           f'  <source media="(prefers-color-scheme: light)" srcset="{src}">\n'
+           f'  <img src="{src}" width="100%" alt="{html.escape(alt,quote=True)}">\n</picture>')
+  def show(key,en,rus):
+   folder='atlas-v2' if key in ('interfaces','decision-map','cycle') else (
+          'editorial/architecture' if key in ('public-flow','reference-design') else 'editorial/figures')
+   return plate(f'docs/{folder}/{key}'+tr('','-ru')+'.svg',tr(en,rus))
+  add(plate('docs/plates/palpatine-banner-light.webp',
+            tr('PALPATINE. A sculptural throne in a radial gallery.','PALPATINE. Скульптурный трон в окружении радиальных галерей.'),
+            'docs/plates/palpatine-banner-dark.webp'))
+  localized=tr('', '.ru')
+  walk=f'docs/atlas-v2/walk{localized}.md'
+  gallery=f'docs/atlas-v2/gallery{localized}.md'
+  guide=f'docs/atlas-v2/relations{localized}.md'
+  nav=[tr('**[Русский](README.ru.md)**','**[English](README.md)**')]
+  for target,label in [
+    (blocks[18][heading],tr('Run','Запуск')),
+    (blocks[2][heading],tr('Palantir map','Карта Palantir')),
+    (blocks[4][heading],tr('Design','Архитектура')),
+    (book['related'].splitlines()[0][3:],tr('Related projects','Аналоги')),
+    (book['models'].splitlines()[0][3:],tr('17 models','17 моделей')),
+    (blocks[1][heading],tr('Evidence','Источники'))]:
+   nav.append(f'[{label}](#{anchor(target)})')
+  add(' · '.join(nav))
   add(section(1,1))
-  example='docs/atlas-v2/interfaces'+tr('','-ru')
-  alt=tr('Object query to AIP assistant is hypothetical. Configured tool use is described. Both cite O-003 and O-063.',
-         'Передача данных ассистенту AIP — гипотеза. Вызов инструмента описан. Обе связи ссылаются на O-003 и O-063.')
-  add(f'<a href="{guide}"><picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{example}-dark.svg">\n  <img src="{example}.svg" width="100%" alt="{alt}">\n</picture></a>')
-  add('**['+tr('Trace all 36 relationships to sources','Проследить все 36 связей до источников')+']('+guide+')** · '+links(1))
-  add(section(3))
-  add('[O-003](docs/EVIDENCE_MAP.md#o-003) · [O-063](docs/EVIDENCE_MAP.md#o-063) · [Apollo](docs/EVIDENCE_MAP.md#o-004)')
-  add(fold(tr('Trace a possible route from data to actions. Read the second row right to left.',
-              'От данных до действия. Второй ряд схемы читайте справа налево.'),
-           figure('public-flow','Possible public route. Apollo delivery is separate.','Возможный путь по публичным интерфейсам. Поставка через Apollo показана отдельно.')+'\n\n'+links(3)))
-  add(fold(tr('Explore all capabilities and relationships','Посмотреть все функции и связи'),figure('public-landscape','All 28 capabilities grouped by function.','Все 28 функций по группам.')+'\n\n'+figure('interface-index','The 36 relationships with identifiers, status and payload.','Все 36 связей с идентификаторами, статусом и данными.')))
-  add(section(5))
-  main_map='docs/atlas-v2/decision-map'+tr('','-ru')
-  alt=tr('Read data and object context, plan, authorize, execute, verify the receipt and evaluate before updating memory. If unresolved, stop.',
-         'Запрос, данные, онтология, контекст, план, разрешение, исполнение, проверка, оценка и память. При неизвестном результате процесс останавливается.')
-  add(f'<a href="{walk}"><picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{main_map}-dark.svg">\n  <img src="{main_map}.svg" width="100%" alt="{alt}">\n</picture></a>')
-  add('['+tr('Explore the ten stages and choose an outcome','Пройти десять этапов и выбрать исход')+']('+walk+') · '+links(1))
-  add(fold(tr('Five logical blocks and their responsibilities','Пять блоков и границы ответственности'),figure('reference-design','Control spans interface, knowledge, intelligence and execution. Only verified outcomes feed back into knowledge.','Контроль охватывает интерфейс, знания, интеллект и исполнение. Для обратной связи требуется проверка результата.')))
-  add(links(5))
-  add(fold(tr('Seven design decisions, from memory to permissions','Семь аспектов архитектуры от памяти до полномочий'),'\n\n'.join(linked(i,3) for i in range(7,14))))
-  experiment=section(18)
-  parts=experiment.split('\n\n',3)
-  add('\n\n'.join(parts[:3]))
-  cycle='docs/atlas-v2/cycle'+tr('','-ru')
-  alt=tr('After the source of A is withdrawn, A and B support each other only when the previous result is reused.', 'После удаления источника A утверждения A и B удерживают друг друга только при старте с прежнего результата.')
-  add(f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{cycle}-dark.svg">\n  <img src="{cycle}.svg" width="100%" alt="{alt}">\n</picture>')
-  add(parts[3])
-  add('**['+tr('Explore all 17 experiments','Все 17 экспериментов с кодом и результатами')+']('+gallery+')**')
-  add(tr('Reproduce the graph example with Node.js or check all three results with the alternate Python implementation.','Воспроизведите пример с графом на Node.js или перепроверьте все три результата отдельной реализацией на Python.'))
-  add(code('node research/unified-core-epistemic-model.mjs\npython3 scripts/recount_atlas.py'))
-  add(links(18))
-  add(fold(tr('Inspect the graph and reproduce all checks','Посмотреть граф и повторить все проверки'),
-   pic('retraction',lang,tr('Finite experiment on circular support after removing a seed.','Эксперимент с циклической поддержкой после удаления основания.'))+'\n'+tr(
-    'Tested with Python 3.12.16 and Node.js 24.24.0. The suite uses Node alone. The full audit also needs jsonschema 4.26.0. In a virtual environment, choose a new log path outside the repository for each run.',
-    'Проверено на Python 3.12.16 и Node.js 24.24.0. Для моделей достаточно Node.js. Полная проверка также требует jsonschema 4.26.0. Используйте виртуальное окружение и каждый раз выбирайте новое имя журнала вне репозитория.')+'\n\n'+
-    code('node research/unified-core-run-suite.mjs\npython3 -m pip install -r methodology/validator_tests/requirements.txt\npython3 scripts/validate_all.py --log ../palpatine-check.json')+
-    '\n\n'+tr('[Verification guide](docs/repo-engineering/README.md) · [Reproduction notes](research/REPRODUCTION.md)','[Проверка репозитория](docs/repo-engineering/README.md) · [Воспроизведение моделей](research/REPRODUCTION.md)')))
+  add(tr("""| Question | What you can verify here |
+|---|---|
+| Why might a full warehouse be a warning? | [Compare two delivery plans](#reproduce). The plan with more stock at the end left 240 sheets of demand unmet. |
+| Can a tool act without the agent knowing? | [Compare two failure cases](#what-the-tool-did-and-what-the-caller-knows). Both changed the order once. Only one recovered a receipt. |
+| Can a conclusion outlive its source? | [Remove a source](#experiment). Two claims can keep each other alive when the system reuses an old answer. |""",
+  """| Вопрос | Что можно проверить |
+|---|---|
+| Почему полный склад может быть плохим признаком? | [Сравните два графика](#воспроизведение). Вариант с большим остатком оставил дефицит в 240 листов. |
+| Может ли инструмент сработать так, что агент об этом не узнает? | [Сопоставьте два сбоя](#что-сделал-инструмент-и-что-об-этом-знает-агент). В обоих случаях заказ изменился один раз. Только в одном удалось получить подтверждение. |
+| Может ли вывод пережить исчезновение источника? | [Уберите источник](#эксперимент). При повторном использовании старого ответа два утверждения могут поддерживать друг друга. |"""))
   add(section(19))
   add(code('git clone https://github.com/alfareroelfarero/palpatin.git\ncd palpatin\npython3 scripts/quickstart.py'+tr('',' --lang ru')))
   label=tr('unmet','дефицит')
@@ -162,24 +146,82 @@ def render(root,c):
          'В двух строках показаны остатки на 72-м и 96-м часах и накопленный дефицит.'))
   add(links(19))
   add(section(4,3))
-  add(fold(tr('Compare inventory over time','Сравнить запас по часам'),figure('decision','WAIT runs out at hour 72. SPLIT has 480 sheets left at that point.','На 72-м часу у WAIT пустой склад, а у SPLIT остаётся 480 листов.')+'\n\n'+links(4)))
+  add(show('decision','The wait plan runs dry at hour 72. The split plan still has 480 sheets.','На 72-м часу в варианте WAIT картон закончился. В варианте SPLIT осталось 480 листов.'))
+  add(links(4))
+  add(book['lab'])
   lead,steps=section(6,3).split('\n\n|',1)
   add(lead)
-  add(figure('receipts','Review denied, zero calls. Lost receipt, one call and one lookup. Interrupted after commit, one call and no confirmed outcome.',
-             'Отказ до вызова. При потере подтверждения один вызов и одна проверка статуса. При остановке после записи один вызов и неизвестный результат.'))
-  fault_commands=code('python3 scripts/quickstart.py --json\n'+'\n'.join('python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault '+f for f in ('deny_review','lost_receipt','abort_after_commit')))
-  add(fold(tr('Replay the normal run and three failure cases','Повторить штатный запуск и три сбоя'),fault_commands+'\n\n'+tr(
-   'Compare `state`, `mock_tool_attempts` and `reconcile_probes`. With `lost_receipt` the run ends in `COMPLETED` after one lookup. With `abort_after_commit` the mock records one effect, but the caller sees `UNKNOWN_RECEIPT` and `local_knowledge` stays empty.',
-   'Сравните `state`, `mock_tool_attempts` и `reconcile_probes`. В случае `lost_receipt` одна проверка возвращает подтверждение, итог — `COMPLETED`. В случае `abort_after_commit` инструмент уже выполнил действие, но вызывающая сторона видит `UNKNOWN_RECEIPT`, а список `local_knowledge` остаётся пустым.')))
-  add(fold(tr(f"Follow all {val('trace_steps')} steps of the normal run",f"Разобрать все {val('trace_steps')} шагов штатного сценария"),'|'+steps+'\n\n'+figure('architecture','The normal simulated path from request to verified local result.','Штатный путь симуляции от запроса до проверки результата.')+'\n\n'+links(6)))
-
+  add(show('receipts','Denial stops dispatch. A lost reply prompts a lookup. An interruption can leave the outcome unknown.',
+           'Отказ блокирует отправку. При потере ответа агент сверяет статус. При остановке результат может остаться неизвестным.'))
+  add(code('python3 scripts/quickstart.py --json\n'+'\n'.join('python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault '+f for f in ('deny_review','lost_receipt','abort_after_commit'))))
+  add(tr('Compare the JSON fields for tool calls, effects, status checks and memory. The simulator can count effects even when the caller cannot see the receipt.',
+         'Сопоставьте в JSON число вызовов, изменений, сверок и записей в памяти. Симулятор считает изменения даже тогда, когда агент не видит подтверждения.'))
+  add(book['cases'])
+  add('### '+tr('The 18 transitions in a normal run','18 переходов штатного сценария'))
+  add('|'+steps)
+  add(links(6))
+  before,after=section(3).split('\n\n### ',1)
+  add(before)
+  add(tr('Read the first row from left to right, then follow the arrows back along the second row. D marks a description, H a hypothesis, I an illustration and U an unresolved link.',
+         'Читайте первый ряд слева направо, затем следуйте по стрелкам второго ряда справа налево. D означает описание, H — гипотезу, I — иллюстрацию, U — неизвестную связь.'))
+  add(show('public-flow','One possible path from records through queries to actions. Software delivery is separate.',
+           'Возможный путь от записей через запросы к объектам до действий. Поставка ПО показана отдельно.'))
+  add(links(3))
+  title,rest=after.split('\n\n',1)
+  add('### '+title)
+  add(show('interfaces','An object query feeding the assistant is hypothetical. Tool configuration is described.',
+           'Передача данных от запроса ассистенту предполагается. Настройка инструмента описана.'))
+  add(rest)
+  add('**['+tr('Trace all 36 relationships to sources','Проследить все 36 связей до источников')+']('+guide+')** · [O-003](docs/EVIDENCE_MAP.md#o-003) · [O-063](docs/EVIDENCE_MAP.md#o-063) · [Apollo](docs/EVIDENCE_MAP.md#o-004)')
+  add(book['catalog'])
+  add(section(5))
+  add(show('decision-map','Ten stages from intent to memory, including a stop when a receipt is missing.',
+           'Десять этапов от вопроса до памяти. Без подтверждения процесс останавливается.'))
+  add('**['+tr('Follow the ten stages and choose an outcome','Пройти десять этапов и выбрать исход')+']('+walk+')** · '+links(5))
+  add(tr('The ten stages explain the design. The 18 transitions above are the simulator’s event log. For example, authorization and execution span proposal review, a record of intent and a mock tool call.',
+         'Десять этапов объясняют устройство системы. Восемнадцать переходов выше показывают журнал симулятора. Например, за согласованием и исполнением стоят проверка предложения, запись намерения и вызов условного инструмента.'))
+  add(show('reference-design','Five responsibilities, shared controls and feedback after verification.',
+           'Пять блоков, общие проверки и обратная связь после сверки результата.'))
+  for i in (8,9,13,10,11,7,12):
+   add(linked(i,3))
+  add(book['related'])
+  parts=section(18).split('\n\n',3)
+  add('\n\n'.join(parts[:3]))
+  add(show('cycle','After the source disappears, the previous result can keep A and B alive in a cycle.',
+           'После исчезновения источника прошлый результат может удержать два утверждения в цикле.'))
+  add(parts[3])
+  add(tr('Suppose a supplier is marked reliable because a plan assumes an on-time delivery. If that assumption came from the reliability label, neither record independently supports the other. The graph experiment isolates this pattern with four vertices.',
+         'Представьте, что поставщика считают надёжным, потому что в плане стоит доставка вовремя. Но срок в план внесли именно из-за отметки о надёжности. У двух записей нет независимого основания. Эксперимент с четырьмя вершинами позволяет разобрать такую зависимость.'))
+  add(code('node research/unified-core-epistemic-model.mjs\npython3 scripts/recount_atlas.py'))
+  add(links(18))
+  add(book['models'])
+  add('**['+tr('Open the assumptions and interpretation for each experiment','Открыть условия и разбор каждого эксперимента')+']('+gallery+')**')
   add(linked(2))
-  add(linked(16,3))
-  add(linked(14,3))
-  add(fold(tr('Reviewed observations and open questions','Проверенные наблюдения и открытые вопросы'),'\n\n'.join(linked(i,3) for i in (15,17))+'\n\n'+figure('evidence','Public evidence and independent models answer different questions.','Публичные источники и собственные модели отвечают на разные вопросы.')))
-  # Keep the original maintenance plate accessible without mixing it into CARTON-DEMO.
+  for i in (15,16,17,14):
+   add(linked(i,3))
+  add('## '+tr('How to review the study','Как перепроверить исследование'))
+  add(tr("""1. **Check a claim.** Open [C-009](reconstruction/falsification/hypothesis_cards/C-009.md), read [O-002](docs/EVIDENCE_MAP.md#o-002) and look for a guarantee about what a reader sees during a failure.
+2. **Check a result.** Compare the [graph model](research/unified-core-epistemic-model.mjs) with the [separate Python calculation](scripts/recount_atlas.py). Check the denominator as well as the count.
+3. **Check the scope.** The [executable subset](docs/agent-lifecycle/executable_subset.json) describes what runs locally. The [V0 profile](architecture/implementation/v0-profile.md) describes proposed work. No production service or live integration is included.""",
+  """1. **Проверьте гипотезу.** Откройте [C-009](reconstruction/falsification/hypothesis_cards/C-009.md), прочитайте [O-002](docs/EVIDENCE_MAP.md#o-002) и найдите, что гарантировано читателю при сбое. Какое наблюдение позволило бы различить две версии?
+2. **Проверьте число.** Сопоставьте [модель графа](research/unified-core-epistemic-model.mjs) с [отдельной реализацией на Python](scripts/recount_atlas.py). Сравните и число нарушений, и количество рассмотренных случаев.
+3. **Проверьте границы.** В [описании симулятора](docs/agent-lifecycle/executable_subset.json) перечислено, что работает локально. [Профиль V0](architecture/implementation/v0-profile.md) описывает проект следующей реализации. Промышленного сервиса и подключения к поставщику в репозитории нет."""))
+  add(tr('The model suite uses Node.js alone. For the full audit, use a clean checkout and a new log path outside the repository. Tested with Python 3.12.16, Node.js 24.24.0 and jsonschema 4.26.0.',
+         'Для запуска моделей достаточно Node.js. Для полной проверки нужна чистая копия проекта и новое имя журнала за её пределами. Проверено с Python 3.12.16, Node.js 24.24.0 и jsonschema 4.26.0.'))
+  add(code('node research/unified-core-run-suite.mjs\npython3 -m venv ../palpatine-env\n../palpatine-env/bin/python -m pip install -r methodology/validator_tests/requirements.txt\n../palpatine-env/bin/python scripts/validate_all.py --log ../palpatine-check.json'))
+  add(tr('[Setup including Windows](docs/repo-engineering/README.md) · [Reproduction notes](research/REPRODUCTION.md) · [Complete repository map](docs/REPOSITORY_MAP.md)',
+         '[Настройка, включая Windows](docs/repo-engineering/README.md) · [Воспроизведение моделей](research/REPRODUCTION.md) · [Карта репозитория](docs/REPOSITORY_MAP.md)'))
+  add(links(1))
   prior='docs/plates/map'+tr('','-ru')
-  add(fold(tr('Earlier maintenance example','Архивная схема обслуживания'),f'[{tr("Light","Светлая")}]({prior}.svg) · [{tr("Dark","Тёмная")}]({prior}-dark.svg)'))
+  legacy='docs/plates/retraction'+tr('','-ru')
+  add(fold(tr('Additional figures and earlier examples','Дополнительные схемы и ранние примеры'),
+    '\n\n'.join([tr('Maintenance example','Пример обслуживания')+f' · [Light]({prior}.svg) · [Dark]({prior}-dark.svg)',
+                 tr('Retraction graph','Граф отзыва')+f' · [Light]({legacy}.svg) · [Dark]({legacy}-dark.svg)']+
+                [f'[{tr(en,rus)}](docs/editorial/{folder}/{key}'+tr('','-ru')+'.svg)' for folder,key,en,rus in [
+                 ('architecture','public-landscape','Capability map','Карта функций'),
+                 ('architecture','interface-index','Interface index','Указатель интерфейсов'),
+                 ('figures','architecture','Simulation trace','Шаги симуляции'),
+                 ('figures','evidence','Evidence and experiments','Источники и эксперименты')]])))
   add(linked(20))
   out='\n\n'.join(sections)+'\n'
   need(all(out.count(f'id="b{i:02}"')==1 for i in range(1,21)),'missing or repeated block')
