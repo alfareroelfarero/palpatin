@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="referrer" content="no-referrer">
+<title>PALPATINE · Architecture Atlas</title>
+<link rel="stylesheet" href="atlas.css">
+<script defer src="atlas.js"></script>
+<script defer src="explore.js"></script>
+</head>
+<body>
+<header><a href="#top" class="brand">PALPATINE</a>
+<nav><a href="#design" data-ru="Карта">Map</a><a href="#evidence" data-ru="Источники">Evidence</a><a href="#models" data-ru="Модели">Models</a></nav>
+<button id="lang">RU</button><button id="mode" data-ru="Светлая">Light</button></header>
+<main id="top">
+<section class="hero">
+<div>
+<small data-ru="ALFARERO  /  ИССЛЕДОВАНИЕ АРХИТЕКТУРЫ">ALFARERO  /  ARCHITECTURE RESEARCH</small>
+<h1 data-ru="От данных до действия">From data to action</h1>
+<p data-ru="Кто разрешил действие агента? Что подтверждает результат? Проследите одно решение от записи в реестре до обновления памяти.">Who authorized the agent to act? What confirms the result? Trace one decision from a record to a memory update.</p>
+<a href="#design" class="primary" data-ru="Изучить архитектуру">Explore the map</a>
+<a href="#models" data-ru="17 экспериментов">17 experiments</a>
+</div></section>
+<section id="design">
+<small data-ru="PALPATINE  /  СПЕЦИФИКАЦИЯ">PALPATINE  /  REFERENCE DESIGN</small>
+<h2 data-ru="Как агент принимает решение">Inside a decision</h2>
+<p data-ru="Выберите этап. Синим отмечено чтение данных и планирование, янтарным — разрешение и исполнение, зелёным — проверка и обратная связь. Это собственный проект PALPATINE.">Select a stage. Blue tracks reads and planning, amber marks approval and execution, and green covers verification and feedback. This is PALPATINE’s own design.</p>
+<div id="map"><img id="diagram" alt=""><div id="stops"></div></div>
+<div id="stop" class="explain" aria-live="polite"></div>
+<div class="more"><a href="../exhibition/index.html" data-ru="Симулятор, 18 шагов и граф свидетельств">Simulator, 18 steps and evidence graph</a><a href="https://github.com/alfareroelfarero/palpatin/blob/main/ARCHITECTURE.md" data-ru="Спецификация">Specification (RU)</a></div>
+</section>
+<section id="evidence">
+<small data-ru="PALANTIR  /  ПУБЛИЧНАЯ ДОКУМЕНТАЦИЯ">PALANTIR  /  PUBLIC DOCUMENTATION</small>
+<h2 data-ru="Что связывает 28 функций">What connects 28 capabilities?</h2>
+<p data-ru="Исследуйте 36 связей. Статус относится к описанию связи. Карта не устанавливает внутреннюю топологию Foundry, AIP или Apollo. Поля источников приведены на языке реестра.">Inspect 36 relationships. Each status qualifies a description. These records do not establish the internal topology of Foundry, AIP or Apollo. Source fields retain their original language.</p>
+<div id="filters"></div><div class="grid"><div id="relations"></div><article id="edge" aria-live="polite"></article></div>
+</section>
+<section id="models">
+<small data-ru="КОНЕЧНЫЕ МОДЕЛИ  /  17 ЭКСПЕРИМЕНТОВ">FINITE MODELS  /  17 EXPERIMENTS</small>
+<h2 data-ru="Когда правило перестаёт работать">When a rule breaks</h2>
+<p data-ru="Выберите вопрос, чтобы увидеть результат и границы проверки. У каждой модели свой знаменатель. Эти доли не измеряют частоту ошибок Palantir.">Choose a question to inspect the result and its limits. Each model has a different denominator. These fractions do not measure incident rates at Palantir.</p>
+<div class="grid"><div id="menu"></div><article id="result" aria-live="polite"></article></div>
+</section>
+</main>
+<footer><span data-ru="Независимый проект. Внешнее рецензирование не подтверждено.">Independent project. External peer review is unconfirmed.</span> <a href="https://github.com/alfareroelfarero/palpatin">GitHub</a></footer>
+<noscript>JavaScript is required for interactive controls. <a href="https://github.com/alfareroelfarero/palpatin">Read the full text on GitHub</a>.</noscript>
+</body></html>

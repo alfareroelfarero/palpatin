@@ -4,109 +4,26 @@
 </picture>
 
 <p align="center">
-  <a href="README.ru.md">Русский</a> · <a href="#reproduce">Run demo</a> · <a href="#what-the-palantir-documentation-establishes">Palantir map</a> · <a href="#architecture">Architecture</a> · <a href="#experiment">Experiment</a> · <a href="#research-scope">Evidence</a>
+  <a href="README.ru.md">Русский</a> · <a href="docs/atlas-v2/walk.md">Explore decisions</a> · <a href="docs/atlas-v2/gallery.md">17 models</a> · <a href="#what-the-palantir-documentation-establishes">Palantir map</a> · <a href="#experiment">Findings</a> · <a href="#reproduce">Run demo</a> · <a href="#research-scope">Evidence</a>
 </p>
 
 <a id="b01"></a>
 <a id="palpatine--architecture-research"></a>
 
-# From proposal to confirmed action
+# How does an AI agent know what actually happened?
 
-**PALPATINE is an independent study of how AI agents turn data into authorized actions.** We mapped 28 capabilities and 36 relationships in the public documentation for Palantir Foundry, AIP and Apollo.
+**PALPATINE is an independent architectural study of Palantir Foundry, AIP and Apollo.** We mapped 28 capabilities and 36 relationships from public material. The map distinguishes documented interfaces from plausible connections and open questions.
 
-Our reference design separates what an agent proposes, what a reviewer approves and what a tool confirms. **What happens when the tool acts but its reply never arrives?** Reproduce this failure in the local simulator. You can also run 17 mathematical models. The full architecture remains a specification.
+Our own design follows a decision across ten stages. **An approved plan can still have an unknown outcome.** If a tool acts but its reply is lost, the caller needs evidence before recording success or trying again. The diagram shows where that decision belongs.
 
-[Research manuscript](docs/monograph/README.md) · [Visual atlas](docs/visual-atlas/README.md) · [Source register](docs/EVIDENCE_MAP.md)
+The full design is a specification. The repository includes 17 executable mathematical models and a local simulator.
 
-<a id="b19"></a>
-
-## Reproduce
-
-In this demo, a workshop compares two delivery schedules for a single order of cardboard. You need Python 3.12 and the standard library. After cloning, the demo runs offline without an API key, database or language model.
-
-```sh
-git clone https://github.com/alfareroelfarero/palpatin.git
-cd palpatin
-python3 scripts/quickstart.py
-```
-
-```text
-WAIT  | h72:   0 | h96: 960 | unmet: 240
-SPLIT | h72: 480 | h96: 720 | unmet: 0
-```
-
-The two result rows show stock at hours 72 and 96 and cumulative unmet demand. For an interactive walkthrough, open `docs/exhibition/index.html` locally.
-
-[Demo source](scripts/quickstart.py) · [Offline HTML](docs/exhibition/index.html)
-
-<a id="b04"></a>
-<a id="one-example-a-workshop-running-out-of-cardboard"></a>
-
-### How can a full warehouse hide a shortage?
-
-A workshop has 720 sheets and uses 10 per hour. A delivery of 960 sheets slips from hour 48 to hour 96. Should the workshop wait or ask for half on time?
-
-**WAIT** leaves the workshop without cardboard at hour 72. The late delivery leaves 960 sheets on hand, yet 240 sheets of demand went unmet during the gap. A delivery cannot undo lost production time.
-
-**SPLIT** assumes 480 sheets arrive at each of the two dates. That covers all demand with the same order quantity. The simulator makes no prediction about supplier availability or cost.
-
-<details>
-<summary>Compare inventory over time</summary>
-
-<a href="docs/editorial/figures/decision.svg"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/decision-dark.svg">
-  <img src="docs/editorial/figures/decision.svg" width="100%" alt="WAIT runs out at hour 72. SPLIT has 480 sheets left at that point.">
+<a href="docs/atlas-v2/walk.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/decision-map-dark.svg">
+  <img src="docs/atlas-v2/decision-map.svg" width="100%" alt="Read data and object context, plan, authorize, execute, verify the receipt and evaluate before updating memory. If unresolved, stop.">
 </picture></a>
 
-[Scenario](docs/reader-paths/scenario.md) · [Inputs and checkpoints](docs/reader-paths/scenario_fixtures.json)
-
-</details>
-
-<a id="b06"></a>
-<a id="the-complete-agent-lifecycle"></a>
-
-### What if the receipt gets lost?
-
-The simulator proposes SPLIT. The tool updates only an in-memory simulation. A fictional reviewer can reject it before the tool runs. Once the tool has acted, losing its receipt leaves two possibilities. A status check can recover the receipt, or the run can end with the outcome still unknown. **The simulator never sends the action again to recover a missing receipt.**
-
-<a href="docs/editorial/figures/receipts.svg"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/receipts-dark.svg">
-  <img src="docs/editorial/figures/receipts.svg" width="100%" alt="Review denied, zero calls. Lost receipt, one call and one lookup. Interrupted after commit, one call and no confirmed outcome.">
-</picture></a>
-
-<details>
-<summary>Replay the normal run and three failure cases</summary>
-
-```sh
-python3 scripts/quickstart.py --json
-python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault deny_review
-python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault lost_receipt
-python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_commit
-```
-
-Compare `state`, `mock_tool_attempts` and `reconcile_probes`. With `lost_receipt` the run ends in `COMPLETED` after one lookup. With `abort_after_commit` the mock records one effect, but the caller sees `UNKNOWN_RECEIPT` and `local_knowledge` stays empty.
-
-</details>
-
-<details>
-<summary>Follow all 18 steps of the normal run</summary>
-
-| Phase | Normal path through the simulator |
-|---|---|
-| Input | T01 Ask about supply → T02 check access → T03 read five records → T04 retain both delivery dates → T05 validate quantities and units. |
-| Context | T06 link objects → T07 derive a view → T08 read the snapshot → T09 prepare context. These four labels illustrate the design. There is no live ontology engine or model call. |
-| Proposal | T10 calculate time to depletion → T11 select the two schedules → T12 compare them → T13 propose SPLIT conditionally. |
-| Approval | T14 bind approval to this snapshot and proposal → T15 record intent in memory. |
-| Outcome | T16 verify the mock receipt → T17 compare it with the forecast → T18 keep the conclusion in this run only. |
-
-<a href="docs/editorial/figures/architecture.svg"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/architecture-dark.svg">
-  <img src="docs/editorial/figures/architecture.svg" width="100%" alt="The normal simulated path from request to verified local result.">
-</picture></a>
-
-[Simulator](docs/agent-lifecycle/scenario_simulator/simulate.py) · [Implemented limits](docs/agent-lifecycle/executable_subset.json) · [All transitions](docs/agent-lifecycle/agent_lifecycle.md) · [Recorded cases](docs/agent-lifecycle/scenario_tests/acceptance_result.json)
-
-</details>
+[Explore the ten stages and choose an outcome](docs/atlas-v2/walk.md) · [Compare approaches](docs/atlas-v2/comparison.md) · [Manuscript](docs/monograph/README.md) · [Scientific atlas](docs/visual-atlas/README.md)
 
 <a id="b03"></a>
 <a id="what-system-are-we-studying"></a>
@@ -116,6 +33,8 @@ Compare `state`, `mock_tool_attempts` and `reconcile_probes`. With `lost_receipt
 Foundry connects datasets to business objects and actions. AIP lets an assistant use configured tools. Apollo manages software delivery on a separate path. The map shows how these capabilities **could** fit together.
 
 Follow the second row from right to left. **I08** links an object query to the assistant. That route is a hypothesis. **I10** links the assistant to a configured tool. The documentation describes that interface. Knowing how the tool is called leaves the source of its context open.
+
+The catalogue distinguishes **18 documented relationships, 12 hypotheses, 5 illustrations and one unknown**. That last link, I22, concerns the handoff between release workflows and Apollo. A single underlying transaction remains unestablished.
 
 <a href="docs/editorial/architecture/public-flow.svg"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/public-flow-dark.svg">
@@ -143,14 +62,19 @@ Follow the second row from right to left. **I08** links an object query to the a
 
 ## Architecture
 
-Five logical blocks share responsibility for a decision in our design. **Interface** receives the question. **Knowledge** supplies a versioned view of the order. **Intelligence** compares schedules. **Execution** records the intent and checks the receipt. **Control** enforces permissions and audit rules throughout.
+Five logical blocks share responsibility for a decision in our design. **Interface** receives the question. **Knowledge** supplies a versioned view of an order. **Intelligence** compares possible actions. **Execution** records the intent and checks the receipt. **Control** enforces permissions and audit rules throughout.
 
-An external model can suggest a schedule. It cannot grant itself permission or change the order directly. The full platform, including the proposed V0 advisory service, remains unimplemented.
+An external model can suggest a schedule. It cannot grant itself permission or change an order directly. The full platform, including the proposed V0 advisory service, remains unimplemented.
+
+<details>
+<summary>Five logical blocks and their responsibilities</summary>
 
 <a href="docs/editorial/architecture/reference-design.svg"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/reference-design-dark.svg">
   <img src="docs/editorial/architecture/reference-design.svg" width="100%" alt="Control spans interface, knowledge, intelligence and execution. Only verified outcomes feed back into knowledge.">
 </picture></a>
+
+</details>
 
 [Design specification (RU)](ARCHITECTURE.md) · [Contracts](specs/README.md) · [Proposed V0](architecture/implementation/v0-profile.md)
 
@@ -228,15 +152,32 @@ The mock reviewer approves one proposal against a specific snapshot. Revocation 
 
 **Can a system keep believing something after its only source disappears?** Suppose A supports B and B supports A. Remove the only external reason to believe A. Starting from the previous result can keep both alive. Recomputing from the remaining sources drops both.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/cycle-dark.svg">
+  <img src="docs/atlas-v2/cycle.svg" width="100%" alt="After the source of A is withdrawn, A and B support each other only when the previous result is reused.">
+</picture>
+
 We enumerated 4096 directed graphs on four vertices without self-loops. After 131072 single-source removals, the deliberately weakened restart retained unsupported conclusions in **17668 cases**. Fresh computation agreed with independent graph traversal in all 196608 checks, including 65536 initial cases.
 
-These counts describe the finite model. They do not estimate how often a deployed system fails.
+Two other models expose different ways to trust the wrong state.
+
+| Design question | Weakened rule | What changed |
+|---|---|---|
+| Can two operators both leave their shift? | Checking only the record being changed leaves the shift empty in **2 of 6** schedules. | Atomic validation of both records prevents both violations. |
+| Was the record usable at the cutoff? | Arrival time alone admits data too early in **10 of 40** cases. | Checking the commit time too matches the reference in all 40. |
+
+These counts describe separate finite domains. They do not estimate failure rates in deployed systems.
+
+**[Explore all 17 experiments](docs/atlas-v2/gallery.md)**
+
+Reproduce the graph example with Node.js or check all three results with the alternate Python implementation.
 
 ```sh
 node research/unified-core-epistemic-model.mjs
+python3 scripts/recount_atlas.py
 ```
 
-[Model source](research/unified-core-epistemic-model.mjs) · [Independent recount](research/formal-audit/README.md) · [All model results](docs/RESEARCH_RESULTS.md)
+[Model source](research/unified-core-epistemic-model.mjs) · [Independent recount](research/formal-audit/README.md) · [All model results](docs/RESEARCH_RESULTS.md) · [Replication protocol](docs/atlas-v2/review.md)
 
 <details>
 <summary>Inspect the graph and reproduce all checks</summary>
@@ -255,6 +196,96 @@ python3 scripts/validate_all.py --log ../palpatine-check.json
 ```
 
 [Verification guide](docs/repo-engineering/README.md) · [Reproduction notes](research/REPRODUCTION.md)
+
+</details>
+
+<a id="b19"></a>
+
+## Reproduce
+
+In this demo, a workshop compares two delivery schedules for a single order of cardboard. You need Python 3.12 and the standard library. After cloning, the demo runs offline without an API key, database or language model.
+
+```sh
+git clone https://github.com/alfareroelfarero/palpatin.git
+cd palpatin
+python3 scripts/quickstart.py
+```
+
+```text
+WAIT  | h72:   0 | h96: 960 | unmet: 240
+SPLIT | h72: 480 | h96: 720 | unmet: 0
+```
+
+The two result rows show stock at hours 72 and 96 and cumulative unmet demand. For an interactive walkthrough, open `docs/exhibition/index.html` locally.
+
+[Demo source](scripts/quickstart.py) · [Offline HTML](docs/exhibition/index.html)
+
+<a id="b04"></a>
+<a id="one-example-a-workshop-running-out-of-cardboard"></a>
+
+### How can a full warehouse hide a shortage?
+
+A workshop has 720 sheets and uses 10 per hour. A delivery of 960 sheets slips from hour 48 to hour 96. Should the workshop wait or ask for half on time?
+
+**WAIT** leaves the workshop without cardboard at hour 72. The late delivery leaves 960 sheets on hand, yet 240 sheets of demand went unmet during the gap. A delivery cannot undo lost production time.
+
+**SPLIT** assumes 480 sheets arrive at each of the two dates. That covers all demand with the same order quantity. The simulator makes no prediction about supplier availability or cost.
+
+<details>
+<summary>Compare inventory over time</summary>
+
+<a href="docs/editorial/figures/decision.svg"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/decision-dark.svg">
+  <img src="docs/editorial/figures/decision.svg" width="100%" alt="WAIT runs out at hour 72. SPLIT has 480 sheets left at that point.">
+</picture></a>
+
+[Scenario](docs/reader-paths/scenario.md) · [Inputs and checkpoints](docs/reader-paths/scenario_fixtures.json)
+
+</details>
+
+<a id="b06"></a>
+<a id="the-complete-agent-lifecycle"></a>
+
+### How the simulator handles a missing receipt
+
+The simulator proposes SPLIT. The tool updates only an in-memory simulation. A fictional reviewer can reject it before the tool runs. Once the tool has acted, losing its receipt leaves two possibilities. A status check can recover the receipt, or the run can end with the outcome still unknown. **The simulator never sends the action again to recover a missing receipt.**
+
+<a href="docs/editorial/figures/receipts.svg"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/receipts-dark.svg">
+  <img src="docs/editorial/figures/receipts.svg" width="100%" alt="Review denied, zero calls. Lost receipt, one call and one lookup. Interrupted after commit, one call and no confirmed outcome.">
+</picture></a>
+
+<details>
+<summary>Replay the normal run and three failure cases</summary>
+
+```sh
+python3 scripts/quickstart.py --json
+python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault deny_review
+python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault lost_receipt
+python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_commit
+```
+
+Compare `state`, `mock_tool_attempts` and `reconcile_probes`. With `lost_receipt` the run ends in `COMPLETED` after one lookup. With `abort_after_commit` the mock records one effect, but the caller sees `UNKNOWN_RECEIPT` and `local_knowledge` stays empty.
+
+</details>
+
+<details>
+<summary>Follow all 18 steps of the normal run</summary>
+
+| Phase | Normal path through the simulator |
+|---|---|
+| Input | T01 Ask about supply → T02 check access → T03 read five records → T04 retain both delivery dates → T05 validate quantities and units. |
+| Context | T06 link objects → T07 derive a view → T08 read the snapshot → T09 prepare context. These four labels illustrate the design. There is no live ontology engine or model call. |
+| Proposal | T10 calculate time to depletion → T11 select the two schedules → T12 compare them → T13 propose SPLIT conditionally. |
+| Approval | T14 bind approval to this snapshot and proposal → T15 record intent in memory. |
+| Outcome | T16 verify the mock receipt → T17 compare it with the forecast → T18 keep the conclusion in this run only. |
+
+<a href="docs/editorial/figures/architecture.svg"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/architecture-dark.svg">
+  <img src="docs/editorial/figures/architecture.svg" width="100%" alt="The normal simulated path from request to verified local result.">
+</picture></a>
+
+[Simulator](docs/agent-lifecycle/scenario_simulator/simulate.py) · [Implemented limits](docs/agent-lifecycle/executable_subset.json) · [All transitions](docs/agent-lifecycle/agent_lifecycle.md) · [Recorded cases](docs/agent-lifecycle/scenario_tests/acceptance_result.json)
 
 </details>
 

@@ -20,25 +20,25 @@
   "blocks": [
     {
       "id": "B01",
-      "heading_en": "From proposal to confirmed action",
-      "heading_ru": "От предложения до подтверждения",
-      "en": "**PALPATINE is an independent study of how AI agents turn data into authorized actions.** We mapped {{components}} capabilities and {{interfaces}} relationships in the public documentation for Palantir Foundry, AIP and Apollo.\n\nOur reference design separates what an agent proposes, what a reviewer approves and what a tool confirms. **What happens when the tool acts but its reply never arrives?** Reproduce this failure in the local simulator. You can also run {{models}} mathematical models. The full architecture remains a specification.",
-      "ru": "**PALPATINE — независимое исследование того, как ИИ-агенты переходят от анализа данных к действиям.** По открытой документации Palantir Foundry, AIP и Apollo мы составили карту из {{components}} функций и {{interfaces}} связей.\n\nВ нашей архитектуре агент предлагает решение, диспетчер его одобряет, а инструмент подтверждает исполнение. **Что делать, если инструмент выполнил команду, а ответ потерялся?** Этот случай можно воспроизвести в локальном симуляторе. В репозитории также есть {{models}} математических моделей с кодом. Полная архитектура пока описана только в спецификации.",
+      "heading_en": "How does an AI agent know what actually happened?",
+      "heading_ru": "Как ИИ-агент узнаёт, что произошло на самом деле?",
+      "en": "**PALPATINE is an independent architectural study of Palantir Foundry, AIP and Apollo.** We mapped {{components}} capabilities and {{interfaces}} relationships from public material. The map distinguishes documented interfaces from plausible connections and open questions.\n\nOur own design follows a decision across ten stages. **An approved plan can still have an unknown outcome.** If a tool acts but its reply is lost, the caller needs evidence before recording success or trying again. The diagram shows where that decision belongs.\n\nThe full design is a specification. The repository includes {{models}} executable mathematical models and a local simulator.",
+      "ru": "**PALPATINE — независимое исследование архитектуры Palantir Foundry, AIP и Apollo.** По открытым материалам мы составили карту из {{components}} функций и {{interfaces}} связей. Для каждой связи указано, что описано в документации, где мы предлагаем объяснение и какие вопросы остаются открытыми.\n\nВ собственной архитектуре мы проследили решение через десять этапов. **Даже у одобренного действия результат может остаться неизвестным.** Если инструмент выполнил команду, а ответ потерялся, агенту нужны основания и для записи об успехе, и для повторной попытки. На схеме видно, где принимается это решение.\n\nПолная архитектура описана в спецификации. Запустить можно {{models}} математических моделей и локальный симулятор.",
       "links": [
         {
+          "path": "docs/atlas-v2/comparison.md",
+          "en": "Compare approaches",
+          "ru": "Сравнение подходов"
+        },
+        {
           "path": "docs/monograph/README.md",
-          "en": "Research manuscript",
+          "en": "Manuscript",
           "ru": "Рукопись"
         },
         {
           "path": "docs/visual-atlas/README.md",
-          "en": "Visual atlas",
-          "ru": "Атлас"
-        },
-        {
-          "path": "docs/EVIDENCE_MAP.md",
-          "en": "Source register",
-          "ru": "Реестр источников"
+          "en": "Scientific atlas",
+          "ru": "Научный атлас"
         }
       ],
       "fact_ids": [
@@ -79,8 +79,8 @@
       "id": "B03",
       "heading_en": "What the Palantir documentation establishes",
       "heading_ru": "Что известно из документации Palantir",
-      "en": "Foundry connects datasets to business objects and actions. AIP lets an assistant use configured tools. Apollo manages software delivery on a separate path. The map shows how these capabilities **could** fit together.\n\nFollow the second row from right to left. **I08** links an object query to the assistant. That route is a hypothesis. **I10** links the assistant to a configured tool. The documentation describes that interface. Knowing how the tool is called leaves the source of its context open.",
-      "ru": "Foundry связывает наборы данных с объектами и действиями. AIP позволяет ассистенту вызывать настроенные инструменты. Apollo управляет поставкой ПО отдельно. Карта показывает один из возможных способов соединить эти функции.\n\nЧитайте второй ряд справа налево. Стрелка **I08** показывает, как результат запроса к объектам мог бы попасть в контекст ассистента. Это гипотеза. **I10** идёт от ассистента к настроенному инструменту. Этот интерфейс описан в документации. Описание вызова инструмента оставляет открытым вопрос об источнике контекста.",
+      "en": "Foundry connects datasets to business objects and actions. AIP lets an assistant use configured tools. Apollo manages software delivery on a separate path. The map shows how these capabilities **could** fit together.\n\nFollow the second row from right to left. **I08** links an object query to the assistant. That route is a hypothesis. **I10** links the assistant to a configured tool. The documentation describes that interface. Knowing how the tool is called leaves the source of its context open.\n\nThe catalogue distinguishes **18 documented relationships, 12 hypotheses, 5 illustrations and one unknown**. That last link, I22, concerns the handoff between release workflows and Apollo. A single underlying transaction remains unestablished.",
+      "ru": "Foundry связывает наборы данных с объектами и действиями. AIP позволяет ассистенту вызывать настроенные инструменты. Apollo управляет поставкой ПО отдельно. Карта показывает один из возможных способов соединить эти функции.\n\nЧитайте второй ряд справа налево. Стрелка **I08** показывает, как результат запроса к объектам мог бы попасть в контекст ассистента. Это гипотеза. **I10** идёт от ассистента к настроенному инструменту. Этот интерфейс описан в документации. Описание вызова инструмента оставляет открытым вопрос об источнике контекста.\n\nВ каталоге **18 описанных связей, 12 гипотез, 5 иллюстраций и одна неизвестная связь**. Последняя, I22, касается передачи управления между процессом выпуска и Apollo. Неизвестно, образуют ли они единую транзакцию.",
       "links": [
         {
           "path": "reconstruction/system/component_catalog.md",
@@ -140,8 +140,8 @@
       "id": "B05",
       "heading_en": "Architecture",
       "heading_ru": "Архитектура",
-      "en": "Five logical blocks share responsibility for a decision in our design. **Interface** receives the question. **Knowledge** supplies a versioned view of the order. **Intelligence** compares schedules. **Execution** records the intent and checks the receipt. **Control** enforces permissions and audit rules throughout.\n\nAn external model can suggest a schedule. It cannot grant itself permission or change the order directly. The full platform, including the proposed V0 advisory service, remains unimplemented.",
-      "ru": "В нашей архитектуре за решение отвечают пять логических блоков. **Интерфейс** принимает вопрос. Блок **знаний** передаёт нужную версию заказа. **Интеллект** сравнивает графики. **Исполнение** фиксирует намерение и проверяет подтверждение. **Контроль** следит за правами и ведением журнала на всех этапах.\n\nВнешняя модель может предложить график. У неё нет права выдать себе разрешение или напрямую изменить заказ. Полная платформа и рекомендательный сервис V0 пока существуют только в проекте.",
+      "en": "Five logical blocks share responsibility for a decision in our design. **Interface** receives the question. **Knowledge** supplies a versioned view of an order. **Intelligence** compares possible actions. **Execution** records the intent and checks the receipt. **Control** enforces permissions and audit rules throughout.\n\nAn external model can suggest a schedule. It cannot grant itself permission or change an order directly. The full platform, including the proposed V0 advisory service, remains unimplemented.",
+      "ru": "В нашей архитектуре за решение отвечают пять логических блоков. **Интерфейс** принимает вопрос. Блок **знаний** передаёт нужную версию заказа. **Интеллект** сравнивает возможные действия. **Исполнение** фиксирует намерение и проверяет подтверждение. **Контроль** следит за правами и ведением журнала на всех этапах.\n\nВнешняя модель может предложить график. У неё нет права выдать себе разрешение или напрямую изменить заказ. Полная платформа и рекомендательный сервис V0 пока существуют только в проекте.",
       "links": [
         {
           "path": "ARCHITECTURE.md",
@@ -167,8 +167,8 @@
     },
     {
       "id": "B06",
-      "heading_en": "What if the receipt gets lost?",
-      "heading_ru": "Что произойдёт при потере подтверждения?",
+      "heading_en": "How the simulator handles a missing receipt",
+      "heading_ru": "Что делает симулятор при потере подтверждения",
       "en": "The simulator proposes SPLIT. The tool updates only an in-memory simulation. A fictional reviewer can reject it before the tool runs. Once the tool has acted, losing its receipt leaves two possibilities. A status check can recover the receipt, or the run can end with the outcome still unknown. **The simulator never sends the action again to recover a missing receipt.**\n\n| Phase | Normal path through the simulator |\n|---|---|\n| Input | T01 Ask about supply → T02 check access → T03 read five records → T04 retain both delivery dates → T05 validate quantities and units. |\n| Context | T06 link objects → T07 derive a view → T08 read the snapshot → T09 prepare context. These four labels illustrate the design. There is no live ontology engine or model call. |\n| Proposal | T10 calculate time to depletion → T11 select the two schedules → T12 compare them → T13 propose SPLIT conditionally. |\n| Approval | T14 bind approval to this snapshot and proposal → T15 record intent in memory. |\n| Outcome | T16 verify the mock receipt → T17 compare it with the forecast → T18 keep the conclusion in this run only. |",
       "ru": "Симулятор предлагает разделить поставку. Реальному поставщику ничего не отправляется. Условный диспетчер может отклонить предложение до вызова инструмента. Если инструмент уже сработал, а подтверждение потерялось, симулятор запрашивает статус. При остановке до проверки результат остаётся неизвестным. **Потеря подтверждения не приводит к повторной отправке команды.**\n\n| Этап | Штатный ход симуляции |\n|---|---|\n| Данные | T01 Получить вопрос о поставке → T02 проверить доступ → T03 прочитать пять записей → T04 сохранить оба срока → T05 проверить объёмы и единицы измерения. |\n| Контекст | T06 Связать объекты → T07 построить представление → T08 прочитать снимок → T09 собрать контекст. Эти четыре метки иллюстрируют проект. Движок онтологии и языковая модель не запускаются. |\n| Предложение | T10 Рассчитать срок исчерпания запаса → T11 выбрать два графика → T12 сравнить → T13 предложить разделение при заданных условиях. |\n| Согласование | T14 Привязать разрешение к снимку и предложению → T15 записать намерение в память. |\n| Результат | T16 Проверить имитацию подтверждения → T17 сверить с прогнозом → T18 сохранить вывод только в рамках запуска. |",
       "links": [
@@ -510,8 +510,8 @@
       "id": "B18",
       "heading_en": "Experiment",
       "heading_ru": "Эксперимент",
-      "en": "**Can a system keep believing something after its only source disappears?** Suppose A supports B and B supports A. Remove the only external reason to believe A. Starting from the previous result can keep both alive. Recomputing from the remaining sources drops both.\n\nWe enumerated {{model_graphs}} directed graphs on four vertices without self-loops. After {{model_retractions}} single-source removals, the deliberately weakened restart retained unsupported conclusions in **{{model_unsupported}} cases**. Fresh computation agreed with independent graph traversal in all {{model_comparisons}} checks, including {{model_basecases}} initial cases.\n\nThese counts describe the finite model. They do not estimate how often a deployed system fails.",
-      "ru": "**Может ли система сохранить вывод, когда его единственный источник исчез?** Утверждение A поддерживает B, а B поддерживает A. Уберём единственное внешнее основание для A. Если начать пересчёт с прошлого результата, оба утверждения могут поддерживать друг друга. При расчёте с нуля оба исчезнут.\n\nМы перебрали {{model_graphs}} ориентированных графов на четырёх вершинах без петель. В **{{model_unsupported}} случаях из {{model_retractions}}** после удаления одного основания упрощённый перезапуск сохранил необоснованные выводы. Расчёт с нуля совпал с независимым обходом графа во всех {{model_comparisons}} проверках, включая {{model_basecases}} исходных случаев.\n\nЭти числа характеризуют конечную модель. По ним нельзя оценить частоту сбоев в работающей системе.",
+      "en": "**Can a system keep believing something after its only source disappears?** Suppose A supports B and B supports A. Remove the only external reason to believe A. Starting from the previous result can keep both alive. Recomputing from the remaining sources drops both.\n\nWe enumerated {{model_graphs}} directed graphs on four vertices without self-loops. After {{model_retractions}} single-source removals, the deliberately weakened restart retained unsupported conclusions in **{{model_unsupported}} cases**. Fresh computation agreed with independent graph traversal in all {{model_comparisons}} checks, including {{model_basecases}} initial cases.\n\nTwo other models expose different ways to trust the wrong state.\n\n| Design question | Weakened rule | What changed |\n|---|---|---|\n| Can two operators both leave their shift? | Checking only the record being changed leaves the shift empty in **2 of 6** schedules. | Atomic validation of both records prevents both violations. |\n| Was the record usable at the cutoff? | Arrival time alone admits data too early in **10 of 40** cases. | Checking the commit time too matches the reference in all 40. |\n\nThese counts describe separate finite domains. They do not estimate failure rates in deployed systems.",
+      "ru": "**Может ли система сохранить вывод, когда его единственный источник исчез?** Утверждение A поддерживает B, а B поддерживает A. Уберём единственное внешнее основание для A. Если начать пересчёт с прошлого результата, оба утверждения могут поддерживать друг друга. При расчёте с нуля оба исчезнут.\n\nМы перебрали {{model_graphs}} ориентированных графов на четырёх вершинах без петель. В **{{model_unsupported}} случаях из {{model_retractions}}** после удаления одного основания упрощённый перезапуск сохранил необоснованные выводы. Расчёт с нуля совпал с независимым обходом графа во всех {{model_comparisons}} проверках, включая {{model_basecases}} исходных случаев.\n\nЕщё два эксперимента показывают, когда система ошибается из-за выбора данных.\n\n| Вопрос | Ослабленное правило | Что изменилось |\n|---|---|---|\n| Могут ли оба дежурных одновременно уйти? | Проверка только своей записи оставила смену пустой в **2 случаях из 6**. | Атомарная проверка обеих записей предотвратила оба нарушения. |\n| Можно ли было использовать запись на выбранную дату? | Проверка только времени получения допустила данные преждевременно в **10 случаях из 40**. | Дополнительная проверка времени фиксации совпала с эталоном во всех 40 случаях. |\n\nКаждая модель имеет собственные условия перебора. По этим числам нельзя оценить частоту сбоев в реальной системе.",
       "links": [
         {
           "path": "research/unified-core-epistemic-model.mjs",
@@ -527,6 +527,11 @@
           "path": "docs/RESEARCH_RESULTS.md",
           "en": "All model results",
           "ru": "Все результаты"
+        },
+        {
+          "path": "docs/atlas-v2/review.md",
+          "en": "Replication protocol",
+          "ru": "Протокол перепроверки"
         }
       ],
       "fact_ids": [
@@ -609,7 +614,7 @@
     }
   ],
   "semantic_review": {
-    "state": "BILINGUAL_WALKTHROUGH",
-    "method": "2026-12-29. Paired source text, catalogue IDs and local simulator cases. Structural checks do not certify translations or vendor behaviour."
+    "state": "DECISION_ATLAS",
+    "method": "Bilingual authored walkthrough, model gallery and separate local recount. No claim of external review."
   }
 }

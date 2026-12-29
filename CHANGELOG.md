@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0 — 2026-12-29 — Architecture atlas
+
+- Lead with the research map, a ten-stage independent design and three reproducible findings. Add bilingual decision paths, 17 experiment entries, architectural comparisons and a second implementation of three finite checks. Preserve the prior simulator, evidence registers and model sources.
+
 ## 1.18.1 — 2026-12-29 — Decision walkthrough
 
 - Lead both READMEs with the offline demo, contrast three receipt outcomes, and trace the evidence behind I08, I10 and C-009. The new bilingual figure uses the existing acceptance records. Research data and runtime behavior are unchanged.

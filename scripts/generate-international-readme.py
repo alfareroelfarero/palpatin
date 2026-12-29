@@ -93,7 +93,12 @@ def render(root,c):
    sections.append(item.strip())
   add(pic('cover',lang,tr('PALPATINE. A sculptural throne framed by radial passages.','PALPATINE. Скульптурный трон в окружении радиальных галерей.')))
   nav=[tr('<a href="README.ru.md">Русский</a>','<a href="README.md">English</a>')]
-  for i,label in [(19,tr('Run demo','Запуск')),(3,tr('Palantir map','Карта Palantir')),(5,tr('Architecture','Архитектура')),(18,tr('Experiment','Эксперимент')),(2,tr('Evidence','Источники'))]:
+  localized=tr('', '.ru')
+  walk=f'docs/atlas-v2/walk{localized}.md'
+  gallery=f'docs/atlas-v2/gallery{localized}.md'
+  nav.append(f'<a href="{walk}">'+tr('Explore decisions','Пройти путь решения')+'</a>')
+  nav.append(f'<a href="{gallery}">'+tr('17 models','17 моделей')+'</a>')
+  for i,label in [(3,tr('Palantir map','Карта Palantir')),(18,tr('Findings','Результаты')),(19,tr('Run demo','Запуск')),(2,tr('Evidence','Источники'))]:
    nav.append(f'<a href="#{anchor(blocks[i-1][heading])}">{label}</a>')
   add('<p align="center">\n  '+' · '.join(nav)+'\n</p>')
   def section(i,level=2):
@@ -106,7 +111,37 @@ def render(root,c):
   def linked(i,level=2):
    return section(i,level)+'\n\n'+links(i)
 
-  add(linked(1,1))
+  add(section(1,1))
+  main_map='docs/atlas-v2/decision-map'+tr('','-ru')
+  alt=tr('Read data and object context, plan, authorize, execute, verify the receipt and evaluate before updating memory. If unresolved, stop.',
+         'Запрос, данные, онтология, контекст, план, разрешение, исполнение, проверка, оценка и память. При неизвестном результате процесс останавливается.')
+  add(f'<a href="{walk}"><picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{main_map}-dark.svg">\n  <img src="{main_map}.svg" width="100%" alt="{alt}">\n</picture></a>')
+  add('['+tr('Explore the ten stages and choose an outcome','Пройти десять этапов и выбрать исход')+']('+walk+') · '+links(1))
+  add(section(3))
+  add(figure('public-flow','A possible path from data ingestion through object queries to tools and actions. Apollo delivery is separate.','Возможный путь от загрузки данных через запросы к инструментам и действиям. Поставка ПО через Apollo показана отдельно.'))
+  add(links(3))
+  add(fold(tr('Explore all capabilities and relationships','Посмотреть все функции и связи'),figure('public-landscape','All 28 capabilities grouped by function.','Все 28 функций по группам.')+'\n\n'+figure('interface-index','The 36 relationships with identifiers, status and payload.','Все 36 связей с идентификаторами, статусом и данными.')))
+  add(section(5))
+  add(fold(tr('Five logical blocks and their responsibilities','Пять блоков и границы ответственности'),figure('reference-design','Control spans interface, knowledge, intelligence and execution. Only verified outcomes feed back into knowledge.','Контроль охватывает интерфейс, знания, интеллект и исполнение. Для обратной связи требуется проверка результата.')))
+  add(links(5))
+  add(fold(tr('Seven design decisions, from memory to permissions','Семь аспектов архитектуры от памяти до полномочий'),'\n\n'.join(linked(i,3) for i in range(7,14))))
+  experiment=section(18)
+  parts=experiment.split('\n\n',3)
+  add('\n\n'.join(parts[:3]))
+  cycle='docs/atlas-v2/cycle'+tr('','-ru')
+  alt=tr('After the source of A is withdrawn, A and B support each other only when the previous result is reused.', 'После удаления источника A утверждения A и B удерживают друг друга только при старте с прежнего результата.')
+  add(f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{cycle}-dark.svg">\n  <img src="{cycle}.svg" width="100%" alt="{alt}">\n</picture>')
+  add(parts[3])
+  add('**['+tr('Explore all 17 experiments','Все 17 экспериментов с кодом и результатами')+']('+gallery+')**')
+  add(tr('Reproduce the graph example with Node.js or check all three results with the alternate Python implementation.','Воспроизведите пример с графом на Node.js или перепроверьте все три результата отдельной реализацией на Python.'))
+  add(code('node research/unified-core-epistemic-model.mjs\npython3 scripts/recount_atlas.py'))
+  add(links(18))
+  add(fold(tr('Inspect the graph and reproduce all checks','Посмотреть граф и повторить все проверки'),
+   pic('retraction',lang,tr('Finite experiment on circular support after removing a seed.','Эксперимент с циклической поддержкой после удаления основания.'))+'\n'+tr(
+    'Tested with Python 3.12.16 and Node.js 24.24.0. The suite uses Node alone. The full audit also needs jsonschema 4.26.0. In a virtual environment, choose a new log path outside the repository for each run.',
+    'Проверено на Python 3.12.16 и Node.js 24.24.0. Для моделей достаточно Node.js. Полная проверка также требует jsonschema 4.26.0. Используйте виртуальное окружение и каждый раз выбирайте новое имя журнала вне репозитория.')+'\n\n'+
+    code('node research/unified-core-run-suite.mjs\npython3 -m pip install -r methodology/validator_tests/requirements.txt\npython3 scripts/validate_all.py --log ../palpatine-check.json')+
+    '\n\n'+tr('[Verification guide](docs/repo-engineering/README.md) · [Reproduction notes](research/REPRODUCTION.md)','[Проверка репозитория](docs/repo-engineering/README.md) · [Воспроизведение моделей](research/REPRODUCTION.md)')))
   add(section(19))
   add(code('git clone https://github.com/alfareroelfarero/palpatin.git\ncd palpatin\npython3 scripts/quickstart.py'+tr('',' --lang ru')))
   label=tr('unmet','дефицит')
@@ -127,23 +162,6 @@ def render(root,c):
    'Сравните `state`, `mock_tool_attempts` и `reconcile_probes`. В случае `lost_receipt` одна проверка возвращает подтверждение, итог — `COMPLETED`. В случае `abort_after_commit` инструмент уже выполнил действие, но вызывающая сторона видит `UNKNOWN_RECEIPT`, а список `local_knowledge` остаётся пустым.')))
   add(fold(tr(f"Follow all {val('trace_steps')} steps of the normal run",f"Разобрать все {val('trace_steps')} шагов штатного сценария"),'|'+steps+'\n\n'+figure('architecture','The normal simulated path from request to verified local result.','Штатный путь симуляции от запроса до проверки результата.')+'\n\n'+links(6)))
 
-  add(section(3))
-  add(figure('public-flow','A possible path from data ingestion through object queries to tools and actions. Apollo delivery is separate.','Возможный путь от загрузки данных через запросы к инструментам и действиям. Поставка ПО через Apollo показана отдельно.'))
-  add(links(3))
-  add(fold(tr('Explore all capabilities and relationships','Посмотреть все функции и связи'),figure('public-landscape','All 28 capabilities grouped by function.','Все 28 функций по группам.')+'\n\n'+figure('interface-index','The 36 relationships with identifiers, status and payload.','Все 36 связей с идентификаторами, статусом и данными.')))
-  add(section(5))
-  add(figure('reference-design','Control spans interface, knowledge, intelligence and execution. Only verified outcomes feed back into knowledge.','Контроль охватывает интерфейс, знания, интеллект и исполнение. Для обратной связи требуется проверка результата.'))
-  add(links(5))
-  add(fold(tr('Seven design decisions, from memory to permissions','Семь аспектов архитектуры от памяти до полномочий'),'\n\n'.join(linked(i,3) for i in range(7,14))))
-  add(section(18))
-  add(code('node research/unified-core-epistemic-model.mjs'))
-  add(links(18))
-  add(fold(tr('Inspect the graph and reproduce all checks','Посмотреть граф и повторить все проверки'),
-   pic('retraction',lang,tr('Finite experiment on circular support after removing a seed.','Эксперимент с циклической поддержкой после удаления основания.'))+'\n'+tr(
-    'Tested with Python 3.12.16 and Node.js 24.24.0. The suite uses Node alone. The full audit also needs jsonschema 4.26.0. In a virtual environment, choose a new log path outside the repository for each run.',
-    'Проверено на Python 3.12.16 и Node.js 24.24.0. Для моделей достаточно Node.js. Полная проверка также требует jsonschema 4.26.0. Используйте виртуальное окружение и каждый раз выбирайте новое имя журнала вне репозитория.')+'\n\n'+
-    code('node research/unified-core-run-suite.mjs\npython3 -m pip install -r methodology/validator_tests/requirements.txt\npython3 scripts/validate_all.py --log ../palpatine-check.json')+
-    '\n\n'+tr('[Verification guide](docs/repo-engineering/README.md) · [Reproduction notes](research/REPRODUCTION.md)','[Проверка репозитория](docs/repo-engineering/README.md) · [Воспроизведение моделей](research/REPRODUCTION.md)')))
   add(linked(2))
   add(linked(16,3))
   add(fold(tr('Reviewed observations, open questions and the EWTAR comparison','Проверенные наблюдения, открытые вопросы и сравнение EWTAR'),'\n\n'.join(linked(i,3) for i in (15,17,14))+'\n\n'+figure('evidence','Public evidence and independent models answer different questions.','Публичные источники и собственные модели отвечают на разные вопросы.')))

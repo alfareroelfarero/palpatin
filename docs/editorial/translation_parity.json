@@ -288,8 +288,8 @@
   "blocks": [
     {
       "id": "B01",
-      "heading_en": "From proposal to confirmed action",
-      "heading_ru": "От предложения до подтверждения",
+      "heading_en": "How does an AI agent know what actually happened?",
+      "heading_ru": "Как ИИ-агент узнаёт, что произошло на самом деле?",
       "metric_ids": {
         "components": 1,
         "interfaces": 1,
@@ -297,9 +297,9 @@
       },
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
+        "docs/atlas-v2/comparison.md",
         "docs/monograph/README.md",
-        "docs/visual-atlas/README.md",
-        "docs/EVIDENCE_MAP.md"
+        "docs/visual-atlas/README.md"
       ],
       "scientific_fact_ids": [
         "F13-01",
@@ -342,7 +342,8 @@
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {
         "I08": 1,
-        "I10": 1
+        "I10": 1,
+        "I22": 1
       },
       "shared_link_targets": [
         "reconstruction/system/component_catalog.md",
@@ -407,8 +408,8 @@
     },
     {
       "id": "B06",
-      "heading_en": "What if the receipt gets lost?",
-      "heading_ru": "Что произойдёт при потере подтверждения?",
+      "heading_en": "How the simulator handles a missing receipt",
+      "heading_ru": "Что делает симулятор при потере подтверждения",
       "metric_ids": {},
       "evidence_and_trace_id_occurrences": {
         "T01": 1,
@@ -688,7 +689,8 @@
       "shared_link_targets": [
         "research/unified-core-epistemic-model.mjs",
         "research/formal-audit/README.md",
-        "docs/RESEARCH_RESULTS.md"
+        "docs/RESEARCH_RESULTS.md",
+        "docs/atlas-v2/review.md"
       ],
       "scientific_fact_ids": [
         "F13-17",
@@ -761,7 +763,7 @@
     ]
   },
   "semantic_review": {
-    "state": "BILINGUAL_WALKTHROUGH",
-    "method": "2026-12-29. Paired source text, catalogue IDs and local simulator cases. Structural checks do not certify translations or vendor behaviour."
+    "state": "DECISION_ATLAS",
+    "method": "Bilingual authored walkthrough, model gallery and separate local recount. No claim of external review."
   }
 }

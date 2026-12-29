@@ -18,9 +18,11 @@ def check_walkthrough():
  cases=r.load(ROOT,'docs/agent-lifecycle/scenario_tests/acceptance_result.json')['results']
  published=[out[path].decode() for path in ('README.md','README.ru.md')]
  for lang,page in zip(('en','ru'),published):
+  assert "python3 scripts/recount_atlas.py" in page.splitlines()
+  assert "node research/unified-core-epistemic-model.mjs" in page.splitlines()
   lines=run('scripts/quickstart.py','--lang',lang).splitlines()
   assert '\n'.join(lines[2:4]) in page
-  assert page.index('python3 scripts/quickstart.py')<page.index('docs/editorial/architecture/public-flow')
+  assert page.index("docs/atlas-v2/decision-map") < page.index("docs/editorial/architecture/public-flow") < page.index("python3 scripts/quickstart.py")
  for fault in ('deny_review','lost_receipt','abort_after_commit'):
   assert all(f'python3 {simulator} --fault {fault}' in page for page in published)
   case=next(x for x in cases if x['fault']=={fault:True})

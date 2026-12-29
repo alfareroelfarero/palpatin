@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="492" viewBox="0 0 1200 492" role="img" aria-labelledby="title description"><title id="title">Circular support</title><desc id="description">A and B depend on each other. Only a fresh start removes both after retraction.</desc>
+<rect x="1" y="1" width="1198" height="490" rx="16" fill="#F8FAFC" stroke="#B8C6D3"/>
+<text x="40" y="50" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#075EAF" font-weight="700" text-anchor="start">PALPATINE   /   MODEL   ·   EPISTEMIC</text>
+<text x="40" y="106" font-family="Arial, Liberation Sans, sans-serif" font-size="41" fill="#101E30" font-weight="700" text-anchor="start">Remove the only source. What survives?</text>
+<text x="210" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="middle">Before removal</text>
+<text x="112" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#075EAF" font-weight="700" text-anchor="middle">Source</text>
+<path d="M112 241L112 273" fill="none" stroke="#075EAF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106.0 262.6L112 273L118.0 262.6" fill="none" stroke="#075EAF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="112" cy="315" r="38" stroke="#075EAF" stroke-width="3" fill="#075EAF"/>
+<text x="112" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#F8FAFC" font-weight="700" text-anchor="middle">A</text>
+<circle cx="308" cy="315" r="38" stroke="#075EAF" stroke-width="3" fill="#075EAF"/>
+<text x="308" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#F8FAFC" font-weight="700" text-anchor="middle">B</text>
+<path d="M154 301L266 301" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255.6 307.0L266 301L255.6 295.0" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M266 329L154 329" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164.4 323.0L154 329L164.4 335.0" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="210" y="409" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#075EAF" font-weight="700" text-anchor="middle">A and B supported</text>
+<text x="210" y="448" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#465B71" font-weight="400" text-anchor="middle">Source supports A</text>
+<path d="M405 150V452" fill="none" stroke="#B8C6D3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="middle">Reuse old state</text>
+<text x="502" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#9D4B0D" font-weight="700" text-anchor="middle">Source</text>
+<path d="M440 223H564" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="502" cy="315" r="38" stroke="#9D4B0D" stroke-width="3" fill="#9D4B0D"/>
+<text x="502" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#F8FAFC" font-weight="700" text-anchor="middle">A</text>
+<circle cx="698" cy="315" r="38" stroke="#9D4B0D" stroke-width="3" fill="#9D4B0D"/>
+<text x="698" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#F8FAFC" font-weight="700" text-anchor="middle">B</text>
+<path d="M544 301L656 301" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M645.6 307.0L656 301L645.6 295.0" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M656 329L544 329" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M554.4 323.0L544 329L554.4 335.0" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="409" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#9D4B0D" font-weight="700" text-anchor="middle">Both persist</text>
+<text x="600" y="448" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#465B71" font-weight="400" text-anchor="middle">No external support</text>
+<path d="M795 150V452" fill="none" stroke="#B8C6D3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="990" y="177" font-family="Arial, Liberation Sans, sans-serif" font-size="29" fill="#101E30" font-weight="700" text-anchor="middle">Start empty</text>
+<text x="892" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#00735C" font-weight="700" text-anchor="middle">Source</text>
+<path d="M830 223H954" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="892" cy="315" r="38" stroke="#00735C" stroke-width="3" fill="#FFFFFF"/>
+<text x="892" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#465B71" font-weight="700" text-anchor="middle">A</text>
+<circle cx="1088" cy="315" r="38" stroke="#00735C" stroke-width="3" fill="#FFFFFF"/>
+<text x="1088" y="326" font-family="Arial, Liberation Sans, sans-serif" font-size="32" fill="#465B71" font-weight="700" text-anchor="middle">B</text>
+<path d="M934 301L1046 301" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1035.6 307.0L1046 301L1035.6 295.0" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1046 329L934 329" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M944.4 323.0L934 329L944.4 335.0" fill="none" stroke="#465B71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="990" y="409" font-family="Arial, Liberation Sans, sans-serif" font-size="26" fill="#00735C" font-weight="700" text-anchor="middle">Neither survives</text>
+<text x="990" y="448" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#465B71" font-weight="400" text-anchor="middle">No active claims</text>
+</svg>

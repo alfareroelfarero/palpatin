@@ -1,4 +1,10 @@
-# PALPATINE — Public Research Edition 1.18.1 / Decision walkthrough
+# PALPATINE — Public Research Edition 2.0 / Architecture atlas
+
+This edition changes how the research is presented and checked. [Previous edition](https://github.com/alfareroelfarero/palpatin/commit/78c966f96b4fe7794c204440140d08c985bc5fd6) · [Decision walkthrough](docs/atlas-v2/walk.md) · [Experiments](docs/atlas-v2/gallery.md) · [Review protocol](docs/atlas-v2/review.md).
+
+The independent design is a specification. The ten steps describe one route through five logical blocks. The simulator separately records eighteen normal transitions. No vendor implementation, external peer review or platform release is claimed. All research results retain their original assumptions.
+
+## 1.18.1 / Decision walkthrough
 
 This documentation revision builds on [1.18](https://github.com/alfareroelfarero/palpatin/commit/a192e174c59dd76b2c026f77598943957b384018). The [English](README.md) and [Russian](README.ru.md) introductions show how a lost receipt differs from an interrupted run. See the [underlying mock cases](docs/agent-lifecycle/scenario_tests/acceptance_result.json) R06, R13 and R11. No research claim, simulator logic or vendor implementation status changed.
 

@@ -211,6 +211,8 @@ def specs(extra: list[str], baseline_only: bool=False, release_content_digest=No
         p("runner-negative-guards","scripts/test-validate-all.py",result="json_pass"),
         p("release-manifest-lock","scripts/release_manifest.py",*release_args,result="json_pass"),
         p("release-manifest-negative-guards","scripts/test_release_manifest.py",result="json_pass"),
+        p("atlas-v2-recount","scripts/recount_atlas.py",result="json_pass"),
+        p("atlas-v2-projection","scripts/build_architecture_atlas.py",result="json_pass"),
         p("international-readme-projection","scripts/generate-international-readme.py",result="json_pass"),
         p("international-readme-guards","scripts/test-international-readme.py",result="json_pass"),
         p("readme-explainer-figures","scripts/generate_readme_explainer.py",result="json_pass"),

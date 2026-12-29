@@ -16,7 +16,7 @@ import sys
 import xml.etree.ElementTree as ET
 
 TEXT_EXT = {'.md', '.json', '.mjs', '.py', '.svg', '.txt', '.csv', '.tsv', '.mmd', '.bib'}
-EXHIBIT_TEXT = {'docs/exhibition/index.html','docs/exhibition/src/index.template.html','docs/exhibition/src/simulator.js','docs/exhibition/src/graph.js','docs/exhibition/src/app.js','docs/exhibition/src/exhibit.css','docs/exhibition/src/graph.css','docs/exhibition/src/test_simulator.js','docs/exhibition/src/test_graph.js','docs/exhibition/src/test_frontend_state.js','docs/exhibition/src/test_projected.js'}
+EXHIBIT_TEXT = {'docs/atlas-v2/index.html','docs/atlas-v2/atlas.js','docs/atlas-v2/explore.js','docs/atlas-v2/atlas.css','docs/exhibition/index.html','docs/exhibition/src/index.template.html','docs/exhibition/src/simulator.js','docs/exhibition/src/graph.js','docs/exhibition/src/app.js','docs/exhibition/src/exhibit.css','docs/exhibition/src/graph.css','docs/exhibition/src/test_simulator.js','docs/exhibition/src/test_graph.js','docs/exhibition/src/test_frontend_state.js','docs/exhibition/src/test_projected.js'}
 # Two explicitly reviewed, metadata-free lossless visual assets only. Do not
 # generalize raster admission to arbitrary repository paths.
 BANNER_WEBP = {"docs/plates/palpatine-banner-light.webp", "docs/plates/palpatine-banner-dark.webp"}

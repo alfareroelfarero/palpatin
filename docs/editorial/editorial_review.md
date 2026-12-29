@@ -44,3 +44,7 @@ Four new SVG plates expose the actual research catalogue before the illustrative
 ## 1.18.1 decision walkthrough
 
 The bilingual entry now leads with a runnable decision and uses I08 and I10 to explain how to read the public map. The receipt figure reads R06, R13 and R11 from the [local acceptance records](../agent-lifecycle/scenario_tests/acceptance_result.json). It distinguishes calls that apply a change from read-only reconciliation. Regenerate its four variants with `python3 scripts/generate_readme_explainer.py --write` and check them without the flag. Keep the 20 block IDs and previous heading aliases when editing the paired source. The historical review results above apply only to their respective revisions.
+
+## 2.0 architecture atlas
+
+The public map and the independent design precede the simulator. The bilingual [gallery](../atlas-v2/gallery.md) uses curated text and denominators in [models.tsv](../atlas-v2/models.tsv), with numerators extracted from the recorded replay. The [walkthrough](../atlas-v2/walk.md) links design steps to the illustrative trace. Use `python3 scripts/build_architecture_atlas.py --write` from the root to refresh the artwork, walkthroughs, galleries and site data. Run the same command without the flag to verify them. Open [the interactive view](../atlas-v2/index.html) from a checkout in a browser. The GitHub file viewer displays HTML as source.
