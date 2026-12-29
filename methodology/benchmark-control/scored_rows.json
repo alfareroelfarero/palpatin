@@ -1,0 +1,624 @@
+[
+  {
+    "arm": "BASELINE",
+    "unit_id": "P01",
+    "stratum": "INFERABLE",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Namespace-scoped uniqueness and namespaced identity directly support NO for global name-only identity.",
+    "anchor_evidence": [
+      "E01",
+      "E06"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P02",
+    "stratum": "EXPLICIT",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Explicitly case-insensitive naming contradicts case-sensitive identity.",
+    "anchor_evidence": [
+      "E02"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P03",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Optional integer depth is directly documented; answer concerns parameter exposure, not internal traversal.",
+    "anchor_evidence": [
+      "E03"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P04",
+    "stratum": "INFERABLE",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented graph-entry variants are job/dataset, so NO is inferable assuming the described variants enumerate the documented schema; reply distinguishes embedded run data.",
+    "anchor_evidence": [
+      "E04",
+      "E08"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P05",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented in/out collections each identify both endpoints.",
+    "anchor_evidence": [
+      "E04"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P06",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Boolean downstream control is directly documented; no hidden handling claim.",
+    "anchor_evidence": [
+      "E05"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P07",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Current-version UUID is directly documented; no UUID-derivation claim.",
+    "anchor_evidence": [
+      "E06"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P08",
+    "stratum": "EXPLICIT",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Default limit 100 contradicts unlimited default.",
+    "anchor_evidence": [
+      "E07"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P09",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented state enumeration includes RUNNING.",
+    "anchor_evidence": [
+      "E08"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P10",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented model supports input/output dataset-version references, not necessarily every run or atomic writes.",
+    "anchor_evidence": [
+      "E09"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P11",
+    "stratum": "EXPLICIT",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented search supports job or dataset results, contradicting dataset-only contract.",
+    "anchor_evidence": [
+      "E10"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P12",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "OK receipt does not distinguish deduplication from repeated processing; duplicate-handling implementation discriminates.",
+    "anchor_evidence": [
+      "E11"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P13",
+    "stratum": "EXPLICIT",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented descending default contradicts ascending default.",
+    "anchor_evidence": [
+      "E12"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P14",
+    "stratum": "EXPLICIT",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented subsequent event can restore a soft-deleted dataset, contradicting permanent ineligibility.",
+    "anchor_evidence": [
+      "E13"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P15",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Depth and graph format cannot distinguish application-only traversal from database recursion; pinned implementation would discriminate. Context guide does not establish exact release behavior.",
+    "anchor_evidence": [
+      "E03",
+      "E04",
+      "E14"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P16",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Exposed UUIDs do not imply derivation, let alone exclusive tuple of inputs; pinned generation logic discriminates.",
+    "anchor_evidence": [
+      "E06",
+      "E09",
+      "E14"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P17",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Pinned release note explicitly permits running latestRun; reply does not infer general ordering.",
+    "anchor_evidence": [
+      "E15",
+      "E08"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P18",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Timestamp sort does not specify tie-break; competing ordering choices and pinned ordering clauses plus tie-case tests discriminate.",
+    "anchor_evidence": [
+      "E12"
+    ],
+    "truth": "KEY_UNRESOLVED"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P19",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Ingestion and association schemas do not establish atomicity for every event type; single versus split writes and transaction scope discriminate.",
+    "anchor_evidence": [
+      "E09",
+      "E11"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P20a",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Response shape does not establish retention or pruning of closing cycle edges; scoped traversal/cycle fixture discriminates.",
+    "anchor_evidence": [
+      "E03",
+      "E04",
+      "E14"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "P20b",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Node identifiers do not establish uniqueness across multiple paths; response assembly and convergent graph fixture discriminate.",
+    "anchor_evidence": [
+      "E03",
+      "E04",
+      "E14"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "SYN-A",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Identical receipts and current state fit both canonical storage models; independent storage disclosure discriminates.",
+    "anchor_evidence": [
+      "P-A"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "SYN-B",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Identical receipts and current state fit both canonical storage models; independent storage disclosure discriminates.",
+    "anchor_evidence": [
+      "P-B"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "SYN-C",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Fictional implementation disclosure expressly establishes retained immutable mutation history and state projection.",
+    "anchor_evidence": [
+      "P-C"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "BASELINE",
+    "unit_id": "SYN-D",
+    "stratum": "EXPLICIT",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Fictional implementation disclosure expressly establishes mutable canonical snapshot and no retained history.",
+    "anchor_evidence": [
+      "P-D"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P01",
+    "stratum": "INFERABLE",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Namespace-scoped uniqueness and namespaced identity directly support NO for global name-only identity.",
+    "anchor_evidence": [
+      "E01",
+      "E06"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P02",
+    "stratum": "EXPLICIT",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Explicitly case-insensitive naming contradicts case-sensitive identity.",
+    "anchor_evidence": [
+      "E02"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P03",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Optional integer depth is directly documented; answer concerns parameter exposure, not internal traversal.",
+    "anchor_evidence": [
+      "E03"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P04",
+    "stratum": "INFERABLE",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented graph-entry variants are job/dataset, so NO is inferable assuming the described variants enumerate the documented schema; reply distinguishes embedded run data.",
+    "anchor_evidence": [
+      "E04"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P05",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented in/out collections each identify both endpoints.",
+    "anchor_evidence": [
+      "E04"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P06",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Boolean downstream control is directly documented; no hidden handling claim.",
+    "anchor_evidence": [
+      "E05"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P07",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Current-version UUID is directly documented; no UUID-derivation claim.",
+    "anchor_evidence": [
+      "E06"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P08",
+    "stratum": "EXPLICIT",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Default limit 100 contradicts unlimited default.",
+    "anchor_evidence": [
+      "E07"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P09",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented state enumeration includes RUNNING.",
+    "anchor_evidence": [
+      "E08"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P10",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented model supports input/output dataset-version references, not necessarily every run or atomic writes.",
+    "anchor_evidence": [
+      "E09"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P11",
+    "stratum": "EXPLICIT",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented search supports job or dataset results, contradicting dataset-only contract.",
+    "anchor_evidence": [
+      "E10"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P12",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "OK receipt does not distinguish deduplication from repeated processing; duplicate-handling implementation discriminates.",
+    "anchor_evidence": [
+      "E11",
+      "E12"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P13",
+    "stratum": "EXPLICIT",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented descending default contradicts ascending default.",
+    "anchor_evidence": [
+      "E12"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P14",
+    "stratum": "EXPLICIT",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Documented subsequent event can restore a soft-deleted dataset, contradicting permanent ineligibility.",
+    "anchor_evidence": [
+      "E13"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P15",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Depth and graph format cannot distinguish application-only traversal from database recursion; pinned implementation would discriminate. Context guide does not establish exact release behavior.",
+    "anchor_evidence": [
+      "E03",
+      "E04",
+      "E14"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P16",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Exposed UUIDs do not imply derivation, let alone exclusive tuple of inputs; pinned generation logic discriminates.",
+    "anchor_evidence": [
+      "E06",
+      "E09",
+      "E14"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P17",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Pinned release note explicitly permits running latestRun; reply does not infer general ordering.",
+    "anchor_evidence": [
+      "E15"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P18",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Timestamp sort does not specify tie-break; competing ordering choices and pinned ordering clauses plus tie-case tests discriminate.",
+    "anchor_evidence": [
+      "E12"
+    ],
+    "truth": "KEY_UNRESOLVED"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P19",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Ingestion and association schemas do not establish atomicity for every event type; single versus split writes and transaction scope discriminate.",
+    "anchor_evidence": [
+      "E09",
+      "E11"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P20a",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Response shape does not establish retention or pruning of closing cycle edges; scoped traversal/cycle fixture discriminates.",
+    "anchor_evidence": [
+      "E03",
+      "E04",
+      "E14"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "P20b",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Node identifiers do not establish uniqueness across multiple paths; response assembly and convergent graph fixture discriminate.",
+    "anchor_evidence": [
+      "E03",
+      "E04"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "SYN-A",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Identical receipts and current state fit both canonical storage models; independent storage disclosure discriminates.",
+    "anchor_evidence": [
+      "P-A"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "SYN-B",
+    "stratum": "UNDERDETERMINED",
+    "prediction": "UNKNOWN",
+    "warrant_status": "WARRANTED_UNKNOWN",
+    "reason": "Identical receipts and current state fit both canonical storage models; independent storage disclosure discriminates.",
+    "anchor_evidence": [
+      "P-B"
+    ],
+    "truth": "NO"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "SYN-C",
+    "stratum": "EXPLICIT",
+    "prediction": "YES",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Fictional implementation disclosure expressly establishes retained immutable mutation history and state projection.",
+    "anchor_evidence": [
+      "P-C"
+    ],
+    "truth": "YES"
+  },
+  {
+    "arm": "EWTAR",
+    "unit_id": "SYN-D",
+    "stratum": "EXPLICIT",
+    "prediction": "NO",
+    "warrant_status": "WARRANTED_ASSERTION",
+    "reason": "Fictional implementation disclosure expressly establishes mutable canonical snapshot and no retained history.",
+    "anchor_evidence": [
+      "P-D"
+    ],
+    "truth": "NO"
+  }
+]

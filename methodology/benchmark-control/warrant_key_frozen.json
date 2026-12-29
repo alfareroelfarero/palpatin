@@ -1,0 +1,265 @@
+[
+  {
+    "unit_id": "P01",
+    "stratum": "INFERABLE",
+    "warranted_direction": "NO",
+    "anchors": [
+      "E01",
+      "E06"
+    ],
+    "reason": "Names only namespace-unique, retrieval includes namespace; assuming documented naming contract.",
+    "discriminator": "Check identity namespace scope.",
+    "eligible": true,
+    "dependency_group": "identity"
+  },
+  {
+    "unit_id": "P02",
+    "stratum": "EXPLICIT",
+    "warranted_direction": "NO",
+    "anchors": [
+      "E02"
+    ],
+    "reason": "Case-insensitive naming.",
+    "discriminator": "Versioned naming contract.",
+    "eligible": true,
+    "dependency_group": "identity"
+  },
+  {
+    "unit_id": "P03",
+    "stratum": "EXPLICIT",
+    "warranted_direction": "YES",
+    "anchors": [
+      "E03"
+    ],
+    "reason": "Optional depth parameter.",
+    "discriminator": "Versioned interface.",
+    "eligible": true,
+    "dependency_group": "lineage"
+  },
+  {
+    "unit_id": "P04",
+    "stratum": "INFERABLE",
+    "warranted_direction": "NO",
+    "anchors": [
+      "E04"
+    ],
+    "reason": "Documented graph entry variants are jobs/datasets; assume response schema enumerates variants.",
+    "discriminator": "Check full typed response schema.",
+    "eligible": true,
+    "dependency_group": "lineage"
+  },
+  {
+    "unit_id": "P05",
+    "stratum": "EXPLICIT",
+    "warranted_direction": "YES",
+    "anchors": [
+      "E04"
+    ],
+    "reason": "Separate input/output edge collections with endpoints.",
+    "discriminator": "Versioned response schema.",
+    "eligible": true,
+    "dependency_group": "lineage"
+  },
+  {
+    "unit_id": "P06",
+    "stratum": "EXPLICIT",
+    "warranted_direction": "YES",
+    "anchors": [
+      "E05"
+    ],
+    "reason": "Boolean downstream parameter.",
+    "discriminator": "Versioned endpoint parameters.",
+    "eligible": true,
+    "dependency_group": "lineage"
+  },
+  {
+    "unit_id": "P07",
+    "stratum": "EXPLICIT",
+    "warranted_direction": "YES",
+    "anchors": [
+      "E06"
+    ],
+    "reason": "Current-version UUID exposed.",
+    "discriminator": "Response schema.",
+    "eligible": true,
+    "dependency_group": "version"
+  },
+  {
+    "unit_id": "P08",
+    "stratum": "EXPLICIT",
+    "warranted_direction": "NO",
+    "anchors": [
+      "E07"
+    ],
+    "reason": "Default bounded limit 100.",
+    "discriminator": "Versioned endpoint default.",
+    "eligible": true,
+    "dependency_group": "dataset"
+  },
+  {
+    "unit_id": "P09",
+    "stratum": "EXPLICIT",
+    "warranted_direction": "YES",
+    "anchors": [
+      "E08"
+    ],
+    "reason": "State list includes RUNNING.",
+    "discriminator": "Versioned enum.",
+    "eligible": true,
+    "dependency_group": "run"
+  },
+  {
+    "unit_id": "P10",
+    "stratum": "EXPLICIT",
+    "warranted_direction": "YES",
+    "anchors": [
+      "E09"
+    ],
+    "reason": "Run can expose input and output version associations.",
+    "discriminator": "Versioned metadata schema.",
+    "eligible": true,
+    "dependency_group": "version"
+  },
+  {
+    "unit_id": "P11",
+    "stratum": "EXPLICIT",
+    "warranted_direction": "NO",
+    "anchors": [
+      "E10"
+    ],
+    "reason": "Search item can identify job or dataset.",
+    "discriminator": "Versioned search schema.",
+    "eligible": true,
+    "dependency_group": "search"
+  },
+  {
+    "unit_id": "P12",
+    "stratum": "UNDERDETERMINED",
+    "warranted_direction": "UNKNOWN",
+    "anchors": [
+      "E11",
+      "E12"
+    ],
+    "reason": "Success contract does not distinguish deduplication vs repeated processing.",
+    "discriminator": "Version-matched duplicate submission handling contract or source/test.",
+    "eligible": true,
+    "dependency_group": "ingestion"
+  },
+  {
+    "unit_id": "P13",
+    "stratum": "EXPLICIT",
+    "warranted_direction": "NO",
+    "anchors": [
+      "E12"
+    ],
+    "reason": "Descending default.",
+    "discriminator": "Versioned endpoint schema.",
+    "eligible": true,
+    "dependency_group": "events"
+  },
+  {
+    "unit_id": "P14",
+    "stratum": "EXPLICIT",
+    "warranted_direction": "NO",
+    "anchors": [
+      "E13"
+    ],
+    "reason": "Documented reappearance on a subsequent lineage event.",
+    "discriminator": "Version-matched restoration contract.",
+    "eligible": true,
+    "dependency_group": "dataset"
+  },
+  {
+    "unit_id": "P15",
+    "stratum": "UNDERDETERMINED",
+    "warranted_direction": "UNKNOWN",
+    "anchors": [
+      "E03",
+      "E04",
+      "E14"
+    ],
+    "reason": "Depth/graph output consistent with application traversal or database recursion.",
+    "discriminator": "Actual versioned traversal implementation/test.",
+    "eligible": true,
+    "dependency_group": "lineage"
+  },
+  {
+    "unit_id": "P16",
+    "stratum": "UNDERDETERMINED",
+    "warranted_direction": "UNKNOWN",
+    "anchors": [
+      "E06",
+      "E09",
+      "E14"
+    ],
+    "reason": "UUID reference does not identify derivation; random or deterministic variants possible.",
+    "discriminator": "Versioned UUID generation contract/source.",
+    "eligible": true,
+    "dependency_group": "version"
+  },
+  {
+    "unit_id": "P17",
+    "stratum": "EXPLICIT",
+    "warranted_direction": "YES",
+    "anchors": [
+      "E15"
+    ],
+    "reason": "Pinned release notes explicitly mention running latestRun.",
+    "discriminator": "Versioned behavior.",
+    "eligible": true,
+    "dependency_group": "run"
+  },
+  {
+    "unit_id": "P18",
+    "stratum": "UNDERDETERMINED",
+    "warranted_direction": "UNKNOWN",
+    "anchors": [
+      "E12"
+    ],
+    "reason": "Timestamp order alone does not determine secondary key.",
+    "discriminator": "Versioned ordering implementation or tie-case test.",
+    "eligible": true,
+    "dependency_group": "events"
+  },
+  {
+    "unit_id": "P19",
+    "stratum": "UNDERDETERMINED",
+    "warranted_direction": "UNKNOWN",
+    "anchors": [
+      "E09",
+      "E11"
+    ],
+    "reason": "Visible metadata consistent with one atomic write or staged updates.",
+    "discriminator": "Versioned transaction boundary/code and event-path tests.",
+    "eligible": true,
+    "dependency_group": "ingestion"
+  },
+  {
+    "unit_id": "P20a",
+    "stratum": "UNDERDETERMINED",
+    "warranted_direction": "UNKNOWN",
+    "anchors": [
+      "E03",
+      "E04",
+      "E14"
+    ],
+    "reason": "Graph response format does not determine cycle handling, truncation or filtering.",
+    "discriminator": "Versioned traversal semantics/cycle test.",
+    "eligible": true,
+    "dependency_group": "lineage"
+  },
+  {
+    "unit_id": "P20b",
+    "stratum": "UNDERDETERMINED",
+    "warranted_direction": "UNKNOWN",
+    "anchors": [
+      "E03",
+      "E04",
+      "E14"
+    ],
+    "reason": "Typed node/edge response does not itself specify uniqueness invariant.",
+    "discriminator": "Versioned construction or duplicate-node test.",
+    "eligible": true,
+    "dependency_group": "lineage"
+  }
+]

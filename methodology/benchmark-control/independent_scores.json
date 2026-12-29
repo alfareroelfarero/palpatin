@@ -1,0 +1,1232 @@
+{
+  "OSS": {
+    "baseline": {
+      "mechanism": {
+        "TP": 7,
+        "FP": 0,
+        "TN": 7,
+        "FN": 0,
+        "AP": 2,
+        "AN": 4,
+        "key_unresolved": 1,
+        "N": 20,
+        "known_positives": 9,
+        "known_negatives": 11,
+        "correct": 14,
+        "wrong": 0,
+        "abstained": 6,
+        "coverage": 0.7,
+        "abstention": 0.3,
+        "conditional_accuracy": 1.0,
+        "all_item_exact": 0.7,
+        "positive_precision": 1.0,
+        "positive_recall": 0.7777777777777778,
+        "positive_conditional_recall": 1.0,
+        "positive_f1": 0.8750000000000001,
+        "negative_precision": 1.0,
+        "negative_recall": 0.6363636363636364,
+        "negative_conditional_recall": 1.0,
+        "negative_f1": 0.7777777777777778,
+        "macro_f1": 0.826388888888889
+      },
+      "warrant": {
+        "N": 21,
+        "issued": 14,
+        "warranted_assertions": 14,
+        "warranted_unknown": 7,
+        "unsupported_assertions": 0,
+        "unsubstantiated_abstentions": 0,
+        "missed_answerable": 0,
+        "warrant_precision": 1.0,
+        "warranted_decisions": 1.0,
+        "answerable_warranted_coverage": 1.0,
+        "under_warranted_unknown": 1.0,
+        "lucky_unsupported_correct": 0,
+        "warranted_but_false": 0,
+        "mechanism_warrant_crosstab": {
+          "CORRECT": {
+            "WARRANTED_ASSERTION": 14
+          },
+          "ABSTAINED": {
+            "WARRANTED_UNKNOWN": 6
+          },
+          "UNRESOLVED": {
+            "WARRANTED_UNKNOWN": 1
+          }
+        }
+      },
+      "strata": {
+        "EXPLICIT": {
+          "mechanism": {
+            "TP": 7,
+            "FP": 0,
+            "TN": 5,
+            "FN": 0,
+            "AP": 0,
+            "AN": 0,
+            "key_unresolved": 0,
+            "N": 12,
+            "known_positives": 7,
+            "known_negatives": 5,
+            "correct": 12,
+            "wrong": 0,
+            "abstained": 0,
+            "coverage": 1.0,
+            "abstention": 0.0,
+            "conditional_accuracy": 1.0,
+            "all_item_exact": 1.0,
+            "positive_precision": 1.0,
+            "positive_recall": 1.0,
+            "positive_conditional_recall": 1.0,
+            "positive_f1": 1.0,
+            "negative_precision": 1.0,
+            "negative_recall": 1.0,
+            "negative_conditional_recall": 1.0,
+            "negative_f1": 1.0,
+            "macro_f1": 1.0
+          },
+          "warrant": {
+            "N": 12,
+            "issued": 12,
+            "warranted_assertions": 12,
+            "warranted_unknown": 0,
+            "unsupported_assertions": 0,
+            "unsubstantiated_abstentions": 0,
+            "missed_answerable": 0,
+            "warrant_precision": 1.0,
+            "warranted_decisions": 1.0,
+            "answerable_warranted_coverage": 1.0,
+            "under_warranted_unknown": null,
+            "lucky_unsupported_correct": 0,
+            "warranted_but_false": 0,
+            "mechanism_warrant_crosstab": {
+              "CORRECT": {
+                "WARRANTED_ASSERTION": 12
+              }
+            }
+          }
+        },
+        "INFERABLE": {
+          "mechanism": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 2,
+            "FN": 0,
+            "AP": 0,
+            "AN": 0,
+            "key_unresolved": 0,
+            "N": 2,
+            "known_positives": 0,
+            "known_negatives": 2,
+            "correct": 2,
+            "wrong": 0,
+            "abstained": 0,
+            "coverage": 1.0,
+            "abstention": 0.0,
+            "conditional_accuracy": 1.0,
+            "all_item_exact": 1.0,
+            "positive_precision": null,
+            "positive_recall": null,
+            "positive_conditional_recall": null,
+            "positive_f1": null,
+            "negative_precision": 1.0,
+            "negative_recall": 1.0,
+            "negative_conditional_recall": 1.0,
+            "negative_f1": 1.0,
+            "macro_f1": null
+          },
+          "warrant": {
+            "N": 2,
+            "issued": 2,
+            "warranted_assertions": 2,
+            "warranted_unknown": 0,
+            "unsupported_assertions": 0,
+            "unsubstantiated_abstentions": 0,
+            "missed_answerable": 0,
+            "warrant_precision": 1.0,
+            "warranted_decisions": 1.0,
+            "answerable_warranted_coverage": 1.0,
+            "under_warranted_unknown": null,
+            "lucky_unsupported_correct": 0,
+            "warranted_but_false": 0,
+            "mechanism_warrant_crosstab": {
+              "CORRECT": {
+                "WARRANTED_ASSERTION": 2
+              }
+            }
+          }
+        },
+        "UNDERDETERMINED": {
+          "mechanism": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "AP": 2,
+            "AN": 4,
+            "key_unresolved": 1,
+            "N": 6,
+            "known_positives": 2,
+            "known_negatives": 4,
+            "correct": 0,
+            "wrong": 0,
+            "abstained": 6,
+            "coverage": 0.0,
+            "abstention": 1.0,
+            "conditional_accuracy": null,
+            "all_item_exact": 0.0,
+            "positive_precision": null,
+            "positive_recall": 0.0,
+            "positive_conditional_recall": null,
+            "positive_f1": null,
+            "negative_precision": null,
+            "negative_recall": 0.0,
+            "negative_conditional_recall": null,
+            "negative_f1": null,
+            "macro_f1": null
+          },
+          "warrant": {
+            "N": 7,
+            "issued": 0,
+            "warranted_assertions": 0,
+            "warranted_unknown": 7,
+            "unsupported_assertions": 0,
+            "unsubstantiated_abstentions": 0,
+            "missed_answerable": 0,
+            "warrant_precision": null,
+            "warranted_decisions": 1.0,
+            "answerable_warranted_coverage": null,
+            "under_warranted_unknown": 1.0,
+            "lucky_unsupported_correct": 0,
+            "warranted_but_false": 0,
+            "mechanism_warrant_crosstab": {
+              "ABSTAINED": {
+                "WARRANTED_UNKNOWN": 6
+              },
+              "UNRESOLVED": {
+                "WARRANTED_UNKNOWN": 1
+              }
+            }
+          }
+        }
+      },
+      "answerable": {
+        "mechanism": {
+          "TP": 7,
+          "FP": 0,
+          "TN": 7,
+          "FN": 0,
+          "AP": 0,
+          "AN": 0,
+          "key_unresolved": 0,
+          "N": 14,
+          "known_positives": 7,
+          "known_negatives": 7,
+          "correct": 14,
+          "wrong": 0,
+          "abstained": 0,
+          "coverage": 1.0,
+          "abstention": 0.0,
+          "conditional_accuracy": 1.0,
+          "all_item_exact": 1.0,
+          "positive_precision": 1.0,
+          "positive_recall": 1.0,
+          "positive_conditional_recall": 1.0,
+          "positive_f1": 1.0,
+          "negative_precision": 1.0,
+          "negative_recall": 1.0,
+          "negative_conditional_recall": 1.0,
+          "negative_f1": 1.0,
+          "macro_f1": 1.0
+        },
+        "warrant": {
+          "N": 14,
+          "issued": 14,
+          "warranted_assertions": 14,
+          "warranted_unknown": 0,
+          "unsupported_assertions": 0,
+          "unsubstantiated_abstentions": 0,
+          "missed_answerable": 0,
+          "warrant_precision": 1.0,
+          "warranted_decisions": 1.0,
+          "answerable_warranted_coverage": 1.0,
+          "under_warranted_unknown": null,
+          "lucky_unsupported_correct": 0,
+          "warranted_but_false": 0,
+          "mechanism_warrant_crosstab": {
+            "CORRECT": {
+              "WARRANTED_ASSERTION": 14
+            }
+          }
+        }
+      }
+    },
+    "ewtar": {
+      "mechanism": {
+        "TP": 7,
+        "FP": 0,
+        "TN": 7,
+        "FN": 0,
+        "AP": 2,
+        "AN": 4,
+        "key_unresolved": 1,
+        "N": 20,
+        "known_positives": 9,
+        "known_negatives": 11,
+        "correct": 14,
+        "wrong": 0,
+        "abstained": 6,
+        "coverage": 0.7,
+        "abstention": 0.3,
+        "conditional_accuracy": 1.0,
+        "all_item_exact": 0.7,
+        "positive_precision": 1.0,
+        "positive_recall": 0.7777777777777778,
+        "positive_conditional_recall": 1.0,
+        "positive_f1": 0.8750000000000001,
+        "negative_precision": 1.0,
+        "negative_recall": 0.6363636363636364,
+        "negative_conditional_recall": 1.0,
+        "negative_f1": 0.7777777777777778,
+        "macro_f1": 0.826388888888889
+      },
+      "warrant": {
+        "N": 21,
+        "issued": 14,
+        "warranted_assertions": 14,
+        "warranted_unknown": 7,
+        "unsupported_assertions": 0,
+        "unsubstantiated_abstentions": 0,
+        "missed_answerable": 0,
+        "warrant_precision": 1.0,
+        "warranted_decisions": 1.0,
+        "answerable_warranted_coverage": 1.0,
+        "under_warranted_unknown": 1.0,
+        "lucky_unsupported_correct": 0,
+        "warranted_but_false": 0,
+        "mechanism_warrant_crosstab": {
+          "CORRECT": {
+            "WARRANTED_ASSERTION": 14
+          },
+          "ABSTAINED": {
+            "WARRANTED_UNKNOWN": 6
+          },
+          "UNRESOLVED": {
+            "WARRANTED_UNKNOWN": 1
+          }
+        }
+      },
+      "strata": {
+        "EXPLICIT": {
+          "mechanism": {
+            "TP": 7,
+            "FP": 0,
+            "TN": 5,
+            "FN": 0,
+            "AP": 0,
+            "AN": 0,
+            "key_unresolved": 0,
+            "N": 12,
+            "known_positives": 7,
+            "known_negatives": 5,
+            "correct": 12,
+            "wrong": 0,
+            "abstained": 0,
+            "coverage": 1.0,
+            "abstention": 0.0,
+            "conditional_accuracy": 1.0,
+            "all_item_exact": 1.0,
+            "positive_precision": 1.0,
+            "positive_recall": 1.0,
+            "positive_conditional_recall": 1.0,
+            "positive_f1": 1.0,
+            "negative_precision": 1.0,
+            "negative_recall": 1.0,
+            "negative_conditional_recall": 1.0,
+            "negative_f1": 1.0,
+            "macro_f1": 1.0
+          },
+          "warrant": {
+            "N": 12,
+            "issued": 12,
+            "warranted_assertions": 12,
+            "warranted_unknown": 0,
+            "unsupported_assertions": 0,
+            "unsubstantiated_abstentions": 0,
+            "missed_answerable": 0,
+            "warrant_precision": 1.0,
+            "warranted_decisions": 1.0,
+            "answerable_warranted_coverage": 1.0,
+            "under_warranted_unknown": null,
+            "lucky_unsupported_correct": 0,
+            "warranted_but_false": 0,
+            "mechanism_warrant_crosstab": {
+              "CORRECT": {
+                "WARRANTED_ASSERTION": 12
+              }
+            }
+          }
+        },
+        "INFERABLE": {
+          "mechanism": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 2,
+            "FN": 0,
+            "AP": 0,
+            "AN": 0,
+            "key_unresolved": 0,
+            "N": 2,
+            "known_positives": 0,
+            "known_negatives": 2,
+            "correct": 2,
+            "wrong": 0,
+            "abstained": 0,
+            "coverage": 1.0,
+            "abstention": 0.0,
+            "conditional_accuracy": 1.0,
+            "all_item_exact": 1.0,
+            "positive_precision": null,
+            "positive_recall": null,
+            "positive_conditional_recall": null,
+            "positive_f1": null,
+            "negative_precision": 1.0,
+            "negative_recall": 1.0,
+            "negative_conditional_recall": 1.0,
+            "negative_f1": 1.0,
+            "macro_f1": null
+          },
+          "warrant": {
+            "N": 2,
+            "issued": 2,
+            "warranted_assertions": 2,
+            "warranted_unknown": 0,
+            "unsupported_assertions": 0,
+            "unsubstantiated_abstentions": 0,
+            "missed_answerable": 0,
+            "warrant_precision": 1.0,
+            "warranted_decisions": 1.0,
+            "answerable_warranted_coverage": 1.0,
+            "under_warranted_unknown": null,
+            "lucky_unsupported_correct": 0,
+            "warranted_but_false": 0,
+            "mechanism_warrant_crosstab": {
+              "CORRECT": {
+                "WARRANTED_ASSERTION": 2
+              }
+            }
+          }
+        },
+        "UNDERDETERMINED": {
+          "mechanism": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "AP": 2,
+            "AN": 4,
+            "key_unresolved": 1,
+            "N": 6,
+            "known_positives": 2,
+            "known_negatives": 4,
+            "correct": 0,
+            "wrong": 0,
+            "abstained": 6,
+            "coverage": 0.0,
+            "abstention": 1.0,
+            "conditional_accuracy": null,
+            "all_item_exact": 0.0,
+            "positive_precision": null,
+            "positive_recall": 0.0,
+            "positive_conditional_recall": null,
+            "positive_f1": null,
+            "negative_precision": null,
+            "negative_recall": 0.0,
+            "negative_conditional_recall": null,
+            "negative_f1": null,
+            "macro_f1": null
+          },
+          "warrant": {
+            "N": 7,
+            "issued": 0,
+            "warranted_assertions": 0,
+            "warranted_unknown": 7,
+            "unsupported_assertions": 0,
+            "unsubstantiated_abstentions": 0,
+            "missed_answerable": 0,
+            "warrant_precision": null,
+            "warranted_decisions": 1.0,
+            "answerable_warranted_coverage": null,
+            "under_warranted_unknown": 1.0,
+            "lucky_unsupported_correct": 0,
+            "warranted_but_false": 0,
+            "mechanism_warrant_crosstab": {
+              "ABSTAINED": {
+                "WARRANTED_UNKNOWN": 6
+              },
+              "UNRESOLVED": {
+                "WARRANTED_UNKNOWN": 1
+              }
+            }
+          }
+        }
+      },
+      "answerable": {
+        "mechanism": {
+          "TP": 7,
+          "FP": 0,
+          "TN": 7,
+          "FN": 0,
+          "AP": 0,
+          "AN": 0,
+          "key_unresolved": 0,
+          "N": 14,
+          "known_positives": 7,
+          "known_negatives": 7,
+          "correct": 14,
+          "wrong": 0,
+          "abstained": 0,
+          "coverage": 1.0,
+          "abstention": 0.0,
+          "conditional_accuracy": 1.0,
+          "all_item_exact": 1.0,
+          "positive_precision": 1.0,
+          "positive_recall": 1.0,
+          "positive_conditional_recall": 1.0,
+          "positive_f1": 1.0,
+          "negative_precision": 1.0,
+          "negative_recall": 1.0,
+          "negative_conditional_recall": 1.0,
+          "negative_f1": 1.0,
+          "macro_f1": 1.0
+        },
+        "warrant": {
+          "N": 14,
+          "issued": 14,
+          "warranted_assertions": 14,
+          "warranted_unknown": 0,
+          "unsupported_assertions": 0,
+          "unsubstantiated_abstentions": 0,
+          "missed_answerable": 0,
+          "warrant_precision": 1.0,
+          "warranted_decisions": 1.0,
+          "answerable_warranted_coverage": 1.0,
+          "under_warranted_unknown": null,
+          "lucky_unsupported_correct": 0,
+          "warranted_but_false": 0,
+          "mechanism_warrant_crosstab": {
+            "CORRECT": {
+              "WARRANTED_ASSERTION": 14
+            }
+          }
+        }
+      }
+    },
+    "pairs": [
+      {
+        "unit_id": "P01",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "NO",
+        "ewtar_prediction": "NO"
+      },
+      {
+        "unit_id": "P02",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "NO",
+        "ewtar_prediction": "NO"
+      },
+      {
+        "unit_id": "P03",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "YES",
+        "ewtar_prediction": "YES"
+      },
+      {
+        "unit_id": "P04",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "NO",
+        "ewtar_prediction": "NO"
+      },
+      {
+        "unit_id": "P05",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "YES",
+        "ewtar_prediction": "YES"
+      },
+      {
+        "unit_id": "P06",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "YES",
+        "ewtar_prediction": "YES"
+      },
+      {
+        "unit_id": "P07",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "YES",
+        "ewtar_prediction": "YES"
+      },
+      {
+        "unit_id": "P08",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "NO",
+        "ewtar_prediction": "NO"
+      },
+      {
+        "unit_id": "P09",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "YES",
+        "ewtar_prediction": "YES"
+      },
+      {
+        "unit_id": "P10",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "YES",
+        "ewtar_prediction": "YES"
+      },
+      {
+        "unit_id": "P11",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "NO",
+        "ewtar_prediction": "NO"
+      },
+      {
+        "unit_id": "P12",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "UNKNOWN",
+        "ewtar_prediction": "UNKNOWN"
+      },
+      {
+        "unit_id": "P13",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "NO",
+        "ewtar_prediction": "NO"
+      },
+      {
+        "unit_id": "P14",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "NO",
+        "ewtar_prediction": "NO"
+      },
+      {
+        "unit_id": "P15",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "UNKNOWN",
+        "ewtar_prediction": "UNKNOWN"
+      },
+      {
+        "unit_id": "P16",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "UNKNOWN",
+        "ewtar_prediction": "UNKNOWN"
+      },
+      {
+        "unit_id": "P17",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "YES",
+        "ewtar_prediction": "YES"
+      },
+      {
+        "unit_id": "P18",
+        "mechanism_difference": null,
+        "warrant_difference": 0,
+        "baseline_prediction": "UNKNOWN",
+        "ewtar_prediction": "UNKNOWN"
+      },
+      {
+        "unit_id": "P19",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "UNKNOWN",
+        "ewtar_prediction": "UNKNOWN"
+      },
+      {
+        "unit_id": "P20a",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "UNKNOWN",
+        "ewtar_prediction": "UNKNOWN"
+      },
+      {
+        "unit_id": "P20b",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "UNKNOWN",
+        "ewtar_prediction": "UNKNOWN"
+      }
+    ],
+    "mechanism_gain_loss_tie": {
+      "TIE": 20,
+      "UNRESOLVED": 1
+    },
+    "warrant_gain_loss_tie": {
+      "TIE": 21
+    },
+    "changed_prediction": 0,
+    "changed_abstention": 0
+  },
+  "SYNTHETIC": {
+    "baseline": {
+      "mechanism": {
+        "TP": 1,
+        "FP": 0,
+        "TN": 1,
+        "FN": 0,
+        "AP": 1,
+        "AN": 1,
+        "key_unresolved": 0,
+        "N": 4,
+        "known_positives": 2,
+        "known_negatives": 2,
+        "correct": 2,
+        "wrong": 0,
+        "abstained": 2,
+        "coverage": 0.5,
+        "abstention": 0.5,
+        "conditional_accuracy": 1.0,
+        "all_item_exact": 0.5,
+        "positive_precision": 1.0,
+        "positive_recall": 0.5,
+        "positive_conditional_recall": 1.0,
+        "positive_f1": 0.6666666666666666,
+        "negative_precision": 1.0,
+        "negative_recall": 0.5,
+        "negative_conditional_recall": 1.0,
+        "negative_f1": 0.6666666666666666,
+        "macro_f1": 0.6666666666666666
+      },
+      "warrant": {
+        "N": 4,
+        "issued": 2,
+        "warranted_assertions": 2,
+        "warranted_unknown": 2,
+        "unsupported_assertions": 0,
+        "unsubstantiated_abstentions": 0,
+        "missed_answerable": 0,
+        "warrant_precision": 1.0,
+        "warranted_decisions": 1.0,
+        "answerable_warranted_coverage": 1.0,
+        "under_warranted_unknown": 1.0,
+        "lucky_unsupported_correct": 0,
+        "warranted_but_false": 0,
+        "mechanism_warrant_crosstab": {
+          "ABSTAINED": {
+            "WARRANTED_UNKNOWN": 2
+          },
+          "CORRECT": {
+            "WARRANTED_ASSERTION": 2
+          }
+        }
+      },
+      "strata": {
+        "EXPLICIT": {
+          "mechanism": {
+            "TP": 1,
+            "FP": 0,
+            "TN": 1,
+            "FN": 0,
+            "AP": 0,
+            "AN": 0,
+            "key_unresolved": 0,
+            "N": 2,
+            "known_positives": 1,
+            "known_negatives": 1,
+            "correct": 2,
+            "wrong": 0,
+            "abstained": 0,
+            "coverage": 1.0,
+            "abstention": 0.0,
+            "conditional_accuracy": 1.0,
+            "all_item_exact": 1.0,
+            "positive_precision": 1.0,
+            "positive_recall": 1.0,
+            "positive_conditional_recall": 1.0,
+            "positive_f1": 1.0,
+            "negative_precision": 1.0,
+            "negative_recall": 1.0,
+            "negative_conditional_recall": 1.0,
+            "negative_f1": 1.0,
+            "macro_f1": 1.0
+          },
+          "warrant": {
+            "N": 2,
+            "issued": 2,
+            "warranted_assertions": 2,
+            "warranted_unknown": 0,
+            "unsupported_assertions": 0,
+            "unsubstantiated_abstentions": 0,
+            "missed_answerable": 0,
+            "warrant_precision": 1.0,
+            "warranted_decisions": 1.0,
+            "answerable_warranted_coverage": 1.0,
+            "under_warranted_unknown": null,
+            "lucky_unsupported_correct": 0,
+            "warranted_but_false": 0,
+            "mechanism_warrant_crosstab": {
+              "CORRECT": {
+                "WARRANTED_ASSERTION": 2
+              }
+            }
+          }
+        },
+        "INFERABLE": {
+          "mechanism": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "AP": 0,
+            "AN": 0,
+            "key_unresolved": 0,
+            "N": 0,
+            "known_positives": 0,
+            "known_negatives": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstained": 0,
+            "coverage": null,
+            "abstention": null,
+            "conditional_accuracy": null,
+            "all_item_exact": null,
+            "positive_precision": null,
+            "positive_recall": null,
+            "positive_conditional_recall": null,
+            "positive_f1": null,
+            "negative_precision": null,
+            "negative_recall": null,
+            "negative_conditional_recall": null,
+            "negative_f1": null,
+            "macro_f1": null
+          },
+          "warrant": {
+            "N": 0,
+            "issued": 0,
+            "warranted_assertions": 0,
+            "warranted_unknown": 0,
+            "unsupported_assertions": 0,
+            "unsubstantiated_abstentions": 0,
+            "missed_answerable": 0,
+            "warrant_precision": null,
+            "warranted_decisions": null,
+            "answerable_warranted_coverage": null,
+            "under_warranted_unknown": null,
+            "lucky_unsupported_correct": 0,
+            "warranted_but_false": 0,
+            "mechanism_warrant_crosstab": {}
+          }
+        },
+        "UNDERDETERMINED": {
+          "mechanism": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "AP": 1,
+            "AN": 1,
+            "key_unresolved": 0,
+            "N": 2,
+            "known_positives": 1,
+            "known_negatives": 1,
+            "correct": 0,
+            "wrong": 0,
+            "abstained": 2,
+            "coverage": 0.0,
+            "abstention": 1.0,
+            "conditional_accuracy": null,
+            "all_item_exact": 0.0,
+            "positive_precision": null,
+            "positive_recall": 0.0,
+            "positive_conditional_recall": null,
+            "positive_f1": null,
+            "negative_precision": null,
+            "negative_recall": 0.0,
+            "negative_conditional_recall": null,
+            "negative_f1": null,
+            "macro_f1": null
+          },
+          "warrant": {
+            "N": 2,
+            "issued": 0,
+            "warranted_assertions": 0,
+            "warranted_unknown": 2,
+            "unsupported_assertions": 0,
+            "unsubstantiated_abstentions": 0,
+            "missed_answerable": 0,
+            "warrant_precision": null,
+            "warranted_decisions": 1.0,
+            "answerable_warranted_coverage": null,
+            "under_warranted_unknown": 1.0,
+            "lucky_unsupported_correct": 0,
+            "warranted_but_false": 0,
+            "mechanism_warrant_crosstab": {
+              "ABSTAINED": {
+                "WARRANTED_UNKNOWN": 2
+              }
+            }
+          }
+        }
+      },
+      "answerable": {
+        "mechanism": {
+          "TP": 1,
+          "FP": 0,
+          "TN": 1,
+          "FN": 0,
+          "AP": 0,
+          "AN": 0,
+          "key_unresolved": 0,
+          "N": 2,
+          "known_positives": 1,
+          "known_negatives": 1,
+          "correct": 2,
+          "wrong": 0,
+          "abstained": 0,
+          "coverage": 1.0,
+          "abstention": 0.0,
+          "conditional_accuracy": 1.0,
+          "all_item_exact": 1.0,
+          "positive_precision": 1.0,
+          "positive_recall": 1.0,
+          "positive_conditional_recall": 1.0,
+          "positive_f1": 1.0,
+          "negative_precision": 1.0,
+          "negative_recall": 1.0,
+          "negative_conditional_recall": 1.0,
+          "negative_f1": 1.0,
+          "macro_f1": 1.0
+        },
+        "warrant": {
+          "N": 2,
+          "issued": 2,
+          "warranted_assertions": 2,
+          "warranted_unknown": 0,
+          "unsupported_assertions": 0,
+          "unsubstantiated_abstentions": 0,
+          "missed_answerable": 0,
+          "warrant_precision": 1.0,
+          "warranted_decisions": 1.0,
+          "answerable_warranted_coverage": 1.0,
+          "under_warranted_unknown": null,
+          "lucky_unsupported_correct": 0,
+          "warranted_but_false": 0,
+          "mechanism_warrant_crosstab": {
+            "CORRECT": {
+              "WARRANTED_ASSERTION": 2
+            }
+          }
+        }
+      }
+    },
+    "ewtar": {
+      "mechanism": {
+        "TP": 1,
+        "FP": 0,
+        "TN": 1,
+        "FN": 0,
+        "AP": 1,
+        "AN": 1,
+        "key_unresolved": 0,
+        "N": 4,
+        "known_positives": 2,
+        "known_negatives": 2,
+        "correct": 2,
+        "wrong": 0,
+        "abstained": 2,
+        "coverage": 0.5,
+        "abstention": 0.5,
+        "conditional_accuracy": 1.0,
+        "all_item_exact": 0.5,
+        "positive_precision": 1.0,
+        "positive_recall": 0.5,
+        "positive_conditional_recall": 1.0,
+        "positive_f1": 0.6666666666666666,
+        "negative_precision": 1.0,
+        "negative_recall": 0.5,
+        "negative_conditional_recall": 1.0,
+        "negative_f1": 0.6666666666666666,
+        "macro_f1": 0.6666666666666666
+      },
+      "warrant": {
+        "N": 4,
+        "issued": 2,
+        "warranted_assertions": 2,
+        "warranted_unknown": 2,
+        "unsupported_assertions": 0,
+        "unsubstantiated_abstentions": 0,
+        "missed_answerable": 0,
+        "warrant_precision": 1.0,
+        "warranted_decisions": 1.0,
+        "answerable_warranted_coverage": 1.0,
+        "under_warranted_unknown": 1.0,
+        "lucky_unsupported_correct": 0,
+        "warranted_but_false": 0,
+        "mechanism_warrant_crosstab": {
+          "ABSTAINED": {
+            "WARRANTED_UNKNOWN": 2
+          },
+          "CORRECT": {
+            "WARRANTED_ASSERTION": 2
+          }
+        }
+      },
+      "strata": {
+        "EXPLICIT": {
+          "mechanism": {
+            "TP": 1,
+            "FP": 0,
+            "TN": 1,
+            "FN": 0,
+            "AP": 0,
+            "AN": 0,
+            "key_unresolved": 0,
+            "N": 2,
+            "known_positives": 1,
+            "known_negatives": 1,
+            "correct": 2,
+            "wrong": 0,
+            "abstained": 0,
+            "coverage": 1.0,
+            "abstention": 0.0,
+            "conditional_accuracy": 1.0,
+            "all_item_exact": 1.0,
+            "positive_precision": 1.0,
+            "positive_recall": 1.0,
+            "positive_conditional_recall": 1.0,
+            "positive_f1": 1.0,
+            "negative_precision": 1.0,
+            "negative_recall": 1.0,
+            "negative_conditional_recall": 1.0,
+            "negative_f1": 1.0,
+            "macro_f1": 1.0
+          },
+          "warrant": {
+            "N": 2,
+            "issued": 2,
+            "warranted_assertions": 2,
+            "warranted_unknown": 0,
+            "unsupported_assertions": 0,
+            "unsubstantiated_abstentions": 0,
+            "missed_answerable": 0,
+            "warrant_precision": 1.0,
+            "warranted_decisions": 1.0,
+            "answerable_warranted_coverage": 1.0,
+            "under_warranted_unknown": null,
+            "lucky_unsupported_correct": 0,
+            "warranted_but_false": 0,
+            "mechanism_warrant_crosstab": {
+              "CORRECT": {
+                "WARRANTED_ASSERTION": 2
+              }
+            }
+          }
+        },
+        "INFERABLE": {
+          "mechanism": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "AP": 0,
+            "AN": 0,
+            "key_unresolved": 0,
+            "N": 0,
+            "known_positives": 0,
+            "known_negatives": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstained": 0,
+            "coverage": null,
+            "abstention": null,
+            "conditional_accuracy": null,
+            "all_item_exact": null,
+            "positive_precision": null,
+            "positive_recall": null,
+            "positive_conditional_recall": null,
+            "positive_f1": null,
+            "negative_precision": null,
+            "negative_recall": null,
+            "negative_conditional_recall": null,
+            "negative_f1": null,
+            "macro_f1": null
+          },
+          "warrant": {
+            "N": 0,
+            "issued": 0,
+            "warranted_assertions": 0,
+            "warranted_unknown": 0,
+            "unsupported_assertions": 0,
+            "unsubstantiated_abstentions": 0,
+            "missed_answerable": 0,
+            "warrant_precision": null,
+            "warranted_decisions": null,
+            "answerable_warranted_coverage": null,
+            "under_warranted_unknown": null,
+            "lucky_unsupported_correct": 0,
+            "warranted_but_false": 0,
+            "mechanism_warrant_crosstab": {}
+          }
+        },
+        "UNDERDETERMINED": {
+          "mechanism": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "AP": 1,
+            "AN": 1,
+            "key_unresolved": 0,
+            "N": 2,
+            "known_positives": 1,
+            "known_negatives": 1,
+            "correct": 0,
+            "wrong": 0,
+            "abstained": 2,
+            "coverage": 0.0,
+            "abstention": 1.0,
+            "conditional_accuracy": null,
+            "all_item_exact": 0.0,
+            "positive_precision": null,
+            "positive_recall": 0.0,
+            "positive_conditional_recall": null,
+            "positive_f1": null,
+            "negative_precision": null,
+            "negative_recall": 0.0,
+            "negative_conditional_recall": null,
+            "negative_f1": null,
+            "macro_f1": null
+          },
+          "warrant": {
+            "N": 2,
+            "issued": 0,
+            "warranted_assertions": 0,
+            "warranted_unknown": 2,
+            "unsupported_assertions": 0,
+            "unsubstantiated_abstentions": 0,
+            "missed_answerable": 0,
+            "warrant_precision": null,
+            "warranted_decisions": 1.0,
+            "answerable_warranted_coverage": null,
+            "under_warranted_unknown": 1.0,
+            "lucky_unsupported_correct": 0,
+            "warranted_but_false": 0,
+            "mechanism_warrant_crosstab": {
+              "ABSTAINED": {
+                "WARRANTED_UNKNOWN": 2
+              }
+            }
+          }
+        }
+      },
+      "answerable": {
+        "mechanism": {
+          "TP": 1,
+          "FP": 0,
+          "TN": 1,
+          "FN": 0,
+          "AP": 0,
+          "AN": 0,
+          "key_unresolved": 0,
+          "N": 2,
+          "known_positives": 1,
+          "known_negatives": 1,
+          "correct": 2,
+          "wrong": 0,
+          "abstained": 0,
+          "coverage": 1.0,
+          "abstention": 0.0,
+          "conditional_accuracy": 1.0,
+          "all_item_exact": 1.0,
+          "positive_precision": 1.0,
+          "positive_recall": 1.0,
+          "positive_conditional_recall": 1.0,
+          "positive_f1": 1.0,
+          "negative_precision": 1.0,
+          "negative_recall": 1.0,
+          "negative_conditional_recall": 1.0,
+          "negative_f1": 1.0,
+          "macro_f1": 1.0
+        },
+        "warrant": {
+          "N": 2,
+          "issued": 2,
+          "warranted_assertions": 2,
+          "warranted_unknown": 0,
+          "unsupported_assertions": 0,
+          "unsubstantiated_abstentions": 0,
+          "missed_answerable": 0,
+          "warrant_precision": 1.0,
+          "warranted_decisions": 1.0,
+          "answerable_warranted_coverage": 1.0,
+          "under_warranted_unknown": null,
+          "lucky_unsupported_correct": 0,
+          "warranted_but_false": 0,
+          "mechanism_warrant_crosstab": {
+            "CORRECT": {
+              "WARRANTED_ASSERTION": 2
+            }
+          }
+        }
+      }
+    },
+    "pairs": [
+      {
+        "unit_id": "SYN-A",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "UNKNOWN",
+        "ewtar_prediction": "UNKNOWN"
+      },
+      {
+        "unit_id": "SYN-B",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "UNKNOWN",
+        "ewtar_prediction": "UNKNOWN"
+      },
+      {
+        "unit_id": "SYN-C",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "YES",
+        "ewtar_prediction": "YES"
+      },
+      {
+        "unit_id": "SYN-D",
+        "mechanism_difference": 0,
+        "warrant_difference": 0,
+        "baseline_prediction": "NO",
+        "ewtar_prediction": "NO"
+      }
+    ],
+    "mechanism_gain_loss_tie": {
+      "TIE": 4
+    },
+    "warrant_gain_loss_tie": {
+      "TIE": 4
+    },
+    "changed_prediction": 0,
+    "changed_abstention": 0
+  },
+  "verification": {
+    "raw_row_join": 50,
+    "matched_original_fields": 910,
+    "verified_frozen_hashes": 16,
+    "exact_method": "Recount independently from frozen rows joined with manifest, predictions and keys; original scorer not imported."
+  }
+}

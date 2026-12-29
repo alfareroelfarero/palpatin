@@ -41,3 +41,6 @@
 ## Главное правило
 
 **Сначала факты, потом догадки. Затем догадки должны вернуть исследователя к новым фактам.** Это итеративный научно-инженерный метод, а не способ превращать правдоподобный рассказ в доказательство.
+
+
+[Stage 08 exploratory external control](benchmark-control/README.md): packet-constrained, NOT_BLIND; no measured superiority in the chosen pilot.

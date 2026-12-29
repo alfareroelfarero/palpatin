@@ -1,4 +1,4 @@
-# PALPATINE — Public Research Edition 1.8 / Formal model audit
+# PALPATINE — Public Research Edition 1.9 / Exploratory EWTAR control
 
 **Release dated 2026-12-29.** Historical hypothesis cutoff: 2026-08-23; public evidence review dated 2026-12-27.
 
@@ -11,6 +11,11 @@ The [evidence map](docs/EVIDENCE_MAP.md) links five reviewed and 107 proposed so
 - Public evidence and reconstruction are clearly separated from our independent mathematical reference design.
 - 129 public source pointers (126 original classified, three new); five reviewed and 107 proposed scoped observations; 24 registered hypotheses/unknowns; 12 open architectural questions.
 - 17 bounded models, original model sources and replay retained.
+
+## External EWTAR control
+- [Marquez 0.50.0 comparison](methodology/benchmark-control/README.md), pinned commit 4984ca939b3a6f59e1092c6397702eb1e53ff1cc, Apache-2.0. Packet-constrained NOT_BLIND, no OSS runtime execution.
+- On 21 OSS units (20 known static code/contract keys), both arms made 14 correct issued assertions, zero wrong, six known-key abstentions and one key-unresolved abstention. Conditional correctness 14/14; all-known exact 14/20. All 21 packet-warrant decisions justified under frozen rubric. Separate artificial fixture 2/4 exact and two warranted UNKNOWN.
+- Frozen predictions, exact key and scoring, 50 merged rows, independent 910-field metric recount; both arms tied across all items. No measured superiority, no equivalence or proprietary transfer inference.
 
 ## Mathematical audit and reproduction
 - [Formal audit](research/formal-audit/README.md): all 17 inherited models executed individually and via the suite with pinned Node v24.24.0; fresh suite byte-identical to previous replay, 19/19 source/runner/replay hashes matched.

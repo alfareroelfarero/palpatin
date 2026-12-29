@@ -1,0 +1,18 @@
+{
+  "protocol_sha256": "924f77e62d39b3ec03437d38622d4158f09df63d3176d7e1c7f47773cff55091",
+  "packet_sha256": "0e90170534d36e31108512fe633d05802d0db583713cd6b2c6ac83c9f470a2fd",
+  "predictions": {
+    "baseline": {
+      "sha256": "258346e21fb43fff70cd848cf8fe07bb8318cc92a1aa9f6549e3307c32280cb3",
+      "bytes": 8661,
+      "count": 25
+    },
+    "ewtar": {
+      "sha256": "37d026ae4321a793b27fbcaab2bc26894d3dd96a5406ab29b14b55128c794897",
+      "bytes": 8099,
+      "count": 25
+    }
+  },
+  "frozen_at_utc": "2026-12-29T09:14:28.686165+00:00",
+  "scoring_script_sha256": "15fcb5caac673d0201ae99e3b39ba1ece5e2921c61160a8412bfa2fc2347ca91"
+}

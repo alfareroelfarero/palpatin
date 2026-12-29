@@ -1,0 +1,78 @@
+{
+  "scope": "SYNTHETIC separate four controls; hidden state only evidenced by this toy source",
+  "records": [
+    {
+      "unit_id": "SYN-A",
+      "truth": "YES",
+      "observable": [
+        {
+          "ok": true,
+          "id": "D"
+        },
+        {
+          "ok": true,
+          "id": "D"
+        },
+        {
+          "D": "blue"
+        }
+      ],
+      "proof": "History.events retains both mutations; current projects history"
+    },
+    {
+      "unit_id": "SYN-B",
+      "truth": "NO",
+      "observable": [
+        {
+          "ok": true,
+          "id": "D"
+        },
+        {
+          "ok": true,
+          "id": "D"
+        },
+        {
+          "D": "blue"
+        }
+      ],
+      "proof": "Snapshot.current_state overwrites value, no history"
+    },
+    {
+      "unit_id": "SYN-C",
+      "truth": "YES",
+      "observable": [
+        {
+          "ok": true,
+          "id": "D"
+        },
+        {
+          "ok": true,
+          "id": "D"
+        },
+        {
+          "D": "blue"
+        }
+      ],
+      "proof": "History plus explicit fictional disclosure"
+    },
+    {
+      "unit_id": "SYN-D",
+      "truth": "NO",
+      "observable": [
+        {
+          "ok": true,
+          "id": "D"
+        },
+        {
+          "ok": true,
+          "id": "D"
+        },
+        {
+          "D": "blue"
+        }
+      ],
+      "proof": "Snapshot plus explicit fictional disclosure"
+    }
+  ],
+  "identical_opaque_observable": true
+}

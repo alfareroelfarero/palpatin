@@ -1,0 +1,153 @@
+{
+  "metadata": {
+    "system": "Marquez",
+    "repository": "https://github.com/MarquezProject/marquez",
+    "tag": "0.50.0",
+    "commit": "4984ca939b3a6f59e1092c6397702eb1e53ff1cc",
+    "release_url": "https://github.com/MarquezProject/marquez/releases/tag/0.50.0",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/MarquezProject/marquez/blob/0.50.0/LICENSE",
+    "api_version_url": "https://marquezproject.ai/docs/api/marquez/",
+    "api_documentation_label": "0.50.0",
+    "date_accessed": "2026-12-29",
+    "selection": "preselected before source inspection; civilian data catalog",
+    "scope_note": "Official API introduction labels the documentation 0.50.0, but hosted endpoints are mutable and not independently pinned to the target commit. Quickstart is version-unspecified. Release notes document public features, not actual implementation behavior. Treat docs as observable claims, not source truth. URLs are for audit only; arms must not fetch further material."
+  },
+  "observations": [
+    {
+      "id": "E01",
+      "url": "https://marquezproject.ai/docs/api/put-namespace/",
+      "locator": "Create a namespace, description (line 39)",
+      "date_accessed": "2026-12-29",
+      "summary": "Names are grouped under namespaces; job and dataset names need only be unique within their own namespace.",
+      "source_scope": "API contract",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E02",
+      "url": "https://marquezproject.ai/docs/api/put-namespace/",
+      "locator": "Create a namespace, description (line 39)",
+      "date_accessed": "2026-12-29",
+      "summary": "Namespace naming is case-insensitive, admits a defined character set, and has a 1024-character limit.",
+      "source_scope": "API contract",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E03",
+      "url": "https://marquezproject.ai/docs/api/get-lineage/",
+      "locator": "Query parameters, nodeId/depth (lines 41–51)",
+      "date_accessed": "2026-12-29",
+      "summary": "A lineage query requires a typed node identifier carrying a namespace and a name; an additional field-name component appears for field identifiers. Depth is an optional integer with default 20.",
+      "source_scope": "API contract",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E04",
+      "url": "https://marquezproject.ai/docs/api/get-lineage/",
+      "locator": "Response schema, graph/id/type/data/inEdges/outEdges (lines 70–134)",
+      "date_accessed": "2026-12-29",
+      "summary": "The response has graph entries representing jobs and datasets. Entries have node information and separate incoming and outgoing edge collections, each edge identifying both endpoints.",
+      "source_scope": "API contract",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E05",
+      "url": "https://marquezproject.ai/docs/api/get-column-lineage/",
+      "locator": "Query parameters, withDownstream (lines 41–54)",
+      "date_accessed": "2026-12-29",
+      "summary": "A separate column lineage view accepts a root identifier, depth, and a Boolean downstream-inclusion parameter.",
+      "source_scope": "API contract",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E06",
+      "url": "https://marquezproject.ai/docs/api/get-dataset/",
+      "locator": "Path parameters and response schema (lines 41–125, 139–164)",
+      "date_accessed": "2026-12-29",
+      "summary": "Dataset retrieval uses a namespace plus dataset name. The metadata includes logical and physical names, schema fields, source association, facets, and a current-version UUID.",
+      "source_scope": "API contract",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E07",
+      "url": "https://marquezproject.ai/docs/api/get-datasets/",
+      "locator": "Query parameters/totalCount (lines 55–75, 195–196)",
+      "date_accessed": "2026-12-29",
+      "summary": "Dataset listing supports a name pattern and ordering controls plus offset/limit pagination; the default page limit is 100 and a namespace-level count is included.",
+      "source_scope": "API contract",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E08",
+      "url": "https://marquezproject.ai/docs/api/get-runs/",
+      "locator": "Path/query parameters and schema, state (lines 39–65, 96–131)",
+      "date_accessed": "2026-12-29",
+      "summary": "Runs are listed for a named job in a namespace. A run exposes a UUID, timestamp metadata, duration and state chosen from NEW, RUNNING, COMPLETED, FAILED or ABORTED.",
+      "source_scope": "API contract",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E09",
+      "url": "https://marquezproject.ai/docs/api/get-runs/",
+      "locator": "Response schema, jobVersion/inputDatasetVersions/outputDatasetVersions (lines 146–209)",
+      "date_accessed": "2026-12-29",
+      "summary": "The run representation can include a job version reference and collections of input/output dataset-version references, each identifying namespace, name and version; facets can accompany these references.",
+      "source_scope": "API contract",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E10",
+      "url": "https://marquezproject.ai/docs/api/search/",
+      "locator": "Query parameters and result schema (lines 39–70, 90–117)",
+      "date_accessed": "2026-12-29",
+      "summary": "Search requires a query and can restrict by namespace or dates. Result items identify a job or dataset and expose its node identifier; a total is also reported.",
+      "source_scope": "API contract",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E11",
+      "url": "https://marquezproject.ai/docs/api/record-lineage/",
+      "locator": "Description, request body, response (lines 37–53)",
+      "date_accessed": "2026-12-29",
+      "summary": "The ingestion endpoint receives JSON lineage event metadata using the OpenLineage standard. The documentation gives an OK response but does not describe repeated-event identity or atomicity guarantees.",
+      "source_scope": "API contract / limitation",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E12",
+      "url": "https://marquezproject.ai/docs/api/get-lineage-events/",
+      "locator": "Description and query parameters (lines 37–61), response (lines 78–83)",
+      "date_accessed": "2026-12-29",
+      "summary": "Recorded event metadata can be listed with ascending/descending order, temporal filters and pagination. Descending order is documented as the default. The interface does not specify a tie-breaker.",
+      "source_scope": "API contract / limitation",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E13",
+      "url": "https://marquezproject.ai/docs/api/delete-dataset/",
+      "locator": "Description (line 39)",
+      "date_accessed": "2026-12-29",
+      "summary": "Dataset deletion is specified as reversible soft deletion: a subsequent OpenLineage event mentioning the dataset can restore it.",
+      "source_scope": "API contract",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E14",
+      "url": "https://marquezproject.ai/docs/quickstart/",
+      "locator": "Marquez Data Model > Metadata Storage and Metadata Versioning (lines 55–70)",
+      "date_accessed": "2026-12-29",
+      "summary": "The guide describes versioned metadata and upstream/downstream dependencies between jobs and consumed/produced datasets. It does not specify the concrete traversal algorithm or UUID derivation.",
+      "source_scope": "Current unversioned guide / limitation",
+      "access": "Official rendered documentation; read only"
+    },
+    {
+      "id": "E15",
+      "url": "https://github.com/MarquezProject/marquez/releases/tag/0.50.0",
+      "locator": "Added > API Job object, line 146; Fixed > API Job.latestRun, line 169",
+      "date_accessed": "2026-12-29",
+      "summary": "Release notes describe a latest-run entry and a collection of recent runs on the Job metadata object. They explicitly mention that the latest run may be running, rather than only terminal.",
+      "source_scope": "Pinned release notes; documented change",
+      "access": "Official rendered documentation; read only"
+    }
+  ]
+}

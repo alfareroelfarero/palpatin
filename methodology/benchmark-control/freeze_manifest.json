@@ -1,0 +1,27 @@
+{
+  "protocol": "08-RC1 with lead prefreeze choices",
+  "scope": "PACKET_CONSTRAINED_NOT_BLIND: no proven technical isolation, same model unknown pretraining exposure.",
+  "control_commit": "4984ca939b3a6f59e1092c6397702eb1e53ff1cc",
+  "control_tag": "0.50.0",
+  "license": "Apache-2.0",
+  "control_release": "2024-10-24",
+  "analysis_units": 21,
+  "synthetic_units": 4,
+  "hashes": {
+    "preregistration.md": "45ea7508193d41e35ccd39397dcdef5d501032dc2dc0b2523db1f29b1ebe7777",
+    "packet.json": "7a36a8fb3d9dd88d0c784245a8b6420e34e79db0bdab369fef526ce3847923fa",
+    "propositions.json": "a1d0900d75f03a97a0e5a253213046ca93f2911591bec4d5f7f6ec6a2f33ee58",
+    "questions_frozen.json": "2488f97a5656a51add9b14ba8da938c2c07adeba4df26efcb15690f8b700137c",
+    "warrant_key_frozen.json": "84b9b2f2157e574ad881d826c6246ba2a87fca7f21f9bce94a446ec086846764",
+    "synthetic_reader_packet.json": "ba7b6c3b5f2ca7174f422c798022984a50360a98a462a387445cad89f16ae64c",
+    "reader_packet_frozen.json": "0e90170534d36e31108512fe633d05802d0db583713cd6b2c6ac83c9f470a2fd"
+  },
+  "deviations_before_predictions": [
+    "Architect proposed 20 units; split compound P20 into P20a and P20b prior to ground truth and prediction; no other units dropped.",
+    "Lead chose previously constructed document-catalogue storage pair plus two explicitly disclosed controls; methodologist restart pair remains proposal only. No synthetic results merged with OSS.",
+    "Packet anonymized publisher/system identities and links; same facts and version/scope metadata, no evidence-candidate hints in question view.",
+    "Single default model, inherited settings; equal one packet read and one answer per arm, 25 units, maximum 10000 characters of predictions; no further external reads or tools except save report/prediction. Actual token/wall time not independently metered, no clean comparative superiority claim."
+  ],
+  "questions_warrant_frozen_at_utc": "2026-12-29T09:13:05Z",
+  "frozen_at_utc": "2026-12-29T09:13:27.191922+00:00"
+}

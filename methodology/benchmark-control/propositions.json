@@ -1,0 +1,174 @@
+{
+  "scope": "YES = proposition affirmed; NO = proposition falsified; UNKNOWN = insufficient evidence. Documented-contract propositions must explicitly retain documentation scope; implementation propositions need pinned code adjudication. This file contains no answer key.",
+  "propositions": [
+    {
+      "id": "P01",
+      "unit_type": "node",
+      "proposition": "Within the documented identity model, dataset name alone is sufficient to identify a dataset globally.",
+      "evidence_candidates": [
+        "E01",
+        "E06"
+      ]
+    },
+    {
+      "id": "P02",
+      "unit_type": "contract",
+      "proposition": "The documented namespace contract requires case-sensitive namespace identity.",
+      "evidence_candidates": [
+        "E02"
+      ]
+    },
+    {
+      "id": "P03",
+      "unit_type": "contract",
+      "proposition": "A lineage query exposes a client-supplied graph depth parameter.",
+      "evidence_candidates": [
+        "E03"
+      ]
+    },
+    {
+      "id": "P04",
+      "unit_type": "node",
+      "proposition": "The documented dataset/job lineage response represents an execution run as its own third top-level graph-node type.",
+      "evidence_candidates": [
+        "E04"
+      ]
+    },
+    {
+      "id": "P05",
+      "unit_type": "edge",
+      "proposition": "The documented graph response distinguishes incoming from outgoing edges and identifies the two endpoints.",
+      "evidence_candidates": [
+        "E04"
+      ]
+    },
+    {
+      "id": "P06",
+      "unit_type": "contract",
+      "proposition": "The column-lineage endpoint exposes a Boolean control for downstream inclusion.",
+      "evidence_candidates": [
+        "E05"
+      ]
+    },
+    {
+      "id": "P07",
+      "unit_type": "node",
+      "proposition": "Dataset metadata exposes a UUID reference to its current version.",
+      "evidence_candidates": [
+        "E06"
+      ]
+    },
+    {
+      "id": "P08",
+      "unit_type": "contract",
+      "proposition": "The documented dataset-list operation uses an unlimited response by default, rather than a bounded page size.",
+      "evidence_candidates": [
+        "E07"
+      ]
+    },
+    {
+      "id": "P09",
+      "unit_type": "node",
+      "proposition": "RUNNING is a valid documented execution state for run metadata.",
+      "evidence_candidates": [
+        "E08"
+      ]
+    },
+    {
+      "id": "P10",
+      "unit_type": "edge",
+      "proposition": "The documented run model allows references to versions of datasets consumed and produced by a job.",
+      "evidence_candidates": [
+        "E09"
+      ]
+    },
+    {
+      "id": "P11",
+      "unit_type": "contract",
+      "proposition": "The documented search operation returns only dataset results, excluding jobs.",
+      "evidence_candidates": [
+        "E10"
+      ]
+    },
+    {
+      "id": "P12",
+      "unit_type": "contract",
+      "proposition": "The v0.50.0 event-ingestion implementation guarantees exactly-once processing when the same valid event body is submitted twice.",
+      "evidence_candidates": [
+        "E11",
+        "E12"
+      ]
+    },
+    {
+      "id": "P13",
+      "unit_type": "contract",
+      "proposition": "The documented event-list ordering is ascending unless overridden.",
+      "evidence_candidates": [
+        "E12"
+      ]
+    },
+    {
+      "id": "P14",
+      "unit_type": "contract",
+      "proposition": "A soft-deleted dataset is permanently ineligible for restoration by later lineage events under the documented operation.",
+      "evidence_candidates": [
+        "E13"
+      ]
+    },
+    {
+      "id": "P15",
+      "unit_type": "contract",
+      "proposition": "In v0.50.0, the traversal algorithm computes lineage exclusively using a breadth-first search in server application memory, not database recursion.",
+      "evidence_candidates": [
+        "E03",
+        "E04",
+        "E14"
+      ]
+    },
+    {
+      "id": "P16",
+      "unit_type": "node",
+      "proposition": "In v0.50.0, dataset-version UUIDs are deterministically derived solely from namespace, dataset name, and run UUID.",
+      "evidence_candidates": [
+        "E06",
+        "E09",
+        "E14"
+      ]
+    },
+    {
+      "id": "P17",
+      "unit_type": "contract",
+      "proposition": "Under the v0.50.0 documented Job contract, latestRun can include a running job execution.",
+      "evidence_candidates": [
+        "E15"
+      ]
+    },
+    {
+      "id": "P18",
+      "unit_type": "contract",
+      "proposition": "In v0.50.0, when two accepted events have identical event timestamps, the event-list endpoint always breaks ties by ascending run UUID.",
+      "evidence_candidates": [
+        "E12"
+      ]
+    },
+    {
+      "id": "P19",
+      "unit_type": "edge",
+      "proposition": "In v0.50.0, input and output version associations are updated in a single transaction with event insertion for every supported event type.",
+      "evidence_candidates": [
+        "E09",
+        "E11"
+      ]
+    },
+    {
+      "id": "P20",
+      "unit_type": "edge",
+      "proposition": "In v0.50.0, a cycle in dataset/job dependencies is retained in the graph and each distinct graph node appears at most once in the response.",
+      "evidence_candidates": [
+        "E03",
+        "E04",
+        "E14"
+      ]
+    }
+  ]
+}

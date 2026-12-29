@@ -1,0 +1,11 @@
+{
+  "predictions_frozen_at_utc": "2026-12-29T09:14:28.686165+00:00",
+  "predictions_manifest_sha256": "ad1da47111a2209ae8714ff72515b2eb8fb054ab3f53635fca7c1e8872255d63",
+  "key_sha256": "501ce873d9e4c1dab00023a146552780a340bc0a8194a3a1a5af378856dd80de",
+  "synthetic_key_sha256": "da792bbff105f6b8ac1b84287ad6b6b20eceaf323b026a926b581b6a04344886",
+  "warrant_rows_sha256": "06bb4b0fa384d0810b073150fcb7f53bf52ea7a3c173689a7dee06045f520749",
+  "revealed_before_scoring_at_utc": "2026-12-29T09:16:34.107686+00:00",
+  "key_timing": "Keeper independently built after question freeze, completed key hash AFTER prediction freeze; did not access forecasts/warrant per role report. Root opened after prediction freeze. Not externally authenticated blind isolation.",
+  "synthetic_key_timing": "Pair assignment fixed in lead design before prediction; actual fixture executed after freeze. No key precommit; separate illustrative control.",
+  "warrant_timing": "Packet-only rubric fixed before predictions; independent adjudicator saw frozen predictions but reported no code key access; root agrees on directions."
+}

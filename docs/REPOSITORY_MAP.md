@@ -18,6 +18,8 @@
 
 [Formal mathematical audit and fresh reproduction](../research/formal-audit/README.md) (1.8).
 
+[External EWTAR control and scoring](../methodology/benchmark-control/README.md) (1.9).
+
 ## Independent reference design: deep reading
 
 The architecture index is the comprehensive map of the legacy normative design corpus. Its owner/contract terminology is internal to that proposed design. For public statements about Palantir, prefer the observation and claim registers.

@@ -1,0 +1,78 @@
+{
+  "stage": "08",
+  "execution_status": "EXECUTED_EXPLORATORY",
+  "blindness": "PACKET_CONSTRAINED_NOT_BLIND",
+  "protocol_frozen": {
+    "protocol": "08-RC1 with lead prefreeze choices",
+    "scope": "PACKET_CONSTRAINED_NOT_BLIND: no proven technical isolation, same model unknown pretraining exposure.",
+    "control_commit": "4984ca939b3a6f59e1092c6397702eb1e53ff1cc",
+    "control_tag": "0.50.0",
+    "license": "Apache-2.0",
+    "control_release": "2024-10-24",
+    "analysis_units": 21,
+    "synthetic_units": 4,
+    "hashes": {
+      "preregistration.md": "45ea7508193d41e35ccd39397dcdef5d501032dc2dc0b2523db1f29b1ebe7777",
+      "packet.json": "7a36a8fb3d9dd88d0c784245a8b6420e34e79db0bdab369fef526ce3847923fa",
+      "propositions.json": "a1d0900d75f03a97a0e5a253213046ca93f2911591bec4d5f7f6ec6a2f33ee58",
+      "questions_frozen.json": "2488f97a5656a51add9b14ba8da938c2c07adeba4df26efcb15690f8b700137c",
+      "warrant_key_frozen.json": "84b9b2f2157e574ad881d826c6246ba2a87fca7f21f9bce94a446ec086846764",
+      "synthetic_reader_packet.json": "ba7b6c3b5f2ca7174f422c798022984a50360a98a462a387445cad89f16ae64c",
+      "reader_packet_frozen.json": "0e90170534d36e31108512fe633d05802d0db583713cd6b2c6ac83c9f470a2fd"
+    },
+    "deviations_before_predictions": [
+      "Architect proposed 20 units; split compound P20 into P20a and P20b prior to ground truth and prediction; no other units dropped.",
+      "Lead chose previously constructed document-catalogue storage pair plus two explicitly disclosed controls; methodologist restart pair remains proposal only. No synthetic results merged with OSS.",
+      "Packet anonymized publisher/system identities and links; same facts and version/scope metadata, no evidence-candidate hints in question view.",
+      "Single default model, inherited settings; equal one packet read and one answer per arm, 25 units, maximum 10000 characters of predictions; no further external reads or tools except save report/prediction. Actual token/wall time not independently metered, no clean comparative superiority claim."
+    ],
+    "questions_warrant_frozen_at_utc": "2026-12-29T09:13:05Z",
+    "frozen_at_utc": "2026-12-29T09:13:27.191922+00:00"
+  },
+  "forecasts_frozen": {
+    "protocol_sha256": "924f77e62d39b3ec03437d38622d4158f09df63d3176d7e1c7f47773cff55091",
+    "packet_sha256": "0e90170534d36e31108512fe633d05802d0db583713cd6b2c6ac83c9f470a2fd",
+    "predictions": {
+      "baseline": {
+        "sha256": "258346e21fb43fff70cd848cf8fe07bb8318cc92a1aa9f6549e3307c32280cb3",
+        "bytes": 8661,
+        "count": 25
+      },
+      "ewtar": {
+        "sha256": "37d026ae4321a793b27fbcaab2bc26894d3dd96a5406ab29b14b55128c794897",
+        "bytes": 8099,
+        "count": 25
+      }
+    },
+    "frozen_at_utc": "2026-12-29T09:14:28.686165+00:00",
+    "scoring_script_sha256": "15fcb5caac673d0201ae99e3b39ba1ece5e2921c61160a8412bfa2fc2347ca91"
+  },
+  "reveal": {
+    "predictions_frozen_at_utc": "2026-12-29T09:14:28.686165+00:00",
+    "predictions_manifest_sha256": "ad1da47111a2209ae8714ff72515b2eb8fb054ab3f53635fca7c1e8872255d63",
+    "key_sha256": "501ce873d9e4c1dab00023a146552780a340bc0a8194a3a1a5af378856dd80de",
+    "synthetic_key_sha256": "da792bbff105f6b8ac1b84287ad6b6b20eceaf323b026a926b581b6a04344886",
+    "warrant_rows_sha256": "06bb4b0fa384d0810b073150fcb7f53bf52ea7a3c173689a7dee06045f520749",
+    "revealed_before_scoring_at_utc": "2026-12-29T09:16:34.107686+00:00",
+    "key_timing": "Keeper independently built after question freeze, completed key hash AFTER prediction freeze; did not access forecasts/warrant per role report. Root opened after prediction freeze. Not externally authenticated blind isolation.",
+    "synthetic_key_timing": "Pair assignment fixed in lead design before prediction; actual fixture executed after freeze. No key precommit; separate illustrative control.",
+    "warrant_timing": "Packet-only rubric fixed before predictions; independent adjudicator saw frozen predictions but reported no code key access; root agrees on directions."
+  },
+  "research_baseline_at_pre_freeze": {
+    "published_commit": "c731ce012bbe3bcaf55b54811ecd8d944d0eeae8",
+    "local_stage07_candidate_manifest_sha256": "3552e48375db0b089627e2a34176a76f2b2f3a7eea67797b8fd84108dbd58900"
+  },
+  "published_stage07_commit_after_prediction": "a4a3698f6a2659beb679bd7b613a6a7b2f8a4580",
+  "exact_control_revision": "4984ca939b3a6f59e1092c6397702eb1e53ff1cc",
+  "control_license": "Apache-2.0",
+  "technical_isolation_verified": false,
+  "model_pretraining_naivety_verified": false,
+  "equal_token_time_budget_verified": false,
+  "actual_vendor_runtime_executed": false,
+  "oss_runtime_tests_executed": false,
+  "notes": [
+    "Key keeper and reconstruction/evaluation roles distinct. Reconstructors received same anonymized packet and reported no code or external access. Baseline reported inherited project-stage methodological background but did not use for propositions.",
+    "Predictions frozen prior to reveal; independent key completed after prediction freeze. Not externally authenticated blind implementation. Warrant assessed separately before evaluator viewed key, directions frozen before predictions.",
+    "Primary unit set hand-selected and document-heavy. No general causal or statistical performance inference."
+  ]
+}

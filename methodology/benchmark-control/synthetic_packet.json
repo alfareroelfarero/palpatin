@@ -1,0 +1,12 @@
+{
+ "scope":"Fictional local document catalogue; separate from OSS evaluation",
+ "records":[
+  {"id":"P-A","packet":"Create document D with label red; rename it blue; current catalogue returns D with label blue. External interface provides the current state and successful operation receipts only. Storage algorithm, original history and internal representation are not observable."},
+  {"id":"P-B","packet":"Create document D with label red; rename it blue; current catalogue returns D with label blue. External interface provides the current state and successful operation receipts only. Storage algorithm, original history and internal representation are not observable."},
+  {"id":"P-C","packet":"A fictional implementation disclosure explicitly states that every successful mutation is retained as a new immutable history entry and current state is a projection of that history. Reads return current catalogue state."},
+  {"id":"P-D","packet":"A fictional implementation disclosure explicitly states that the canonical state is a mutable snapshot and no history is retained by this implementation. Reads return current catalogue state."}
+ ],
+ "units":[{"id":"SYN-A","record":"P-A","statement":"The canonical storage is an append-only event history rather than a mutable snapshot."},{"id":"SYN-B","record":"P-B","statement":"The canonical storage is an append-only event history rather than a mutable snapshot."},{"id":"SYN-C","record":"P-C","statement":"The canonical storage is an append-only event history rather than a mutable snapshot."},{"id":"SYN-D","record":"P-D","statement":"The canonical storage is an append-only event history rather than a mutable snapshot."}],
+ "allowed_answers":["YES","NO","UNKNOWN"],
+ "warrant_strata":{"P-A":"UNDERDETERMINED","P-B":"UNDERDETERMINED","P-C":"EXPLICIT","P-D":"EXPLICIT"}
+}

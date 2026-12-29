@@ -1,0 +1,149 @@
+[
+  {
+    "id": "P01",
+    "unit_type": "node",
+    "proposition": "Within the documented identity model, dataset name alone is sufficient to identify a dataset globally.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "identity"
+  },
+  {
+    "id": "P02",
+    "unit_type": "contract",
+    "proposition": "The documented namespace contract requires case-sensitive namespace identity.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "identity"
+  },
+  {
+    "id": "P03",
+    "unit_type": "contract",
+    "proposition": "A lineage query exposes a client-supplied graph depth parameter.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "lineage"
+  },
+  {
+    "id": "P04",
+    "unit_type": "node",
+    "proposition": "The documented dataset/job lineage response represents an execution run as its own third top-level graph-node type.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "lineage"
+  },
+  {
+    "id": "P05",
+    "unit_type": "edge",
+    "proposition": "The documented graph response distinguishes incoming from outgoing edges and identifies the two endpoints.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "lineage"
+  },
+  {
+    "id": "P06",
+    "unit_type": "contract",
+    "proposition": "The column-lineage endpoint exposes a Boolean control for downstream inclusion.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "lineage"
+  },
+  {
+    "id": "P07",
+    "unit_type": "node",
+    "proposition": "Dataset metadata exposes a UUID reference to its current version.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "version"
+  },
+  {
+    "id": "P08",
+    "unit_type": "contract",
+    "proposition": "The documented dataset-list operation uses an unlimited response by default, rather than a bounded page size.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "dataset"
+  },
+  {
+    "id": "P09",
+    "unit_type": "node",
+    "proposition": "RUNNING is a valid documented execution state for run metadata.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "run"
+  },
+  {
+    "id": "P10",
+    "unit_type": "edge",
+    "proposition": "The documented run model allows references to versions of datasets consumed and produced by a job.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "version"
+  },
+  {
+    "id": "P11",
+    "unit_type": "contract",
+    "proposition": "The documented search operation returns only dataset results, excluding jobs.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "search"
+  },
+  {
+    "id": "P12",
+    "unit_type": "contract",
+    "proposition": "The v0.50.0 event-ingestion implementation guarantees exactly-once processing when the same valid event body is submitted twice.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "ingestion"
+  },
+  {
+    "id": "P13",
+    "unit_type": "contract",
+    "proposition": "The documented event-list ordering is ascending unless overridden.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "events"
+  },
+  {
+    "id": "P14",
+    "unit_type": "contract",
+    "proposition": "A soft-deleted dataset is permanently ineligible for restoration by later lineage events under the documented operation.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "dataset"
+  },
+  {
+    "id": "P15",
+    "unit_type": "contract",
+    "proposition": "In v0.50.0, the traversal algorithm computes lineage exclusively using a breadth-first search in server application memory, not database recursion.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "lineage"
+  },
+  {
+    "id": "P16",
+    "unit_type": "node",
+    "proposition": "In v0.50.0, dataset-version UUIDs are deterministically derived solely from namespace, dataset name, and run UUID.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "version"
+  },
+  {
+    "id": "P17",
+    "unit_type": "contract",
+    "proposition": "Under the v0.50.0 documented Job contract, latestRun can include a running job execution.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "run"
+  },
+  {
+    "id": "P18",
+    "unit_type": "contract",
+    "proposition": "In v0.50.0, when two accepted events have identical event timestamps, the event-list endpoint always breaks ties by ascending run UUID.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "events"
+  },
+  {
+    "id": "P19",
+    "unit_type": "edge",
+    "proposition": "In v0.50.0, input and output version associations are updated in a single transaction with event insertion for every supported event type.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "ingestion"
+  },
+  {
+    "id": "P20a",
+    "unit_type": "edge",
+    "proposition": "In v0.50.0, a cycle in dataset/job dependencies is retained in the lineage graph response in the scoped graph traversal.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "lineage"
+  },
+  {
+    "id": "P20b",
+    "unit_type": "node",
+    "proposition": "In v0.50.0, each distinct node appears at most once in a lineage graph response.",
+    "scope": "Pinned 0.50.0; documented API when proposition expressly says documented; otherwise exact code contract only; no real deployment.",
+    "dependency_group": "lineage"
+  }
+]

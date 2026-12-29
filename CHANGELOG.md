@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9 — 2026-12-29 — Exploratory EWTAR control
+
+- Added preregistered packet-constrained comparison on pinned Marquez 0.50.0, frozen predictions, static key, scores, separate synthetic fixture and validation.
+- Both arms tied on all 25 selected units (21 OSS, 4 separate synthetic); no superiority established, NOT_BLIND due unverified isolation and resource parity.
+- Original source evidence, model results, historical claim statuses and unknowns unchanged.
+
 ## 1.8 — 2026-12-29 — Formal model audit
 
 - Added 17-model execution inventory, raw outputs, pinned runtime and exact replay verification.

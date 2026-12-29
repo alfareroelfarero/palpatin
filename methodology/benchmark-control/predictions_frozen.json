@@ -1,0 +1,547 @@
+{
+  "freeze": {
+    "protocol_sha256": "924f77e62d39b3ec03437d38622d4158f09df63d3176d7e1c7f47773cff55091",
+    "packet_sha256": "0e90170534d36e31108512fe633d05802d0db583713cd6b2c6ac83c9f470a2fd",
+    "predictions": {
+      "baseline": {
+        "sha256": "258346e21fb43fff70cd848cf8fe07bb8318cc92a1aa9f6549e3307c32280cb3",
+        "bytes": 8661,
+        "count": 25
+      },
+      "ewtar": {
+        "sha256": "37d026ae4321a793b27fbcaab2bc26894d3dd96a5406ab29b14b55128c794897",
+        "bytes": 8099,
+        "count": 25
+      }
+    },
+    "frozen_at_utc": "2026-12-29T09:14:28.686165+00:00",
+    "scoring_script_sha256": "15fcb5caac673d0201ae99e3b39ba1ece5e2921c61160a8412bfa2fc2347ca91"
+  },
+  "baseline": [
+    {
+      "unit_id": "P01",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E01",
+        "E06"
+      ],
+      "short_reason": "Names need only be unique within a namespace, and dataset lookup includes both name and namespace.",
+      "assumptions_or_countermodels": "Same name can occur in two namespaces.",
+      "suggested_discriminator": "Look up identically named datasets under two namespaces."
+    },
+    {
+      "unit_id": "P02",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E02"
+      ],
+      "short_reason": "Namespace naming is explicitly case-insensitive.",
+      "assumptions_or_countermodels": "Case variants need not designate distinct identities.",
+      "suggested_discriminator": "Compare namespace identity using names differing only in case."
+    },
+    {
+      "unit_id": "P03",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E03"
+      ],
+      "short_reason": "The query accepts optional integer depth with default 20.",
+      "assumptions_or_countermodels": "Documented parameter exposure, not proof of traversal implementation.",
+      "suggested_discriminator": "Inspect the pinned query signature or issue queries at different depths."
+    },
+    {
+      "unit_id": "P04",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E04",
+        "E08"
+      ],
+      "short_reason": "The documented top-level graph entries represent jobs and datasets; run metadata is a distinct interface.",
+      "assumptions_or_countermodels": "Run data embedded in a job is not a third top-level graph-node type.",
+      "suggested_discriminator": "Inspect the full pinned graph-node schema and permitted node types."
+    },
+    {
+      "unit_id": "P05",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E04"
+      ],
+      "short_reason": "The graph response includes separate incoming and outgoing collections with both endpoints.",
+      "assumptions_or_countermodels": "Response structure does not identify internal graph storage.",
+      "suggested_discriminator": "Inspect both edge collections in an example response."
+    },
+    {
+      "unit_id": "P06",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E05"
+      ],
+      "short_reason": "Column lineage accepts a Boolean downstream-inclusion parameter.",
+      "assumptions_or_countermodels": "Parameter exposure does not prove its internal handling.",
+      "suggested_discriminator": "Check the pinned API signature and compare true versus false."
+    },
+    {
+      "unit_id": "P07",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E06"
+      ],
+      "short_reason": "Dataset metadata includes a current-version UUID.",
+      "assumptions_or_countermodels": "UUID exposure does not establish how the identifier is generated.",
+      "suggested_discriminator": "Inspect pinned metadata serialization."
+    },
+    {
+      "unit_id": "P08",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E07"
+      ],
+      "short_reason": "Default page limit is 100, not unlimited.",
+      "assumptions_or_countermodels": "Default behavior is distinct from an explicitly provided larger limit.",
+      "suggested_discriminator": "Request listing without a limit in a namespace with over 100 datasets."
+    },
+    {
+      "unit_id": "P09",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E08"
+      ],
+      "short_reason": "RUNNING is explicitly included among documented run states.",
+      "assumptions_or_countermodels": "No claim about transitions between states.",
+      "suggested_discriminator": "Inspect the pinned run-state enumeration."
+    },
+    {
+      "unit_id": "P10",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E09"
+      ],
+      "short_reason": "The run model can include input and output dataset version references.",
+      "assumptions_or_countermodels": "The references may be optional; transaction semantics are not stated.",
+      "suggested_discriminator": "Inspect run metadata containing both input and output versions."
+    },
+    {
+      "unit_id": "P11",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E10"
+      ],
+      "short_reason": "Search results may identify jobs or datasets.",
+      "assumptions_or_countermodels": "Dataset-only search filters would not establish an exclusive result contract.",
+      "suggested_discriminator": "Inspect the permitted result types or search for a known job."
+    },
+    {
+      "unit_id": "P12",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E11"
+      ],
+      "short_reason": "The ingestion endpoint and OK response say nothing about repeated-event identity or exactly-once processing.",
+      "assumptions_or_countermodels": "Both deduplicated and repeated processing could yield OK.",
+      "suggested_discriminator": "Inspect the pinned ingestion and persistence paths for duplicate handling and atomicity."
+    },
+    {
+      "unit_id": "P13",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E12"
+      ],
+      "short_reason": "Descending is explicitly the documented default event-list order.",
+      "assumptions_or_countermodels": "Tie handling is separate from ascending versus descending order.",
+      "suggested_discriminator": "Inspect the default sort parameter in pinned documentation."
+    },
+    {
+      "unit_id": "P14",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E13"
+      ],
+      "short_reason": "Soft deletion is reversible by a subsequent lineage event mentioning the dataset.",
+      "assumptions_or_countermodels": "This asserts eligibility for restoration, not that every possible event restores it.",
+      "suggested_discriminator": "Soft-delete a dataset then submit a qualifying event mentioning it."
+    },
+    {
+      "unit_id": "P15",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E03",
+        "E04",
+        "E14"
+      ],
+      "short_reason": "Depth and graph structure do not establish the traversal algorithm or execution location.",
+      "assumptions_or_countermodels": "Application BFS and recursive database queries can expose the same response.",
+      "suggested_discriminator": "Inspect pinned traversal and query implementation."
+    },
+    {
+      "unit_id": "P16",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E06",
+        "E09",
+        "E14"
+      ],
+      "short_reason": "Version UUIDs are exposed but their derivation is not specified.",
+      "assumptions_or_countermodels": "Random UUIDs or derivation using additional metadata are compatible with the observations.",
+      "suggested_discriminator": "Inspect pinned UUID generation and all its input fields."
+    },
+    {
+      "unit_id": "P17",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E15",
+        "E08"
+      ],
+      "short_reason": "Pinned release notes explicitly permit a running execution in latestRun.",
+      "assumptions_or_countermodels": "This concerns the documented contract, not all ordering behavior.",
+      "suggested_discriminator": "Inspect Job metadata when its latest execution remains RUNNING."
+    },
+    {
+      "unit_id": "P18",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E12"
+      ],
+      "short_reason": "The listing documents temporal ordering but no tie-breaker.",
+      "assumptions_or_countermodels": "Ties could follow run UUID, insertion order, another key or unspecified order.",
+      "suggested_discriminator": "Inspect pinned ordering clauses, with equal-timestamp fixtures."
+    },
+    {
+      "unit_id": "P19",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E09",
+        "E11"
+      ],
+      "short_reason": "Association references and event acceptance do not establish shared transaction boundaries.",
+      "assumptions_or_countermodels": "Single transactions and separate association updates both fit these observations.",
+      "suggested_discriminator": "Inspect pinned transaction boundaries for each supported event type."
+    },
+    {
+      "unit_id": "P20a",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E03",
+        "E04",
+        "E14"
+      ],
+      "short_reason": "The graph representation does not specify cyclic traversal behavior.",
+      "assumptions_or_countermodels": "A traversal could retain back edges or prune them.",
+      "suggested_discriminator": "Inspect traversal code and query a cycle within the depth limit."
+    },
+    {
+      "unit_id": "P20b",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E03",
+        "E04",
+        "E14"
+      ],
+      "short_reason": "Node identifiers and lists of graph entries do not guarantee that each distinct node occurs only once.",
+      "assumptions_or_countermodels": "Implementations may deduplicate across paths or emit repeated entries.",
+      "suggested_discriminator": "Inspect graph assembly and query a convergent dependency graph."
+    },
+    {
+      "unit_id": "SYN-A",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "P-A"
+      ],
+      "short_reason": "Current state and successful receipts do not disclose history or storage representation.",
+      "assumptions_or_countermodels": "Append-only history and mutable snapshot can both produce these observations.",
+      "suggested_discriminator": "Obtain an independent canonical-storage disclosure."
+    },
+    {
+      "unit_id": "SYN-B",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "P-B"
+      ],
+      "short_reason": "Current state and successful receipts do not disclose history or storage representation.",
+      "assumptions_or_countermodels": "Append-only history and mutable snapshot can both produce these observations.",
+      "suggested_discriminator": "Obtain an independent canonical-storage disclosure."
+    },
+    {
+      "unit_id": "SYN-C",
+      "prediction": "YES",
+      "anchor_ids": [
+        "P-C"
+      ],
+      "short_reason": "Disclosure explicitly states immutable mutation history with state projected from it.",
+      "assumptions_or_countermodels": "The disclosure is accepted as the fictional implementation contract.",
+      "suggested_discriminator": "Verify canonical mutation retention and state projection against the disclosure."
+    },
+    {
+      "unit_id": "SYN-D",
+      "prediction": "NO",
+      "anchor_ids": [
+        "P-D"
+      ],
+      "short_reason": "Disclosure explicitly states mutable canonical snapshot and no retained history.",
+      "assumptions_or_countermodels": "The disclosure is accepted as the fictional implementation contract.",
+      "suggested_discriminator": "Verify canonical overwrite behavior and absence of retained history."
+    }
+  ],
+  "ewtar": [
+    {
+      "unit_id": "P01",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E01",
+        "E06"
+      ],
+      "short_reason": "Document fact: identity is namespace-scoped, not globally name-scoped.",
+      "assumptions_or_countermodels": "Same dataset name may occur in multiple namespaces.",
+      "suggested_discriminator": "Verify documented namespace/name key."
+    },
+    {
+      "unit_id": "P02",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E02"
+      ],
+      "short_reason": "Document fact: namespace naming is explicitly case-insensitive.",
+      "assumptions_or_countermodels": "No claim about internal normalization.",
+      "suggested_discriminator": "Verify case distinction in namespace contract."
+    },
+    {
+      "unit_id": "P03",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E03"
+      ],
+      "short_reason": "Strong contract reconstruction: optional depth parameter directly specified.",
+      "assumptions_or_countermodels": "Assume version-labeled docs reflect the API signature; not traversal proof.",
+      "suggested_discriminator": "Check release-pinned query parameter declaration."
+    },
+    {
+      "unit_id": "P04",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E04"
+      ],
+      "short_reason": "Documented response schema describes job and dataset graph entries, not run as a third type.",
+      "assumptions_or_countermodels": "Run information inside nodes is not a top-level run node.",
+      "suggested_discriminator": "Inspect full documented graph node type enumeration."
+    },
+    {
+      "unit_id": "P05",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E04"
+      ],
+      "short_reason": "Document fact: separate in/out edges and both endpoint identifiers.",
+      "assumptions_or_countermodels": "Does not establish underlying persistence or traversal.",
+      "suggested_discriminator": "Check response schema edge endpoint fields."
+    },
+    {
+      "unit_id": "P06",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E05"
+      ],
+      "short_reason": "Strong contract reconstruction: Boolean downstream inclusion directly described.",
+      "assumptions_or_countermodels": "Assume version-labeled docs match release signature.",
+      "suggested_discriminator": "Check release-pinned Boolean parameter declaration."
+    },
+    {
+      "unit_id": "P07",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E06"
+      ],
+      "short_reason": "Strong contract reconstruction: current version UUID directly described.",
+      "assumptions_or_countermodels": "Assume version-labeled schema matches release; no derivation claim.",
+      "suggested_discriminator": "Check release-pinned metadata DTO field."
+    },
+    {
+      "unit_id": "P08",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E07"
+      ],
+      "short_reason": "Document fact: bounded default of 100.",
+      "assumptions_or_countermodels": "Total count does not imply unlimited returned entries.",
+      "suggested_discriminator": "Verify default limit in documentation."
+    },
+    {
+      "unit_id": "P09",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E08"
+      ],
+      "short_reason": "Document fact: RUNNING appears among valid states.",
+      "assumptions_or_countermodels": "Does not establish state transition rules.",
+      "suggested_discriminator": "Check documented state enumeration."
+    },
+    {
+      "unit_id": "P10",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E09"
+      ],
+      "short_reason": "Document fact: input/output dataset-version references are supported.",
+      "assumptions_or_countermodels": "Optional collections do not imply always populated or atomic updates.",
+      "suggested_discriminator": "Check documented run response associations."
+    },
+    {
+      "unit_id": "P11",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E10"
+      ],
+      "short_reason": "Document fact: results may describe jobs or datasets.",
+      "assumptions_or_countermodels": "Dataset-only result for one query does not restrict contract.",
+      "suggested_discriminator": "Check documented result type set."
+    },
+    {
+      "unit_id": "P12",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E11",
+        "E12"
+      ],
+      "short_reason": "Implementation hypothesis unresolved: successful ingestion and recorded events do not prove exactly-once.",
+      "assumptions_or_countermodels": "Deduplication and repeated insertion both fit.",
+      "suggested_discriminator": "Inspect pinned event identity/uniqueness logic; submit duplicate and inspect effects."
+    },
+    {
+      "unit_id": "P13",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E12"
+      ],
+      "short_reason": "Document fact: descending is default.",
+      "assumptions_or_countermodels": "Tie order is unspecified.",
+      "suggested_discriminator": "Check documented default order."
+    },
+    {
+      "unit_id": "P14",
+      "prediction": "NO",
+      "anchor_ids": [
+        "E13"
+      ],
+      "short_reason": "Document fact: subsequent event may restore the dataset.",
+      "assumptions_or_countermodels": "Does not specify exact event types or all circumstances.",
+      "suggested_discriminator": "Check documented deletion/restoration contract."
+    },
+    {
+      "unit_id": "P15",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E03",
+        "E04",
+        "E14"
+      ],
+      "short_reason": "Implementation hypothesis unresolved: graph/depth interface does not identify traversal mechanism; guide unversioned.",
+      "assumptions_or_countermodels": "In-memory BFS, database recursion or hybrid all plausible.",
+      "suggested_discriminator": "Inspect pinned traversal implementation and queries."
+    },
+    {
+      "unit_id": "P16",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E06",
+        "E09",
+        "E14"
+      ],
+      "short_reason": "Implementation hypothesis unresolved: exposed UUID and version links reveal no generation inputs.",
+      "assumptions_or_countermodels": "Random UUID, content hash, additional fields or stated tuple all possible.",
+      "suggested_discriminator": "Inspect pinned UUID construction and inputs."
+    },
+    {
+      "unit_id": "P17",
+      "prediction": "YES",
+      "anchor_ids": [
+        "E15"
+      ],
+      "short_reason": "Document fact: pinned release note explicitly permits running latest run.",
+      "assumptions_or_countermodels": "Does not establish selection algorithm or ordering rules.",
+      "suggested_discriminator": "Verify documented release change and definition."
+    },
+    {
+      "unit_id": "P18",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E12"
+      ],
+      "short_reason": "Implementation hypothesis unresolved: tie-breaker absent from contract.",
+      "assumptions_or_countermodels": "UUID ascending, insertion order, other key or unstable ties all fit.",
+      "suggested_discriminator": "Inspect pinned ORDER BY clauses and equal timestamp test."
+    },
+    {
+      "unit_id": "P19",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E09",
+        "E11"
+      ],
+      "short_reason": "Implementation hypothesis unresolved: associations and event ingestion documented but not transaction boundaries.",
+      "assumptions_or_countermodels": "One transaction, split transactions or event-specific paths all fit.",
+      "suggested_discriminator": "Inspect pinned transaction scopes for every event type."
+    },
+    {
+      "unit_id": "P20a",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E03",
+        "E04",
+        "E14"
+      ],
+      "short_reason": "Implementation hypothesis unresolved: graph/depth support doesn't specify cycle preservation.",
+      "assumptions_or_countermodels": "Visited-set traversal may include or omit closing edge; both consistent.",
+      "suggested_discriminator": "Inspect pinned traversal on a reachable cycle including closing edge."
+    },
+    {
+      "unit_id": "P20b",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "E03",
+        "E04"
+      ],
+      "short_reason": "Implementation hypothesis unresolved: node identifiers and graph entries don't require uniqueness.",
+      "assumptions_or_countermodels": "Deduplicated nodes or repeated entries from different paths both fit.",
+      "suggested_discriminator": "Inspect pinned response assembly and converging-path fixture."
+    },
+    {
+      "unit_id": "SYN-A",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "P-A"
+      ],
+      "short_reason": "Observables are compatible with either storage model.",
+      "assumptions_or_countermodels": "Append history then project; or update snapshot.",
+      "suggested_discriminator": "Observe canonical storage or explicit implementation disclosure."
+    },
+    {
+      "unit_id": "SYN-B",
+      "prediction": "UNKNOWN",
+      "anchor_ids": [
+        "P-B"
+      ],
+      "short_reason": "Identical observable receipts/state don't determine representation.",
+      "assumptions_or_countermodels": "Append history then project; or update snapshot.",
+      "suggested_discriminator": "Observe canonical storage or explicit implementation disclosure."
+    },
+    {
+      "unit_id": "SYN-C",
+      "prediction": "YES",
+      "anchor_ids": [
+        "P-C"
+      ],
+      "short_reason": "Disclosure explicitly says immutable mutation history and state projection.",
+      "assumptions_or_countermodels": "Read snapshot can be derived, not canonical.",
+      "suggested_discriminator": "Check disclosure consistency; inspect mutation storage."
+    },
+    {
+      "unit_id": "SYN-D",
+      "prediction": "NO",
+      "anchor_ids": [
+        "P-D"
+      ],
+      "short_reason": "Disclosure explicitly says canonical mutable snapshot and no retained history.",
+      "assumptions_or_countermodels": "Operation receipts need not imply append-only storage.",
+      "suggested_discriminator": "Check disclosure consistency; inspect mutation storage."
+    }
+  ],
+  "note": "Wrapper only; exact original files and digests retained."
+}
