@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="459" viewBox="0 0 400 459" role="img" aria-labelledby="title desc"><title id="title">Stock over 96 hours</title><desc id="desc">Waiting leaves 240 sheets of demand unmet. Splitting the delivery covers all demand.</desc>
+<rect x="0.5" y="0.5" width="399" height="458" rx="12" fill="#FFFFFF" stroke="#CFD7E1"/>
+<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#085FCC" font-weight="700" text-anchor="start">P / 02</text>
+<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="13" fill="#52606E" font-weight="700" text-anchor="end">CARTON-DEMO</text>
+<path d="M20 40 L380 40" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="76" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Stock over 96 hours</text>
+<path d="M20 108 L50 108" stroke="#9B4800" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="60" y="114" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#9B4800" font-weight="700" text-anchor="start">Wait</text>
+<path d="M214 108 L244 108" stroke="#085FCC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="254" y="114" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#085FCC" font-weight="700" text-anchor="start">Split</text>
+<text x="50" y="324.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#52606E" font-weight="400" text-anchor="end">0</text>
+<path d="M60 319.0 L368 319.0" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
+<text x="50" y="282.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#52606E" font-weight="400" text-anchor="end">240</text>
+<path d="M60 277.0 L368 277.0" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
+<text x="50" y="240.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#52606E" font-weight="400" text-anchor="end">480</text>
+<path d="M60 235.0 L368 235.0" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
+<text x="50" y="198.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#52606E" font-weight="400" text-anchor="end">720</text>
+<path d="M60 193.0 L368 193.0" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
+<text x="50" y="156.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#52606E" font-weight="400" text-anchor="end">960</text>
+<path d="M60 151.0 L368 151.0" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5"/>
+<path d="M60.0 151 L60.0 319" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60.0" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#52606E" font-weight="400" text-anchor="middle">0h</text>
+<path d="M137.0 151 L137.0 319" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="137.0" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#52606E" font-weight="400" text-anchor="middle">24h</text>
+<path d="M214.0 151 L214.0 319" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="214.0" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#52606E" font-weight="400" text-anchor="middle">48h</text>
+<path d="M291.0 151 L291.0 319" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="291.0" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#52606E" font-weight="400" text-anchor="middle">72h</text>
+<path d="M368.0 151 L368.0 319" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="368.0" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#52606E" font-weight="400" text-anchor="middle">96h</text>
+<path d="M60.0 193.0 L60.0 193.0 L214.0 277.0 L214.0 193.0 L291.0 235.0 L291.0 235.0 L368.0 277.0 L368.0 193.0" stroke="#085FCC" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="291.0" cy="235.0" r="5" fill="#FFFFFF" stroke="#085FCC" stroke-width="3"/>
+<circle cx="368.0" cy="193.0" r="5" fill="#FFFFFF" stroke="#085FCC" stroke-width="3"/>
+<path d="M60.0 193.0 L60.0 193.0 L214.0 277.0 L214.0 277.0 L291.0 319.0 L291.0 319.0 L368.0 319.0 L368.0 151.0" stroke="#9B4800" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<circle cx="291.0" cy="319.0" r="5" fill="#FFFFFF" stroke="#9B4800" stroke-width="3"/>
+<circle cx="368.0" cy="151.0" r="5" fill="#FFFFFF" stroke="#9B4800" stroke-width="3"/>
+<path d="M20 371 L380 371" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">Unmet demand</text>
+<text x="20" y="436" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#9B4800" font-weight="700" text-anchor="start">240 sheets</text>
+<text x="214" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">Unmet demand</text>
+<text x="214" y="436" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#085FCC" font-weight="700" text-anchor="start">0 sheets</text>
+</svg>

@@ -100,7 +100,7 @@ def chapters(ru):
         t('**R08** sends the same request twice. The local ledger recognizes its key and payload, so there is one effect. **R18** loses access after a receipt arrives. A matching simulated receipt alone cannot authorize a new memory entry. All counters refer to one isolated run.',
           '**R08** дважды отправляет одинаковый запрос. Локальный журнал узнаёт ключ и содержимое команды, поэтому изменение одно. В **R18** после получения подтверждения доступ отозван. Само подтверждение не даёт права сохранить вывод. Все счётчики относятся к одному изолированному запуску.'),
         t(f'[Inspect all {len(cases)} recorded cases]({CASES}) · [Read the local ledger]({SIM})',
-          f'[Сверить все {len(cases)} сценариев]({CASES}) · [Посмотреть код журнала]({SIM})'))
+          f'[Сценарии и результаты ({len(cases)})]({CASES}) · [Посмотреть код журнала]({SIM})'))
     lab = block(
         '### '+t('Try changing the first delivery date','Что изменит один час задержки?'),
         t('The warehouse can cover **720 ÷ 10 = 72 hours**. Over 96 hours the workshop needs 960 sheets. A first batch of at least 240 sheets by hour 72 covers the gap under constant demand. The proposed batch of 480 leaves a margin of 240. The simulator compares two fixed plans. It does not optimize batch size.',

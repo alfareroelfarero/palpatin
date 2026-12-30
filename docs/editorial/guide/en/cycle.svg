@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="359" viewBox="0 0 880 359" role="img" aria-labelledby="title desc"><title id="title">After the source is gone</title><desc id="desc">Reusing a result lets A and B support each other. Starting over removes both.</desc>
+<rect x="0.5" y="0.5" width="879" height="358" rx="12" fill="#FFFFFF" stroke="#CFD7E1"/>
+<text x="34" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="16" fill="#085FCC" font-weight="700" text-anchor="start">P / 08</text>
+<text x="846" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="700" text-anchor="end">EXPERIMENT</text>
+<path d="M34 47 L846 47" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="94" font-family="Arial, Liberation Sans, sans-serif" font-size="34" fill="#1F2328" font-weight="700" text-anchor="start">After the source is gone</text>
+<text x="159" y="163" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#1F2328" font-weight="700" text-anchor="middle">Source present</text>
+<text x="159" y="320" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#085FCC" font-weight="400" text-anchor="middle">Both supported</text>
+<path d="M297 131 L297 334" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M116 215c0-36 86-36 86 0" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202 253c0 36-86 36-86 0" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M196 206l6 8 5-9 M111 262l5-8 6 9" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="116" cy="234" r="18" fill="#F6F8FA" stroke="#085FCC" stroke-width="2"/>
+<text x="116" y="240" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#085FCC" font-weight="700" text-anchor="middle">A</text>
+<circle cx="202" cy="234" r="18" fill="#F6F8FA" stroke="#085FCC" stroke-width="2"/>
+<text x="202" y="240" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#085FCC" font-weight="700" text-anchor="middle">B</text>
+<path d="M74 234 L97 234" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="74" cy="234" r="6" fill="#085FCC" stroke="#085FCC" stroke-width="2"/>
+<text x="434" y="163" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#1F2328" font-weight="700" text-anchor="middle">Reuse result</text>
+<text x="434" y="320" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#9B4800" font-weight="400" text-anchor="middle">Both persist</text>
+<path d="M572 131 L572 334" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M391 215c0-36 86-36 86 0" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M477 253c0 36-86 36-86 0" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M471 206l6 8 5-9 M386 262l5-8 6 9" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="391" cy="234" r="18" fill="#F6F8FA" stroke="#9B4800" stroke-width="2"/>
+<text x="391" y="240" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#9B4800" font-weight="700" text-anchor="middle">A</text>
+<circle cx="477" cy="234" r="18" fill="#F6F8FA" stroke="#9B4800" stroke-width="2"/>
+<text x="477" y="240" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#9B4800" font-weight="700" text-anchor="middle">B</text>
+<path d="M349 234 L372 234" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M343 228l12 12m0-12-12 12" stroke="#52606E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="709" y="163" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#1F2328" font-weight="700" text-anchor="middle">Recompute</text>
+<text x="709" y="320" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#006A55" font-weight="400" text-anchor="middle">Both removed</text>
+<path d="M666 215c0-36 86-36 86 0" stroke="#52606E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M752 253c0 36-86 36-86 0" stroke="#52606E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M746 206l6 8 5-9 M661 262l5-8 6 9" stroke="#52606E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="666" cy="234" r="18" fill="#F6F8FA" stroke="#52606E" stroke-width="2"/>
+<text x="666" y="240" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#52606E" font-weight="700" text-anchor="middle">A</text>
+<circle cx="752" cy="234" r="18" fill="#F6F8FA" stroke="#52606E" stroke-width="2"/>
+<text x="752" y="240" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#52606E" font-weight="700" text-anchor="middle">B</text>
+<path d="M624 234 L647 234" stroke="#52606E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M618 228l12 12m0-12-12 12" stroke="#52606E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

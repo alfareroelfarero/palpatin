@@ -22,14 +22,20 @@ def check_walkthrough():
   assert "node research/unified-core-epistemic-model.mjs" in page.splitlines()
   lines=run('scripts/quickstart.py','--lang',lang).splitlines()
   assert '\n'.join(lines[2:4]) in page
-  assert page.index("python3 scripts/quickstart.py") < page.index("docs/editorial/architecture/public-flow") < page.index("docs/atlas-v2/interfaces") < page.index("docs/atlas-v2/decision-map")
+  prefix=f'docs/editorial/guide/{lang}/'
+  assert page.index(prefix+'outcome') < page.index("python3 scripts/quickstart.py") < page.index(prefix+'public-flow') < page.index(prefix+'interfaces') < page.index(prefix+'decision-map')
   visible=page.split('<details>')[0]
   assert len(re.findall(r'component_catalog\.md#v\d\d--',visible))==28
   assert len(set(re.findall(r'runs/([a-z]+)\.stdout\.json',visible)))==17
   assert len(set(re.findall(r'\(https://github.com/([^/)]+/[^)]+)\)',visible)))==8
   assert all(f'T{i:02}' in visible for i in range(1,19))
-  assert len(re.findall(r'<picture>',page))==8
-  for pic in re.findall(r'<picture>(.*?)</picture>',page,re.S):
+  assert len(re.findall(r'<picture>',page))==9
+  for i,pic in enumerate(re.findall(r'<picture>(.*?)</picture>',page,re.S)):
+   if i:
+    small=re.findall(r'<source media="\(max-width: 640px\) and \(prefers-color-scheme: (?:dark|light)\)" srcset="([^"]+)">',pic)
+    assert len(small)==2 and small[0].endswith('-compact-dark.svg') and small[1].endswith('-compact.svg')
+    assert all((ROOT/item).is_file() for item in small)
+    assert pic.index(small[0]) < pic.index(small[1]) < pic.index('<source media="(prefers-color-scheme: dark)"')
    dark,light=re.findall(r'<source media="\(prefers-color-scheme: (?:dark|light)\)" srcset="([^"]+)">',pic)
    assert 'dark.' in dark and 'dark.' not in light and f'<img src="{light}"' in pic
    assert (ROOT/dark).is_file() and (ROOT/light).is_file()

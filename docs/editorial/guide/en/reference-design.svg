@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="538" viewBox="0 0 880 538" role="img" aria-labelledby="title desc"><title id="title">Five responsibilities</title><desc id="desc">Access control spans intake, knowledge, planning and execution.</desc>
+<rect x="0.5" y="0.5" width="879" height="537" rx="12" fill="#FFFFFF" stroke="#CFD7E1"/>
+<text x="34" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="16" fill="#085FCC" font-weight="700" text-anchor="start">P / 07</text>
+<text x="846" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="700" text-anchor="end">RESPONSIBILITIES</text>
+<path d="M34 47 L846 47" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="94" font-family="Arial, Liberation Sans, sans-serif" font-size="34" fill="#1F2328" font-weight="700" text-anchor="start">Five responsibilities</text>
+<rect x="58" y="118" width="788" height="70" rx="8" fill="#F6F8FA"/>
+<path d="M39 153 L57 153" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39" cy="153" r="4" fill="#085FCC" stroke="#085FCC" stroke-width="2"/>
+<text x="72" y="160" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#085FCC" font-weight="700" text-anchor="start">01</text>
+<text x="108" y="160" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#1F2328" font-weight="700" text-anchor="start">Interface</text>
+<text x="369" y="160" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#52606E" font-weight="400" text-anchor="start">Who asks about the order?</text>
+<rect x="58" y="198" width="788" height="70" rx="8" fill="#F6F8FA"/>
+<path d="M39 233 L57 233" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39" cy="233" r="4" fill="#085FCC" stroke="#085FCC" stroke-width="2"/>
+<text x="72" y="240" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#085FCC" font-weight="700" text-anchor="start">02</text>
+<text x="108" y="240" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#1F2328" font-weight="700" text-anchor="start">Knowledge</text>
+<text x="369" y="240" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#52606E" font-weight="400" text-anchor="start">Which version is valid?</text>
+<rect x="58" y="278" width="788" height="70" rx="8" fill="#F6F8FA"/>
+<path d="M39 313 L57 313" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39" cy="313" r="4" fill="#085FCC" stroke="#085FCC" stroke-width="2"/>
+<text x="72" y="320" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#085FCC" font-weight="700" text-anchor="start">03</text>
+<text x="108" y="320" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#1F2328" font-weight="700" text-anchor="start">Planning</text>
+<text x="369" y="320" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#52606E" font-weight="400" text-anchor="start">What are the alternatives?</text>
+<rect x="58" y="358" width="788" height="70" rx="8" fill="#F6F8FA"/>
+<path d="M39 393 L57 393" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39" cy="393" r="4" fill="#085FCC" stroke="#085FCC" stroke-width="2"/>
+<text x="72" y="400" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#085FCC" font-weight="700" text-anchor="start">04</text>
+<text x="108" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#1F2328" font-weight="700" text-anchor="start">Execution</text>
+<text x="369" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#52606E" font-weight="400" text-anchor="start">Was the order changed?</text>
+<path d="M39 153 L39 444" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="34" y="444" width="812" height="74" rx="8" fill="#F6F8FA"/>
+<text x="50" y="473" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#085FCC" font-weight="700" text-anchor="start">05   /   Control</text>
+<text x="50" y="500" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#1F2328" font-weight="400" text-anchor="start">Permissions, versions and the audit log</text>
+</svg>

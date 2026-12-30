@@ -9,22 +9,29 @@
 <a id="b01"></a>
 <a id="palpatine--исследование-архитектуры"></a>
 <a id="как-ии-агент-узнаёт-что-произошло-на-самом-деле"></a>
+<a id="palpatine"></a>
 
-# PALPATINE
+# Как агент проверяет результат?
 
-**Независимое исследование архитектуры Palantir Foundry, AIP и Apollo и локальный симулятор, в котором можно проследить каждое решение агента.**
+**PALPATINE** — независимое исследование архитектуры Palantir Foundry, AIP и Apollo. В нашем симуляторе можно увидеть, что агент знает о результате своего действия.
 
-В мастерской заканчивается картон. Агент предлагает разделить поставку на две части. Диспетчер одобряет план, инструмент меняет заказ, но ответ теряется. **Отправить команду ещё раз?**
+В мастерской заканчивается картон. Диспетчер одобряет поставку двумя партиями. Инструмент меняет заказ, но ответ теряется. **Отправить команду ещё раз?**
 
-В симуляции агент сначала запрашивает подтверждение первой операции. Если результат выяснить не удалось, агент останавливается и не записывает успех в память. Можно увидеть одну и ту же операцию с трёх сторон — что было в заказе, что сделал инструмент и что узнал агент.
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/outcome-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/outcome-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/outcome-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/outcome.svg">
+  <img src="docs/editorial/guide/ru/outcome.svg" width="100%" alt="Заказ изменён один раз. В R13 подтверждение найдено, в R11 результат неизвестен.">
+</picture>
 
-По открытым материалам мы составили карту из **28 функций и 36 связей**. Для проверки собственных решений мы построили **17 исполняемых моделей**. Они показывают, что происходит, когда агент выбирает устаревшие данные, действует с отозванным разрешением или запоминает вывод без оснований. Симулятор работает локально на условных данных, без доступа к Palantir и реальному поставщику.
+Агент сначала ищет подтверждение. Если выяснить исход не удалось, он останавливается и не записывает успех в память. Симулятор работает локально на условных данных.
 
-| Вопрос | Что можно проверить |
-|---|---|
-| Почему полный склад может быть плохим признаком? | [Сравните два графика](#воспроизведение). Вариант с большим остатком оставил дефицит в 240 листов. |
-| Может ли инструмент сработать так, что агент об этом не узнает? | [Сопоставьте два сбоя](#что-сделал-инструмент-и-что-об-этом-знает-агент). В обоих случаях заказ изменился один раз. Только в одном удалось получить подтверждение. |
-| Может ли вывод пережить исчезновение источника? | [Уберите источник](#эксперимент). При повторном использовании старого ответа два утверждения могут поддерживать друг друга. |
+По открытым материалам мы составили карту из **28 функций и 36 связей**. Для собственной архитектуры построили **17 исполняемых моделей** и проверили, какие ошибки возможны при работе со временем, правами и памятью.
+
+- **[Сравнить два графика](#воспроизведение)** — почему полный склад скрыл дефицит в 240 листов?
+- **[Проследить потерю ответа](#что-сделал-инструмент-и-что-об-этом-знает-агент)** — когда агент смог восстановить подтверждение?
+- **[Убрать единственный источник](#эксперимент)** — смогут ли два утверждения поддерживать друг друга?
 
 <a id="b19"></a>
 
@@ -59,9 +66,11 @@ SPLIT | h72: 480 | h96: 720 | дефицит: 0
 **SPLIT — разделить поставку.** Если в каждый из двух сроков привезут по 480 листов, того же объёма заказа хватит без перерыва. Модель не оценивает стоимость и возможность такой доставки.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/decision-ru-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/figures/decision-ru.svg">
-  <img src="docs/editorial/figures/decision-ru.svg" width="100%" alt="На 72-м часу в варианте WAIT картон закончился. В варианте SPLIT осталось 480 листов.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/decision-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/decision-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/decision-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/decision.svg">
+  <img src="docs/editorial/guide/ru/decision.svg" width="100%" alt="На 72-м часу в варианте WAIT картон закончился. В варианте SPLIT осталось 480 листов.">
 </picture>
 
 [Условия задачи](docs/reader-paths/scenario.md) · [Данные и расчёты](docs/reader-paths/scenario_fixtures.json)
@@ -101,9 +110,11 @@ for hour in (48, 72, 73, 84):
 Симулятор предлагает разделить поставку. Реальному поставщику ничего не отправляется. Условный диспетчер может отклонить предложение до вызова инструмента. Если инструмент уже сработал, а подтверждение потерялось, симулятор запрашивает статус. При остановке до проверки результат остаётся неизвестным. **Потеря подтверждения не приводит к повторной отправке команды.**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/receipts-ru-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/figures/receipts-ru.svg">
-  <img src="docs/editorial/figures/receipts-ru.svg" width="100%" alt="Отказ блокирует отправку. При потере ответа агент сверяет статус. При остановке результат может остаться неизвестным.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/receipts-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/receipts-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/receipts-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/receipts.svg">
+  <img src="docs/editorial/guide/ru/receipts.svg" width="100%" alt="Отказ блокирует отправку. При потере ответа агент сверяет статус. При остановке результат может остаться неизвестным.">
 </picture>
 
 ```sh
@@ -132,7 +143,7 @@ python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_
 
 **R08** дважды отправляет одинаковый запрос. Локальный журнал узнаёт ключ и содержимое команды, поэтому изменение одно. В **R18** после получения подтверждения доступ отозван. Само подтверждение не даёт права сохранить вывод. Все счётчики относятся к одному изолированному запуску.
 
-[Сверить все 31 сценариев](docs/agent-lifecycle/scenario_tests/acceptance_result.json) · [Посмотреть код журнала](docs/agent-lifecycle/scenario_simulator/simulate.py)
+[Сценарии и результаты (31)](docs/agent-lifecycle/scenario_tests/acceptance_result.json) · [Посмотреть код журнала](docs/agent-lifecycle/scenario_simulator/simulate.py)
 
 ### 18 переходов штатного сценария
 
@@ -157,12 +168,14 @@ python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_
 
 Рассмотрим два изменения. Перенос поставки с 48-го на 96-й час меняет план работы мастерской. Развёртывание новой версии приложения меняет программу, в которой этот план ведут. У каждого изменения свои ответственные, порядок согласования и критерий успеха.
 
-Читайте первый ряд слева направо, затем следуйте по стрелкам второго ряда справа налево. D означает описание, H — гипотезу, I — иллюстрацию, U — неизвестную связь.
+Проследите путь от подключения данных до действия. Пунктир обозначает гипотезу. По номеру связи можно найти соответствующую запись в матрице интерфейсов.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/public-flow-ru-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/architecture/public-flow-ru.svg">
-  <img src="docs/editorial/architecture/public-flow-ru.svg" width="100%" alt="Возможный путь от записей через запросы к объектам до действий. Поставка ПО показана отдельно.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/public-flow-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/public-flow-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/public-flow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/public-flow.svg">
+  <img src="docs/editorial/guide/ru/public-flow.svg" width="100%" alt="Возможный путь от записей через запросы к объектам до действий. Поставка ПО показана отдельно.">
 </picture>
 
 [Каталог функций](reconstruction/system/component_catalog.md) · [Матрица связей](reconstruction/system/interface_matrix.md) · [Границы реконструкции](reconstruction/system/reference_design_boundary.md)
@@ -170,9 +183,11 @@ python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_
 ### Откуда ассистент берёт контекст?
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/interfaces-ru-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/atlas-v2/interfaces-ru.svg">
-  <img src="docs/atlas-v2/interfaces-ru.svg" width="100%" alt="Передача данных от запроса ассистенту предполагается. Настройка инструмента описана.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/interfaces-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/interfaces-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/interfaces-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/interfaces.svg">
+  <img src="docs/editorial/guide/ru/interfaces.svg" width="100%" alt="Передача данных от запроса ассистенту предполагается. Настройка инструмента описана.">
 </picture>
 
 **I08 — гипотеза.** Результат запроса к объектам мог бы попасть в контекст ассистента. **I10 — описание.** Ассистент может вызвать настроенный инструмент. Обе связи ссылаются на O-003 (сверено) и O-063 (ожидает проверки). Проверенное наблюдение описывает настройку инструментов и оставляет путь данных открытым.
@@ -210,9 +225,11 @@ python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_
 Десять этапов на схеме распределены между пятью блоками. Интерфейс принимает задачу, блок знаний находит нужную версию записи, планировщик сравнивает варианты, а блок исполнения проверяет подтверждение. Контроль прав и ведение журнала охватывают весь процесс. Полная архитектура и рекомендательный сервис V0 описаны в спецификациях. Запустить можно локальный симулятор и 17 конечных моделей.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/decision-map-ru-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/atlas-v2/decision-map-ru.svg">
-  <img src="docs/atlas-v2/decision-map-ru.svg" width="100%" alt="Десять этапов от вопроса до памяти. Без подтверждения процесс останавливается.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/decision-map-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/decision-map-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/decision-map-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/decision-map.svg">
+  <img src="docs/editorial/guide/ru/decision-map.svg" width="100%" alt="Десять этапов от вопроса до памяти. Без подтверждения процесс останавливается.">
 </picture>
 
 **[Пройти десять этапов и выбрать исход](docs/atlas-v2/walk.ru.md)** · [Описание архитектуры](ARCHITECTURE.md) · [Контракты](specs/README.md) · [Проект V0](architecture/implementation/v0-profile.md)
@@ -220,9 +237,11 @@ python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_
 Десять этапов объясняют устройство системы. Восемнадцать переходов выше показывают журнал симулятора. Например, за согласованием и исполнением стоят проверка предложения, запись намерения и вызов условного инструмента.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/reference-design-ru-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/architecture/reference-design-ru.svg">
-  <img src="docs/editorial/architecture/reference-design-ru.svg" width="100%" alt="Пять блоков, общие проверки и обратная связь после сверки результата.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/reference-design-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/reference-design-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/reference-design-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/reference-design.svg">
+  <img src="docs/editorial/guide/ru/reference-design.svg" width="100%" alt="Пять блоков, общие проверки и обратная связь после сверки результата.">
 </picture>
 
 <a id="b08"></a>
@@ -328,9 +347,11 @@ python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_
 **Может ли система сохранить вывод, когда его единственный источник исчез?** Утверждение A поддерживает B, а B поддерживает A. Уберём единственное внешнее основание для A. Если начать пересчёт с прошлого результата, оба утверждения могут поддерживать друг друга. При расчёте с нуля оба исчезнут.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/cycle-ru-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/atlas-v2/cycle-ru.svg">
-  <img src="docs/atlas-v2/cycle-ru.svg" width="100%" alt="После исчезновения источника прошлый результат может удержать два утверждения в цикле.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/cycle-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/cycle-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/cycle-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/cycle.svg">
+  <img src="docs/editorial/guide/ru/cycle.svg" width="100%" alt="После исчезновения источника прошлый результат может удержать два утверждения в цикле.">
 </picture>
 
 Мы перебрали 4096 ориентированных графов на четырёх вершинах без петель. В **17668 случаях из 131072** после удаления одного основания упрощённый перезапуск сохранил необоснованные выводы. Расчёт с нуля совпал с независимым обходом графа во всех 196608 проверках, включая 65536 исходных случаев.
@@ -460,6 +481,8 @@ python3 -m venv ../palpatine-env
 
 [Сравнение подходов](docs/atlas-v2/comparison.md) · [Рукопись](docs/monograph/README.md) · [Научный атлас](docs/visual-atlas/README.md)
 
+[Подробные схемы](docs/editorial/guide/README.md)
+
 <details>
 <summary>Дополнительные схемы и ранние примеры</summary>
 
@@ -484,3 +507,5 @@ python3 -m venv ../palpatine-env
 PALPATINE — независимый проект без аффилиации с Palantir Technologies. Для цитирования укажите **alfareroelfarero, PALPATINE**, идентификатор изученного коммита и ссылку на конкретный материал. Открытая лицензия не назначена. У рукописи нет DOI и подтверждённого независимого рецензирования.
 
 [Данные для цитирования](CITATION.cff) · [О версии](RELEASE.md) · [Путеводитель](docs/READING_GUIDE.md) · [Глоссарий](docs/GLOSSARY.md) · [Как внести правку](CONTRIBUTING.md) · [Безопасность](SECURITY.md)
+
+**[Вернуться к началу](#как-агент-проверяет-результат)**

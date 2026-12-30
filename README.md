@@ -9,23 +9,30 @@
 <a id="b01"></a>
 <a id="palpatine--architecture-research"></a>
 <a id="how-does-an-ai-agent-know-what-actually-happened"></a>
+<a id="palpatine"></a>
 <a id="inside-palantirs-public-architecture"></a>
 
-# PALPATINE
+# How does an agent verify an outcome?
 
-**An independent study of Palantir Foundry, AIP and Apollo, with a working simulation of how an agent makes a decision.**
+**PALPATINE** studies the public architecture of Palantir Foundry, AIP and Apollo. Its independent simulator lets you see what an agent can know about an action.
 
-A workshop is about to run out of cardboard. An agent proposes splitting a delivery. A reviewer agrees, the tool changes the order, and the reply disappears. **Should the agent send the command again?**
+A workshop is running out of cardboard. The dispatcher approves a split delivery. The tool changes the order, but its reply never arrives. **Should the agent send the command again?**
 
-The simulated agent asks for the original receipt before considering another dispatch. If it cannot verify the outcome, it stops and leaves success out of memory. You can inspect the order, the tool’s record and the agent’s view of the same event.
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/outcome-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/en/outcome-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/outcome-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/en/outcome.svg">
+  <img src="docs/editorial/guide/en/outcome.svg" width="100%" alt="One change. R13 recovers a receipt, R11 stops with the result unknown.">
+</picture>
 
-The research maps **28 public capabilities and 36 relationships**. We use a separate design and **17 executable models** to test what can go wrong with timing, permissions and memory. The simulator runs locally with synthetic data. It has no access to Palantir or a real supplier.
+In this simulation the agent checks the receipt first. If the outcome remains uncertain, the agent stops and keeps success out of memory. Everything runs locally on synthetic data.
 
-| Question | What you can verify here |
-|---|---|
-| Why might a full warehouse be a warning? | [Compare two delivery plans](#reproduce). The plan with more stock at the end left 240 sheets of demand unmet. |
-| Can a tool act without the agent knowing? | [Compare two failure cases](#what-the-tool-did-and-what-the-caller-knows). Both changed the order once. Only one recovered a receipt. |
-| Can a conclusion outlive its source? | [Remove a source](#experiment). Two claims can keep each other alive when the system reuses an old answer. |
+The public map covers **28 capabilities and 36 relationships**. We also built **17 executable models** to study timing, permissions and memory in our own design.
+
+- **[Compare two plans](#reproduce)** — why did a full warehouse still mean 240 sheets of unmet demand?
+- **[Trace the lost reply](#what-the-tool-did-and-what-the-caller-knows)** — which run recovered the receipt?
+- **[Remove the only source](#experiment)** — can two claims keep each other alive?
 
 <a id="b19"></a>
 
@@ -60,9 +67,11 @@ A workshop has 720 sheets and uses 10 per hour. A delivery of 960 sheets slips f
 **SPLIT** assumes 480 sheets arrive at each of the two dates. That covers all demand with the same order quantity. The simulator makes no prediction about supplier availability or cost.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/decision-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/figures/decision.svg">
-  <img src="docs/editorial/figures/decision.svg" width="100%" alt="The wait plan runs dry at hour 72. The split plan still has 480 sheets.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/decision-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/en/decision-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/decision-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/en/decision.svg">
+  <img src="docs/editorial/guide/en/decision.svg" width="100%" alt="The wait plan runs dry at hour 72. The split plan still has 480 sheets.">
 </picture>
 
 [Scenario](docs/reader-paths/scenario.md) · [Inputs and checkpoints](docs/reader-paths/scenario_fixtures.json)
@@ -102,9 +111,11 @@ The one-hour slip from 72 to 73 costs ten sheets of unserved demand. Looking onl
 The simulator proposes SPLIT. The tool updates only an in-memory simulation. A fictional reviewer can reject it before the tool runs. Once the tool has acted, losing its receipt leaves two possibilities. A status check can recover the receipt, or the run can end with the outcome still unknown. **The simulator never sends the action again to recover a missing receipt.**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/figures/receipts-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/figures/receipts.svg">
-  <img src="docs/editorial/figures/receipts.svg" width="100%" alt="Denial stops dispatch. A lost reply prompts a lookup. An interruption can leave the outcome unknown.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/receipts-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/en/receipts-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/receipts-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/en/receipts.svg">
+  <img src="docs/editorial/guide/en/receipts.svg" width="100%" alt="Denial stops dispatch. A lost reply prompts a lookup. An interruption can leave the outcome unknown.">
 </picture>
 
 ```sh
@@ -158,12 +169,14 @@ Read **R11** across the row. A simulated change happened once. The caller stoppe
 
 Think about two different changes. Moving a delivery from hour 48 to hour 96 changes the business plan. Deploying a new version of the scheduling application changes the software. Each has a different owner, approval and outcome.
 
-Read the first row from left to right, then follow the arrows back along the second row. D marks a description, H a hypothesis, I an illustration and U an unresolved link.
+Follow the numbered connections from the connector to the action. A dashed line marks a hypothesis. Each label links the step to a row in the interface matrix.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/public-flow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/architecture/public-flow.svg">
-  <img src="docs/editorial/architecture/public-flow.svg" width="100%" alt="One possible path from records through queries to actions. Software delivery is separate.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/public-flow-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/en/public-flow-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/public-flow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/en/public-flow.svg">
+  <img src="docs/editorial/guide/en/public-flow.svg" width="100%" alt="One possible path from records through queries to actions. Software delivery is separate.">
 </picture>
 
 [Capability catalogue](reconstruction/system/component_catalog.md) · [Interface matrix](reconstruction/system/interface_matrix.md) · [Design boundary](reconstruction/system/reference_design_boundary.md)
@@ -171,9 +184,11 @@ Read the first row from left to right, then follow the arrows back along the sec
 ### Where does the assistant get its context?
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/interfaces-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/atlas-v2/interfaces.svg">
-  <img src="docs/atlas-v2/interfaces.svg" width="100%" alt="An object query feeding the assistant is hypothetical. Tool configuration is described.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/interfaces-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/en/interfaces-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/interfaces-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/en/interfaces.svg">
+  <img src="docs/editorial/guide/en/interfaces.svg" width="100%" alt="An object query feeding the assistant is hypothetical. Tool configuration is described.">
 </picture>
 
 **I08 is a hypothesis.** Object query results could supply the assistant’s context. **I10 is a description.** The assistant can use a configured tool. Both cite O-003 (reviewed) and O-063 (pending). Only the second relationship follows from the documented tool configuration.
@@ -211,9 +226,11 @@ Start with a question. Each link opens a component card with inputs, outputs, a 
 The ten stages below span five responsibilities. The interface receives a request, the knowledge layer retrieves a versioned record, the planner compares options and the execution layer checks the receipt. Access controls and an audit trail apply throughout. The complete architecture and V0 advisory service are specifications. You can run the local simulator and 17 finite models.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/decision-map-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/atlas-v2/decision-map.svg">
-  <img src="docs/atlas-v2/decision-map.svg" width="100%" alt="Ten stages from intent to memory, including a stop when a receipt is missing.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/decision-map-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/en/decision-map-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/decision-map-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/en/decision-map.svg">
+  <img src="docs/editorial/guide/en/decision-map.svg" width="100%" alt="Ten stages from intent to memory, including a stop when a receipt is missing.">
 </picture>
 
 **[Follow the ten stages and choose an outcome](docs/atlas-v2/walk.md)** · [Design specification (RU)](ARCHITECTURE.md) · [Contracts](specs/README.md) · [Proposed V0](architecture/implementation/v0-profile.md)
@@ -221,9 +238,11 @@ The ten stages below span five responsibilities. The interface receives a reques
 The ten stages explain the design. The 18 transitions above are the simulator’s event log. For example, authorization and execution span proposal review, a record of intent and a mock tool call.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/architecture/reference-design-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/architecture/reference-design.svg">
-  <img src="docs/editorial/architecture/reference-design.svg" width="100%" alt="Five responsibilities, shared controls and feedback after verification.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/reference-design-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/en/reference-design-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/reference-design-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/en/reference-design.svg">
+  <img src="docs/editorial/guide/en/reference-design.svg" width="100%" alt="Five responsibilities, shared controls and feedback after verification.">
 </picture>
 
 <a id="b08"></a>
@@ -329,9 +348,11 @@ Suppose the delivery date changes. Different projects help with different parts 
 **Can a system keep believing something after its only source disappears?** Suppose A supports B and B supports A. Remove the only external reason to believe A. Starting from the previous result can keep both alive. Recomputing from the remaining sources drops both.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/atlas-v2/cycle-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/atlas-v2/cycle.svg">
-  <img src="docs/atlas-v2/cycle.svg" width="100%" alt="After the source disappears, the previous result can keep A and B alive in a cycle.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/cycle-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/en/cycle-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/cycle-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/en/cycle.svg">
+  <img src="docs/editorial/guide/en/cycle.svg" width="100%" alt="After the source disappears, the previous result can keep A and B alive in a cycle.">
 </picture>
 
 We enumerated 4096 directed graphs on four vertices without self-loops. After 131072 single-source removals, the deliberately weakened restart retained unsupported conclusions in **17668 cases**. Fresh computation agreed with independent graph traversal in all 196608 checks, including 65536 initial cases.
@@ -461,6 +482,8 @@ python3 -m venv ../palpatine-env
 
 [Compare approaches](docs/atlas-v2/comparison.md) · [Manuscript](docs/monograph/README.md) · [Scientific atlas](docs/visual-atlas/README.md)
 
+[Technical diagrams](docs/editorial/guide/README.md)
+
 <details>
 <summary>Additional figures and earlier examples</summary>
 
@@ -485,3 +508,5 @@ Retraction graph · [Light](docs/plates/retraction.svg) · [Dark](docs/plates/re
 PALPATINE is independent of Palantir Technologies. To cite this work, use **alfareroelfarero, PALPATINE**, the Git commit you consulted and a link to the relevant artifact. The repository has no assigned open-source license. The manuscript has no assigned DOI or confirmed independent peer review.
 
 [Citation metadata](CITATION.cff) · [Edition](RELEASE.md) · [Reading guide](docs/READING_GUIDE.md) · [Glossary](docs/GLOSSARY.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
+**[Back to the opening question](#how-does-an-agent-verify-an-outcome)**

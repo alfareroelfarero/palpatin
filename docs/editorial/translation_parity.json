@@ -288,8 +288,8 @@
   "blocks": [
     {
       "id": "B01",
-      "heading_en": "PALPATINE",
-      "heading_ru": "PALPATINE",
+      "heading_en": "How does an agent verify an outcome?",
+      "heading_ru": "Как агент проверяет результат?",
       "metric_ids": {
         "components": 1,
         "interfaces": 1,

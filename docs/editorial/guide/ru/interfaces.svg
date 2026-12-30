@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="381" viewBox="0 0 880 381" role="img" aria-labelledby="title desc"><title id="title">Две связи, общие источники</title><desc id="desc">I08 — гипотеза. I10 описывает настройку инструмента.</desc>
+<rect x="0.5" y="0.5" width="879" height="380" rx="12" fill="#FFFFFF" stroke="#CFD7E1"/>
+<text x="34" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="16" fill="#085FCC" font-weight="700" text-anchor="start">P / 05</text>
+<text x="846" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="700" text-anchor="end">ИСТОЧНИКИ</text>
+<path d="M34 47 L846 47" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="94" font-family="Arial, Liberation Sans, sans-serif" font-size="34" fill="#1F2328" font-weight="700" text-anchor="start">Две связи, общие источники</text>
+<text x="34" y="133" font-family="Consolas, Liberation Mono, monospace" font-size="16" fill="#9B4800" font-weight="700" text-anchor="start">I08</text>
+<text x="82" y="133" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#1F2328" font-weight="700" text-anchor="start">Запрос → ассистент</text>
+<path d="M34 154 L839 154" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<path d="M834 148l8 6-8 6" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="846" y="133" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#9B4800" font-weight="700" text-anchor="end">Гипотеза</text>
+<text x="34" y="203" font-family="Consolas, Liberation Mono, monospace" font-size="16" fill="#085FCC" font-weight="700" text-anchor="start">I10</text>
+<text x="82" y="203" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#1F2328" font-weight="700" text-anchor="start">Ассистент → инструмент</text>
+<path d="M34 224 L839 224" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M834 218l8 6-8 6" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="846" y="203" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#085FCC" font-weight="700" text-anchor="end">Описание</text>
+<rect x="34" y="269" width="812" height="92" rx="8" fill="#F6F8FA"/>
+<text x="220" y="305" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#006A55" font-weight="700" text-anchor="middle">O-003</text>
+<text x="220" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#1F2328" font-weight="400" text-anchor="middle">Сверено</text>
+<text x="660" y="305" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#52606E" font-weight="700" text-anchor="middle">O-063</text>
+<text x="660" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#1F2328" font-weight="400" text-anchor="middle">Ждёт проверки</text>
+<path d="M440 287 L440 343" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

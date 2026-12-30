@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="381" viewBox="0 0 880 381" role="img" aria-labelledby="title desc"><title id="title">One change, two outcomes</title><desc id="desc">R13 recovers the receipt. R11 stops with an unknown outcome.</desc>
+<rect x="0.5" y="0.5" width="879" height="380" rx="12" fill="#FFFFFF" stroke="#CFD7E1"/>
+<text x="34" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="16" fill="#085FCC" font-weight="700" text-anchor="start">P / 01</text>
+<text x="846" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="700" text-anchor="end">SIMULATION</text>
+<path d="M34 47 L846 47" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="94" font-family="Arial, Liberation Sans, sans-serif" font-size="34" fill="#1F2328" font-weight="700" text-anchor="start">One change, two outcomes</text>
+<circle cx="440" cy="136" r="7" fill="#085FCC" stroke="#085FCC" stroke-width="2"/>
+<text x="440" y="170" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#1F2328" font-weight="700" text-anchor="middle">The tool changes the order</text>
+<text x="440" y="195" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#52606E" font-weight="400" text-anchor="middle">The reply never arrives</text>
+<path d="M440 209 C440 250 220 217 220 252" stroke="#006A55" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="220" cy="254" r="7" fill="#FFFFFF" stroke="#006A55" stroke-width="2"/>
+<path d="M217 254l2 2 4-5" stroke="#006A55" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="220" y="288" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">R13  /  One lookup</text>
+<text x="220" y="322" font-family="Arial, Liberation Sans, sans-serif" font-size="30" fill="#006A55" font-weight="700" text-anchor="middle">Receipt found</text>
+<text x="220" y="352" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#1F2328" font-weight="400" text-anchor="middle">In memory   1</text>
+<path d="M440 209 C440 250 660 217 660 252" stroke="#9B4800" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="660" cy="254" r="7" fill="#FFFFFF" stroke="#9B4800" stroke-width="2"/>
+<text x="660" y="259" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#9B4800" font-weight="700" text-anchor="middle">?</text>
+<text x="660" y="288" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">R11  /  Run interrupted</text>
+<text x="660" y="322" font-family="Arial, Liberation Sans, sans-serif" font-size="30" fill="#9B4800" font-weight="700" text-anchor="middle">Unknown</text>
+<text x="660" y="352" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#1F2328" font-weight="400" text-anchor="middle">In memory   0</text>
+</svg>

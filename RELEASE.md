@@ -1,8 +1,10 @@
-# PALPATINE — Public Research Edition 2.2 / Architecture walkthrough
+# PALPATINE — Public Research Edition 2.3 / Visual research guide
 
-**30 December 2026** · [English](README.md) · [Русский](README.ru.md) · [Change history](CHANGELOG.md) · [Previous edition](https://github.com/alfareroelfarero/palpatin/blob/4294a005ab78133ff15ad8c06e9bb9279ddba9d6/RELEASE.md)
+**30 December 2026** · [English](README.md) · [Русский](README.ru.md) · [Change history](CHANGELOG.md) · [Previous edition](https://github.com/alfareroelfarero/palpatin/blob/379bc43fafd91144718dafa6a500ed0a101b0d15/RELEASE.md)
 
 ## What changed
+
+Eight data-linked figures support compact and wide screens, light and dark palettes, English and Russian. The [detailed diagrams](docs/editorial/guide/README.md) remain available for closer study.
 
 Run a delivery experiment and compare the effect of a command with the receipt visible to its caller. Both READMEs now include all 17 model results, eight architectural comparisons and links to all 28 component cards. Figures have explicit light and dark variants.
 
@@ -11,6 +13,8 @@ The [relationship guide](docs/atlas-v2/relations.md) separates the status of eac
 The [decision walkthrough](docs/atlas-v2/walk.md) and [17 finite experiments](docs/atlas-v2/gallery.md) describe PALPATINE’s own work. This edition changes presentation and verification. The model code, simulator, observation register and claim statuses are unchanged.
 
 ## Что изменилось
+
+Восемь схем получили отдельные версии для узкого и широкого экрана, двух языков и двух тем. [Подробные иллюстрации](docs/editorial/guide/README.md) сохранены.
 
 Обе версии README начинаются с воспроизводимого примера. На главной странице можно проследить все 18 переходов, сравнить восемь смежных проектов, открыть 28 карточек функций и проверить результаты всех 17 моделей. Схемы адаптированы для светлой и тёмной темы.
 

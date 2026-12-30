@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="516" viewBox="0 0 880 516" role="img" aria-labelledby="title desc"><title id="title">What the agent can see</title><desc id="desc">A refusal, a recovered receipt and an interrupted run.</desc>
+<rect x="0.5" y="0.5" width="879" height="515" rx="12" fill="#FFFFFF" stroke="#CFD7E1"/>
+<text x="34" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="16" fill="#085FCC" font-weight="700" text-anchor="start">P / 03</text>
+<text x="846" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="700" text-anchor="end">EVENT LOG</text>
+<path d="M34 47 L846 47" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="94" font-family="Arial, Liberation Sans, sans-serif" font-size="34" fill="#1F2328" font-weight="700" text-anchor="start">What the agent can see</text>
+<text x="34" y="136" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="700" text-anchor="start">R06</text>
+<text x="80" y="136" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#1F2328" font-weight="700" text-anchor="start">Review denied</text>
+<text x="846" y="136" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#52606E" font-weight="700" text-anchor="end">No call</text>
+<circle cx="66" cy="175" r="16" fill="#F6F8FA" stroke="#CFD7E1" stroke-width="2"/>
+<text x="66" y="181" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#52606E" font-weight="700" text-anchor="middle">0</text>
+<text x="66" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">Call</text>
+<path d="M83 175 L298 175" stroke="#CFD7E1" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="315" cy="175" r="16" fill="#F6F8FA" stroke="#CFD7E1" stroke-width="2"/>
+<text x="315" y="181" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#52606E" font-weight="700" text-anchor="middle">0</text>
+<text x="315" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">Change</text>
+<path d="M332 175 L547 175" stroke="#CFD7E1" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="564" cy="175" r="16" fill="#F6F8FA" stroke="#CFD7E1" stroke-width="2"/>
+<text x="564" y="181" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#52606E" font-weight="700" text-anchor="middle">0</text>
+<text x="564" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">Lookup</text>
+<path d="M581 175 L797 175" stroke="#CFD7E1" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="814" cy="175" r="16" fill="#F6F8FA" stroke="#CFD7E1" stroke-width="2"/>
+<text x="814" y="181" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#52606E" font-weight="700" text-anchor="middle">0</text>
+<text x="814" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">Memory</text>
+<path d="M34 235 L846 235" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="274" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#006A55" font-weight="700" text-anchor="start">R13</text>
+<text x="80" y="274" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#1F2328" font-weight="700" text-anchor="start">Reply lost</text>
+<text x="846" y="274" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#006A55" font-weight="700" text-anchor="end">Confirmed</text>
+<circle cx="66" cy="313" r="16" fill="#F6F8FA" stroke="#006A55" stroke-width="2"/>
+<text x="66" y="319" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#006A55" font-weight="700" text-anchor="middle">1</text>
+<text x="66" y="352" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">Call</text>
+<path d="M83 313 L298 313" stroke="#006A55" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="315" cy="313" r="16" fill="#F6F8FA" stroke="#006A55" stroke-width="2"/>
+<text x="315" y="319" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#006A55" font-weight="700" text-anchor="middle">1</text>
+<text x="315" y="352" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">Change</text>
+<path d="M332 313 L547 313" stroke="#006A55" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="564" cy="313" r="16" fill="#F6F8FA" stroke="#006A55" stroke-width="2"/>
+<text x="564" y="319" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#006A55" font-weight="700" text-anchor="middle">1</text>
+<text x="564" y="352" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">Lookup</text>
+<path d="M581 313 L797 313" stroke="#006A55" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="814" cy="313" r="16" fill="#F6F8FA" stroke="#006A55" stroke-width="2"/>
+<text x="814" y="319" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#006A55" font-weight="700" text-anchor="middle">1</text>
+<text x="814" y="352" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">Memory</text>
+<path d="M34 373 L846 373" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="412" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#9B4800" font-weight="700" text-anchor="start">R11</text>
+<text x="80" y="412" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#1F2328" font-weight="700" text-anchor="start">Interrupted</text>
+<text x="846" y="412" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#9B4800" font-weight="700" text-anchor="end">Unknown</text>
+<circle cx="66" cy="451" r="16" fill="#F6F8FA" stroke="#9B4800" stroke-width="2"/>
+<text x="66" y="457" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#9B4800" font-weight="700" text-anchor="middle">1</text>
+<text x="66" y="490" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">Call</text>
+<path d="M83 451 L298 451" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="315" cy="451" r="16" fill="#F6F8FA" stroke="#9B4800" stroke-width="2"/>
+<text x="315" y="457" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#9B4800" font-weight="700" text-anchor="middle">1</text>
+<text x="315" y="490" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">Change</text>
+<path d="M332 451 L547 451" stroke="#CFD7E1" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="564" cy="451" r="16" fill="#F6F8FA" stroke="#CFD7E1" stroke-width="2"/>
+<text x="564" y="457" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#52606E" font-weight="700" text-anchor="middle">0</text>
+<text x="564" y="490" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">Lookup</text>
+<path d="M581 451 L797 451" stroke="#CFD7E1" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="814" cy="451" r="16" fill="#F6F8FA" stroke="#CFD7E1" stroke-width="2"/>
+<text x="814" y="457" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#52606E" font-weight="700" text-anchor="middle">0</text>
+<text x="814" y="490" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="middle">Memory</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="538" viewBox="0 0 880 538" role="img" aria-labelledby="title desc"><title id="title">Пять блоков системы</title><desc id="desc">Контроль прав охватывает интерфейс, знания, планирование и исполнение.</desc>
+<rect x="0.5" y="0.5" width="879" height="537" rx="12" fill="#0D1117" stroke="#38424F"/>
+<text x="34" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="16" fill="#76B9FF" font-weight="700" text-anchor="start">P / 07</text>
+<text x="846" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#B1BAC4" font-weight="700" text-anchor="end">ОТВЕТСТВЕННОСТЬ</text>
+<path d="M34 47 L846 47" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="94" font-family="Arial, Liberation Sans, sans-serif" font-size="34" fill="#F0F6FC" font-weight="700" text-anchor="start">Пять блоков системы</text>
+<rect x="58" y="118" width="788" height="70" rx="8" fill="#151B23"/>
+<path d="M39 153 L57 153" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39" cy="153" r="4" fill="#76B9FF" stroke="#76B9FF" stroke-width="2"/>
+<text x="72" y="160" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#76B9FF" font-weight="700" text-anchor="start">01</text>
+<text x="108" y="160" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#F0F6FC" font-weight="700" text-anchor="start">Интерфейс</text>
+<text x="369" y="160" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Кто спрашивает о заказе?</text>
+<rect x="58" y="198" width="788" height="70" rx="8" fill="#151B23"/>
+<path d="M39 233 L57 233" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39" cy="233" r="4" fill="#76B9FF" stroke="#76B9FF" stroke-width="2"/>
+<text x="72" y="240" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#76B9FF" font-weight="700" text-anchor="start">02</text>
+<text x="108" y="240" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#F0F6FC" font-weight="700" text-anchor="start">Знания</text>
+<text x="369" y="240" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Какая версия актуальна?</text>
+<rect x="58" y="278" width="788" height="70" rx="8" fill="#151B23"/>
+<path d="M39 313 L57 313" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39" cy="313" r="4" fill="#76B9FF" stroke="#76B9FF" stroke-width="2"/>
+<text x="72" y="320" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#76B9FF" font-weight="700" text-anchor="start">03</text>
+<text x="108" y="320" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#F0F6FC" font-weight="700" text-anchor="start">Планирование</text>
+<text x="369" y="320" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Какие есть варианты?</text>
+<rect x="58" y="358" width="788" height="70" rx="8" fill="#151B23"/>
+<path d="M39 393 L57 393" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39" cy="393" r="4" fill="#76B9FF" stroke="#76B9FF" stroke-width="2"/>
+<text x="72" y="400" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#76B9FF" font-weight="700" text-anchor="start">04</text>
+<text x="108" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#F0F6FC" font-weight="700" text-anchor="start">Исполнение</text>
+<text x="369" y="400" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#B1BAC4" font-weight="400" text-anchor="start">Изменился ли заказ?</text>
+<path d="M39 153 L39 444" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="34" y="444" width="812" height="74" rx="8" fill="#151B23"/>
+<text x="50" y="473" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#76B9FF" font-weight="700" text-anchor="start">05   /   Контроль</text>
+<text x="50" y="500" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="start">Права, версии и журнал операций</text>
+</svg>

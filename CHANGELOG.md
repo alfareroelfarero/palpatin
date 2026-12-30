@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3 — 2026-12-30 — Visual research guide
+
+- Add eight bilingual diagrams with light and dark variants for narrow and wide screens. Open with two recorded outcomes and route readers to the matching experiment. Retain the original technical illustrations and source data.
+
 ## 2.2 — 2026-12-30 — From a delayed delivery to a verified decision
 
 - Lead with the runnable example and a delivery-time experiment. Expose the 18 transitions, seven design choices, eight related projects and every model with its recorded output in both languages.

@@ -90,6 +90,8 @@ def render(root,c):
     ids.append(row['alias_'+lang])
    if 'previous_'+lang in row:
     ids.append(row['previous_'+lang])
+   if i==1:
+    ids.append('palpatine')
    if i==3:
     ids.append(tr('how-to-read-the-map','как-читать-карту'))
    if i==1 and not ru:
@@ -100,15 +102,20 @@ def render(root,c):
    return section(i,level)+'\n\n'+links(i)
 
   book=chapters(ru)
-  def plate(src,alt,dark=None):
+  def plate(src,alt,dark=None,compact=False):
    dark=dark or src.replace('.svg','-dark.svg')
-   return (f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{dark}">\n'
-           f'  <source media="(prefers-color-scheme: light)" srcset="{src}">\n'
-           f'  <img src="{src}" width="100%" alt="{html.escape(alt,quote=True)}">\n</picture>')
+   lines=['<picture>']
+   for small in ([True,False] if compact else [False]):
+    for theme,path in [('dark',dark),('light',src)]:
+     media=f'(prefers-color-scheme: {theme})'
+     if small:
+      media='(max-width: 640px) and '+media
+      path=path.replace('-dark.svg','-compact-dark.svg') if theme=='dark' else path.replace('.svg','-compact.svg')
+     lines.append(f'  <source media="{media}" srcset="{path}">')
+   lines.extend([f'  <img src="{src}" width="100%" alt="{html.escape(alt,quote=True)}">','</picture>'])
+   return '\n'.join(lines)
   def show(key,en,rus):
-   folder='atlas-v2' if key in ('interfaces','decision-map','cycle') else (
-          'editorial/architecture' if key in ('public-flow','reference-design') else 'editorial/figures')
-   return plate(f'docs/{folder}/{key}'+tr('','-ru')+'.svg',tr(en,rus))
+   return plate(f'docs/editorial/guide/{lang}/{key}.svg',tr(en,rus),compact=True)
   add(plate('docs/plates/palpatine-banner-light.webp',
             tr('PALPATINE. A sculptural throne in a radial gallery.','PALPATINE. Скульптурный трон в окружении радиальных галерей.'),
             'docs/plates/palpatine-banner-dark.webp'))
@@ -126,17 +133,17 @@ def render(root,c):
     (blocks[1][heading],tr('Evidence','Источники'))]:
    nav.append(f'[{label}](#{anchor(target)})')
   add(' · '.join(nav))
-  add(section(1,1))
-  add(tr("""| Question | What you can verify here |
-|---|---|
-| Why might a full warehouse be a warning? | [Compare two delivery plans](#reproduce). The plan with more stock at the end left 240 sheets of demand unmet. |
-| Can a tool act without the agent knowing? | [Compare two failure cases](#what-the-tool-did-and-what-the-caller-knows). Both changed the order once. Only one recovered a receipt. |
-| Can a conclusion outlive its source? | [Remove a source](#experiment). Two claims can keep each other alive when the system reuses an old answer. |""",
-  """| Вопрос | Что можно проверить |
-|---|---|
-| Почему полный склад может быть плохим признаком? | [Сравните два графика](#воспроизведение). Вариант с большим остатком оставил дефицит в 240 листов. |
-| Может ли инструмент сработать так, что агент об этом не узнает? | [Сопоставьте два сбоя](#что-сделал-инструмент-и-что-об-этом-знает-агент). В обоих случаях заказ изменился один раз. Только в одном удалось получить подтверждение. |
-| Может ли вывод пережить исчезновение источника? | [Уберите источник](#эксперимент). При повторном использовании старого ответа два утверждения могут поддерживать друг друга. |"""))
+  first=section(1,1).split('\n\n')
+  add('\n\n'.join(first[:-2]))
+  add(show('outcome','One change. R13 recovers a receipt, R11 stops with the result unknown.',
+           'Заказ изменён один раз. В R13 подтверждение найдено, в R11 результат неизвестен.'))
+  add('\n\n'.join(first[-2:]))
+  add(tr("""- **[Compare two plans](#reproduce)** — why did a full warehouse still mean 240 sheets of unmet demand?
+- **[Trace the lost reply](#what-the-tool-did-and-what-the-caller-knows)** — which run recovered the receipt?
+- **[Remove the only source](#experiment)** — can two claims keep each other alive?""",
+         """- **[Сравнить два графика](#воспроизведение)** — почему полный склад скрыл дефицит в 240 листов?
+- **[Проследить потерю ответа](#что-сделал-инструмент-и-что-об-этом-знает-агент)** — когда агент смог восстановить подтверждение?
+- **[Убрать единственный источник](#эксперимент)** — смогут ли два утверждения поддерживать друг друга?"""))
   add(section(19))
   add(code('git clone https://github.com/alfareroelfarero/palpatin.git\ncd palpatin\npython3 scripts/quickstart.py'+tr('',' --lang ru')))
   label=tr('unmet','дефицит')
@@ -162,8 +169,8 @@ def render(root,c):
   add(links(6))
   before,after=section(3).split('\n\n### ',1)
   add(before)
-  add(tr('Read the first row from left to right, then follow the arrows back along the second row. D marks a description, H a hypothesis, I an illustration and U an unresolved link.',
-         'Читайте первый ряд слева направо, затем следуйте по стрелкам второго ряда справа налево. D означает описание, H — гипотезу, I — иллюстрацию, U — неизвестную связь.'))
+  add(tr('Follow the numbered connections from the connector to the action. A dashed line marks a hypothesis. Each label links the step to a row in the interface matrix.',
+         'Проследите путь от подключения данных до действия. Пунктир обозначает гипотезу. По номеру связи можно найти соответствующую запись в матрице интерфейсов.'))
   add(show('public-flow','One possible path from records through queries to actions. Software delivery is separate.',
            'Возможный путь от записей через запросы к объектам до действий. Поставка ПО показана отдельно.'))
   add(links(3))
@@ -212,6 +219,7 @@ def render(root,c):
   add(tr('[Setup including Windows](docs/repo-engineering/README.md) · [Reproduction notes](research/REPRODUCTION.md) · [Complete repository map](docs/REPOSITORY_MAP.md)',
          '[Настройка, включая Windows](docs/repo-engineering/README.md) · [Воспроизведение моделей](research/REPRODUCTION.md) · [Карта репозитория](docs/REPOSITORY_MAP.md)'))
   add(links(1))
+  add(tr('[Technical diagrams](docs/editorial/guide/README.md)','[Подробные схемы](docs/editorial/guide/README.md)'))
   prior='docs/plates/map'+tr('','-ru')
   legacy='docs/plates/retraction'+tr('','-ru')
   add(fold(tr('Additional figures and earlier examples','Дополнительные схемы и ранние примеры'),
@@ -223,6 +231,7 @@ def render(root,c):
                  ('figures','architecture','Simulation trace','Шаги симуляции'),
                  ('figures','evidence','Evidence and experiments','Источники и эксперименты')]])))
   add(linked(20))
+  add('**['+tr('Back to the opening question','Вернуться к началу')+'](#'+anchor(blocks[0][heading])+')**')
   out='\n\n'.join(sections)+'\n'
   need(all(out.count(f'id="b{i:02}"')==1 for i in range(1,21)),'missing or repeated block')
 
