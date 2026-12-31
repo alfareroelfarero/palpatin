@@ -1,77 +1,77 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="665" viewBox="0 0 400 665" role="img" aria-labelledby="title desc"><title id="title">От записей до действия</title><desc id="desc">Возможный путь по каталогу. Поставка ПО показана отдельно.</desc>
 <rect x="0.5" y="0.5" width="399" height="664" rx="12" fill="#FFFFFF" stroke="#CFD7E1"/>
-<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#085FCC" font-weight="700" text-anchor="start">P / 04</text>
-<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="13" fill="#52606E" font-weight="700" text-anchor="end">КАРТА ИНТЕРФЕЙСОВ</text>
+<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#085FCC" font-weight="700" text-anchor="start">P / 04</text>
+<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#52606E" font-weight="700" text-anchor="end">КАРТА ИНТЕРФЕЙСОВ</text>
 <path d="M20 40 L380 40" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="20" y="76" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">От записей до действия</text>
 <path d="M29 113 L29 154" stroke="#9B4800" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
 <path d="M25 147l4 5 4-5" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M47 133 L380 133" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="235" y="120" width="145" height="24" rx="8" fill="#FFFFFF"/>
-<text x="380" y="138" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#9B4800" font-weight="700" text-anchor="end">I02  гипотеза</text>
+<text x="380" y="138" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#9B4800" font-weight="700" text-anchor="end">I02  гипотеза</text>
 <circle cx="29" cy="107" r="6" fill="#FFFFFF" stroke="#085FCC" stroke-width="2"/>
-<text x="51" y="113" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">V01</text>
+<text x="51" y="113" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#52606E" font-weight="400" text-anchor="start">V01</text>
 <text x="97" y="113" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#1F2328" font-weight="700" text-anchor="start">Подключение</text>
 <path d="M29 167 L29 208" stroke="#085FCC" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M25 201l4 5 4-5" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M47 187 L380 187" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="235" y="174" width="145" height="24" rx="8" fill="#FFFFFF"/>
-<text x="380" y="192" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#085FCC" font-weight="700" text-anchor="end">I03  описание</text>
+<text x="380" y="192" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#085FCC" font-weight="700" text-anchor="end">I03  описание</text>
 <circle cx="29" cy="161" r="6" fill="#FFFFFF" stroke="#085FCC" stroke-width="2"/>
-<text x="51" y="167" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">V02</text>
+<text x="51" y="167" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#52606E" font-weight="400" text-anchor="start">V02</text>
 <text x="97" y="167" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#1F2328" font-weight="700" text-anchor="start">Набор данных</text>
 <path d="M29 221 L29 262" stroke="#9B4800" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
 <path d="M25 255l4 5 4-5" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M47 241 L380 241" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="235" y="228" width="145" height="24" rx="8" fill="#FFFFFF"/>
-<text x="380" y="246" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#9B4800" font-weight="700" text-anchor="end">I04  гипотеза</text>
+<text x="380" y="246" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#9B4800" font-weight="700" text-anchor="end">I04  гипотеза</text>
 <circle cx="29" cy="215" r="6" fill="#FFFFFF" stroke="#085FCC" stroke-width="2"/>
-<text x="51" y="221" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">V03</text>
+<text x="51" y="221" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#52606E" font-weight="400" text-anchor="start">V03</text>
 <text x="97" y="221" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#1F2328" font-weight="700" text-anchor="start">Конвейер</text>
 <path d="M29 275 L29 316" stroke="#085FCC" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M25 309l4 5 4-5" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M47 295 L380 295" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="235" y="282" width="145" height="24" rx="8" fill="#FFFFFF"/>
-<text x="380" y="300" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#085FCC" font-weight="700" text-anchor="end">I06  описание</text>
+<text x="380" y="300" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#085FCC" font-weight="700" text-anchor="end">I06  описание</text>
 <circle cx="29" cy="269" r="6" fill="#FFFFFF" stroke="#085FCC" stroke-width="2"/>
-<text x="51" y="275" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">V05</text>
+<text x="51" y="275" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#52606E" font-weight="400" text-anchor="start">V05</text>
 <text x="97" y="275" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#1F2328" font-weight="700" text-anchor="start">Индекс</text>
 <path d="M29 329 L29 370" stroke="#085FCC" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M25 363l4 5 4-5" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M47 349 L380 349" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="235" y="336" width="145" height="24" rx="8" fill="#FFFFFF"/>
-<text x="380" y="354" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#085FCC" font-weight="700" text-anchor="end">I07  описание</text>
+<text x="380" y="354" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#085FCC" font-weight="700" text-anchor="end">I07  описание</text>
 <circle cx="29" cy="323" r="6" fill="#FFFFFF" stroke="#085FCC" stroke-width="2"/>
-<text x="51" y="329" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">V22</text>
+<text x="51" y="329" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#52606E" font-weight="400" text-anchor="start">V22</text>
 <text x="97" y="329" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#1F2328" font-weight="700" text-anchor="start">Серверная часть</text>
 <path d="M29 383 L29 424" stroke="#9B4800" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
 <path d="M25 417l4 5 4-5" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M47 403 L380 403" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="235" y="390" width="145" height="24" rx="8" fill="#FFFFFF"/>
-<text x="380" y="408" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#9B4800" font-weight="700" text-anchor="end">I08  гипотеза</text>
+<text x="380" y="408" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#9B4800" font-weight="700" text-anchor="end">I08  гипотеза</text>
 <circle cx="29" cy="377" r="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="2"/>
-<text x="51" y="383" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">V06</text>
+<text x="51" y="383" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#52606E" font-weight="400" text-anchor="start">V06</text>
 <text x="97" y="383" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#1F2328" font-weight="700" text-anchor="start">Запрос объектов</text>
 <path d="M29 437 L29 478" stroke="#085FCC" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M25 471l4 5 4-5" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M47 457 L380 457" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="235" y="444" width="145" height="24" rx="8" fill="#FFFFFF"/>
-<text x="380" y="462" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#085FCC" font-weight="700" text-anchor="end">I10  описание</text>
+<text x="380" y="462" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#085FCC" font-weight="700" text-anchor="end">I10  описание</text>
 <circle cx="29" cy="431" r="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="2"/>
-<text x="51" y="437" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">V10</text>
+<text x="51" y="437" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#52606E" font-weight="400" text-anchor="start">V10</text>
 <text x="97" y="437" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#1F2328" font-weight="700" text-anchor="start">Ассистент AIP</text>
 <path d="M29 491 L29 532" stroke="#085FCC" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M25 525l4 5 4-5" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M47 511 L380 511" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="235" y="498" width="145" height="24" rx="8" fill="#FFFFFF"/>
-<text x="380" y="516" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#085FCC" font-weight="700" text-anchor="end">I11  описание</text>
+<text x="380" y="516" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#085FCC" font-weight="700" text-anchor="end">I11  описание</text>
 <circle cx="29" cy="485" r="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="2"/>
-<text x="51" y="491" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">V12</text>
+<text x="51" y="491" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#52606E" font-weight="400" text-anchor="start">V12</text>
 <text x="97" y="491" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#1F2328" font-weight="700" text-anchor="start">Инструмент</text>
 <circle cx="29" cy="539" r="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="2"/>
-<text x="51" y="545" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">V07</text>
+<text x="51" y="545" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#52606E" font-weight="400" text-anchor="start">V07</text>
 <text x="97" y="545" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#1F2328" font-weight="700" text-anchor="start">Действие</text>
 <rect x="20" y="573" width="360" height="74" rx="8" fill="#F6F8FA"/>
 <text x="33" y="601" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#1F2328" font-weight="700" text-anchor="start">Поставка ПО</text>
-<text x="33" y="627" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#52606E" font-weight="400" text-anchor="start">V18  ·  I22 неизвестно  ·  V19 Apollo</text>
+<text x="33" y="627" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#52606E" font-weight="400" text-anchor="start">V18  ·  I22 неизвестно  ·  V19 Apollo</text>
 </svg>

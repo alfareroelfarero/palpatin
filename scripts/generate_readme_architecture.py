@@ -10,7 +10,7 @@ sys.dont_write_bytecode=True
 from generate_readme_explainer import SVG
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'docs/editorial/architecture'
-def load(p): return json.loads((ROOT/p).read_text())
+def load(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
 system=load('reconstruction/system/system_map.json')
 interfaces=load('reconstruction/system/interface_matrix.json')['interfaces']
 groups={g['id']:g for g in system['groups']}

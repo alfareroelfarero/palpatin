@@ -18,7 +18,10 @@ from dataclasses import dataclass
 from itertools import combinations
 from typing import Iterable
 
-from core import Event, RootWithdrawal, Kernel, TRUE, FALSE
+if __package__:
+    from .core import Event, RootWithdrawal, Kernel, TRUE, FALSE
+else:
+    from core import Event, RootWithdrawal, Kernel, TRUE, FALSE
 
 
 @dataclass(frozen=True)

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scope": "Same 20 sections, source-derived metric placeholders, IDs and common links; semantic equivalence requires independent editorial review, not inferred from token parity. No vendor implementation claim.",
+  "scope": "Same 20 stable sections grouped in six ordered chapters, source-derived metric placeholders, IDs and common links; semantic equivalence requires independent editorial review, not inferred from token parity. No vendor implementation claim.",
   "metrics": {
     "sources": {
       "value": 129,
@@ -318,6 +318,8 @@
         "reviewed": 1,
         "proposed": 1,
         "vendor_sources": 1,
+        "graph_nodes": 1,
+        "graph_edges": 1,
         "cutoff": 1,
         "review_date": 1
       },
@@ -436,10 +438,11 @@
         "T18": 1
       },
       "shared_link_targets": [
-        "docs/agent-lifecycle/scenario_simulator/simulate.py",
+        "docs/agent-lifecycle/scenario_simulator/simulate_v2.py",
         "docs/agent-lifecycle/executable_subset.json",
         "docs/agent-lifecycle/agent_lifecycle.md",
-        "docs/agent-lifecycle/scenario_tests/acceptance_result.json"
+        "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+        "docs/agent-lifecycle/scenario_tests/test_simulator_v2.py"
       ],
       "scientific_fact_ids": [
         "F13-10",
@@ -713,7 +716,8 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "scripts/quickstart.py",
-        "docs/agent-lifecycle/scenario_tests/acceptance_result.json"
+        "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
+        "docs/agent-lifecycle/scenario_tests/test_simulator_v2.py"
       ],
       "scientific_fact_ids": [
         "F13-14",

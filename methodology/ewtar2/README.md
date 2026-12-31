@@ -23,7 +23,7 @@ EWTAR — метод исследования, а не работающая би
 | [root_sensitivity.py](root_sensitivity.py) | Bounded search for smallest sets of declared roots whose withdrawal changes an issued finite-model conclusion |
 | [alternative_controls.py](alternative_controls.py) | Counterexamples to falsely mutually exclusive hypotheses |
 | [benchmark.py](benchmark.py) | Replays registered finite matrices against strong transparent comparators |
-| [integration_check.py](integration_check.py) | Exercises the actual CLI with ledger and planner across 24 finite branch runs |
+| [integration_check.py](integration_check.py) | Exercises the actual CLI with ledger and planner across 24 finite branch runs and two policy-contract regressions |
 | [oss_pilot.md](oss_pilot.md) | Separate exact-version observable-contract pilot on CPython queue, SQLite and Git (shared author, not blind) |
 | [HYPOTHESES.md](HYPOTHESES.md) | 30 candidate ideas with falsifiers and tested vs proposed status |
 | [PRIOR_ART.md](PRIOR_ART.md) | Primary literature comparison and future OSS-control sources |
@@ -54,6 +54,36 @@ First minimize worst residual V, then minimize worst total acquisition cost subj
 
 For a determinate conditional target result a, define the minimum declared-root cut as the smallest subset R of active root labels for which reassessment with explicit root revocation returns a different answer (including UNKNOWN). This is a finite perturbation measure, not a posterior probability, independence test or truth certificate.
 
+## 2.8 exact policy contract: continuation versus replanning
+
+The exact adapter retains its explicit numerical objective, `surviving_world_count`. A separate input field selects whether to initiate that survey when a Boolean target is already determinate:
+
+| `exact_goal` (when strategy is `exact`) | Behavior at the start of this call |
+|---|---|
+| `target_gated_world_count` (default, backward compatible) | Do not initiate another policy if the conditional Boolean answer is already determinate. Otherwise optimize world count. |
+| `survey_world_count` | Explicitly optimize world count even if the Boolean answer is already determinate. |
+
+Both modes stop without a policy for contested or inconsistent evidence, and neither optimizes Boolean target-pair loss (the standalone planner supports declared differing-label pairs). An issued Boolean answer stays conditional on the declared finite catalogue. The default gate is applied at **API invocation**, not at every child of an already returned world-count policy. Following the policy instead of gating early is a deliberate survey of the model's surviving alternatives.
+
+The CLI/API now returns `selection.goal`, `selection.bounds_scope` and `selection.replan_inherits_bounds` alongside the existing objective, status, costs and policy. A planned result has `bounds_scope="RETURNED_POLICY_ONLY"`; its `worst_residual` and `worst_cost` apply only to executing **that** returned contingent tree under its original model, declared outcomes and budget. A gate/conflict/inconsistency without a policy has `bounds_scope="CURRENT_STATE_NOT_PLANNED"`, `optimal=null` / `None`; residual is the current survivor count and cost is zero new acquisition, not an optimal future guarantee. Capped policy remains explicitly nonoptimal.
+
+To continue a fixed global policy:
+
+1. Record the selected query outcome in the ledger after source admission; charge its cost against remaining budget.
+2. Select the corresponding child in the **stored** policy's outcome branches. Re-assess evidence independently and compare current survivors with that child; if a result is undeclared, evidence is changed or contradictory, or assumptions no longer match, the original bounds no longer apply. Abstain or deliberately replan without claiming the old bounds.
+3. At a STOP leaf, stop. Do not select another query merely because budget remains. Use the fixed tree's query IDs until that leaf to realize its declared global thresholds.
+
+Alternatively, ask the kernel for a new plan after each observation. This is a new optimization of the current state; `replan_inherits_bounds=false` is explicit. It may stop after Boolean determination with more worlds than the initial tree predicted, or improve a favorable branch beyond the old global residual threshold at greater cumulative cost than the original policy promised (still respecting the remaining budget). Set `exact_goal="survey_world_count"` in an exact packet if a fresh survey after target resolution is wanted; this still does not inherit the original threshold.
+
+The separate CLI regressions reproduce both distinctions: a four-world two-bit fixture (fixed tree residual 1, fresh target-gated STOP residual 2) and a five-world two-query fixture (fixed tree worst cost 1, deliberate new plan total cost 2 with budget 2). They also exercise the explicit survey mode, policy continuation, and independent current assessments. The existing frozen benchmark and its results are unchanged.
+
+For package consumers, root withdrawal and the core now import together from the repository root; the existing direct-script entry points remain available.
+
+```python
+from methodology.ewtar2.core import Kernel
+from methodology.ewtar2.root_sensitivity import root_sensitivity
+```
+
 ## 2.6 input and compute guards
 
 The kernel, signed rules and temporal admission share the same exact-key validator. Floating labels such as CURRENT, LATEST, UNKNOWN and wildcard are rejected; named illustrative keys still require caller scope witnesses. The CLI rejects unknown packet properties; for new packets declare schema_version EWTAR-PACKET/1 (legacy packets without that key remain accepted). Grounded derivation has a default abstract work cap of 10,000,000 and antichain-size cap of 16,384 across all literals; `ClosureLimitExceeded.status == "NOT_EVALUATED_CAP"` means no complete closure returned. Never use partial evidence as a negative or verified fact. Bounds count operation units, not measured wall time or memory.
@@ -80,7 +110,7 @@ The previous [frozen Marquez comparator](../benchmark-control/benchmark_report.m
 
 The complete new policy replay evaluates 5 finite cases (4 initial families and one separately registered post-pilot unavailable-outcome stress case), 5 arms and 112 terminal branches. The final planner matched the independent reference in 58 visited comparisons across 25 unique states, including the primary residual and secondary worst-cost objectives; zero mismatches. In the constructed 8-world case the fixed/greedy/static arms issue 2/8 exact identities and the minimax policy issues 0/8 while reducing the worst remaining set from 3 to 2; actual maximum cost 18 versus 20 with budget 20. Both strategies can abstain without error. In the unavailable stress case the fixed arm resolves available replies but abstains for unavailable branches; the robust planner spends zero because no result is guaranteed. These are objective trade-offs, not general superiority.
 
-The actual CLI integration enumerates 24 branch runs/72 intermediate packet assessments plus six safeguards. An independently specified Boolean target in the same eight-world fixture is resolved correctly in all 8 exact-policy branches under declared readable outcomes, while identity remains ambiguous. The 75 unit tests include 5,832 finite planner/oracle comparisons and 648 world-filter/oracle comparisons; the additional alternative generator checks 48 truth/prefix combinations. These counts have different denominators and are not additive accuracy figures.
+The actual CLI integration enumerates 24 branch runs/72 intermediate packet assessments plus six safeguards. An independently specified Boolean target in the same eight-world fixture is resolved correctly in all 8 exact-policy branches under declared readable outcomes, while identity remains ambiguous. The original 2.5 release recorded 75 unit tests; 2.7 validation executed 80. The 2.8 suite executes 82 unit tests, including namespace-package import and explicit exact-goal guards; the two separate CLI policy-contract regressions add seven packet assessments outside the historical branch runs. The unit tests retain 5,832 finite planner/oracle comparisons and 648 world-filter/oracle comparisons; the additional alternative generator checks 48 truth/prefix combinations. These counts have different denominators and are not additive accuracy figures.
 
 **Separate real open-source pilot.** [Exact installed contracts](oss_pilot.md) were frozen before runtime tests across CPython queue, SQLite and Git. Both the shared-author cautious baseline and the actual manually encoded grounded solver issued 9/12 correct responses, three justified abstentions and zero wrong (75% exact yield). Both used the same fixed instrument packet. This is observable-contract conformance, not hidden architecture recovery. No gain, no independent blindness, no equal metered authoring budget. The immutable input and original results are retained; original replay requires the exact 2.5 checkout and installed versions. See the [pilot notes](oss_pilot.md); the 2.6 guarded solver is a new revision.
 

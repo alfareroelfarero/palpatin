@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="242" viewBox="0 0 880 242" role="img" aria-labelledby="title desc"><title id="title">Три отдельных результата</title><desc id="desc">Документированные публичные возможности и логические связи, независимые проектные контракты и исполняемые конечные модели с локальным симулятором. Не схема развёртывания или доказательств.</desc>
+<rect x="0.5" y="0.5" width="879" height="241" rx="12" fill="#FFFFFF" stroke="#CFD7E1"/>
+<text x="34" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#52606E" font-weight="700" text-anchor="start">PALPATINE / АТЛАС</text>
+<text x="846" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#085FCC" font-weight="700" text-anchor="end">ТРИ РЕЗУЛЬТАТА</text>
+<path d="M34 40 L846 40" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="34" y="51" width="262" height="174" rx="8" fill="#F6F8FA"/>
+<path d="M46 63 L284 63" stroke="#085FCC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="47" y="85" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#085FCC" font-weight="700" text-anchor="start">01 / ОТКРЫТЫЕ ДАННЫЕ</text>
+<text x="47" y="130" font-family="Arial, Liberation Sans, sans-serif" font-size="40" fill="#1F2328" font-weight="700" text-anchor="start">28</text>
+<text x="47" y="153" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#1F2328" font-weight="700" text-anchor="start">возможностей</text>
+<path d="M47 165 L283 165" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="47" y="190" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#1F2328" font-weight="400" text-anchor="start">6 групп · 36 логических связей</text>
+<text x="47" y="212" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">Публичные описания</text>
+<rect x="308" y="51" width="262" height="174" rx="8" fill="#F6F8FA"/>
+<path d="M320 63 L558 63" stroke="#9B4800" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="321" y="85" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#9B4800" font-weight="700" text-anchor="start">02 / СВОЯ АРХИТЕКТУРА</text>
+<text x="321" y="130" font-family="Arial, Liberation Sans, sans-serif" font-size="40" fill="#1F2328" font-weight="700" text-anchor="start">67</text>
+<text x="321" y="153" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#1F2328" font-weight="700" text-anchor="start">проектных контрактов</text>
+<path d="M321 165 L557 165" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="321" y="190" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#1F2328" font-weight="400" text-anchor="start">Не развёрнута</text>
+<text x="321" y="212" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">Спецификация</text>
+<rect x="582" y="51" width="262" height="174" rx="8" fill="#F6F8FA"/>
+<path d="M594 63 L832 63" stroke="#006A55" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="595" y="85" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#006A55" font-weight="700" text-anchor="start">03 / ИСПОЛНЯЕМЫЙ КОД</text>
+<text x="595" y="130" font-family="Arial, Liberation Sans, sans-serif" font-size="40" fill="#1F2328" font-weight="700" text-anchor="start">17</text>
+<text x="595" y="153" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#1F2328" font-weight="700" text-anchor="start">конечных моделей</text>
+<path d="M595 165 L831 165" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="595" y="190" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#1F2328" font-weight="400" text-anchor="start">Локальный симулятор v2</text>
+<text x="595" y="212" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#52606E" font-weight="400" text-anchor="start">Конечные эксперименты</text>
+</svg>

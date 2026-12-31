@@ -245,6 +245,19 @@ class CoreTests(unittest.TestCase):
         self.assertEqual(cap.status, "CAP_EXCEEDED_ONE_STEP_GREEDY")
         self.assertEqual((cap.query, cap.worst_residual, cap.worst_cost), ("A", 4, 10))
 
+    def test_exact_goal_validation_and_survey_does_not_override_conflicts(self):
+        with self.assertRaises(ValueError):
+            self.kernel.select([], "p", 2, "exact", exact_goal="guess_truth")
+        with self.assertRaises(ValueError):
+            self.kernel.select([], "p", 2, "minimax", exact_goal="survey_world_count")
+        obs = [evt(1, "low"), evt(2, "high")]
+        for goal in ("target_gated_world_count", "survey_world_count"):
+            out = self.kernel.select(obs, "p", 2, "exact", exact_goal=goal)
+            self.assertEqual((out.status, out.query, out.optimal), ("CONTESTED", None, None))
+            self.assertEqual(out.bounds_scope, "CURRENT_STATE_NOT_PLANNED")
+            self.assertEqual(out.goal, goal)
+            self.assertFalse(out.replan_inherits_bounds)
+
     def test_exact_current_survivors_and_spent_queries(self):
         qs = (Query("q1", ("0", "1"), 1), Query("q2", ("0", "1"), 1))
         ws = tuple(World(w, {"q1": (w[0],), "q2": (w[1],)}, {"p": None})

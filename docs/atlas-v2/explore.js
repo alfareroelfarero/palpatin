@@ -1,6 +1,5 @@
 'use strict';
 const $ = id => document.getElementById(id);
-const repo='https://github.com/alfareroelfarero/palpatin/blob/main/';
 const query=new URLSearchParams(location.search);
 let lang=Number(query.get('lang')==='ru'||(!query.has('lang') && navigator.language.startsWith('ru')));
 let dark=matchMedia('(prefers-color-scheme: dark)').matches;
@@ -12,6 +11,26 @@ const labels={
  UNKNOWN:['Unknown','Неизвестно']
 };
 const fmt=n=>n.toLocaleString(tr('en-US','ru-RU'));
+// The atlas is a rendering of this checkout. Treat registry strings as text,
+// never as HTML, and allow only bounded repository-relative document paths.
+function localArtifact(path){
+ if(typeof path!=='string' || !/^(?:architecture|docs|research|reconstruction)\/[A-Za-z0-9_.\/-]+\.(?:md|mjs|json)(?:#[A-Za-z0-9_-]+)?$/.test(path)) return null;
+ const parts=path.split('#')[0].split('/');
+ if(parts.some(part=>!part||part==='.'||part==='..')) return null;
+ return '../../'+path;
+}
+function element(tag,value){
+ const node=document.createElement(tag);
+ if(value!==undefined) node.textContent=String(value);
+ return node;
+}
+function artifactLink(path,label){
+ const href=localArtifact(path);
+ if(!href) return element('span',tr('Artifact unavailable','Материал недоступен'));
+ const a=element('a',label);
+ a.setAttribute('href',href);
+ return a;
+}
 function controls(id,items,active,choose){
  const area=$(id);
  area.replaceChildren();
@@ -19,6 +38,7 @@ function controls(id,items,active,choose){
   const b=document.createElement('button');
   b.textContent=label;
   b.setAttribute('aria-pressed',key===active);
+  b.type='button';
   b.onclick=()=>{
    for(const el of area.children) el.setAttribute('aria-pressed',el===b);
    choose(key);
@@ -29,27 +49,48 @@ function controls(id,items,active,choose){
 function showStep(n){
  step=n;
  const s=ATLAS.stops[n];
- $('stop').innerHTML='<h3>'+s[lang]+'</h3><p>'+s[4+lang]+'</p><a href="'+repo+s[6]+'">'+tr('Read contract','Документация')+'</a>';
+ $('stop').replaceChildren(element('h3',s[lang]),element('p',s[4+lang]),
+  artifactLink(s[6],tr('Read local contract','Открыть локальный контракт')));
 }
 function showModel(n){
  current=n;
- const m=ATLAS.models[n], path='research/unified-core-'+m.id+'-model.mjs';
- $('result').innerHTML='<small>'+m.title[lang]+'</small><h3>'+m.question[lang]+'</h3><p>'+m.detail[lang]+'</p>'+
- '<strong>'+fmt(m.value)+' <span>/ '+fmt(m.total)+'</span></strong><label for="sample">'+m.metric[lang]+'</label>'+
- '<progress id="sample" value="'+m.value+'" max="'+m.total+'"></progress><code>node '+path+'</code>'+
- '<a href="'+repo+path+'">'+tr('Source','Код')+'</a><a href="'+repo+'research/formal-audit/runs/'+m.id+'.stdout.json">'+tr('Recorded output','Вывод модели')+'</a>';
+ const m=ATLAS.models[n];
+ const validId=typeof m.id==='string' && /^[a-z][a-z0-9-]*$/.test(m.id);
+ const path=validId?'research/unified-core-'+m.id+'-model.mjs':null;
+ const resultPath=validId?'research/formal-audit/runs/'+m.id+'.stdout.json':null;
+ const denominator=element('span',' / '+fmt(m.total));
+ const value=element('strong',fmt(m.value));
+ value.append(denominator);
+ const label=element('label',m.metric[lang]);
+ label.setAttribute('for','sample');
+ const progress=element('progress');
+ progress.id='sample';
+ progress.max=m.total;
+ progress.value=m.value;
+ $('result').replaceChildren(element('small',m.title[lang]),element('h3',m.question[lang]),
+  element('p',m.detail[lang]),value,label,progress,element('code',path?'node '+path:''),
+  artifactLink(path,tr('Local source','Локальный код')),
+  artifactLink(resultPath,tr('Recorded output','Вывод модели')));
 }
 function showEdge(n){
  relation=n;
  const e=ATLAS.links[n];
- $('edge').innerHTML='<small>'+e.id+' / '+labels[e.status][lang]+'</small><h3>'+e.start[lang]+' → '+e.end[lang]+'</h3>'+
- '<b>'+tr('Payload','Данные')+'</b><p>'+e.payload+'</p><b>'+tr('Scope','Границы')+'</b><p>'+e.scope+'</p>'+
- e.refs.map(r=>'<a href="'+repo+'docs/EVIDENCE_MAP.md#'+r.toLowerCase()+'">'+r+'</a>').join('')+
- '<a href="'+repo+'reconstruction/system/interface_matrix.md">'+tr('Full matrix','Матрица связей')+'</a>';
+ const status=labels[e.status]?.[lang]??tr('Unknown','Неизвестно');
+ const refs=e.refs.map(r=>artifactLink(typeof r==='string'&&/^O-[0-9]+$/.test(r)
+  ?'docs/EVIDENCE_MAP.md#'+r.toLowerCase():null,r));
+ $('edge').replaceChildren(element('small',e.id+' / '+status),
+  element('h3',e.start[lang]+' → '+e.end[lang]),element('b',tr('Payload','Данные')),
+  element('p',e.payload),element('b',tr('Scope','Границы')),element('p',e.scope),
+  ...refs,artifactLink('reconstruction/system/interface_matrix.md',tr('Full local matrix','Локальная матрица связей')));
 }
 function chooseFilter(f){
  filter=f;
  const list=ATLAS.links.map((r,i)=>[i,r]).filter(([i,r])=>f==='all'||r.status===f);
+ if(!list.length){
+  controls('relations',[],null,showEdge);
+  $('edge').replaceChildren(element('p',tr('No relations in this group','В этой группе нет связей')));
+  return;
+ }
  if(!list.some(([i])=>i===relation)) relation=list[0][0];
  controls('relations',list.map(([i,r])=>[i,r.id+'   '+r.start[lang]+' → '+r.end[lang]]),relation,showEdge);
  const area=$('relations'), active=area.querySelector('[aria-pressed=true]');
@@ -70,10 +111,6 @@ function draw(){
  $('lang').textContent=tr('RU','EN');
  theme();
  controls('stops',ATLAS.stops.map((s,i)=>[i,s[lang]]),step,showStep);
- Array.from($('stops').children).forEach((b,i)=>{
-  b.style.left=(4.5+18.75*(i<5?i:9-i))+'%';
-  b.style.top=i<5?'22%':'55%';
- });
  showStep(step);
  controls('menu',ATLAS.models.map((m,i)=>[i,m.title[lang]]),current,showModel);
  showModel(current);

@@ -13,6 +13,10 @@ Architecture / integration contract:
   to the planner, and returns a conditional assessment plus a proposed
   acquisition policy. The caller collects declared results, charges costs,
   records observations, and re-evaluates; the kernel acquires nothing.
+  To realize a returned global plan's bounds, use its stored outcome branches
+  for subsequent queries, check the fresh assessment against that node, and
+  respect STOP. A new requested selection is a fresh optimization, not a
+  continuation; the initial bounds no longer apply.
 * Grounded signed closure is an independent rule engine over admitted
   literals, not a way to promote the core's derived claims to evidence.
 * The benchmark measures registered policies on frozen synthetic matrices.
@@ -220,6 +224,109 @@ def safety_checks():
     ]
 
 
+def policy_contract_checks():
+    """Regression counterexamples for the replan versus fixed-policy contract.
+
+    These synthetic fixtures and call counts are separate from the frozen
+    benchmark and historic 24 branch runs.
+    """
+    def case(rows):
+        return {
+            "schema_version": "EWTAR-PACKET/1",
+            "context": {"scope": "synthetic/policy-contract", "time": "v1"},
+            "closed_set": True,
+            "worlds": [{"name": w, "outcomes": {"a": [x], "b": [y]},
+                        "properties": {"p": prop}} for w, x, y, prop in rows],
+            "queries": [{"name": q, "outcomes": ["0", "1"], "cost": 1}
+                        for q in ("a", "b")],
+            "target": "p", "strategy": "exact", "budget": 2, "events": [],
+        }
+
+    # Property resolved midway through a plan. The default target gate may STOP
+    # at a fresh invocation, but the original fixed world-count tree continues.
+    p = case([(x+y, x, y, x == "1") for x in "01" for y in "01"])
+    first = cli(p)["selection"]
+    assert (first["query"], first["worst_residual"], first["worst_cost"]) == ("a", 1, 2)
+    assert first["optimal"] is True and first["goal"] == "target_gated_world_count"
+    assert first["bounds_scope"] == "RETURNED_POLICY_ONLY"
+    assert first["replan_inherits_bounds"] is False
+    next_node = dict(first["policy"]["branches"])["0"]
+    assert next_node["query_id"] == "b"
+
+    observe(p, "a", "0")
+    p["budget"] -= 1
+    gated = cli(p)
+    assert gated["assessment"]["answer"] == "FALSE"
+    assert gated["assessment"]["survivors"] == next_node["worlds"] == ["00", "01"]
+    assert gated["selection"]["query"] is None
+    assert gated["selection"]["bounds_scope"] == "CURRENT_STATE_NOT_PLANNED"
+    assert gated["selection"]["optimal"] is None
+    assert gated["selection"]["worst_residual"] == 2
+
+    # An explicit survey may select a new world-count policy despite a known
+    # property. Its result remains a separately conditional assessment.
+    survey_packet = {**p, "exact_goal": "survey_world_count"}
+    survey = cli(survey_packet)
+    assert survey["assessment"] == gated["assessment"]
+    assert survey["selection"]["goal"] == "survey_world_count"
+    assert survey["selection"]["bounds_scope"] == "RETURNED_POLICY_ONLY"
+    assert survey["selection"]["query"] == "b"
+    assert survey["selection"]["optimal"] is True
+    assert survey["selection"]["replan_inherits_bounds"] is False
+
+    # Follow the original fixed tree (not the freshly gated selection).
+    leaf = dict(next_node["branches"])["1"]
+    observe(p, next_node["query_id"], "1")
+    p["budget"] -= 1
+    result = cli(p)
+    assert leaf["query_id"] is None
+    assert result["assessment"]["survivors"] == leaf["worlds"] == ["01"]
+    assert len(leaf["worlds"]) <= first["worst_residual"]
+    assert 2 - p["budget"] <= first["worst_cost"]
+
+    # A branch already below the original global threshold must STOP in that
+    # fixed plan. Replanning can reduce its residual further but raises cost.
+    p = case([(w, x, y, None) for w, x, y in (
+        ("A", "0", "0"), ("B", "0", "0"), ("C", "0", "0"),
+        ("D", "1", "0"), ("E", "1", "1"))])
+    first = cli(p)["selection"]
+    assert (first["query"], first["worst_residual"], first["worst_cost"]) == ("a", 3, 1)
+    assert first["optimal"] is True
+    assert first["bounds_scope"] == "RETURNED_POLICY_ONLY"
+    assert first["replan_inherits_bounds"] is False
+    leaf = dict(first["policy"]["branches"])["1"]
+    assert leaf["query_id"] is None and leaf["worlds"] == ["D", "E"]
+
+    observe(p, "a", "1")
+    p["budget"] -= 1
+    current = cli(p)
+    assert current["assessment"]["answer"] == "UNKNOWN"
+    assert current["assessment"]["survivors"] == leaf["worlds"]
+    assert len(leaf["worlds"]) <= first["worst_residual"]
+    assert 2 - p["budget"] <= first["worst_cost"]
+    replanned = current["selection"]
+    assert replanned["query"] == "b"
+    assert replanned["bounds_scope"] == "RETURNED_POLICY_ONLY"
+    assert replanned["replan_inherits_bounds"] is False
+    assert (replanned["worst_residual"], replanned["worst_cost"]) == (1, 1)
+    # A deliberate new acquisition is allowed under the original budget but
+    # not covered by the old returned policy's tighter maximum cost.
+    observe(p, replanned["query"], "1")
+    p["budget"] -= 1
+    final = cli(p)
+    assert final["assessment"]["survivors"] == ["E"]
+    assert first["worst_cost"] < 2 - p["budget"] <= 2
+
+    return {
+        "fixtures": 2, "packet_assessments": 7,
+        "cases": [
+            "determinate target gate vs fixed tree and opt-in world-count survey",
+            "global threshold STOP vs new plan with higher cumulative cost",
+        ],
+        "status": "PASS",
+    }
+
+
 def main():
     exact = walk_all_worlds(unknown_target=True, strategy="exact")
     greedy = walk_all_worlds(unknown_target=True, strategy="minimax")
@@ -232,10 +339,12 @@ def main():
     for row in resolved["rows"]:
         assert row["answer"] == ("TRUE" if row["truth_world"] in TRUE_TARGET else "FALSE")
     controls = safety_checks()
+    contracts = policy_contract_checks()
     print(json.dumps({
         "status": "PASS",
         "scope": "FINITE_SYNTHETIC_PACKET_CLI_SMOKE_NOT_BLIND_OSS",
         "checks": controls,
+        "policy_contract_regressions": contracts,
         "runs": [exact, greedy, resolved],
         "total_truth_branch_runs": 24,
         "total_branch_packet_assessments": sum(

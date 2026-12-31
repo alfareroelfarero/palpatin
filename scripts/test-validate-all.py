@@ -19,10 +19,10 @@ def main():
         (root/"evidence").mkdir()
         (root/"README.md").write_text("synthetic orchestration test only\n")
         (root/"evidence/manifest.json").write_text("{}")
-        (root/"pass.py").write_text("print('PASS')\n")
+        (root/"pass.py").write_text('print(' +repr('{"status":"PASS"}')+')\n')
         (root/"fail.py").write_text("raise SystemExit(4)\n")
         (root/"nonpass.py").write_text("print('{\"status\":\"FAIL\"}')\n")
-        (root/"scan.py").write_text("print('SYNTHETIC scanner output')\n")
+        (root/"scan.py").write_text('print('+repr('{"status":"PASS","note":"SYNTHETIC scanner output"}')+')\n')
         (root/"timeout.py").write_text("import time; time.sleep(2)\n")
         env={"PATH":os.environ.get("PATH",""),"PYTHONDONTWRITEBYTECODE":"1","PYTHONUTF8":"1","PYTHONOPTIMIZE":"0"}
         for k in ("SYSTEMROOT","WINDIR","COMSPEC","PATHEXT"):
@@ -30,7 +30,7 @@ def main():
         env.update(TMPDIR=str(temp),TEMP=str(temp),TMP=str(temp),HOME=str(temp))
         def evaluate(name,script,**kw):
             return r.run_command(r.Check(name,("$PYTHON",script),**kw),root,temp,env,{"node":False},{})
-        expect("ordinary success",evaluate("pass","pass.py",result="passed_phrase")["status"]=="PASS")
+        expect("ordinary success",evaluate("pass","pass.py",result="json_pass")["status"]=="PASS")
         expect("nonzero child exit",evaluate("fail","fail.py")["status"]=="FAIL")
         expect("explicit structured failure cannot become PASS",evaluate("nonpass","nonpass.py")["status"]=="FAIL")
         expect("missing required script fails",evaluate("missing","missing.py")["status"]=="FAIL")
@@ -39,6 +39,22 @@ def main():
         expect("timeout fails",evaluate("timeout","timeout.py",timeout=0.1)["status"]=="FAIL")
         scan=evaluate("public-candidate-scan","scan.py")
         expect("scanner output suppressed",scan["status"]=="PASS" and scan.get("output_redacted") and "stdout_tail" not in scan)
+        def emit(output):
+            (root/"result.py").write_text("print("+repr(output)+")\n",encoding="utf-8")
+        for value in ("Tests NOT PASS","FAILED",'{"status":"FAILED","note":"not PASS"}',
+                      '{"status":"FAIL","status":"PASS"}','{"status":"PASS","metric":NaN}'):
+            emit(value)
+            expect("structured invalid/contradictory output rejected: "+value,
+                   evaluate("typed","result.py",result="json_pass")["status"]=="FAIL")
+        terminal,guards=r.LEGACY_SUCCESS["system-guards-15"]
+        emit(terminal)
+        expect("legacy denominator alone rejected",evaluate("system-guards-15","result.py",result="legacy_exact")["status"]=="FAIL")
+        emit("\n".join(["0/15 negative controls passed",terminal]))
+        expect("contradictory legacy numerator rejected",evaluate("system-guards-15","result.py",result="legacy_exact")["status"]=="FAIL")
+        emit("\n".join([f"synthetic control {i} rejected" for i in range(guards)]+[terminal]))
+        expect("complete exact legacy result accepted",evaluate("system-guards-15","result.py",result="legacy_exact")["status"]=="PASS")
+        emit("Tests NOT PASS")
+        expect("legacy PASS substring rejected",evaluate("system-catalog","result.py",result="legacy_exact")["status"]=="FAIL")
         before=r.inventory(root)
         (root/"pass.py").write_text("print('changed')\n")
         (root/"fail.py").unlink()
@@ -46,10 +62,10 @@ def main():
         expect("inventory detects content/add/delete",r.diff(before,r.inventory(root))=={"added":["new.py"],"deleted":["fail.py"],"changed":["pass.py"]})
         # Test pinned suite byte equality logic on a complete synthetic JSON packet.
         expected=json.dumps({"scope":"synthetic runner test","passed":17,"total":17,"results":[{"pass":True} for _ in range(17)]},indent=2)+"\n"
-        (root/"evidence/model-replay-local.json").write_text(expected)
-        (root/"suite.py").write_text("print("+repr(expected.rstrip("\n"))+")\n")
+        (root/"evidence/model-replay-local.json").write_bytes(expected.encode("utf-8"))
+        (root/"suite.py").write_text("import sys; sys.stdout.buffer.write("+repr(expected.encode("utf-8"))+")\n")
         expect("byte-identical 17-item fixture passes",evaluate("suite","suite.py",result="suite_bytes")["status"]=="PASS")
-        (root/"suite.py").write_text("print("+repr(expected.rstrip("\n")+" ") +")\n")
+        (root/"suite.py").write_text("import sys; sys.stdout.buffer.write("+repr((expected.rstrip("\n")+" \n").encode("utf-8"))+")\n")
         expect("changed bytes despite equivalent JSON fail",evaluate("suite","suite.py",result="suite_bytes")["status"]=="FAIL")
         # CLI rejection must occur before creating a report inside the source.
         result=subprocess.run([sys.executable,str(Path(r.__file__).resolve()),"--root",str(root),"--log",str(root/"bad-log.json"),"--baseline-only"],capture_output=True,check=False)

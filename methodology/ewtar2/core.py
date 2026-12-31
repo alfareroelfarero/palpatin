@@ -14,7 +14,8 @@ API:
   Kernel(worlds, queries, context, closed_set=False)
   Kernel.assess(events, target) -> Assessment
   Kernel.select(events, target, budget, strategy="minimax",
-                attempted=()) -> Selection | ExactSelection | None
+                attempted=(), *, exact_goal="target_gated_world_count")
+                -> Selection | ExactSelection | None
 
 World.outcomes maps query IDs to nonempty sets of possible readable values;
 absent/None means no constraint. World.properties maps target IDs to bool/None;
@@ -47,8 +48,17 @@ subsequent planning even when the outcome is unavailable, opaque or withdrawn.
 The exact strategy delegates to the finite lookahead planner with survivor
 count as its explicitly declared objective and reports exact/capped status
 and the contingent policy. Its guarantees are conditional on that finite
-model, declared outcome alphabet (including any declared nonresponse) and
-budget. The raw comparator uses the same reasoner and chooses the cheapest unattempted
+model, declared outcome alphabet (including any declared nonresponse), budget,
+and execution of the returned policy tree without a fresh optimization.
+The default exact_goal ("target_gated_world_count") preserves the original
+Boolean-answer gate at each API invocation: an already determinate target
+returns no new policy. "survey_world_count" explicitly removes that gate,
+but still abstains/stops for contested or inconsistent evidence. Both modes
+optimize world count when planning; neither is a target-pair optimizer.
+Follow the selected policy's outcome branches to preserve its global residual
+and cost bounds. Calling select again is a new plan with its own bounds; it
+does not inherit the previous global threshold, or promise the previous cost.
+The raw comparator uses the same reasoner and chooses the cheapest unattempted
 query (then lexical name) without computing information value.
 """
 from __future__ import annotations
@@ -250,6 +260,14 @@ class ExactSelection:
     # True means the model explicitly allowed a universal nonresponse for every
     # remaining query. Otherwise guarantee is conditional on declared outcomes.
     all_remaining_queries_allow_nonresponse: bool
+    # Gate applies only when this call is made; the returned contingent policy
+    # is optimized for the declared world-count objective.
+    goal: str
+    # CURRENT_STATE_NOT_PLANNED reports current residual and zero new cost,
+    # not an optimized future promise. RETURNED_POLICY_ONLY binds bounds to
+    # following the returned tree exactly, including its STOP nodes.
+    bounds_scope: str
+    replan_inherits_bounds: bool = False
 
 
 @dataclass(frozen=True, init=False)
@@ -430,11 +448,16 @@ class Kernel:
         *,
         state_cap: int = 100_000,
         depth_cap: int = 100,
+        exact_goal: str = "target_gated_world_count",
     ) -> Selection | ExactSelection | None:
         if type(budget) is not int or budget < 0:
             raise ValueError("budget must be a nonnegative integer")
         if strategy not in ("minimax", "raw", "exact"):
             raise ValueError("strategy must be minimax, raw, or exact")
+        if exact_goal not in ("target_gated_world_count", "survey_world_count"):
+            raise ValueError("exact_goal must be target_gated_world_count or survey_world_count")
+        if strategy != "exact" and exact_goal != "target_gated_world_count":
+            raise ValueError("survey_world_count requires strategy exact")
         if isinstance(attempted, (str, bytes)):
             raise ValueError("attempted must be a collection of query names")
         excluded = set(attempted)
@@ -452,7 +475,7 @@ class Kernel:
                      if q.name not in excluded and q.cost <= budget]
         if strategy == "exact":
             return self._exact_selection(
-                assessment, worlds, available, budget, state_cap, depth_cap
+                assessment, worlds, available, budget, state_cap, depth_cap, exact_goal
             )
         if assessment.conflicts or not assessment.survivors or assessment.answer != UNKNOWN:
             return None
@@ -497,8 +520,14 @@ class Kernel:
     def _exact_selection(
         self, assessment: Assessment, worlds: Sequence[World],
         available: Sequence[Query], budget: int, state_cap: int, depth_cap: int,
+        goal: str,
     ) -> ExactSelection:
-        """Plan with objective survivor-world count; no probabilities or target coercion."""
+        """Plan with objective survivor-world count; no probabilities or target coercion.
+
+        The Boolean gate concerns only whether to initiate planning in this call.
+        To retain the returned policy's global bounds, follow its tree until STOP.
+        A replan optimizes the new state and does not inherit the old threshold.
+        """
         # Relative import supports a namespace-package import; direct entry point
         # uses the sibling module in the script directory.
         if __package__:
@@ -510,10 +539,11 @@ class Kernel:
         if type(depth_cap) is not int or not 1 <= depth_cap <= 100:
             raise ValueError("depth_cap must be an integer in [1,100]")
         unavailable = bool(available) and all(q.unavailable_outcomes for q in available)
-        if assessment.conflicts or not worlds or assessment.answer != UNKNOWN:
+        target_gate = goal == "target_gated_world_count" and assessment.answer != UNKNOWN
+        if assessment.conflicts or not worlds or target_gate:
             return ExactSelection(None, 0, "exact", assessment.reason, None, 0,
                                   "surviving_world_count", len(worlds), 0,
-                                  None, unavailable)
+                                  None, unavailable, goal, "CURRENT_STATE_NOT_PLANNED")
         matrix = {
             q.name: {w.name: frozenset(o for o in q.outcomes if self._allows(w, q.name, o))
                      for w in worlds}
@@ -528,7 +558,7 @@ class Kernel:
             choice, costs[choice] if choice is not None else 0,
             "exact", result.status, result.optimal, result.explored_states,
             "surviving_world_count", result.root.worst_residual,
-            result.root.worst_cost, result.root, unavailable,
+            result.root.worst_cost, result.root, unavailable, goal, "RETURNED_POLICY_ONLY",
         )
 
 
@@ -568,7 +598,7 @@ def evaluate_packet(packet: Mapping) -> dict:
         raise ValueError("packet must be an object")
     allowed = {"schema_version", "context", "worlds", "queries", "target",
                "closed_set", "events", "budget", "strategy", "attempted",
-               "state_cap", "depth_cap"}
+               "state_cap", "depth_cap", "exact_goal"}
     unexpected = set(packet) - allowed
     if unexpected:
         raise ValueError("unknown packet fields: " + ", ".join(sorted(unexpected)))
@@ -595,7 +625,8 @@ def evaluate_packet(packet: Mapping) -> dict:
     selection = kernel.select(
         events, packet["target"], packet.get("budget", 0),
         packet.get("strategy", "minimax"), packet.get("attempted", ()),
-        state_cap=packet.get("state_cap", 100_000), depth_cap=packet.get("depth_cap", 100)
+        state_cap=packet.get("state_cap", 100_000), depth_cap=packet.get("depth_cap", 100),
+        exact_goal=packet.get("exact_goal", "target_gated_world_count")
     )
     return {"assessment": asdict(assessment),
             "selection": asdict(selection) if selection is not None else None}

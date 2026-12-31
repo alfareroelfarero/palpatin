@@ -1,178 +1,182 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="2001" viewBox="0 0 520 2001" role="img" aria-labelledby="atlas-title atlas-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="2059" viewBox="0 0 520 2059" role="img" aria-labelledby="atlas-title atlas-desc">
 <title id="atlas-title">17 bounded experiments</title>
 <desc id="atlas-desc">Each track is the selected count divided by its own finite denominator. Denominators and predicates differ; the tracks do not rank systems or estimate production rates.</desc>
-<rect x="0.5" y="0.5" width="519" height="2000" rx="12" fill="#FFFFFF" stroke="#CFD7E1"/>
+<rect x="0.5" y="0.5" width="519" height="2058" rx="12" fill="#FFFFFF" stroke="#CFD7E1"/>
 <text x="24" y="34" font-family="Consolas, Liberation Mono, monospace" font-size="19" fill="#085FCC" font-weight="700" text-anchor="start">P / 09</text>
 <text x="496" y="34" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#52606E" font-weight="700" text-anchor="end">FINITE MODEL LEDGER</text>
 <path d="M24 49L496 49" stroke="#CFD7E1" fill="none"/>
 <text x="24" y="89" font-family="Arial, Liberation Sans, sans-serif" font-size="30" fill="#1F2328" font-weight="700" text-anchor="start">17 bounded experiments</text>
 <text x="24" y="122" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#52606E" font-weight="400" text-anchor="start">Selected count / its own denominator</text>
 <text x="24" y="151" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#52606E" font-weight="400" text-anchor="start">Not a ranking or a production rate.</text>
-<rect x="16" y="172" width="488" height="43" rx="7" fill="#F6F8FA"/>
-<text x="30" y="200" font-family="Consolas, Liberation Mono, monospace" font-size="21" fill="#085FCC" font-weight="700" text-anchor="start">01</text>
-<text x="70" y="200" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#1F2328" font-weight="700" text-anchor="start">Evidence and time</text>
+<rect x="24" y="166" width="14" height="14" rx="2" fill="#085FCC"/>
+<text x="46" y="179" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#1F2328" font-weight="400" text-anchor="start">Strategy comparisons</text>
+<rect x="24" y="195" width="14" height="14" rx="2" fill="#8B4F00"/>
+<text x="46" y="208" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#1F2328" font-weight="400" text-anchor="start">Other finite witnesses</text>
+<rect x="16" y="230" width="488" height="43" rx="7" fill="#F6F8FA"/>
+<text x="30" y="258" font-family="Consolas, Liberation Mono, monospace" font-size="21" fill="#085FCC" font-weight="700" text-anchor="start">01</text>
+<text x="70" y="258" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#1F2328" font-weight="700" text-anchor="start">Evidence and time</text>
 <g id="model-epistemic">
 <title>Can a conclusion outlive its only source? — Unsupported after retraction: 17,668 / 131,072</title>
-<text x="24" y="248" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Memory</text>
-<text x="496" y="248" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">17,668 / 131,072</text>
-<text x="24" y="276" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Unsupported after retraction</text>
-<rect x="24" y="289" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="289" width="63.623779" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="306" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Memory</text>
+<text x="496" y="306" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">17,668 / 131,072</text>
+<text x="24" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Unsupported after retraction</text>
+<rect x="24" y="347" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="347" width="63.623779" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 307L496 307" stroke="#CFD7E1" fill="none"/>
+<path d="M24 365L496 365" stroke="#CFD7E1" fill="none"/>
 <g id="model-normalization">
 <title>When does a record become usable? — Premature inclusion by arrival time: 10 / 40</title>
-<text x="24" y="339" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Time</text>
-<text x="496" y="339" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">10 / 40</text>
-<text x="24" y="367" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Premature inclusion by arrival time</text>
-<rect x="24" y="380" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="380" width="118.000000" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="397" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Time</text>
+<text x="496" y="397" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">10 / 40</text>
+<text x="24" y="425" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Premature inclusion by arrival time</text>
+<rect x="24" y="438" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="438" width="118.000000" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 398L496 398" stroke="#CFD7E1" fill="none"/>
+<path d="M24 456L496 456" stroke="#CFD7E1" fill="none"/>
 <g id="model-geometry">
 <title>Is the available data a consistent snapshot? — Naive cuts that fail: 516 / 1,024</title>
-<text x="24" y="430" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Dependencies</text>
-<text x="496" y="430" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">516 / 1,024</text>
-<text x="24" y="458" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Naive cuts that fail</text>
-<rect x="24" y="471" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="471" width="237.843750" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="488" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Dependencies</text>
+<text x="496" y="488" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">516 / 1,024</text>
+<text x="24" y="516" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Naive cuts that fail</text>
+<rect x="24" y="529" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="529" width="237.843750" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 489L496 489" stroke="#CFD7E1" fill="none"/>
+<path d="M24 547L496 547" stroke="#CFD7E1" fill="none"/>
 <g id="model-composition">
 <title>Can a simulated event become a fact by mistake? — Weakened systems with a witness: 3 / 3</title>
-<text x="24" y="521" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">History</text>
-<text x="496" y="521" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">3 / 3</text>
-<text x="24" y="549" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Weakened systems with a witness</text>
-<rect x="24" y="562" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="562" width="472.000000" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="579" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">History</text>
+<text x="496" y="579" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">3 / 3</text>
+<text x="24" y="607" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Weakened systems with a witness</text>
+<rect x="24" y="620" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="620" width="472.000000" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 580L496 580" stroke="#CFD7E1" fill="none"/>
+<path d="M24 638L496 638" stroke="#CFD7E1" fill="none"/>
 <g id="model-evolution">
 <title>Can different test examples share a source? — Splits with shared roots: 386 / 602</title>
-<text x="24" y="612" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Evaluation</text>
-<text x="496" y="612" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">386 / 602</text>
-<text x="24" y="640" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Splits with shared roots</text>
-<rect x="24" y="653" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="653" width="302.644518" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="670" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Evaluation</text>
+<text x="496" y="670" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">386 / 602</text>
+<text x="24" y="698" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Splits with shared roots</text>
+<rect x="24" y="711" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="711" width="302.644518" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 671L496 671" stroke="#CFD7E1" fill="none"/>
-<rect x="16" y="679" width="488" height="43" rx="7" fill="#F6F8FA"/>
-<text x="30" y="707" font-family="Consolas, Liberation Mono, monospace" font-size="21" fill="#085FCC" font-weight="700" text-anchor="start">02</text>
-<text x="70" y="707" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#1F2328" font-weight="700" text-anchor="start">Planning and constraints</text>
+<path d="M24 729L496 729" stroke="#CFD7E1" fill="none"/>
+<rect x="16" y="737" width="488" height="43" rx="7" fill="#F6F8FA"/>
+<text x="30" y="765" font-family="Consolas, Liberation Mono, monospace" font-size="21" fill="#085FCC" font-weight="700" text-anchor="start">02</text>
+<text x="70" y="765" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#1F2328" font-weight="700" text-anchor="start">Planning and constraints</text>
 <g id="model-intelligence">
 <title>Can a second question change the value of the first? — Cases where a greedy choice lost: 432 / 32,928</title>
-<text x="24" y="755" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Planning</text>
-<text x="496" y="755" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#085FCC" font-weight="700" text-anchor="end">432 / 32,928</text>
-<text x="24" y="783" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Cases where a greedy choice lost</text>
-<rect x="24" y="796" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="796" width="6.192420" height="7" rx="3" fill="#085FCC"/>
+<text x="24" y="813" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Planning</text>
+<text x="496" y="813" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#085FCC" font-weight="700" text-anchor="end">432 / 32,928</text>
+<text x="24" y="841" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Cases where a greedy choice lost</text>
+<rect x="24" y="854" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="854" width="6.192420" height="7" rx="3" fill="#085FCC"/>
 </g>
-<path d="M24 814L496 814" stroke="#CFD7E1" fill="none"/>
+<path d="M24 872L496 872" stroke="#CFD7E1" fill="none"/>
 <g id="model-optimization">
 <title>What changes when tasks share inputs? — Joint selection wins: 38,961 / 296,352</title>
-<text x="24" y="846" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Allocation</text>
-<text x="496" y="846" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#085FCC" font-weight="700" text-anchor="end">38,961 / 296,352</text>
-<text x="24" y="874" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Joint selection wins</text>
-<rect x="24" y="887" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="887" width="62.053207" height="7" rx="3" fill="#085FCC"/>
+<text x="24" y="904" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Allocation</text>
+<text x="496" y="904" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#085FCC" font-weight="700" text-anchor="end">38,961 / 296,352</text>
+<text x="24" y="932" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Joint selection wins</text>
+<rect x="24" y="945" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="945" width="62.053207" height="7" rx="3" fill="#085FCC"/>
 </g>
-<path d="M24 905L496 905" stroke="#CFD7E1" fill="none"/>
+<path d="M24 963L496 963" stroke="#CFD7E1" fill="none"/>
 <g id="model-resource">
 <title>Does a timeout release a reservation? — Bad transitions with early release: 200 / 332</title>
-<text x="24" y="937" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Budget</text>
-<text x="496" y="937" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">200 / 332</text>
-<text x="24" y="965" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Bad transitions with early release</text>
-<rect x="24" y="978" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="978" width="284.337349" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="995" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Budget</text>
+<text x="496" y="995" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">200 / 332</text>
+<text x="24" y="1023" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Bad transitions with early release</text>
+<rect x="24" y="1036" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1036" width="284.337349" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 996L496 996" stroke="#CFD7E1" fill="none"/>
-<rect x="16" y="1004" width="488" height="43" rx="7" fill="#F6F8FA"/>
-<text x="30" y="1032" font-family="Consolas, Liberation Mono, monospace" font-size="21" fill="#085FCC" font-weight="700" text-anchor="start">03</text>
-<text x="70" y="1032" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#1F2328" font-weight="700" text-anchor="start">Execution and recovery</text>
+<path d="M24 1054L496 1054" stroke="#CFD7E1" fill="none"/>
+<rect x="16" y="1062" width="488" height="43" rx="7" fill="#F6F8FA"/>
+<text x="30" y="1090" font-family="Consolas, Liberation Mono, monospace" font-size="21" fill="#085FCC" font-weight="700" text-anchor="start">03</text>
+<text x="70" y="1090" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#1F2328" font-weight="700" text-anchor="start">Execution and recovery</text>
 <g id="model-readset">
 <title>Can two valid decisions leave nobody on duty? — Violations with local checks: 2 / 6</title>
-<text x="24" y="1080" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Concurrency</text>
-<text x="496" y="1080" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">2 / 6</text>
-<text x="24" y="1108" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Violations with local checks</text>
-<rect x="24" y="1121" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="1121" width="157.333333" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="1138" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Concurrency</text>
+<text x="496" y="1138" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">2 / 6</text>
+<text x="24" y="1166" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Violations with local checks</text>
+<rect x="24" y="1179" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1179" width="157.333333" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 1139L496 1139" stroke="#CFD7E1" fill="none"/>
+<path d="M24 1197L496 1197" stroke="#CFD7E1" fill="none"/>
 <g id="model-bounded">
 <title>Can a blind retry duplicate work? — Weakened variants with a witness: 3 / 3</title>
-<text x="24" y="1171" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Dispatch</text>
-<text x="496" y="1171" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">3 / 3</text>
-<text x="24" y="1199" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Weakened variants with a witness</text>
-<rect x="24" y="1212" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="1212" width="472.000000" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="1229" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Dispatch</text>
+<text x="496" y="1229" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">3 / 3</text>
+<text x="24" y="1257" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Weakened variants with a witness</text>
+<rect x="24" y="1270" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1270" width="472.000000" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 1230L496 1230" stroke="#CFD7E1" fill="none"/>
+<path d="M24 1288L496 1288" stroke="#CFD7E1" fill="none"/>
 <g id="model-contract">
 <title>Is the same key always the same request? — Mismatches when scope is omitted: 672 / 4,096</title>
-<text x="24" y="1262" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Replay</text>
-<text x="496" y="1262" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">672 / 4,096</text>
-<text x="24" y="1290" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Mismatches when scope is omitted</text>
-<rect x="24" y="1303" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="1303" width="77.437500" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="1320" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Replay</text>
+<text x="496" y="1320" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">672 / 4,096</text>
+<text x="24" y="1348" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Mismatches when scope is omitted</text>
+<rect x="24" y="1361" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1361" width="77.437500" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 1321L496 1321" stroke="#CFD7E1" fill="none"/>
+<path d="M24 1379L496 1379" stroke="#CFD7E1" fill="none"/>
 <g id="model-liveness">
 <title>When must the caller hear about uncertainty? — Traces failing without a deadline: 1,600 / 3,125</title>
-<text x="24" y="1353" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Deadlines</text>
-<text x="496" y="1353" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">1,600 / 3,125</text>
-<text x="24" y="1381" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Traces failing without a deadline</text>
-<rect x="24" y="1394" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="1394" width="241.664000" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="1411" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Deadlines</text>
+<text x="496" y="1411" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">1,600 / 3,125</text>
+<text x="24" y="1439" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Traces failing without a deadline</text>
+<rect x="24" y="1452" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1452" width="241.664000" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 1412L496 1412" stroke="#CFD7E1" fill="none"/>
+<path d="M24 1470L496 1470" stroke="#CFD7E1" fill="none"/>
 <g id="model-physical">
 <title>Can a committed update lose its event? — Gaps in the split-commit variant: 67 / 275</title>
-<text x="24" y="1444" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Storage</text>
-<text x="496" y="1444" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">67 / 275</text>
-<text x="24" y="1472" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Gaps in the split-commit variant</text>
-<rect x="24" y="1485" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="1485" width="114.996364" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="1502" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Storage</text>
+<text x="496" y="1502" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">67 / 275</text>
+<text x="24" y="1530" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Gaps in the split-commit variant</text>
+<rect x="24" y="1543" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1543" width="114.996364" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 1503L496 1503" stroke="#CFD7E1" fill="none"/>
-<rect x="16" y="1511" width="488" height="43" rx="7" fill="#F6F8FA"/>
-<text x="30" y="1539" font-family="Consolas, Liberation Mono, monospace" font-size="21" fill="#085FCC" font-weight="700" text-anchor="start">04</text>
-<text x="70" y="1539" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#1F2328" font-weight="700" text-anchor="start">Access and combined rules</text>
+<path d="M24 1561L496 1561" stroke="#CFD7E1" fill="none"/>
+<rect x="16" y="1569" width="488" height="43" rx="7" fill="#F6F8FA"/>
+<text x="30" y="1597" font-family="Consolas, Liberation Mono, monospace" font-size="21" fill="#085FCC" font-weight="700" text-anchor="start">04</text>
+<text x="70" y="1597" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#1F2328" font-weight="700" text-anchor="start">Access and combined rules</text>
 <g id="model-authority">
 <title>Can a delegated permission outlive its parent? — Failing traces with child check alone: 154 / 32,768</title>
-<text x="24" y="1587" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Delegation</text>
-<text x="496" y="1587" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">154 / 32,768</text>
-<text x="24" y="1615" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Failing traces with child check alone</text>
-<rect x="24" y="1628" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="1628" width="2.218262" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="1645" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Delegation</text>
+<text x="496" y="1645" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">154 / 32,768</text>
+<text x="24" y="1673" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Failing traces with child check alone</text>
+<rect x="24" y="1686" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1686" width="2.218262" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 1646L496 1646" stroke="#CFD7E1" fill="none"/>
+<path d="M24 1704L496 1704" stroke="#CFD7E1" fill="none"/>
 <g id="model-privacy">
 <title>Can metadata distinguish two hidden states? — Distinguishable pairs with metadata: 3,706 / 14,043</title>
-<text x="24" y="1678" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Visibility</text>
-<text x="496" y="1678" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">3,706 / 14,043</text>
-<text x="24" y="1706" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Distinguishable pairs with metadata</text>
-<rect x="24" y="1719" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="1719" width="124.562558" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="1736" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Visibility</text>
+<text x="496" y="1736" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">3,706 / 14,043</text>
+<text x="24" y="1764" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Distinguishable pairs with metadata</text>
+<rect x="24" y="1777" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1777" width="124.562558" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 1737L496 1737" stroke="#CFD7E1" fill="none"/>
+<path d="M24 1795L496 1795" stroke="#CFD7E1" fill="none"/>
 <g id="model-independence">
 <title>Does one check make another redundant? — Groups with an isolated violation: 7 / 7</title>
-<text x="24" y="1769" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Invariants</text>
-<text x="496" y="1769" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">7 / 7</text>
-<text x="24" y="1797" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Groups with an isolated violation</text>
-<rect x="24" y="1810" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="1810" width="472.000000" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="1827" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Invariants</text>
+<text x="496" y="1827" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">7 / 7</text>
+<text x="24" y="1855" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Groups with an isolated violation</text>
+<rect x="24" y="1868" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1868" width="472.000000" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 1828L496 1828" stroke="#CFD7E1" fill="none"/>
+<path d="M24 1886L496 1886" stroke="#CFD7E1" fill="none"/>
 <g id="model-joint">
 <title>What breaks when checks interact? — Variants with a failing trace: 10 / 10</title>
-<text x="24" y="1860" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Coordination</text>
-<text x="496" y="1860" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">10 / 10</text>
-<text x="24" y="1888" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Variants with a failing trace</text>
-<rect x="24" y="1901" width="472" height="7" rx="3" fill="#E7EBF0"/>
-<rect x="24" y="1901" width="472.000000" height="7" rx="3" fill="#8B4F00"/>
+<text x="24" y="1918" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Coordination</text>
+<text x="496" y="1918" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">10 / 10</text>
+<text x="24" y="1946" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Variants with a failing trace</text>
+<rect x="24" y="1959" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1959" width="472.000000" height="7" rx="3" fill="#8B4F00"/>
 </g>
-<path d="M24 1919L496 1919" stroke="#CFD7E1" fill="none"/>
-<text x="24" y="1954" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#52606E" font-weight="400" text-anchor="start">Each frame has its own sample space.</text>
-<text x="24" y="1981" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#52606E" font-weight="400" text-anchor="start">Use the tables for scope, code and output.</text>
+<path d="M24 1977L496 1977" stroke="#CFD7E1" fill="none"/>
+<text x="24" y="2012" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#52606E" font-weight="400" text-anchor="start">Each frame has its own sample space.</text>
+<text x="24" y="2039" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#52606E" font-weight="400" text-anchor="start">Use the tables for scope, code and output.</text>
 </svg>

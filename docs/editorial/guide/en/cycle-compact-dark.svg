@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="472" viewBox="0 0 400 472" role="img" aria-labelledby="title desc"><title id="title">After the source is gone</title><desc id="desc">Reusing a result lets A and B support each other. Starting over removes both.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="472" viewBox="0 0 400 472" role="img" aria-labelledby="title desc"><title id="title">After removing the only seed</title><desc id="desc">Reusing a result lets A and B support each other. Starting over removes both.</desc>
 <rect x="0.5" y="0.5" width="399" height="471" rx="12" fill="#0D1117" stroke="#38424F"/>
-<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#76B9FF" font-weight="700" text-anchor="start">P / 08</text>
-<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="13" fill="#B1BAC4" font-weight="700" text-anchor="end">EXPERIMENT</text>
+<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#76B9FF" font-weight="700" text-anchor="start">P / 08</text>
+<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#B1BAC4" font-weight="700" text-anchor="end">EXPERIMENT</text>
 <path d="M20 40 L380 40" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="20" y="76" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#F0F6FC" font-weight="700" text-anchor="start">After the source is gone</text>
-<text x="210" y="151" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#F0F6FC" font-weight="700" text-anchor="start">Source present</text>
-<text x="210" y="178" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#76B9FF" font-weight="400" text-anchor="start">Both supported</text>
+<text x="20" y="76" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#F0F6FC" font-weight="700" text-anchor="start">After removing the only seed</text>
+<text x="210" y="151" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#F0F6FC" font-weight="700" text-anchor="start">Seed present</text>
+<text x="210" y="178" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#76B9FF" font-weight="400" text-anchor="start">Both supported</text>
 <path d="M20 216 L380 216" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M73 135c0-36 86-36 86 0" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M159 173c0 36-86 36-86 0" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -17,7 +17,7 @@
 <path d="M31 154 L54 154" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="31" cy="154" r="6" fill="#76B9FF" stroke="#76B9FF" stroke-width="2"/>
 <text x="210" y="275" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#F0F6FC" font-weight="700" text-anchor="start">Reuse result</text>
-<text x="210" y="302" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#FFBB67" font-weight="400" text-anchor="start">Both persist</text>
+<text x="210" y="302" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#FFBB67" font-weight="400" text-anchor="start">Both persist</text>
 <path d="M20 340 L380 340" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M73 259c0-36 86-36 86 0" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M159 297c0 36-86 36-86 0" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -29,7 +29,7 @@
 <path d="M31 278 L54 278" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M25 272l12 12m0-12-12 12" stroke="#B1BAC4" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="210" y="399" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#F0F6FC" font-weight="700" text-anchor="start">Recompute</text>
-<text x="210" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#5BE0B2" font-weight="400" text-anchor="start">Both removed</text>
+<text x="210" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#5BE0B2" font-weight="400" text-anchor="start">Both removed</text>
 <path d="M73 383c0-36 86-36 86 0" stroke="#B1BAC4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
 <path d="M159 421c0 36-86 36-86 0" stroke="#B1BAC4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
 <path d="M153 374l6 8 5-9 M68 430l5-8 6 9" stroke="#B1BAC4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>

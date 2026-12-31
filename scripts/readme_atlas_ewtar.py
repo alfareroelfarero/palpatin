@@ -55,11 +55,11 @@ v,&W(E)\ne\varnothing,\;\forall w\in W(E):f(w)=v,\\
         r"""```math
 \begin{aligned}
 F(X)&=G\cup X\cup\{h:\ (B\to h)\in R,\ B\subseteq X\},\\
-X^*&=\operatorname{lfp}_{\varnothing}F.
+X^*&=\mathrm{lfp}_{\varnothing}F.
 \end{aligned}
 ```""",
-        tr("For a literal, retain only subset-minimal sets of declared supporting roots. Independent evidence is not inferred from different labels. Positive and negative derivability are separate: BOTH means conflicting grounds; it does not license arbitrary inference. Cycles without active grounds derive nothing. Removing a ground triggers cold recomputation, not recycling old conclusions. The 2.6 guards return no partial closure when limits are exceeded. [Signed Horn solver](methodology/ewtar2/grounded.py).",
-           "Для литерала сохраняются лишь минимальные по включению множества объявленных корней поддержки. Разные метки не доказывают независимость. Положительные и отрицательные выводы раздельны: BOTH означает конфликт оснований, а не право выводить всё подряд. Цикл без активного основания ничего не выводит. При отзыве основания выполняется пересчёт с нуля, а не повторное использование старых выводов. При превышении лимитов редакция 2.6 не возвращает частичное замыкание. [Знаковый решатель Хорна](methodology/ewtar2/grounded.py)."),
+        tr("For a literal, retain only subset-minimal sets of declared supporting roots. Independent evidence is not inferred from different labels. Positive and negative derivability are separate: BOTH means conflicting grounds; it does not license arbitrary inference. Cycles without active grounds derive nothing. Removing a ground triggers cold recomputation, not recycling old conclusions. The guards return no partial closure when limits are exceeded. [Signed Horn solver](methodology/ewtar2/grounded.py).",
+           "Для литерала сохраняются лишь минимальные по включению множества объявленных корней поддержки. Разные метки не доказывают независимость. Положительные и отрицательные выводы раздельны: BOTH означает конфликт оснований, а не право выводить всё подряд. Цикл без активного основания ничего не выводит. При отзыве основания выполняется пересчёт с нуля, а не повторное использование старых выводов. При превышении лимитов решатель не возвращает частичное замыкание. [Знаковый решатель Хорна](methodology/ewtar2/grounded.py)."),
         tr("**4. Measure sensitivity to withdrawal.** For an initially determinate answer $a=A_f(E)$ and active root labels $L$, revoke all ledger observations from a chosen subset of roots and reassess:",
            "**4. Измерять чувствительность к отзыву.** Для первоначально определённого ответа $a=A_f(E)$ и активных меток корней $L$ отзываем все записи журнала выбранного подмножества корней и переоцениваем:"),
         r"""```math
@@ -76,10 +76,12 @@ M_q &= \max_{y:S_{q,y}\ne\varnothing}V(S_{q,y},Q\setminus\{q\},b-c_q),\\
 V(S,Q,b)&=\min\bigl(D(S),\min_{q\in Q_b} M_q\bigr).
 \end{aligned}
 ```""",
-        tr("STOP leaves $D(S)$ (if no query is affordable, only STOP is available); each chosen query is consumed once. The second pass minimizes worst total cost under the **same global optimal residual bound** at every branch. A capped search returns an explicitly nonoptimal fallback. The kernel's exact adapter uses world count. [Planner](methodology/ewtar2/planner.py) · [Frozen matrices and results](methodology/ewtar2/benchmark_results.json).",
-           "STOP оставляет $D(S)$ (если нет доступных по бюджету запросов, остаётся только STOP); каждый выбранный запрос используется не более одного раза. Второй проход минимизирует максимальную суммарную стоимость при **одной глобальной оптимальной границе остатка** на всех ветвях. При достижении лимита поиск выдаёт явно неоптимальный запасной вариант. Точный адаптер ядра использует число миров. [Планировщик](methodology/ewtar2/planner.py) · [Зафиксированные матрицы и результаты](methodology/ewtar2/benchmark_results.json)."),
+        tr("STOP leaves $D(S)$ (if no query is affordable, only STOP is available); each chosen query is consumed once. The second pass minimizes worst total cost under the **same global optimal residual bound** at every branch. A capped search returns an explicitly nonoptimal fallback. The exact CLI defaults to `target_gated_world_count`: when the Boolean target is already determinate it can stop. Explicit opt-in `survey_world_count` optimizes the surviving-world count even when the Boolean target is fixed. Exact bounds concern execution of the **returned policy tree (`policy.branches`)**, not repeated calls to `select()`: replanning may terminate earlier by target or spend more within the original budget. Inspect `goal`, `bounds_scope` and `replan_inherits_bounds=false` in JSON. [Planner](methodology/ewtar2/planner.py) · [Frozen matrices and results](methodology/ewtar2/benchmark_results.json).",
+           "STOP оставляет $D(S)$ (если нет доступных по бюджету запросов, остаётся только STOP); каждый выбранный запрос используется не более одного раза. Второй проход минимизирует максимальную суммарную стоимость при **одной глобальной оптимальной границе остатка** на всех ветвях. При достижении лимита поиск выдаёт явно неоптимальный запасной вариант. По умолчанию точный CLI использует `target_gated_world_count`: если булева цель уже определена, он может остановиться. Явный режим `survey_world_count` оптимизирует число оставшихся миров даже при определённой цели. Точные границы относятся к выполнению **возвращённого дерева политики (`policy.branches`)**, а не к повторным вызовам `select()`: перепланирование может остановиться раньше по цели или потратить больше в пределах исходного бюджета. Поля JSON `goal`, `bounds_scope` и `replan_inherits_bounds=false` отмечают это разделение. [Планировщик](methodology/ewtar2/planner.py) · [Зафиксированные матрицы и результаты](methodology/ewtar2/benchmark_results.json)."),
         tr("""```mermaid
 flowchart TD
+    accTitle: EWTAR evidence review loop
+    accDescr: Human review and scoped evidence feed a conditional conclusion or unknown.
     A["Scoped question and alternatives"] --> B["Manual public-source review"]
     B --> C{"Scope and time eligible?"}
     C -->|No| U["UNKNOWN or new review"]
@@ -94,6 +96,8 @@ flowchart TD
 ```""",
            """```mermaid
 flowchart TD
+    accTitle: Цикл проверки свидетельств EWTAR
+    accDescr: Ручная проверка и допустимые сведения дают условный вывод или неизвестность.
     A["Вопрос и альтернативы"] --> B["Ручная проверка источника"]
     B --> C{"Контекст и время допустимы?"}
     C -->|Нет| U["UNKNOWN или новая проверка"]
@@ -129,7 +133,7 @@ flowchart TD
 | Следствие для проекта | Предложение для собственной архитектуры: разделить записи внешних эффектов и их компенсации. Не тест механизма поставщика. |"""),
         tr("The manual observations share one publisher root. In the baseline, 120/129 source pointers share that root; the overlay does not independently confirm the historical cut-off of 23 August 2026. All 37 illustrative historical case replays abstain on a unique mechanism with no admitted historical discriminators. [Versioned packet](reconstruction/ewtar2-application/packet.json) · [Stored results](reconstruction/ewtar2-application/results.json) · [Baseline and limitations](reconstruction/ewtar2-application/README.md).",
            "Ручные наблюдения имеют один корень издателя. В базовом реестре тому же корню принадлежат 120/129 указателей; новый слой не подтверждает независимо историческое положение на 23 августа 2026 года. Во всех 37 иллюстративных исторических прогонах единственный механизм не установлен, поскольку не допущено ни одного исторического различающего наблюдения. [Пакет](reconstruction/ewtar2-application/packet.json) · [Сохранённые результаты](reconstruction/ewtar2-application/results.json) · [База и ограничения](reconstruction/ewtar2-application/README.md)."),
-        tr("### How much better is the method?", "### Насколько эффективнее метод?"),
+        tr('<a id="how-much-better-is-the-method"></a>\n\n### Comparative experimental results and limits', '<a id="насколько-эффективнее-метод"></a>\n\n### Сравнительные результаты и ограничения'),
         tr("""| Control | Result | Boundary |
 |---|---|---|
 | Synthetic 8-world identity, budget 20 | Worst residual 3 → 2; exact identities 2/8 → 0/8; worst cost 18 → 20 | Fixed/greedy/static vs exact robust policy: smaller worst residual need not mean more answers. |

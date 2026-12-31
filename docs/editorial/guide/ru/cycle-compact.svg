@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="472" viewBox="0 0 400 472" role="img" aria-labelledby="title desc"><title id="title">Источник исчез. Что дальше?</title><desc id="desc">Старый результат сохраняет A и B. Пересчёт с нуля снимает оба вывода.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="472" viewBox="0 0 400 472" role="img" aria-labelledby="title desc"><title id="title">Убрано исходное утверждение</title><desc id="desc">Старый результат сохраняет A и B. Пересчёт с нуля снимает оба вывода.</desc>
 <rect x="0.5" y="0.5" width="399" height="471" rx="12" fill="#FFFFFF" stroke="#CFD7E1"/>
-<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#085FCC" font-weight="700" text-anchor="start">P / 08</text>
-<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="13" fill="#52606E" font-weight="700" text-anchor="end">ЭКСПЕРИМЕНТ</text>
+<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#085FCC" font-weight="700" text-anchor="start">P / 08</text>
+<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#52606E" font-weight="700" text-anchor="end">ЭКСПЕРИМЕНТ</text>
 <path d="M20 40 L380 40" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="20" y="76" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Источник исчез. Что дальше?</text>
-<text x="210" y="151" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#1F2328" font-weight="700" text-anchor="start">Есть источник</text>
-<text x="210" y="178" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#085FCC" font-weight="400" text-anchor="start">Есть основание</text>
+<text x="20" y="76" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Убрано исходное утверждение</text>
+<text x="210" y="151" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#1F2328" font-weight="700" text-anchor="start">Есть основание</text>
+<text x="210" y="178" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#085FCC" font-weight="400" text-anchor="start">Есть основание</text>
 <path d="M20 216 L380 216" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M73 135c0-36 86-36 86 0" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M159 173c0 36-86 36-86 0" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -17,7 +17,7 @@
 <path d="M31 154 L54 154" stroke="#085FCC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="31" cy="154" r="6" fill="#085FCC" stroke="#085FCC" stroke-width="2"/>
 <text x="210" y="275" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#1F2328" font-weight="700" text-anchor="start">Старый ответ</text>
-<text x="210" y="302" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#9B4800" font-weight="400" text-anchor="start">Цикл сохраняется</text>
+<text x="210" y="302" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#9B4800" font-weight="400" text-anchor="start">Цикл сохраняется</text>
 <path d="M20 340 L380 340" stroke="#CFD7E1" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M73 259c0-36 86-36 86 0" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M159 297c0 36-86 36-86 0" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -29,7 +29,7 @@
 <path d="M31 278 L54 278" stroke="#9B4800" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M25 272l12 12m0-12-12 12" stroke="#52606E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="210" y="399" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#1F2328" font-weight="700" text-anchor="start">Пересчёт</text>
-<text x="210" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#006A55" font-weight="400" text-anchor="start">Оба сняты</text>
+<text x="210" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#006A55" font-weight="400" text-anchor="start">Оба сняты</text>
 <path d="M73 383c0-36 86-36 86 0" stroke="#52606E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
 <path d="M159 421c0 36-86 36-86 0" stroke="#52606E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
 <path d="M153 374l6 8 5-9 M68 430l5-8 6 9" stroke="#52606E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>

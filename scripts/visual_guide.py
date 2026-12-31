@@ -13,7 +13,7 @@ from build_architecture_atlas import STOPS, ROWS
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'docs/editorial/guide'
-CASES = json.loads((ROOT/'docs/agent-lifecycle/scenario_tests/acceptance_result.json').read_text())
+CASES = json.loads((ROOT/'docs/agent-lifecycle/scenario_tests/acceptance_result.json').read_text(encoding='utf-8'))
 RUN = {r['case']: r for r in CASES['results']}
 
 
@@ -46,6 +46,8 @@ class Plate:
         self.items.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{fill or self.bg}" stroke="{c}" stroke-width="{w}"/>')
 
     def text(self,x,y,value,size=18,c=None,bold=False,anchor='start',mono=False):
+        if self.small:
+            size=max(size,17)
         family = 'Consolas, Liberation Mono, monospace' if mono else 'Arial, Liberation Sans, sans-serif'
         self.items.append(f'<text x="{x}" y="{y}" font-family="{family}" font-size="{size}" fill="{c or self.fg}" font-weight="{700 if bold else 400}" text-anchor="{anchor}">{escape(str(value))}</text>')
 
@@ -146,8 +148,10 @@ def receipts(s):
                                ('R11',t('Interrupted','Процесс прерван'),t('Unknown','Неизвестно'),s.amber)]:
         r=RUN[key]
         s.text(s.m,y+10,key,15,c,True,'start',True)
-        s.text(s.m+46,y+10,label,16 if s.small else 20,s.fg,True)
+        s.text(s.m+46,y+10 if not s.small else y+35,label,16 if s.small else 20,s.fg,True)
         s.text(s.r,y+10,result,15 if s.small else 20,c,True,'end')
+        if s.small:
+            y+=22
         counts=[r['mock_tool_attempts'],r['mock_effect_count'],r['reconcile_probes'],r['knowledge_count']]
         words=t(['Call','Change','Lookup','Memory'],['Вызов','Изменение','Сверка','Память'])
         X=[s.m+32+j*(s.w-2*s.m-64)//3 for j in range(4)]
@@ -206,13 +210,13 @@ def sources(s):
         ('I08',t('Query → assistant','Запрос → ассистент'),t('Hypothesis','Гипотеза'),s.amber),
         ('I10',t('Assistant → tool','Ассистент → инструмент'),t('Description','Описание'),s.blue)]):
         assert {e['observation_id'] for e in edges[key]['evidence']}=={'O-003','O-063'}
-        y=s.y+70*i
+        y=s.y+(92 if s.small else 70)*i
         s.text(s.m,y+7,key,16,c,True,'start',True)
         s.text(s.m+48,y+7,name,17 if s.small else 22,s.fg,True)
         s.line(s.m,y+28,s.r-7,y+28,c,2,None if i else '6 6')
         s.path(f'M{s.r-12} {y+22}l8 6-8 6',c,2)
-        s.text(s.r,y+7,kind,14 if s.small else 18,c,True,'end')
-    y=s.y+143
+        s.text(s.r,y+49 if s.small else y+7,kind,14 if s.small else 18,c,True,'end')
+    y=s.y+(186 if s.small else 143)
     s.box(s.m,y,s.r-s.m,92)
     for i,(key,label,c) in enumerate([('O-003',t('Reviewed','Сверено'),s.green),
                                      ('O-063',t('Pending review','Ждёт проверки'),s.muted)]):
@@ -228,7 +232,24 @@ def decision(s):
     s.head('06',t('DESIGN','ПРОЕКТ'),t('From intent to memory','От запроса до памяти'),
            t('Ten steps. A missing receipt stops the normal path at step eight.',
              'Десять этапов. Если подтверждения нет, штатный путь прерывается на восьмом этапе.'))
-    spacing=54 if s.small else 80
+    if s.small:
+        y=s.y+12
+        for i,row in enumerate(STOPS):
+            c=s.blue if i<5 else (s.amber if i<8 else s.green)
+            x=s.m+22
+            if i<9:
+                s.line(x,y+17,x,y+44,c,2)
+                s.path(f'M{x-4} {y+37}l4 5 4-5',c,2)
+            s.dot(x,y,16,c,s.panel)
+            s.center(x,y+5,f'{i+1:02}',17,c,True)
+            s.text(x+30,y+6,row[s.ru],20,s.fg,True)
+            y+=60
+        s.box(s.m,y-13,s.r-s.m,98)
+        s.text(s.m+13,y+15,t('08   /   No receipt?','08   /   Нет подтверждения?'),18,s.amber,True)
+        s.text(s.m+13,y+42,t('Check status. Stop if','Сверить статус.'),18,s.fg)
+        s.text(s.m+13,y+66,t('it remains unknown.','Без ответа остановиться.'),18,s.fg)
+        return s.finish(y+102)
+    spacing=80
     y=s.y+8
     for i,row in enumerate(STOPS):
         col=i//5
@@ -285,12 +306,12 @@ def blocks(s):
 def cycle(s):
     t=s.t
     assert ROWS['epistemic']['witness']['edges']==[[0,1],[1,0]]
-    s.head('08',t('EXPERIMENT','ЭКСПЕРИМЕНТ'),t('After the source is gone','Источник исчез. Что дальше?'),
+    s.head('08',t('EXPERIMENT','ЭКСПЕРИМЕНТ'),t('After removing the only seed','Убрано исходное утверждение'),
            t('Reusing a result lets A and B support each other. Starting over removes both.',
              'Старый результат сохраняет A и B. Пересчёт с нуля снимает оба вывода.'))
     y=s.y+5
     for i,(name,caption,c) in enumerate([
-        (t('Source present','Есть источник'),t('Both supported','Есть основание'),s.blue),
+        (t('Seed present','Есть основание'),t('Both supported','Есть основание'),s.blue),
         (t('Reuse result','Старый ответ'),t('Both persist','Цикл сохраняется'),s.amber),
         (t('Recompute','Пересчёт'),t('Both removed','Оба сняты'),s.green)]):
         if s.small:
@@ -322,8 +343,58 @@ def cycle(s):
     return s.finish(cy+(70 if s.small else 125))
 
 
+def atlas_overview(s):
+    t=s.t
+    public=json.loads((ROOT/'reconstruction/system/system_map.json').read_text(encoding='utf-8'))['counts']
+    model_count=len(ROWS)
+    # The canonical contract catalogue is a normative inventory, not runtime coverage.
+    contract_count=sum(1 for path in (ROOT/'specs').rglob('*.md')
+                       if path.name not in {'README.md','contract-standard.md'})
+    if contract_count!=67:
+        raise ValueError(f'Update proposed contract count: {contract_count}')
+    s.title=t('Three separate research results','Три отдельных результата')
+    s.desc=t('Publicly documented capabilities and logical relations, independent proposed contracts, and executable finite models with active local simulator. No deployment or proof arrows.',
+             'Документированные публичные возможности и логические связи, независимые проектные контракты и исполняемые конечные модели с локальным симулятором. Не схема развёртывания или доказательств.')
+    s.text(s.m,28,t('PALPATINE / ATLAS','PALPATINE / АТЛАС'),17 if s.small else 15,s.muted,True,'start',True)
+    s.text(s.r,28,t('THREE RESULTS','ТРИ РЕЗУЛЬТАТА'),17 if s.small else 15,s.blue,True,'end',True)
+    s.line(s.m,40,s.r,40)
+    data=[
+        ('01',t('PUBLIC STUDY','ОТКРЫТЫЕ ДАННЫЕ'),str(public['components']),t('capabilities','возможностей'),
+         t(f"{public['groups']} groups · {public['interfaces']} logical links",f"{public['groups']} групп · {public['interfaces']} логических связей"),
+         t('Published descriptions','Публичные описания'),s.blue),
+        ('02',t('OWN DESIGN','СВОЯ АРХИТЕКТУРА'),str(contract_count),t('proposed contracts','проектных контрактов'),
+         t('Normative, not deployed','Не развёрнута'),t('Reference specification','Спецификация'),s.amber),
+        ('03',t('EXECUTABLE','ИСПОЛНЯЕМЫЙ КОД'),str(model_count),t('finite models','конечных моделей'),
+         t('Local simulator v2','Локальный симулятор v2'),t('Synthetic experiments','Конечные эксперименты'),s.green),
+    ]
+    if s.small:
+        for i,(ident,kind,n,unit,detail,scope,c) in enumerate(data):
+            y=52+i*105
+            s.box(s.m,y,s.r-s.m,96)
+            s.path(f'M{s.m+1} {y+9}v78',c,3)
+            x=s.m+13
+            s.text(x,y+24,f'{ident} / {kind}',17,c,True)
+            s.text(x,y+61,n,30,s.fg,True)
+            s.text(x+65,y+57,unit,19,s.fg,True)
+            s.text(x+65,y+80,detail,17,s.muted)
+        return s.finish(370)
+    x=s.m
+    w=(s.w-2*s.m-24)//3
+    for i,(ident,kind,n,unit,detail,scope,c) in enumerate(data):
+        X=x+i*(w+12)
+        s.box(X,51,w,174)
+        s.line(X+12,63,X+w-12,63,c,3)
+        s.text(X+13,85,f'{ident} / {kind}',14,c,True)
+        s.text(X+13,130,n,40,s.fg,True)
+        s.text(X+13,153,unit,20,s.fg,True)
+        s.line(X+13,165,X+w-13,165)
+        s.text(X+13,190,detail,16,s.fg,False)
+        s.text(X+13,212,scope,15,s.muted)
+    return s.finish(242)
+
+
 FIGURES={'outcome':fork,'decision':stock,'receipts':receipts,'public-flow':route,
-         'interfaces':sources,'decision-map':decision,'reference-design':blocks,'cycle':cycle}
+         'interfaces':sources,'decision-map':decision,'reference-design':blocks,'cycle':cycle,'results-map':atlas_overview}
 
 
 def render():

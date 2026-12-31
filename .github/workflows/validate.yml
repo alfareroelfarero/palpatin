@@ -14,18 +14,26 @@ jobs:
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - name: Python 3.12
+      - name: Python 3.12.16
         uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
-          python-version: '3.12'
+          python-version: '3.12.16'
       - name: Node.js historical replay version
         uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: '24.24.0'
-      - name: Install pinned validator dependency
-        run: python -m pip install -r methodology/validator_tests/requirements.txt
+      - name: Install complete hashed validator wheel lock
+        run: python -m pip install --require-hashes --only-binary=:all: -r scripts/validator-requirements.lock.txt
       - name: Verify the exact worktree using local tests
         env:
           PYTHONDONTWRITEBYTECODE: '1'
           PYTHONUTF8: '1'
         run: python -B scripts/validate_all.py --log "$RUNNER_TEMP/palpatine-check.json"
+      - name: Install locked presentation dependencies outside the worktree
+        run: |
+          mkdir -p "$RUNNER_TEMP/palpatine-presentation"
+          cp scripts/presentation-qa/package.json scripts/presentation-qa/package-lock.json scripts/presentation-qa/validate.mjs "$RUNNER_TEMP/palpatine-presentation/"
+          cd "$RUNNER_TEMP/palpatine-presentation"
+          npm ci --ignore-scripts --no-audit --no-fund
+      - name: Parse native Mermaid and render math (local presentation QA)
+        run: node "$RUNNER_TEMP/palpatine-presentation/validate.mjs" "$GITHUB_WORKSPACE"

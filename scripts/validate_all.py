@@ -30,8 +30,22 @@ class Check:
     command: tuple[str, ...]
     requires: tuple[str, ...] = ()
     after: tuple[str, ...] = ()
-    result: str = "exit"
+    result: str = "json_pass"
     timeout: int = 180
+
+# Exact legacy terminal contracts, checked against archived scripts without
+# editing their historical output. Negative guard transcripts have N rejection lines.
+LEGACY_SUCCESS = {
+    "system-catalog": ("Scope, exact provenance joins, open questions, complete claim crosswalk, figure edge matches and deterministic output: PASS", None),
+    "system-guards-15": ("15/15 negative controls pass; these tests check representation, not external architecture.", 15),
+    "falsification": ("PASS: complete coverage, provenance, immutable statuses, scope, nonpromotion, deterministic generation and synthetic replay", None),
+    "falsification-guards-18": ("18/18 negative guards pass; no validation of vendor implementation.", 18),
+    "formal-audit-and-nine-supplementals": ("PASS: 17 raw model records, 19 hash checks and 9 supplemental replays; no vendor assertion.", None),
+    "formal-guards-12": ("12/12 negative integrity/scope guards pass.", 12),
+    "benchmark-frozen-recount": ("PASS: frozen packet and predictions, key, all 50 scored rows, separate synthetic fixture, independent 910-field recount.", None),
+    "benchmark-guards-12": ("12/12 negative integrity/scope guards pass.", 12),
+}
+
 
 def sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
@@ -71,8 +85,18 @@ def diff(a: dict[str,str], b: dict[str,str]) -> dict[str,list[str]]:
             "deleted": sorted(a.keys()-b.keys()),
             "changed": sorted(k for k in a.keys() & b.keys() if a[k]!=b[k])}
 
+def strict_result_json(data: bytes):
+    def pairs(items):
+        result={}
+        for key,value in items:
+            if key in result: raise ValueError("duplicate key in validator JSON")
+            result[key]=value
+        return result
+    def constant(_): raise ValueError("nonfinite validator JSON value")
+    return json.loads(data,object_pairs_hook=pairs,parse_constant=constant)
+
 def check_json_pass(data: bytes) -> dict:
-    obj=json.loads(data)
+    obj=strict_result_json(data)
     if not isinstance(obj, dict) or obj.get("status") != "PASS":
         raise ValueError("expected structured status PASS")
     return obj
@@ -118,14 +142,14 @@ def run_command(c: Check, base: Path, temp: Path, env: dict[str,str],
     try:
         if c.result=="json_pass":
             obj=check_json_pass(proc.stdout)
-            record["observed"]=summary_fields(obj)
+            if c.name!="public-candidate-scan": record["observed"]=summary_fields(obj)
         elif c.result=="typed_migration":
-            x=json.loads(proc.stdout)
+            x=strict_result_json(proc.stdout)
             if x!={"sources":129,"observations":112,"claims":24,"claim_reviews":0,"observation_reviews":0}:
                 raise ValueError("unexpected frozen typed migration shape")
             record["observed"]=x
         elif c.result=="typed_validation":
-            x=json.loads(proc.stdout)
+            x=strict_result_json(proc.stdout)
             if not isinstance(x,dict) or x.get("sources")!=129 or x.get("observations")!=112 or x.get("claims")!=24:
                 raise ValueError("unexpected typed validation counts")
             record["observed"]=summary_fields(x)
@@ -133,32 +157,43 @@ def run_command(c: Check, base: Path, temp: Path, env: dict[str,str],
             expected=base/"evidence/model-replay-local.json"
             if proc.stdout!=expected.read_bytes():
                 raise ValueError("fresh model suite bytes differ from frozen replay")
-            x=json.loads(proc.stdout)
+            x=strict_result_json(proc.stdout)
             if x.get("passed")!=17 or x.get("total")!=17 or len(x.get("results",[]))!=17 or not all(v.get("pass") is True for v in x["results"]):
                 raise ValueError("not all original 17 models passed")
             record["observed"]={"models":17,"passed":17,"frozen_bytes_equal":True,"expected_sha256":file_digest(expected)}
-        elif c.result=="passed_phrase":
-            if "PASS" not in proc.stdout.decode("utf-8",errors="replace").upper():
-                raise ValueError("expected an explicit PASS result")
-        elif c.result=="guards_phrase":
-            if "/"+c.name.rsplit("-",1)[-1]+" negative" not in proc.stdout.decode("utf-8",errors="replace"):
-                raise ValueError("expected the declared negative-control count")
-        elif c.result=="exit":
-            # Additional trusted validators may have a bare success exit, or a
-            # structured top-level status. Never override an explicit non-PASS.
-            try: obj=json.loads(proc.stdout)
-            except (ValueError,TypeError): obj=None
-            if isinstance(obj,dict) and obj.get("status") is not None:
-                if obj.get("status")!="PASS": raise ValueError("validator reported a non-PASS status")
-                if c.name!="public-candidate-scan":record["observed"]=summary_fields(obj)
+        elif c.result=="legacy_exact":
+            # Historical validators stay byte-exact. Accept only the reviewed
+            # terminal success line, not a PASS substring or prose denominator.
+            lines=proc.stdout.decode("utf-8").splitlines()
+            terminal, guards=LEGACY_SUCCESS[c.name]
+            if not lines or lines[-1]!=terminal:
+                raise ValueError("unexpected legacy validator terminal result")
+            if guards is not None:
+                if len(lines)!=guards+1 or not all(line.endswith(" rejected") for line in lines[:-1]):
+                    raise ValueError("legacy negative-control results incomplete")
+                record["observed"]={"negative_controls": guards, "passed": guards}
+        elif c.result=="quickstart_exact":
+            expected=["PALPATINE / CARTON-DEMO","18 steps; synthetic inputs, local simulation",
+                      "WAIT  | h72:   0 | h96: 960 | unmet: 240",
+                      "SPLIT | h72: 480 | h96: 720 | unmet: 0",
+                      "Real writes: 0. No closed-system test."]
+            if proc.stdout.decode("utf-8").splitlines()!=expected:
+                raise ValueError("unexpected quickstart result")
         else:
             raise ValueError(f"unknown result parser {c.result}")
-    except (ValueError,TypeError,KeyError,OSError) as e:
+    except (ValueError,TypeError,KeyError,OSError,UnicodeError) as e:
         return {**record,"status":"FAIL","reason":str(e)}
     return {**record,"status":"PASS"}
 
+EXPECTED_PYTHON = "3.12.16"
+EXPECTED_PACKAGES = {
+    "attrs":"26.1.0", "jsonschema":"4.26.0",
+    "jsonschema-specifications":"2025.9.1", "referencing":"0.37.0",
+    "rpds-py":"2026.6.3", "typing-extensions":"4.16.0",
+}
+
 def specs(extra: list[str], baseline_only: bool=False, release_content_digest=None, release_manifest_sha256=None) -> list[Check]:
-    def p(name, path, *args, req=(), after=(), result="exit",timeout=180):
+    def p(name, path, *args, req=(), after=(), result="json_pass",timeout=180):
         return Check(name,("$PYTHON",path,*args),req,after,result,timeout)
     g="reconstruction/provenance"
     m="methodology/validator_tests"
@@ -177,23 +212,25 @@ def specs(extra: list[str], baseline_only: bool=False, release_content_digest=No
         p("provenance-timeline",f"{g}/validate_timeline.py",".",g,result="json_pass"),
         p("provenance-timeline-guards",f"{g}/test_timeline_guards.py",".",g,result="json_pass"),
         p("provenance-overlay",f"{g}/validate_provenance.py",".",g,result="json_pass"),
-        p("system-catalog","reconstruction/system/validate_system.py",result="passed_phrase"),
-        p("system-guards-15","reconstruction/system/test_system_guards.py",result="guards_phrase"),
-        p("falsification","reconstruction/falsification/validate_falsification.py",result="passed_phrase"),
-        p("falsification-guards-18","reconstruction/falsification/test_falsification_guards.py",result="guards_phrase"),
-        p("formal-audit-and-nine-supplementals","research/formal-audit/validate_formal_audit.py",req=("node",),result="passed_phrase",timeout=900),
-        p("formal-guards-12","research/formal-audit/test_formal_guards.py",result="guards_phrase"),
+        p("system-catalog","reconstruction/system/validate_system.py",result="legacy_exact"),
+        p("system-guards-15","reconstruction/system/test_system_guards.py",result="legacy_exact"),
+        p("falsification","reconstruction/falsification/validate_falsification.py",result="legacy_exact"),
+        p("falsification-guards-18","reconstruction/falsification/test_falsification_guards.py",result="legacy_exact"),
+        p("formal-audit-and-nine-supplementals","research/formal-audit/validate_formal_audit.py",req=("node",),result="legacy_exact",timeout=900),
+        p("formal-guards-12","research/formal-audit/test_formal_guards.py",result="legacy_exact"),
         Check("original-17-model-byte-replay",("$NODE","research/unified-core-run-suite.mjs"),("node",),(),"suite_bytes",900),
-        p("benchmark-frozen-recount",f"{b}/validate_benchmark.py",result="passed_phrase"),
-        p("benchmark-guards-12",f"{b}/test_benchmark_guards.py",result="guards_phrase"),
+        p("benchmark-frozen-recount",f"{b}/validate_benchmark.py",result="legacy_exact"),
+        p("benchmark-guards-12",f"{b}/test_benchmark_guards.py",result="legacy_exact"),
         p("ewtar2-finite-replay","methodology/ewtar2/validate.py",result="json_pass",timeout=300),
         p("ewtar2-public-study-replay","reconstruction/ewtar2-application/replay.py","--check",result="json_pass"),
+        p("ewtar2-provenance-packet-guard","reconstruction/ewtar2-application/provenance_guard.py","--selftest",result="json_pass"),
         p("reader-map",f"{r}/validate_readers.py",result="json_pass"),
         p("reader-guards",f"{r}/test_reader_guards.py",result="json_pass"),
         p("agent-lifecycle",f"{a}/validate_lifecycle.py",result="json_pass"),
         p("agent-tool-shapes",f"{a}/test_tool_contracts.py",req=("jsonschema",),result="json_pass"),
         p("agent-independent-stock-oracle",f"{a}/palp_10_06_oracle.py",f"{r}/scenario_fixtures.json",result="json_pass"),
         p("agent-independent-acceptance",f"{a}/palp_10_06_acceptance.py",".",result="json_pass"),
+        p("agent-mock-v2-regression",f"{a}/test_simulator_v2.py",result="json_pass"),
         p("legacy-atlas","scripts/validate-atlas.py",req=("node",),result="json_pass"),
         p("scientific-atlas","docs/visual-atlas/atlas_sources/validate_visual_atlas.py",result="json_pass"),
     ]
@@ -223,8 +260,10 @@ def specs(extra: list[str], baseline_only: bool=False, release_content_digest=No
         p("atlas-seventeen-result-plates","scripts/readme_atlas_results.py","--check",result="json_pass"),
         p("readme-explainer-figures","scripts/generate_readme_explainer.py",result="json_pass"),
         p("readme-architecture-plates","scripts/generate_readme_architecture.py",result="json_pass"),
-        p("readme-quickstart","scripts/quickstart.py"),
+        p("readme-quickstart","scripts/quickstart.py",result="quickstart_exact"),
         p("quickstart-portability","scripts/test_quickstart_portability.py",result="json_pass"),
+        p("git-byte-checkout","scripts/test_git_byte_checkout.py",req=("git",),result="json_pass"),
+        Check("atlas-browser-regression",("$NODE","scripts/test_atlas_browser.mjs"),("node",),(),"json_pass"),
         p("monograph-source-citation-lock","scripts/validate-monograph.py",result="json_pass"),
         p("monograph-negative-guards","scripts/validate-monograph.py","--self-test",result="json_pass"),
         p("monograph-independent-numerical-recount","docs/monograph/validate_recount.py",result="json_pass"),
@@ -269,13 +308,16 @@ def main() -> int:
             node_version=v.decode().strip()
         except (OSError,subprocess.SubprocessError,UnicodeError):
             pass
-    try: schema_version=importlib.metadata.version("jsonschema")
-    except importlib.metadata.PackageNotFoundError: schema_version=None
-    req={"node":node_version is not None,"jsonschema":schema_version is not None}
+    installed={}
+    for package in EXPECTED_PACKAGES:
+        try: installed[package]=importlib.metadata.version(package)
+        except importlib.metadata.PackageNotFoundError: installed[package]=None
+    schema_version=installed["jsonschema"]
+    req={"node":node_version is not None,"jsonschema":schema_version is not None,"git":shutil.which("git") is not None}
     before=inventory(base)
     # Node/runtime pin checked independently from actual execution; a different
     # installed version can still execute but is not the pinned environment.
-    version_match={"node":node_version=="v24.24.0","jsonschema":schema_version=="4.26.0"}
+    version_match={"node":node_version=="v24.24.0","python":platform.python_version()==EXPECTED_PYTHON,**{name:installed[name]==version for name,version in EXPECTED_PACKAGES.items()}}
     results=[]
     copy_changes=None
     try:
@@ -306,7 +348,7 @@ def main() -> int:
     counts={s:sum(r["status"]==s for r in results) for s in ("PASS","FAIL","NOT_RUN")}
     status="FAIL" if counts["FAIL"] else "PARTIAL" if counts["NOT_RUN"] or not all(version_match.values()) else "PASS"
     report={"schema_version":1,"status":status,"baseline_only":args.baseline_only,"scope":"Local bounded research integrity and regression only; not external source truth, vendor deployment, new blinded benchmark, real user study, live GitHub CI, browser or network-isolation certification.",
-            "versions":{"python":platform.python_version(),"node":node_version,"jsonschema":schema_version,"pinned_version_match":version_match},
+            "versions":{"python":platform.python_version(),"node":node_version,"jsonschema":schema_version,"validator_packages":installed,"pinned_version_match":version_match},
             "source_snapshot":{"files":len(before),"manifest_sha256":manifest_digest(before),"original_changes":original_changes,"disposable_copy_changes":copy_changes,"copy_used":True,"git_metadata_excluded":True},
             "counts":counts,"duration_seconds":round(time.monotonic()-start,6),"checks":results}
     log.parent.mkdir(parents=True,exist_ok=True)

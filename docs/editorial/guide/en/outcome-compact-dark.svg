@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="359" viewBox="0 0 400 359" role="img" aria-labelledby="title desc"><title id="title">One change, two outcomes</title><desc id="desc">R13 recovers the receipt. R11 stops with an unknown outcome.</desc>
 <rect x="0.5" y="0.5" width="399" height="358" rx="12" fill="#0D1117" stroke="#38424F"/>
-<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#76B9FF" font-weight="700" text-anchor="start">P / 01</text>
-<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="13" fill="#B1BAC4" font-weight="700" text-anchor="end">SIMULATION</text>
+<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#76B9FF" font-weight="700" text-anchor="start">P / 01</text>
+<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#B1BAC4" font-weight="700" text-anchor="end">SIMULATION</text>
 <path d="M20 40 L380 40" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="20" y="76" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#F0F6FC" font-weight="700" text-anchor="start">One change, two outcomes</text>
 <circle cx="200" cy="114" r="7" fill="#76B9FF" stroke="#76B9FF" stroke-width="2"/>
 <text x="200" y="148" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#F0F6FC" font-weight="700" text-anchor="middle">The tool changes the order</text>
-<text x="200" y="173" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#B1BAC4" font-weight="400" text-anchor="middle">The reply never arrives</text>
+<text x="200" y="173" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">The reply never arrives</text>
 <path d="M200 187 C200 228 100 195 100 230" stroke="#5BE0B2" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="100" cy="232" r="7" fill="#0D1117" stroke="#5BE0B2" stroke-width="2"/>
 <path d="M97 232l2 2 4-5" stroke="#5BE0B2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="100" y="266" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">R13  /  One lookup</text>
+<text x="100" y="266" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">R13  /  One lookup</text>
 <text x="100" y="300" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#5BE0B2" font-weight="700" text-anchor="middle">Receipt found</text>
-<text x="100" y="330" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="middle">In memory   1</text>
+<text x="100" y="330" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#F0F6FC" font-weight="400" text-anchor="middle">In memory   1</text>
 <path d="M200 187 C200 228 300 195 300 230" stroke="#FFBB67" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
 <circle cx="300" cy="232" r="7" fill="#0D1117" stroke="#FFBB67" stroke-width="2"/>
-<text x="300" y="237" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#FFBB67" font-weight="700" text-anchor="middle">?</text>
-<text x="300" y="266" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">R11  /  Run interrupted</text>
+<text x="300" y="237" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#FFBB67" font-weight="700" text-anchor="middle">?</text>
+<text x="300" y="266" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">R11  /  Run interrupted</text>
 <text x="300" y="300" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#FFBB67" font-weight="700" text-anchor="middle">Unknown</text>
-<text x="300" y="330" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="middle">In memory   0</text>
+<text x="300" y="330" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#F0F6FC" font-weight="400" text-anchor="middle">In memory   0</text>
 </svg>

@@ -1,4 +1,18 @@
-# PALPATINE — Public Research Edition 2.7 / Architecture Atlas
+# PALPATINE — Public Research Edition 2.8 / Integrity and readability
+
+**31 December 2026** · [English](README.md) · [Русский](README.ru.md) · [Change history](CHANGELOG.md) · [Previous published edition 2.7](https://github.com/alfareroelfarero/palpatin/blob/75d4b4ae0b9a67fea6c4791dccd77b5a8a412f69/RELEASE.md)
+
+## 2.8 — independent internal audit follow-up / Исправления по итогам внутреннего аудита
+
+This edition addresses the internal multi-specialist audit of the published 2.7 research snapshot. It separates active illustrative software from previously frozen results, makes the evidence and planning boundaries explicit, and improves the bilingual public README. Original numerical model counts and canonical public-research claim statuses remain historical evidence. New synthetic regression checks are separate from the archived experimental record.
+
+Эта редакция устраняет подтверждённые замечания внутреннего аудита 2.7. Актуальные учебные сценарии отделены от исторических результатов; уточнены границы свидетельства, планирования и воспроизводимости, улучшена подача на русском и английском языках. Исходные числа экспериментов и статусы гипотез не изменяются. Новые негативные проверки не заменяют исторические испытания.
+
+The prior edition's hosted [GitHub Actions run 52927249362](https://github.com/alfareroelfarero/palpatin/actions/runs/52927249362) completed successfully. A local validation pass for 2.8 cannot certify a later hosted run or actual GitHub rendering. No external scientific peer review, license assignment, production service, or confirmation of closed vendor topology is implied.
+
+Облачная проверка опубликованной 2.7 прошла успешно. Локальная проверка новой редакции не доказывает облачную проверку той же редакции, независимую научную рецензию или промышленную реализацию. Лицензия не назначена.
+
+## 2.7 historical notes / Историческая редакция 2.7
 
 **31 December 2026** · [English](README.md) · [Русский](README.ru.md) · [Change history](CHANGELOG.md) · [Previous published edition 2.6](https://github.com/alfareroelfarero/palpatin/blob/f2eb68423c1f3d011ef97d454293342fa2a839e2/RELEASE.md)
 

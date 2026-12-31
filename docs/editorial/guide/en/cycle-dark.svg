@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="359" viewBox="0 0 880 359" role="img" aria-labelledby="title desc"><title id="title">After the source is gone</title><desc id="desc">Reusing a result lets A and B support each other. Starting over removes both.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="359" viewBox="0 0 880 359" role="img" aria-labelledby="title desc"><title id="title">After removing the only seed</title><desc id="desc">Reusing a result lets A and B support each other. Starting over removes both.</desc>
 <rect x="0.5" y="0.5" width="879" height="358" rx="12" fill="#0D1117" stroke="#38424F"/>
 <text x="34" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="16" fill="#76B9FF" font-weight="700" text-anchor="start">P / 08</text>
 <text x="846" y="33" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#B1BAC4" font-weight="700" text-anchor="end">EXPERIMENT</text>
 <path d="M34 47 L846 47" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="34" y="94" font-family="Arial, Liberation Sans, sans-serif" font-size="34" fill="#F0F6FC" font-weight="700" text-anchor="start">After the source is gone</text>
-<text x="159" y="163" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#F0F6FC" font-weight="700" text-anchor="middle">Source present</text>
+<text x="34" y="94" font-family="Arial, Liberation Sans, sans-serif" font-size="34" fill="#F0F6FC" font-weight="700" text-anchor="start">After removing the only seed</text>
+<text x="159" y="163" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#F0F6FC" font-weight="700" text-anchor="middle">Seed present</text>
 <text x="159" y="320" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#76B9FF" font-weight="400" text-anchor="middle">Both supported</text>
 <path d="M297 131 L297 334" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M116 215c0-36 86-36 86 0" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>

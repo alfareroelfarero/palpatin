@@ -1,63 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="494" viewBox="0 0 400 494" role="img" aria-labelledby="title desc"><title id="title">Что видит агент</title><desc id="desc">Отказ, найденное подтверждение и прерванный запуск.</desc>
-<rect x="0.5" y="0.5" width="399" height="493" rx="12" fill="#0D1117" stroke="#38424F"/>
-<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#76B9FF" font-weight="700" text-anchor="start">P / 03</text>
-<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="13" fill="#B1BAC4" font-weight="700" text-anchor="end">ЖУРНАЛ СОБЫТИЙ</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="560" viewBox="0 0 400 560" role="img" aria-labelledby="title desc"><title id="title">Что видит агент</title><desc id="desc">Отказ, найденное подтверждение и прерванный запуск.</desc>
+<rect x="0.5" y="0.5" width="399" height="559" rx="12" fill="#0D1117" stroke="#38424F"/>
+<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#76B9FF" font-weight="700" text-anchor="start">P / 03</text>
+<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#B1BAC4" font-weight="700" text-anchor="end">ЖУРНАЛ СОБЫТИЙ</text>
 <path d="M20 40 L380 40" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="20" y="76" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#F0F6FC" font-weight="700" text-anchor="start">Что видит агент</text>
-<text x="20" y="114" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#B1BAC4" font-weight="700" text-anchor="start">R06</text>
-<text x="66" y="114" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Отказ диспетчера</text>
-<text x="380" y="114" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#B1BAC4" font-weight="700" text-anchor="end">Нет вызова</text>
-<circle cx="52" cy="153" r="16" fill="#151B23" stroke="#38424F" stroke-width="2"/>
-<text x="52" y="159" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#B1BAC4" font-weight="700" text-anchor="middle">0</text>
-<text x="52" y="192" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">Вызов</text>
-<path d="M69 153 L133 153" stroke="#38424F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
-<circle cx="150" cy="153" r="16" fill="#151B23" stroke="#38424F" stroke-width="2"/>
-<text x="150" y="159" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#B1BAC4" font-weight="700" text-anchor="middle">0</text>
-<text x="150" y="192" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">Изменение</text>
-<path d="M167 153 L232 153" stroke="#38424F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
-<circle cx="249" cy="153" r="16" fill="#151B23" stroke="#38424F" stroke-width="2"/>
-<text x="249" y="159" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#B1BAC4" font-weight="700" text-anchor="middle">0</text>
-<text x="249" y="192" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">Сверка</text>
-<path d="M266 153 L331 153" stroke="#38424F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
-<circle cx="348" cy="153" r="16" fill="#151B23" stroke="#38424F" stroke-width="2"/>
-<text x="348" y="159" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#B1BAC4" font-weight="700" text-anchor="middle">0</text>
-<text x="348" y="192" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">Память</text>
-<path d="M20 213 L380 213" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="20" y="252" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#5BE0B2" font-weight="700" text-anchor="start">R13</text>
-<text x="66" y="252" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Ответ потерян</text>
-<text x="380" y="252" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#5BE0B2" font-weight="700" text-anchor="end">Подтверждено</text>
-<circle cx="52" cy="291" r="16" fill="#151B23" stroke="#5BE0B2" stroke-width="2"/>
-<text x="52" y="297" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#5BE0B2" font-weight="700" text-anchor="middle">1</text>
-<text x="52" y="330" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">Вызов</text>
-<path d="M69 291 L133 291" stroke="#5BE0B2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="150" cy="291" r="16" fill="#151B23" stroke="#5BE0B2" stroke-width="2"/>
-<text x="150" y="297" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#5BE0B2" font-weight="700" text-anchor="middle">1</text>
-<text x="150" y="330" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">Изменение</text>
-<path d="M167 291 L232 291" stroke="#5BE0B2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="249" cy="291" r="16" fill="#151B23" stroke="#5BE0B2" stroke-width="2"/>
-<text x="249" y="297" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#5BE0B2" font-weight="700" text-anchor="middle">1</text>
-<text x="249" y="330" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">Сверка</text>
-<path d="M266 291 L331 291" stroke="#5BE0B2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="348" cy="291" r="16" fill="#151B23" stroke="#5BE0B2" stroke-width="2"/>
-<text x="348" y="297" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#5BE0B2" font-weight="700" text-anchor="middle">1</text>
-<text x="348" y="330" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">Память</text>
-<path d="M20 351 L380 351" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="20" y="390" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#FFBB67" font-weight="700" text-anchor="start">R11</text>
-<text x="66" y="390" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Процесс прерван</text>
-<text x="380" y="390" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#FFBB67" font-weight="700" text-anchor="end">Неизвестно</text>
-<circle cx="52" cy="429" r="16" fill="#151B23" stroke="#FFBB67" stroke-width="2"/>
-<text x="52" y="435" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#FFBB67" font-weight="700" text-anchor="middle">1</text>
-<text x="52" y="468" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">Вызов</text>
-<path d="M69 429 L133 429" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="150" cy="429" r="16" fill="#151B23" stroke="#FFBB67" stroke-width="2"/>
-<text x="150" y="435" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#FFBB67" font-weight="700" text-anchor="middle">1</text>
-<text x="150" y="468" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">Изменение</text>
-<path d="M167 429 L232 429" stroke="#38424F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
-<circle cx="249" cy="429" r="16" fill="#151B23" stroke="#38424F" stroke-width="2"/>
-<text x="249" y="435" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#B1BAC4" font-weight="700" text-anchor="middle">0</text>
-<text x="249" y="468" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">Сверка</text>
-<path d="M266 429 L331 429" stroke="#38424F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
-<circle cx="348" cy="429" r="16" fill="#151B23" stroke="#38424F" stroke-width="2"/>
-<text x="348" y="435" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#B1BAC4" font-weight="700" text-anchor="middle">0</text>
-<text x="348" y="468" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#B1BAC4" font-weight="400" text-anchor="middle">Память</text>
+<text x="20" y="114" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#B1BAC4" font-weight="700" text-anchor="start">R06</text>
+<text x="66" y="139" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#F0F6FC" font-weight="700" text-anchor="start">Отказ диспетчера</text>
+<text x="380" y="114" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="700" text-anchor="end">Нет вызова</text>
+<circle cx="52" cy="175" r="16" fill="#151B23" stroke="#38424F" stroke-width="2"/>
+<text x="52" y="181" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#B1BAC4" font-weight="700" text-anchor="middle">0</text>
+<text x="52" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">Вызов</text>
+<path d="M69 175 L133 175" stroke="#38424F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="150" cy="175" r="16" fill="#151B23" stroke="#38424F" stroke-width="2"/>
+<text x="150" y="181" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#B1BAC4" font-weight="700" text-anchor="middle">0</text>
+<text x="150" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">Изменение</text>
+<path d="M167 175 L232 175" stroke="#38424F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="249" cy="175" r="16" fill="#151B23" stroke="#38424F" stroke-width="2"/>
+<text x="249" y="181" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#B1BAC4" font-weight="700" text-anchor="middle">0</text>
+<text x="249" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">Сверка</text>
+<path d="M266 175 L331 175" stroke="#38424F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="348" cy="175" r="16" fill="#151B23" stroke="#38424F" stroke-width="2"/>
+<text x="348" y="181" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#B1BAC4" font-weight="700" text-anchor="middle">0</text>
+<text x="348" y="214" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">Память</text>
+<path d="M20 235 L380 235" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="274" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#5BE0B2" font-weight="700" text-anchor="start">R13</text>
+<text x="66" y="299" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#F0F6FC" font-weight="700" text-anchor="start">Ответ потерян</text>
+<text x="380" y="274" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#5BE0B2" font-weight="700" text-anchor="end">Подтверждено</text>
+<circle cx="52" cy="335" r="16" fill="#151B23" stroke="#5BE0B2" stroke-width="2"/>
+<text x="52" y="341" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#5BE0B2" font-weight="700" text-anchor="middle">1</text>
+<text x="52" y="374" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">Вызов</text>
+<path d="M69 335 L133 335" stroke="#5BE0B2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="150" cy="335" r="16" fill="#151B23" stroke="#5BE0B2" stroke-width="2"/>
+<text x="150" y="341" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#5BE0B2" font-weight="700" text-anchor="middle">1</text>
+<text x="150" y="374" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">Изменение</text>
+<path d="M167 335 L232 335" stroke="#5BE0B2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="249" cy="335" r="16" fill="#151B23" stroke="#5BE0B2" stroke-width="2"/>
+<text x="249" y="341" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#5BE0B2" font-weight="700" text-anchor="middle">1</text>
+<text x="249" y="374" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">Сверка</text>
+<path d="M266 335 L331 335" stroke="#5BE0B2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="348" cy="335" r="16" fill="#151B23" stroke="#5BE0B2" stroke-width="2"/>
+<text x="348" y="341" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#5BE0B2" font-weight="700" text-anchor="middle">1</text>
+<text x="348" y="374" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">Память</text>
+<path d="M20 395 L380 395" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="434" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#FFBB67" font-weight="700" text-anchor="start">R11</text>
+<text x="66" y="459" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#F0F6FC" font-weight="700" text-anchor="start">Процесс прерван</text>
+<text x="380" y="434" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#FFBB67" font-weight="700" text-anchor="end">Неизвестно</text>
+<circle cx="52" cy="495" r="16" fill="#151B23" stroke="#FFBB67" stroke-width="2"/>
+<text x="52" y="501" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#FFBB67" font-weight="700" text-anchor="middle">1</text>
+<text x="52" y="534" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">Вызов</text>
+<path d="M69 495 L133 495" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="150" cy="495" r="16" fill="#151B23" stroke="#FFBB67" stroke-width="2"/>
+<text x="150" y="501" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#FFBB67" font-weight="700" text-anchor="middle">1</text>
+<text x="150" y="534" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">Изменение</text>
+<path d="M167 495 L232 495" stroke="#38424F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="249" cy="495" r="16" fill="#151B23" stroke="#38424F" stroke-width="2"/>
+<text x="249" y="501" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#B1BAC4" font-weight="700" text-anchor="middle">0</text>
+<text x="249" y="534" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">Сверка</text>
+<path d="M266 495 L331 495" stroke="#38424F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="348" cy="495" r="16" fill="#151B23" stroke="#38424F" stroke-width="2"/>
+<text x="348" y="501" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#B1BAC4" font-weight="700" text-anchor="middle">0</text>
+<text x="348" y="534" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#B1BAC4" font-weight="400" text-anchor="middle">Память</text>
 </svg>

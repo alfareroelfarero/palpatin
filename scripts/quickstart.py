@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Run the existing, deterministic CARTON-DEMO simulator and print its human-readable result."""
+"""Run the active, deterministic CARTON-DEMO simulator and print its human-readable result."""
 from pathlib import Path
 import argparse, json, os, subprocess, sys
 ROOT=Path(__file__).resolve().parents[1]
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--lang', choices=('en','ru'), default='en')
-    parser.add_argument('--json', action='store_true',help='show original simulator output')
+    parser.add_argument('--json', action='store_true',help='show active v2 simulator output')
     a=parser.parse_args()
-    raw=subprocess.check_output([sys.executable,'-X','utf8',str(ROOT/'docs/agent-lifecycle/scenario_simulator/simulate.py')],cwd=ROOT,env={**os.environ,'PYTHONIOENCODING':'utf-8'})
+    raw=subprocess.check_output([sys.executable,'-X','utf8',str(ROOT/'docs/agent-lifecycle/scenario_simulator/simulate_v2.py')],cwd=ROOT,env={**os.environ,'PYTHONIOENCODING':'utf-8'})
     if hasattr(sys.stdout,'reconfigure'):
         sys.stdout.reconfigure(encoding='utf-8')
     d=json.loads(raw)

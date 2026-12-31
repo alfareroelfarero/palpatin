@@ -132,12 +132,24 @@ The [stage-09 trace](../reader-paths/scenario_trace.json) carries exact context-
 
 ## Reproduce / Воспроизвести
 
-From repository root, run the local [simulator](scenario_simulator/simulate.py):
+From repository root, run the current local [simulator v2](scenario_simulator/simulate_v2.py):
 
 ```sh
-python3 docs/agent-lifecycle/scenario_simulator/simulate.py
+python3 docs/agent-lifecycle/scenario_simulator/simulate_v2.py
 ```
 
-The simulator reads the pinned local fixture, performs deterministic arithmetic and uses an in-memory mock ledger. It needs no credentials or network. Its scope is the fixed synthetic case and the declared executable subset, not the complete reference architecture or production reliability. See the [scenario test directory](scenario_tests) for negative-path exercises. Merely reading the proposed tool schema is not an implemented tool service. The [executable subset](executable_subset.json) specifies the small in-process helper; no actual service authentication, cryptographic trust, wall-clock scheduling or egress sandbox is demonstrated. Proposed additional state rules are design material and not all executable.
+The simulator reads the pinned local fixture, performs deterministic arithmetic and uses an in-memory mock ledger. It needs no credentials or network. Its scope is the fixed synthetic case and the declared executable subset, not the complete reference architecture or production reliability. See the [scenario test directory](scenario_tests) for negative-path exercises. Merely reading the proposed tool schema is not an implemented tool service. The [historical executable subset](executable_subset.json) specifies the original small in-process helper; no actual service authentication, cryptographic trust, wall-clock scheduling or egress sandbox is demonstrated. Proposed additional state rules are design material and not all executable.
 
 Семь уровней чтения и целевое время остаются проектной картой; испытаний с реальными читателями не проводилось. Этот пример не демонстрирует реальную экономическую или производственную эффективность.
+
+## Version 2.8 simulator guards / Действующие проверки симулятора 2.8
+
+The original [simulator v1](scenario_simulator/simulate.py), [state table](agent_states.json), and [31-case recorded acceptance result](scenario_tests/acceptance_result.json) are retained byte-for-byte as historical evidence. The active v2 simulator adds [explicit guard transitions](scenario_simulator/v2_guards.json): malformed or mismatched local mock receipts cannot advance to T17/T18; changed snapshot or policy fingerprint under the same key conflicts; missing required JSON data stops with an explicit status; simultaneous arrivals are added by the exploratory calculator. These are local synthetic checks, not authentic external evidence, a distributed commit, or an implementation of the proposed seven tools.
+
+В исторических 31 сценариях и артефактах исходные результаты не изменены. Активная версия v2 воспроизводит их состояния и счётчики, а дополнительные проверки моделируют повреждение учебной квитанции, изменение контекста/политики, отсутствие обязательных полей и поступления в один час. Реальных действий и постоянной записи нет.
+
+```sh
+python3 -B docs/agent-lifecycle/scenario_tests/test_simulator_v2.py
+```
+
+[Active tests](scenario_tests/test_simulator_v2.py) · [Active guard overlay](scenario_simulator/v2_guards.json).

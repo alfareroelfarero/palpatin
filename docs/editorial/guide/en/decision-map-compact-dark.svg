@@ -1,58 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="486" viewBox="0 0 400 486" role="img" aria-labelledby="title desc"><title id="title">From intent to memory</title><desc id="desc">Ten steps. A missing receipt stops the normal path at step eight.</desc>
-<rect x="0.5" y="0.5" width="399" height="485" rx="12" fill="#0D1117" stroke="#38424F"/>
-<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#76B9FF" font-weight="700" text-anchor="start">P / 06</text>
-<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="13" fill="#B1BAC4" font-weight="700" text-anchor="end">DESIGN</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="818" viewBox="0 0 400 818" role="img" aria-labelledby="title desc"><title id="title">From intent to memory</title><desc id="desc">Ten steps. A missing receipt stops the normal path at step eight.</desc>
+<rect x="0.5" y="0.5" width="399" height="817" rx="12" fill="#0D1117" stroke="#38424F"/>
+<text x="20" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#76B9FF" font-weight="700" text-anchor="start">P / 06</text>
+<text x="380" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#B1BAC4" font-weight="700" text-anchor="end">DESIGN</text>
 <path d="M20 40 L380 40" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="20" y="76" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#F0F6FC" font-weight="700" text-anchor="start">From intent to memory</text>
-<path d="M40 128 L40 150" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M36 143l4 5 4 -5" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="40" cy="112" r="16" fill="#151B23" stroke="#76B9FF" stroke-width="2"/>
-<text x="40" y="117" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#76B9FF" font-weight="700" text-anchor="middle">01</text>
-<text x="65" y="118" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Intent</text>
-<path d="M40 182 L40 204" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M36 197l4 5 4 -5" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="40" cy="166" r="16" fill="#151B23" stroke="#76B9FF" stroke-width="2"/>
-<text x="40" y="171" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#76B9FF" font-weight="700" text-anchor="middle">02</text>
-<text x="65" y="172" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Data</text>
-<path d="M40 236 L40 258" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M36 251l4 5 4 -5" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="40" cy="220" r="16" fill="#151B23" stroke="#76B9FF" stroke-width="2"/>
-<text x="40" y="225" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#76B9FF" font-weight="700" text-anchor="middle">03</text>
-<text x="65" y="226" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Ontology</text>
-<path d="M40 290 L40 312" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M36 305l4 5 4 -5" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="40" cy="274" r="16" fill="#151B23" stroke="#76B9FF" stroke-width="2"/>
-<text x="40" y="279" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#76B9FF" font-weight="700" text-anchor="middle">04</text>
-<text x="65" y="280" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Context</text>
-<circle cx="40" cy="328" r="16" fill="#151B23" stroke="#76B9FF" stroke-width="2"/>
-<text x="40" y="333" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#76B9FF" font-weight="700" text-anchor="middle">05</text>
-<text x="65" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Plan</text>
-<path d="M232 312 L232 290" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M228 297l4 -5 4 5" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="232" cy="328" r="16" fill="#151B23" stroke="#FFBB67" stroke-width="2"/>
-<text x="232" y="333" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#FFBB67" font-weight="700" text-anchor="middle">06</text>
-<text x="257" y="334" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Approval</text>
-<path d="M232 258 L232 236" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M228 243l4 -5 4 5" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="232" cy="274" r="16" fill="#151B23" stroke="#FFBB67" stroke-width="2"/>
-<text x="232" y="279" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#FFBB67" font-weight="700" text-anchor="middle">07</text>
-<text x="257" y="280" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Execution</text>
-<path d="M232 204 L232 182" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M228 189l4 -5 4 5" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="232" cy="220" r="16" fill="#151B23" stroke="#FFBB67" stroke-width="2"/>
-<text x="232" y="225" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#FFBB67" font-weight="700" text-anchor="middle">08</text>
-<text x="257" y="226" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Receipt</text>
-<path d="M232 150 L232 128" stroke="#5BE0B2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M228 135l4 -5 4 5" stroke="#5BE0B2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="232" cy="166" r="16" fill="#151B23" stroke="#5BE0B2" stroke-width="2"/>
-<text x="232" y="171" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#5BE0B2" font-weight="700" text-anchor="middle">09</text>
-<text x="257" y="172" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Evaluation</text>
-<circle cx="232" cy="112" r="16" fill="#151B23" stroke="#5BE0B2" stroke-width="2"/>
-<text x="232" y="117" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#5BE0B2" font-weight="700" text-anchor="middle">10</text>
-<text x="257" y="118" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="700" text-anchor="start">Memory</text>
-<path d="M40 346v6q0 16 16 16H216q16 0 16-16v-5" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M227 353l5-6 5 6" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="20" y="392" width="360" height="74" rx="8" fill="#151B23"/>
-<text x="33" y="419" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#FFBB67" font-weight="700" text-anchor="start">08   /   No receipt?</text>
-<text x="33" y="447" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="start">Check status. Stop if still unknown.</text>
+<path d="M42 133 L42 160" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 153l4 5 4-5" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="116" r="16" fill="#151B23" stroke="#76B9FF" stroke-width="2"/>
+<text x="42" y="121" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#76B9FF" font-weight="700" text-anchor="middle">01</text>
+<text x="72" y="122" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">Intent</text>
+<path d="M42 193 L42 220" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 213l4 5 4-5" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="176" r="16" fill="#151B23" stroke="#76B9FF" stroke-width="2"/>
+<text x="42" y="181" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#76B9FF" font-weight="700" text-anchor="middle">02</text>
+<text x="72" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">Data</text>
+<path d="M42 253 L42 280" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 273l4 5 4-5" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="236" r="16" fill="#151B23" stroke="#76B9FF" stroke-width="2"/>
+<text x="42" y="241" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#76B9FF" font-weight="700" text-anchor="middle">03</text>
+<text x="72" y="242" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">Ontology</text>
+<path d="M42 313 L42 340" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 333l4 5 4-5" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="296" r="16" fill="#151B23" stroke="#76B9FF" stroke-width="2"/>
+<text x="42" y="301" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#76B9FF" font-weight="700" text-anchor="middle">04</text>
+<text x="72" y="302" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">Context</text>
+<path d="M42 373 L42 400" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 393l4 5 4-5" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="356" r="16" fill="#151B23" stroke="#76B9FF" stroke-width="2"/>
+<text x="42" y="361" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#76B9FF" font-weight="700" text-anchor="middle">05</text>
+<text x="72" y="362" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">Plan</text>
+<path d="M42 433 L42 460" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 453l4 5 4-5" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="416" r="16" fill="#151B23" stroke="#FFBB67" stroke-width="2"/>
+<text x="42" y="421" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#FFBB67" font-weight="700" text-anchor="middle">06</text>
+<text x="72" y="422" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">Approval</text>
+<path d="M42 493 L42 520" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 513l4 5 4-5" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="476" r="16" fill="#151B23" stroke="#FFBB67" stroke-width="2"/>
+<text x="42" y="481" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#FFBB67" font-weight="700" text-anchor="middle">07</text>
+<text x="72" y="482" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">Execution</text>
+<path d="M42 553 L42 580" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 573l4 5 4-5" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="536" r="16" fill="#151B23" stroke="#FFBB67" stroke-width="2"/>
+<text x="42" y="541" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#FFBB67" font-weight="700" text-anchor="middle">08</text>
+<text x="72" y="542" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">Receipt</text>
+<path d="M42 613 L42 640" stroke="#5BE0B2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 633l4 5 4-5" stroke="#5BE0B2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="596" r="16" fill="#151B23" stroke="#5BE0B2" stroke-width="2"/>
+<text x="42" y="601" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#5BE0B2" font-weight="700" text-anchor="middle">09</text>
+<text x="72" y="602" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">Evaluation</text>
+<circle cx="42" cy="656" r="16" fill="#151B23" stroke="#5BE0B2" stroke-width="2"/>
+<text x="42" y="661" font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#5BE0B2" font-weight="700" text-anchor="middle">10</text>
+<text x="72" y="662" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">Memory</text>
+<rect x="20" y="703" width="360" height="98" rx="8" fill="#151B23"/>
+<text x="33" y="731" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#FFBB67" font-weight="700" text-anchor="start">08   /   No receipt?</text>
+<text x="33" y="758" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#F0F6FC" font-weight="400" text-anchor="start">Check status. Stop if</text>
+<text x="33" y="782" font-family="Arial, Liberation Sans, sans-serif" font-size="18" fill="#F0F6FC" font-weight="400" text-anchor="start">it remains unknown.</text>
 </svg>

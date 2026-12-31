@@ -22,8 +22,8 @@
       "id": "B01",
       "heading_en": "How does an agent verify an outcome?",
       "heading_ru": "Как агент проверяет результат?",
-      "en": "**PALPATINE** studies the public architecture of Palantir Foundry, AIP and Apollo. Its independent simulator lets you see what an agent can know about an action.\n\nA workshop is running out of cardboard. The dispatcher approves a split delivery. The tool changes the order, but its reply never arrives. **Should the agent send the command again?**\n\nIn this simulation the agent checks the receipt first. If the outcome remains uncertain, the agent stops and keeps success out of memory. Everything runs locally on synthetic data.\n\nThe public map covers **{{components}} capabilities and {{interfaces}} relationships**. We also built **{{models}} executable models** to study timing, permissions and memory in our own design.",
-      "ru": "**PALPATINE** — независимое исследование архитектуры Palantir Foundry, AIP и Apollo. В нашем симуляторе можно увидеть, что агент знает о результате своего действия.\n\nВ мастерской заканчивается картон. Диспетчер одобряет поставку двумя партиями. Инструмент меняет заказ, но ответ теряется. **Отправить команду ещё раз?**\n\nАгент сначала ищет подтверждение. Если выяснить исход не удалось, он останавливается и не записывает успех в память. Симулятор работает локально на условных данных.\n\nПо открытым материалам мы составили карту из **{{components}} функций и {{interfaces}} связей**. Для собственной архитектуры построили **{{models}} исполняемых моделей** и проверили, какие ошибки возможны при работе со временем, правами и памятью.",
+      "en": "**PALPATINE** studies documented public capabilities of Palantir Foundry, AIP and Apollo. It separates evidence, an independent reference design, and local executable models.\n\nA workshop is running out of cardboard. The dispatcher approves a split delivery. The tool changes the order, but its reply never arrives. **Should the agent send the command again?**\n\nIn this simulation the agent checks the receipt first. If the outcome remains uncertain, the agent stops and keeps success out of memory. Everything runs locally on synthetic data.\n\nThe public map covers **{{components}} capabilities and {{interfaces}} relationships**. We also built **{{models}} executable models** to study timing, permissions and memory in our own design.",
+      "ru": "**PALPATINE** — исследование документированных публичных возможностей Palantir Foundry, AIP и Apollo. Свидетельства, авторская архитектура и локальные исполняемые модели разделены.\n\nВ мастерской заканчивается картон. Диспетчер одобряет поставку двумя партиями. Инструмент меняет заказ, но ответ теряется. **Отправить команду ещё раз?**\n\nАгент сначала ищет подтверждение. Если выяснить исход не удалось, он останавливается и не записывает успех в память. Симулятор работает локально на условных данных.\n\nПо открытым материалам мы составили карту из **{{components}} функций и {{interfaces}} связей**. Для собственной архитектуры построили **{{models}} исполняемых моделей** и проверили, какие ошибки возможны при работе со временем, правами и памятью.",
       "links": [
         {
           "path": "docs/atlas-v2/comparison.md",
@@ -55,8 +55,8 @@
       "id": "B02",
       "heading_en": "Research scope",
       "heading_ru": "Границы исследования",
-      "en": "The register links {{sources}} sources to {{observations}} observations. Reviewers checked {{reviewed}} against the published material. The other {{proposed}} await review. Palantir accounts for {{vendor_sources}} references, so counting links overstates the number of independent sources.\n\nThe hypotheses cover the period through {{cutoff}}. The later document review on {{review_date}} cannot establish what was deployed at the earlier date.",
-      "ru": "В реестре {{sources}} ссылок на источники и {{observations}} наблюдений. Из них {{reviewed}} сверены с опубликованными материалами, ещё {{proposed}} ожидают проверки. На материалы Palantir приходится {{vendor_sources}} ссылок, поэтому число независимых источников значительно меньше.\n\nГипотезы относятся к периоду до {{cutoff}} включительно. Проверка документов от {{review_date}} не позволяет задним числом установить, что тогда работало у поставщика.",
+      "en": "The [source register](evidence/source-index.json) links **{{sources}} source pointers** to [{{observations}} observations](evidence/observations.json): {{reviewed}} reviewed, {{proposed}} awaiting review. {{vendor_sources}} pointers have one publisher root (Palantir), so a link count is not a count of independent sources. The [provenance graph](reconstruction/provenance/evidence_graph.json) contains {{graph_nodes}} records and {{graph_edges}} relations. A separate later overlay has 13 documentary observations from 12 public pages.\n\nThe hypotheses cover the period through {{cutoff}}. The later document review on {{review_date}} cannot establish what was deployed at the earlier date.",
+      "ru": "[Реестр источников](evidence/source-index.json) связывает **{{sources}} ссылок** со [{{observations}} наблюдениями](evidence/observations.json): {{reviewed}} сверены, {{proposed}} ожидают проверки. {{vendor_sources}} ссылок принадлежат одному корню издателя (Palantir), поэтому число ссылок не равно числу независимых источников. В [графе происхождения](reconstruction/provenance/evidence_graph.json) {{graph_nodes}} записей и {{graph_edges}} связей. Отдельный поздний слой содержит 13 документальных наблюдений из 12 публичных страниц.\n\nГипотезы относятся к периоду до {{cutoff}} включительно. Проверка документов от {{review_date}} не позволяет задним числом установить, что тогда работало у поставщика.",
       "links": [
         {
           "path": "methodology/PROTOCOL.md",
@@ -173,18 +173,18 @@
       "id": "B06",
       "heading_en": "How the simulator handles a missing receipt",
       "heading_ru": "Что делает симулятор при потере подтверждения",
-      "en": "The simulator proposes SPLIT. The tool updates only an in-memory simulation. A fictional reviewer can reject it before the tool runs. Once the tool has acted, losing its receipt leaves two possibilities. A status check can recover the receipt, or the run can end with the outcome still unknown. **The simulator never sends the action again to recover a missing receipt.**\n\n| Phase | Normal path through the simulator |\n|---|---|\n| Input | T01 Ask about supply → T02 check access → T03 read five records → T04 retain both delivery dates → T05 validate quantities and units. |\n| Context | T06 link objects → T07 derive a view → T08 read the snapshot → T09 prepare context. These four labels illustrate the design. There is no live ontology engine or model call. |\n| Proposal | T10 calculate time to depletion → T11 select the two schedules → T12 compare them → T13 propose SPLIT conditionally. |\n| Approval | T14 bind approval to this snapshot and proposal → T15 record intent in memory. |\n| Outcome | T16 verify the mock receipt → T17 compare it with the forecast → T18 keep the conclusion in this run only. |",
-      "ru": "Симулятор предлагает разделить поставку. Реальному поставщику ничего не отправляется. Условный диспетчер может отклонить предложение до вызова инструмента. Если инструмент уже сработал, а подтверждение потерялось, симулятор запрашивает статус. При остановке до проверки результат остаётся неизвестным. **Потеря подтверждения не приводит к повторной отправке команды.**\n\n| Этап | Штатный ход симуляции |\n|---|---|\n| Данные | T01 Получить вопрос о поставке → T02 проверить доступ → T03 прочитать пять записей → T04 сохранить оба срока → T05 проверить объёмы и единицы измерения. |\n| Контекст | T06 Связать объекты → T07 построить представление → T08 прочитать снимок → T09 собрать контекст. Эти четыре метки иллюстрируют проект. Движок онтологии и языковая модель не запускаются. |\n| Предложение | T10 Рассчитать срок исчерпания запаса → T11 выбрать два графика → T12 сравнить → T13 предложить разделение при заданных условиях. |\n| Согласование | T14 Привязать разрешение к снимку и предложению → T15 записать намерение в память. |\n| Результат | T16 Проверить имитацию подтверждения → T17 сверить с прогнозом → T18 сохранить вывод только в рамках запуска. |",
+      "en": "The simulator proposes SPLIT. The tool updates only an in-memory simulation. A fictional reviewer can reject it before the tool runs. Once the tool has acted, losing its receipt leaves two possibilities. A status check can recover the receipt, or the run can end with the outcome still unknown. **The simulator never sends the action again to recover a missing receipt.**\n\n| Phase | Historical normal path (unchanged active sequence IDs) |\n|---|---|\n| Input | T01 Ask about supply → T02 check access → T03 read five records → T04 retain both delivery dates → T05 validate quantities and units. |\n| Context | T06 link objects → T07 derive a view → T08 read the snapshot → T09 prepare context. These four labels illustrate the design. There is no live ontology engine or model call. |\n| Proposal | T10 calculate time to depletion → T11 select the two schedules → T12 compare them → T13 propose SPLIT conditionally. |\n| Approval | T14 bind approval to this snapshot and proposal → T15 record intent in memory. |\n| Outcome | T16 verify the mock receipt → T17 compare it with the forecast → T18 keep the conclusion in this run only. |",
+      "ru": "Симулятор предлагает разделить поставку. Реальному поставщику ничего не отправляется. Условный диспетчер может отклонить предложение до вызова инструмента. Если инструмент уже сработал, а подтверждение потерялось, симулятор запрашивает статус. При остановке до проверки результат остаётся неизвестным. **Потеря подтверждения не приводит к повторной отправке команды.**\n\n| Этап | Историческая штатная трасса (ID действуют и в новой версии) |\n|---|---|\n| Данные | T01 Получить вопрос о поставке → T02 проверить доступ → T03 прочитать пять записей → T04 сохранить оба срока → T05 проверить объёмы и единицы измерения. |\n| Контекст | T06 Связать объекты → T07 построить представление → T08 прочитать снимок → T09 собрать контекст. Эти четыре метки иллюстрируют проект. Движок онтологии и языковая модель не запускаются. |\n| Предложение | T10 Рассчитать срок исчерпания запаса → T11 выбрать два графика → T12 сравнить → T13 предложить разделение при заданных условиях. |\n| Согласование | T14 Привязать разрешение к снимку и предложению → T15 записать намерение в память. |\n| Результат | T16 Проверить имитацию подтверждения → T17 сверить с прогнозом → T18 сохранить вывод только в рамках запуска. |",
       "links": [
         {
-          "path": "docs/agent-lifecycle/scenario_simulator/simulate.py",
-          "en": "Simulator",
-          "ru": "Симулятор"
+          "path": "docs/agent-lifecycle/scenario_simulator/simulate_v2.py",
+          "en": "Active simulator (v2)",
+          "ru": "Действующий симулятор (v2)"
         },
         {
           "path": "docs/agent-lifecycle/executable_subset.json",
-          "en": "Implemented limits",
-          "ru": "Ограничения"
+          "en": "Historical executable subset",
+          "ru": "Историческое исполняемое подмножество"
         },
         {
           "path": "docs/agent-lifecycle/agent_lifecycle.md",
@@ -193,8 +193,13 @@
         },
         {
           "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
-          "en": "Recorded cases",
-          "ru": "Результаты тестов"
+          "en": "Historical 31-case baseline",
+          "ru": "Исторические 31 сценарий"
+        },
+        {
+          "path": "docs/agent-lifecycle/scenario_tests/test_simulator_v2.py",
+          "en": "Active v2 tests",
+          "ru": "Тесты действующей v2"
         }
       ],
       "fact_ids": [
@@ -524,8 +529,8 @@
       "id": "B18",
       "heading_en": "Experiment",
       "heading_ru": "Эксперимент",
-      "en": "**Can a system keep believing something after its only source disappears?** Suppose A supports B and B supports A. Remove the only external reason to believe A. Starting from the previous result can keep both alive. Recomputing from the remaining sources drops both.\n\nWe enumerated {{model_graphs}} directed graphs on four vertices without self-loops. After {{model_retractions}} single-source removals, the deliberately weakened restart retained unsupported conclusions in **{{model_unsupported}} cases**. Fresh computation agreed with independent graph traversal in all {{model_comparisons}} checks, including {{model_basecases}} initial cases.\n\nTwo other models expose different ways to trust the wrong state.\n\n| Design question | Weakened rule | What changed |\n|---|---|---|\n| Can two operators both leave their shift? | Checking only the record being changed leaves the shift empty in **2 of 6** schedules. | Atomic validation of both records prevents both violations. |\n| Was the record usable at the cutoff? | Arrival time alone admits data too early in **10 of 40** cases. | Checking the commit time too matches the reference in all 40. |\n\nThese counts describe separate finite domains. They do not estimate failure rates in deployed systems.",
-      "ru": "**Может ли система сохранить вывод, когда его единственный источник исчез?** Утверждение A поддерживает B, а B поддерживает A. Уберём единственное внешнее основание для A. Если начать пересчёт с прошлого результата, оба утверждения могут поддерживать друг друга. При расчёте с нуля оба исчезнут.\n\nМы перебрали {{model_graphs}} ориентированных графов на четырёх вершинах без петель. В **{{model_unsupported}} случаях из {{model_retractions}}** после удаления одного основания упрощённый перезапуск сохранил необоснованные выводы. Расчёт с нуля совпал с независимым обходом графа во всех {{model_comparisons}} проверках, включая {{model_basecases}} исходных случаев.\n\nЕщё два эксперимента показывают, когда система ошибается из-за выбора данных.\n\n| Вопрос | Ослабленное правило | Что изменилось |\n|---|---|---|\n| Могут ли оба дежурных одновременно уйти? | Проверка только своей записи оставила смену пустой в **2 случаях из 6**. | Атомарная проверка обеих записей предотвратила оба нарушения. |\n| Можно ли было использовать запись на выбранную дату? | Проверка только времени получения допустила данные преждевременно в **10 случаях из 40**. | Дополнительная проверка времени фиксации совпала с эталоном во всех 40 случаях. |\n\nКаждая модель имеет собственные условия перебора. По этим числам нельзя оценить частоту сбоев в реальной системе.",
+      "en": "**Can a system keep believing something after its only source disappears?** Suppose A supports B and B supports A. Remove the only external reason to believe A. Starting from the previous result can keep both alive. Recomputing from the remaining sources drops both.\n\nWe enumerated {{model_graphs}} directed graphs on four vertices without self-loops. After {{model_retractions}} single-seed retractions (one asserted vertex removed; not whole source documents or publisher roots), the deliberately weakened restart retained unsupported conclusions in **{{model_unsupported}} cases**. Fresh computation agreed with independent graph traversal in all {{model_comparisons}} checks, including {{model_basecases}} initial cases.\n\nTwo other models expose different ways to trust the wrong state.\n\n| Design question | Weakened rule | What changed |\n|---|---|---|\n| Can two operators both leave their shift? | Checking only the record being changed leaves the shift empty in **2 of 6** schedules. | Atomic validation of both records prevents both violations. |\n| Was the record usable at the cutoff? | Arrival time alone admits data too early in **10 of 40** cases. | Checking the commit time too matches the reference in all 40. |\n\nThese counts describe separate finite domains. They do not estimate failure rates in deployed systems.",
+      "ru": "**Может ли система сохранить вывод, когда его единственный источник исчез?** Утверждение A поддерживает B, а B поддерживает A. Уберём единственное внешнее основание для A. Если начать пересчёт с прошлого результата, оба утверждения могут поддерживать друг друга. При расчёте с нуля оба исчезнут.\n\nМы перебрали {{model_graphs}} ориентированных графов на четырёх вершинах без петель. В **{{model_unsupported}} случаях из {{model_retractions}}** после удаления одного исходного утверждения-вершины (не документа и не корня издателя) упрощённый перезапуск сохранил необоснованные выводы. Расчёт с нуля совпал с независимым обходом графа во всех {{model_comparisons}} проверках, включая {{model_basecases}} исходных случаев.\n\nЕщё два эксперимента показывают, когда система ошибается из-за выбора данных.\n\n| Вопрос | Ослабленное правило | Что изменилось |\n|---|---|---|\n| Могут ли оба дежурных одновременно уйти? | Проверка только своей записи оставила смену пустой в **2 случаях из 6**. | Атомарная проверка обеих записей предотвратила оба нарушения. |\n| Можно ли было использовать запись на выбранную дату? | Проверка только времени получения допустила данные преждевременно в **10 случаях из 40**. | Дополнительная проверка времени фиксации совпала с эталоном во всех 40 случаях. |\n\nКаждая модель имеет собственные условия перебора. По этим числам нельзя оценить частоту сбоев в реальной системе.",
       "links": [
         {
           "path": "research/unified-core-epistemic-model.mjs",
@@ -568,8 +573,13 @@
         },
         {
           "path": "docs/agent-lifecycle/scenario_tests/acceptance_result.json",
-          "en": "Expected outcomes",
-          "ru": "Ожидаемые результаты"
+          "en": "Historical expected outcomes",
+          "ru": "Исторические ожидаемые результаты"
+        },
+        {
+          "path": "docs/agent-lifecycle/scenario_tests/test_simulator_v2.py",
+          "en": "Active regression tests",
+          "ru": "Действующие регрессионные тесты"
         }
       ],
       "fact_ids": [
@@ -588,8 +598,8 @@
       "id": "B20",
       "heading_en": "Authorship and citation",
       "heading_ru": "Авторство и цитирование",
-      "en": "PALPATINE is independent of Palantir Technologies. To cite this work, use **alfareroelfarero, PALPATINE**, the Git commit you consulted and a link to the relevant artifact. The repository has no assigned open-source license. The manuscript has no assigned DOI or confirmed independent peer review.",
-      "ru": "PALPATINE — независимый проект без аффилиации с Palantir Technologies. Для цитирования укажите **alfareroelfarero, PALPATINE**, идентификатор изученного коммита и ссылку на конкретный материал. Открытая лицензия не назначена. У рукописи нет DOI и подтверждённого независимого рецензирования.",
+      "en": "PALPATINE is independent of Palantir Technologies. To cite this work, use **alfareroelfarero, PALPATINE**, the Git commit you consulted and a link to the relevant artifact. The repository has no assigned open-source license; public visibility is not an open-source license or reuse grant. The manuscript has no assigned DOI or confirmed independent peer review.",
+      "ru": "PALPATINE — независимый проект без аффилиации с Palantir Technologies. Для цитирования укажите **alfareroelfarero, PALPATINE**, идентификатор изученного коммита и ссылку на конкретный материал. Открытая лицензия не назначена; публичный доступ не означает разрешения на повторное использование. У рукописи нет DOI и подтверждённого независимого рецензирования.",
       "links": [
         {
           "path": "CITATION.cff",

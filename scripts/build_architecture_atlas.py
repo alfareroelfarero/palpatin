@@ -9,7 +9,7 @@ from generate_readme_architecture import labels, edges, actors
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'docs/atlas-v2'
-REPLAY = json.loads((ROOT / 'evidence/model-replay-local.json').read_text())
+REPLAY = json.loads((ROOT / 'evidence/model-replay-local.json').read_text(encoding='utf-8'))
 ROWS = {x['name']: x['output'] for x in REPLAY['results']}
 
 # Each stop combines a question, the governing contract and its source.

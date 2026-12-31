@@ -19,11 +19,13 @@ A software rollout has its own actors and status. [Apollo](https://www.palantir.
 
 | Вопрос | Подход | Как его разобрать в PALPATINE |
 |---|---|---|
-| К какому объекту относится действие? | Foundry Ontology связывает данные, логику, действия и права. AIP поддерживает настроенные инструменты. | В [матрице](../../reconstruction/system/interface_matrix.md) вызов инструмента I10 описан в документации. Способ передачи контекста I08 остаётся гипотезой. |
-| Как продолжить после согласования? | LangGraph сохраняет состояние при прерывании. При возобновлении узел запускается сначала. | В [демо](../agent-lifecycle/executable_subset.json) разрешение относится к конкретной версии предложения и данных. Постоянного процесса для возобновления работы нет. |
-| Можно ли повторить действие? | Temporal рекомендует сделать операции идемпотентными, чтобы повтор не менял итог. | При потере ответа симулятор запрашивает статус. [Модель повторов](gallery.ru.md#contract) показывает, почему одного ключа недостаточно. |
-| Что именно произошло? | OpenLineage связывает события запуска задания с его входными и выходными наборами данных. | [Оценка](../../architecture/assurance/feedback-loops.md) определяет, какой вывод допускает результат. [Модель памяти](gallery.ru.md#epistemic) проверяет последствия отзыва основания. |
+| К какому объекту относится действие? | [Foundry Ontology](https://www.palantir.com/docs/foundry/architecture-center/ontology-system) связывает данные, логику, действия и права. [AIP](https://www.palantir.com/docs/foundry/agents/overview) поддерживает настроенные инструменты. | В [матрице](../../reconstruction/system/interface_matrix.md) вызов инструмента I10 описан в документации. Способ передачи контекста I08 остаётся гипотезой. |
+| Как продолжить после согласования? | [LangGraph](https://docs.langchain.com/oss/python/langgraph/interrupts) сохраняет состояние при прерывании. При возобновлении узел запускается сначала. | В [демо](../agent-lifecycle/executable_subset.json) разрешение относится к конкретной версии предложения и данных. Постоянного процесса для возобновления работы нет. |
+| Можно ли повторить действие? | [Temporal](https://docs.temporal.io/activity-definition) рекомендует сделать операции идемпотентными, чтобы повтор не менял итог. | При потере ответа симулятор запрашивает статус. [Модель повторов](gallery.ru.md#contract) показывает, почему одного ключа недостаточно. |
+| Что именно произошло? | [OpenLineage](https://openlineage.io/docs/spec/object-model/) связывает события запуска задания с его входными и выходными наборами данных. | [Оценка](../../architecture/assurance/feedback-loops.md) определяет, какой вывод допускает результат. [Модель памяти](gallery.ru.md#epistemic) проверяет последствия отзыва основания. |
 
-Apollo отвечает за поставку ПО. Внутренняя связь I22 не установлена. Успешное развёртывание ПО не подтверждает изменение заказа.
+[Apollo](https://www.palantir.com/docs/apollo/core/overview) отвечает за поставку ПО. Внутренняя связь I22 не установлена. Успешное развёртывание ПО не подтверждает изменение заказа.
 
-These links provide reading context only. They do not change the frozen source register or establish the historical deployment of a capability.
+These are live documentation links for reading context, not pinned document revisions. They do not change the frozen source register or establish the historical deployment of a capability. See [the pinned README comparison](../editorial/repository_comparison.md) for the eight-project editorial review.
+
+Это текущие ссылки на документацию, а не закреплённые версии документов. Они не меняют зафиксированный реестр источников и не устанавливают историческое развёртывание функций. См. [сравнение восьми README с привязкой к коммитам](../editorial/repository_comparison.md#как-восемь-репозиториев-объясняют-свои-системы).

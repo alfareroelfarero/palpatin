@@ -11,7 +11,20 @@ An independent investigation of Palantir's public descriptions of Foundry, AIP a
 
 Независимое исследование публичных описаний Foundry, AIP и Apollo компании Palantir, ограниченная реконструкция и отдельная авторская референсная архитектура. Закрытая реализация компании не установлена.
 
-**Start here / Начните здесь:** [One-page overview (EN)](../README.md) · [Краткий обзор (RU)](../README.ru.md)
+**Start with the 15–30 s visitor route / Начните с короткого маршрута для посетителя:** [L0](reader-paths/reader_journeys.md#l0) ·
+
+**Architecture atlas / Атлас архитектуры:** [Detailed architecture atlas (EN)](../README.md) · [Подробный атлас архитектуры (RU)](../README.ru.md)
+
+The root atlas has six consecutive chapters. They are also direct entry points:
+
+| Read in order (EN) | Читать по порядку (RU) |
+|---|---|
+| [01 / Public research](../README.md#chapter-01) | [01 / Публичное исследование](../README.ru.md#chapter-01) |
+| [02 / Evidence and method](../README.md#chapter-02) | [02 / Метод работы со свидетельствами](../README.ru.md#chapter-02) |
+| [03 / Independent architecture](../README.md#chapter-03) | [03 / Авторская архитектура](../README.ru.md#chapter-03) |
+| [04 / Executable example](../README.md#chapter-04) | [04 / Исполняемый пример](../README.ru.md#chapter-04) |
+| [05 / Experimental results](../README.md#chapter-05) | [05 / Результаты экспериментов](../README.ru.md#chapter-05) |
+| [06 / Reproduce and review](../README.md#chapter-06) | [06 / Воспроизведение и проверка](../README.ru.md#chapter-06) |
 
 ## Choose your own route / Выберите свой маршрут
 

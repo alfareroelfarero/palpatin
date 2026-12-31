@@ -1,5 +1,8 @@
 """Synthetic, finite root sensitivity tests (no external-system claims)."""
 from itertools import combinations
+from pathlib import Path
+import subprocess
+import sys
 import unittest
 
 from core import Context, Event, Kernel, Query, RootWithdrawal, World
@@ -16,6 +19,27 @@ class SensitivityTests(unittest.TestCase):
 
     def e(self, idx, root, outcome="yes", **kw):
         return Event(f"e{idx}", f"o{idx}", root, "q", outcome, self.c, **kw)
+
+    def test_namespace_package_import(self):
+        # Discovery adds this directory to sys.path, hiding absolute-import
+        # failures. Use a fresh process in the repository root.
+        code = (
+            "from methodology.ewtar2.core import Context, Event, Kernel, Query, World; "
+            "from methodology.ewtar2.root_sensitivity import root_sensitivity; "
+            "c=Context('civilian-package', 'v1'); "
+            "q=Query('q', ('yes', 'no'), 1); "
+            "ws=(World('y', {'q': ('yes',)}, {'p': True}), "
+            "World('n', {'q': ('no',)}, {'p': False})); "
+            "k=Kernel(ws, (q,), c, True); "
+            "r=root_sensitivity(k, [Event('e','o','r','q','yes',c)], 'p'); "
+            "assert r.status == 'EXACT' and r.minimum_cut == 1"
+        )
+        run = subprocess.run(
+            [sys.executable, "-B", "-c", code],
+            cwd=Path(__file__).resolve().parents[2], capture_output=True, text=True,
+            timeout=20,
+        )
+        self.assertEqual(run.returncode, 0, run.stderr)
 
     def test_single_root_clones_invariant(self):
         lone = root_sensitivity(self.k, [self.e(1, "r")], "p")

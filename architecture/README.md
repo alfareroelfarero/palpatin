@@ -23,7 +23,7 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 | Зачем | Предотвращает orphan-документы, stale paths и неявный порядок чтения. |
 | Остаточный риск | Выбор технологии, корректность кода, performance, security qualification, benchmarks и production evidence остаются PENDING. |
 
-Статус: **IMPLEMENTATION-READY design baseline**, версия 2026-08-26. Working implementation и operational evidence ещё не существуют.
+Статус: **SPECIFICATION BASELINE**, версия 2026-08-26. V0 предложен, требуется review; рабочая реализация и operational evidence отсутствуют.
 
 ## Нормативный порядок
 
@@ -31,7 +31,7 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 
 ## Контракт чтения каждого документа
 
-Каждый файл корпуса обязан явно отвечать: **что** он определяет и где его scope заканчивается; **как** работают contracts, owners, transitions, failures и verification; **зачем** boundary существует — какой failure/ambiguity он предотвращает и какой residual risk остаётся. ADR выражает это через Context/Decision/Consequences, assurance file — через claim/falsification/evidence, implementation file — через inputs/deliverables/exit gates, NAV file — через descriptions и authority links. Отсутствие одного ответа даёт `PARTIAL_DOCUMENT` и блокирует IMPLEMENTATION-READY.
+Каждый файл корпуса обязан явно отвечать: **что** он определяет и где его scope заканчивается; **как** работают contracts, owners, transitions, failures и verification; **зачем** boundary существует — какой failure/ambiguity он предотвращает и какой residual risk остаётся. ADR выражает это через Context/Decision/Consequences, assurance file — через claim/falsification/evidence, implementation file — через inputs/deliverables/exit gates, NAV file — через descriptions и authority links. Отсутствие одного ответа даёт `PARTIAL_DOCUMENT` и не подтверждает полноту спецификации; допуск V0 и реализация проверяются отдельно.
 
 Точная роль документа и canonical owner определяются [Document Authority Model](core/document-authority-model.md); точный state owner — [Canonical State Ownership](core/canonical-state-ownership.md). Имена state owners являются identifiers и не заменяются локальными aliases.
 
@@ -173,3 +173,10 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 - [Contract Phase Map](implementation/contract-phase-map.md)
 
 Все technology-neutral object schemas индексируются отдельно в [specs](../specs/README.md). Исследовательские материалы не являются каноном и находятся в [research](../research/README.md).
+
+
+### Historical source anchors / Исторические привязки
+
+The 2.8 documentation status correction changes one passport row (physical line 9) in 19 files referred to by 29 historical obligations. The frozen [obligation register](../research/unified-core-obligations-009.json) retains its original source Git blob, exact line and text. The [validator](../scripts/validate-investigation.py) verifies the current corrected row at line 9, reverses only that one exact byte sequence for the explicitly listed path/obligation/line tuples, hashes the reconstructed historical blob and checks the anchor text in both versions. All other 69 anchors still require a raw-byte Git blob match. No historical text or source ID is silently rewritten.
+
+Редакция 2.8 уточняет статус спецификации, а не изменяет содержание обязательств. В 19 привязанных документах заменена только строка паспорта №9; 29 исторических привязок проверяются по точному восстановленному старому Git blob и неизменным строкам в обеих редакциях. Остальные 69 проверяются непосредственно по исходному blob. Необозначенный путь, другая строка, возврат прежнего статуса, сдвиг строки или дополнительная правка отклоняются.

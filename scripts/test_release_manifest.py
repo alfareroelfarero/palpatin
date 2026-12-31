@@ -84,6 +84,14 @@ def check_workflow_static():
     assert len(uses)==3 and all(re.fullmatch(r"actions/(checkout|setup-python|setup-node)@[0-9a-f]{40}",v) for v in uses)
     assert not any(term in raw for term in ("pull_request_target:", "secrets.", "write-all", "contents: write"))
     assert 'scripts/validate_all.py --log "$RUNNER_TEMP/palpatine-check.json"' in raw
+    assert "python-version: '3.12.16'" in raw
+    assert "--require-hashes --only-binary=:all: -r scripts/validator-requirements.lock.txt" in raw
+    assert 'cd "$RUNNER_TEMP/palpatine-presentation"\n          npm ci --ignore-scripts --no-audit --no-fund' in raw
+    assert 'node "$RUNNER_TEMP/palpatine-presentation/validate.mjs" "$GITHUB_WORKSPACE"' in raw
+    assert raw.count("npm ci")==1
+    lock=(Path(__file__).resolve().parents[1]/"scripts/validator-requirements.lock.txt").read_text(encoding="utf-8")
+    rows=[line for line in lock.splitlines() if line and not line.startswith("#")]
+    assert len(rows)==6 and all(re.fullmatch(r"[a-z0-9-]+==[0-9.]+(?: --hash=sha256:[0-9a-f]{64})+",line) for line in rows)
 
 check("actual_workflow_static_read_only_policy",check_workflow_static)
 

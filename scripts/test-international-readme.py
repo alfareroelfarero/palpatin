@@ -14,7 +14,7 @@ def check_walkthrough():
  import subprocess
  def run(*args):
   return subprocess.check_output([sys.executable,*args],cwd=ROOT,text=True)
- simulator='docs/agent-lifecycle/scenario_simulator/simulate.py'
+ simulator='docs/agent-lifecycle/scenario_simulator/simulate_v2.py'
  cases=r.load(ROOT,'docs/agent-lifecycle/scenario_tests/acceptance_result.json')['results']
  published=[out[path].decode() for path in ('README.md','README.ru.md')]
  for lang,page in zip(('en','ru'),published):
@@ -23,16 +23,41 @@ def check_walkthrough():
   lines=run('scripts/quickstart.py','--lang',lang).splitlines()
   assert '\n'.join(lines[2:4]) in page
   prefix=f'docs/editorial/guide/{lang}/'
-  assert page.index(prefix+'outcome') < page.index("python3 scripts/quickstart.py") < page.index(prefix+'public-flow') < page.index(prefix+'interfaces') < page.index(prefix+'decision-map')
+  chapters=[page.index(f'id="chapter-{n:02d}"') for n in range(1,7)]
+  assert chapters==sorted(chapters)
+  assert len(re.findall(r'^## \d\d / ',page,re.M))==6
+  assert len(re.findall(r'^# ',page,re.M))==1
+  assert all(page[:chapters[0]].count(f'](#chapter-{n:02d})')>=1 for n in range(1,7))
+  assert '](#b19)' in page[:chapters[0]]
+  assert chapters[0]<page.index(prefix+'public-flow')<page.index(prefix+'interfaces')<chapters[1]
+  assert chapters[1]<page.index('methodology/ewtar2/demo_packet.json')<chapters[2]
+  assert chapters[2]<page.index(prefix+'decision-map')<page.index(prefix+'reference-design')<chapters[3]
+  assert chapters[3]<page.index(prefix+'outcome')<page.index("python3 scripts/quickstart.py")<chapters[4]
+  assert chapters[4]<page.index(prefix+'cycle')<page.index(prefix+'atlas-results')<chapters[5]
+  assert re.findall(r'<a id="b(\d\d)"></a>',page)==[f'{i:02}' for i in (1,2,15,16,17,3,14,5,8,9,13,10,11,7,12,19,4,6,18,20)]
+  assert len(re.findall(r'^[|] (?:Description|Описание) [|] 18 [|] 6 [|] 12 [|]$',page,re.M))==1
   visible=re.sub(r'<details(?:\s[^>]*)?>.*?</details>', '', page, flags=re.S)
   assert len(re.findall(r'component_catalog\.md#v\d\d--',visible))==28
-  assert len(set(re.findall(r'runs/([a-z]+)\.stdout\.json',visible)))==17
+  # All 17 precise, source-linked results remain present; chart visible and
+  # exact wide table in a labelled native disclosure.
+  assert len(set(re.findall(r'runs/([a-z]+)\.stdout\.json',page)))==17
+  assert prefix+'atlas-results' in visible
+  assert ('Exact results · all 17 rows' if lang=='en' else 'Точные результаты · все 17 строк') in page
+  assert all(f'(#chapter-{i:02})' in page for i in range(1,7))
   from readme_chapters import PROJECTS
-  assert all(f'(https://github.com/{project[1]})' in visible for project in PROJECTS)
+  assert all(f'(https://github.com/{project[1]})' in page for project in PROJECTS)
+  assert all(f'(https://github.com/{project[1]})' not in visible for project in PROJECTS)
   assert len(PROJECTS)==8
   assert all(f'T{i:02}' in visible for i in range(1,19))
-  assert len(re.findall(r'<picture>',page))==10
-  assert len(re.findall(r'^```mermaid$',page,re.M))>=5
+  assert len(re.findall(r'<picture>',page))==11
+  assert page.index(prefix+'results-map') < page.index(prefix+'outcome')
+  assert page.index('docs/READING_GUIDE.md') < page.index(prefix+'results-map')
+  assert len(re.findall(r'^\s+accTitle:',page,re.M))==12
+  assert len(re.findall(r'^\s+accDescr:',page,re.M))==12
+  assert '\\operatorname' not in page and '\\mathrm{lfp}' in page
+  assert 'v2_guards.json' in page
+  assert 'survey_world_count' in page and 'replan_inherits_bounds=false' in page
+  assert len(re.findall(r'^```mermaid$',page,re.M))==12
   assert len(re.findall(r'^```math$',page,re.M))==5
   assert page.count('> [!IMPORTANT]')==1
   assert ('# PALPATINE — Architecture Atlas' if lang=='en' else '# PALPATINE — архитектурный атлас') in page
@@ -58,6 +83,7 @@ def check_walkthrough():
   assert all(f'python3 -X utf8 {simulator} --fault {fault}' in page for page in published)
   case=next(x for x in cases if x['fault']=={fault:True})
   result=json.loads(run(simulator,'--fault',fault))
+  assert result['simulator_edition']==2
   assert result['state']==case['terminal']
   assert len(result['local_knowledge'])==case['knowledge_count']
   for key in ('mock_tool_attempts','mock_effect_count','reconcile_probes'):

@@ -1,0 +1,15 @@
+{
+  "simulator_edition": 2,
+  "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+  "historical_base": "../agent_states.json",
+  "additional_transitions": [
+    {"id": "NEG_RECEIPT_MISMATCH", "from_state": "MOCK_INTENT_COMMITTED", "to_state": "UNKNOWN_RECEIPT"},
+    {"id": "NEG_RECEIPT_MISMATCH", "from_state": "RECONCILING", "to_state": "UNKNOWN_RECEIPT"}
+  ],
+  "receipt_acceptance": "Exact locally generated receipt identity, closed fields, scope, snapshot/payload digests, versions, quantities, classification and forecast values checked before T16 or reconciled confirmation. Mismatch remains unknown; no T17/T18 or knowledge admission.",
+  "duplicate_acceptance": "Stable scoped key binds exact request and policy epoch, including snapshot and payload. Changed fingerprint conflicts; current authorization and approval are still required for prior receipt release.",
+  "reconcile_acceptance": "Read-only lookup requires matching snapshot, payload and policy epoch, current local authorization and available receipt; no redispatch.",
+  "input_acceptance": "Missing required JSON fixture fields terminate with INSUFFICIENT_DATA; changed types/values/extra fields conflict with the pinned fixture.",
+  "calculator": "Exploratory nonnegative integral stock, demand, receipt quantity and hour, horizon 0–96; same-hour arrivals sum. This calculator is not the fixed fixture workflow's authority mechanism.",
+  "limitations": "In-process synthetic ledger; no production service, authentic identity, independent external verification, cryptographic trust, concurrency, restart durability or real external action."
+}

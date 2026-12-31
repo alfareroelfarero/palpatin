@@ -8,16 +8,20 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 sys.dont_write_bytecode=True
 sys.path.insert(0,str(ROOT/"methodology/ewtar2"))
+sys.path.insert(0,str(HERE))
 from core import Context, World, Query, Event, RootWithdrawal, Kernel
 from root_sensitivity import root_sensitivity
 import temporal
 import planner
 from grounded import Scope, Ground, Literal, Rule, derive
+from provenance_guard import verify as verify_provenance
 
 def read(p): return json.loads(p.read_text(encoding="utf-8"))
 def count(seq):return dict(sorted(collections.Counter(seq).items()))
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def audit(root,packet):
+    # This entry point replays the exact historical overlay, not arbitrary packets.
+    verify_provenance(root, supplied_packet=packet)
     s=read(root/"evidence/source-index.json")["sources"]
     o=read(root/"evidence/observations.json")["observations"]
     c=read(root/"reconstruction/CLAIMS.json")["claims"]
@@ -114,8 +118,7 @@ def main():
     packet=read(HERE/"packet.json")
     r=audit(ROOT,packet)
     v=json.dumps(r,ensure_ascii=False,indent=2,sort_keys=True)+"\n"
-    if args.check:
-        if (HERE/"results.json").read_text()!=v:raise SystemExit("replay drift")
-    else:(HERE/"results.json").write_text(v)
-    print(json.dumps({"status":"PASS","sources":r["source_inventory"]["total"],"cases":len(r["case_replay"]),"documentary_observations":len(r["public_document_replay"]),"claim_promotions":0,"acquisition":r["acquisition_replay"]},ensure_ascii=False))
+    # Never overwrite the frozen historical results; both invocations check them.
+    if (HERE/"results.json").read_text(encoding="utf-8")!=v:raise SystemExit("replay drift")
+    print(json.dumps({"status":"PASS","sources":r["source_inventory"]["total"],"cases":len(r["case_replay"]),"documentary_observations":len(r["public_document_replay"]),"claim_promotions":0,"provenance_binding":verify_provenance(ROOT, supplied_packet=packet),"acquisition":r["acquisition_replay"]},ensure_ascii=False))
 if __name__=="__main__":main()

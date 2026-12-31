@@ -26,6 +26,13 @@ p{max-width:68ch;color:var(--muted);font-size:1.1rem;margin-bottom:1.6rem}
 #map{position:relative}
 #diagram{width:100%;display:block}
 #stops button{position:absolute;width:16%;height:26%;font-size:0;color:transparent;border:2px solid transparent;background:transparent}
+#stops button:nth-child(1),#stops button:nth-child(10){left:4.5%}
+#stops button:nth-child(2),#stops button:nth-child(9){left:23.25%}
+#stops button:nth-child(3),#stops button:nth-child(8){left:42%}
+#stops button:nth-child(4),#stops button:nth-child(7){left:60.75%}
+#stops button:nth-child(5),#stops button:nth-child(6){left:79.5%}
+#stops button:nth-child(-n+5){top:22%}
+#stops button:nth-child(n+6){top:55%}
 #stops button:hover,#stops button[aria-pressed=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,transparent)}
 .explain{display:grid;grid-template-columns:1fr 3fr auto;align-items:center;gap:1.5rem;border-left:3px solid var(--accent);padding:1.2rem 2rem;background:var(--panel);margin:1.5rem 0}
 .explain p,.explain h3{margin:0}

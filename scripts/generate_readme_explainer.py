@@ -5,7 +5,7 @@ from pathlib import Path
 import argparse, html, json, xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'docs/editorial/figures'
-def load(p): return json.loads((ROOT/p).read_text())
+def load(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
 fixture=load('docs/reader-paths/scenario_fixtures.json')
 trace=load('docs/reader-paths/scenario_trace.json')
 assert len(trace['steps'])==18

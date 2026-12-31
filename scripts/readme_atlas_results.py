@@ -93,17 +93,21 @@ def render(lang: int, dark: bool, rows: dict, wide: bool = False):
     txt(24, 122, t("Selected count / its own denominator", "Счётчик / собственный знаменатель"), 23, "muted")
     txt(24, 151, t("Not a ranking or a production rate.", "Не рейтинг и не частота реальных сбоев."), 23, "muted")
 
+    rect(24, 166, 14, 14, p["blue"], 2)
+    txt(46, 179, t("Strategy comparisons", "Сравнение стратегий"), 22, "fg")
+    rect(24, 195, 14, 14, p["amber"], 2)
+    txt(46, 208, t("Other finite witnesses", "Прочие конечные свидетельства"), 22, "fg")
     # The bars fill separate local frames. A visible amber/blue minimum is not
     # imposed: small fractions retain their precise mathematical proportions.
     # The exact rational numbers, not colors or widths, are the primary data.
-    y = 172
+    y = 230
     left_end = None
     seen = []
     for n, (en, ru, names) in enumerate(MODEL_GROUPS, 1):
         if wide and n == 3:
             left_end=y
             add('<g transform="translate(520 0)">')
-            y=172
+            y=230
         group_title = t(en, ru)
         rect(16, y, 488, 43, p["panel"], 7)
         txt(30, y+28, f"{n:02d}", 21, "blue", 700, mono=True)
@@ -133,7 +137,7 @@ def render(lang: int, dark: bool, rows: dict, wide: bool = False):
     if wide:
         add("</g>")
         y=max(y,left_end)
-        line(520,172,520,y-8)
+        line(520,230,520,y-8)
     if len(seen) != 17 or len(set(seen)) != 17 or set(seen) != set(rows):
         raise ValueError("group coverage drift")
     y += 9

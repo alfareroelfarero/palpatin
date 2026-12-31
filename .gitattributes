@@ -1,0 +1,2 @@
+# Preserve exact tracked bytes on every checkout; research archives include LF and CRLF.
+* -text

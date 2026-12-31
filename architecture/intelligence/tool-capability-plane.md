@@ -6,7 +6,7 @@
 | Поле | Нормативное значение |
 |---|---|
 | Роль | `N2` |
-| Статус | ARCHITECTURE IMPLEMENTATION-READY — implementation not yet complete |
+| Статус | SPECIFICATION BASELINE — V0 proposed, review required; runtime not implemented |
 | Что | Определяет scope, границы ответственности и обязательные semantics темы «Tool и Capability Plane» в пределах реестра semantic owners. |
 | Semantic authority | этот документ в scope, зарегистрированном Document Authority Model. |
 | Canonical state | Документ не является state store; точный owner, write API, transaction boundary и event указаны в `architecture/core/canonical-state-ownership.md`. |

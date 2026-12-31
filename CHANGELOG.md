@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.8 — 2026-12-31 — Integrity and readability
+
+- Address the 2.7 multidisciplinary audit: verify synthetic receipt contents before admission, bind duplicate handling to exact scope, separate EWTAR policy execution from replanning, strengthen replay packet binding, and retain the frozen experiments.
+- Improve portability, validation contracts, and dependency provenance; harden the older offline atlas; clarify the public-document boundary, status, rights and evidence links.
+- Improve the bilingual architecture atlas, mobile presentation, native diagrams, mathematical notation and reader paths while retaining the approved cover, recorded model values and historical claims. No license, scientific superiority, external peer review or vendor runtime qualification is assigned.
+
 ## 2.7 — 2026-12-31 — Architecture Atlas
 
 - Present the public research, independent proposed design, and bounded executable artifacts separately; add native Mermaid flow and lifecycle diagrams, a seventeen-result visualization, EWTAR mathematical notation and evidence tracing, technology/implementation status, CI badge and bilingual navigation.

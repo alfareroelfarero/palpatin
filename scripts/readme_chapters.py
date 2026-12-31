@@ -10,12 +10,13 @@ from generate_readme_architecture import labels, nodes, titles
 from validate_links import slug
 
 ROOT = Path(__file__).resolve().parents[1]
-SIM = 'docs/agent-lifecycle/scenario_simulator/simulate.py'
+SIM = 'docs/agent-lifecycle/scenario_simulator/simulate_v2.py'
+HISTORICAL_SIM = 'docs/agent-lifecycle/scenario_simulator/simulate.py'
 CASES = 'docs/agent-lifecycle/scenario_tests/acceptance_result.json'
 CAT = 'reconstruction/system/component_catalog.md'
 LAB = """from runpy import run_path
 
-demo = run_path("docs/agent-lifecycle/scenario_simulator/simulate.py")
+demo = run_path("docs/agent-lifecycle/scenario_simulator/simulate_v2.py")
 data = demo["fixture"]()
 for hour in (48, 72, 73, 84):
     plan = {"receipts": [{"hour": hour, "quantity": 480},
@@ -84,7 +85,7 @@ def chapters(ru):
     def fmt(n):
         return f'{n:,}'.replace(',', ' ' if ru else ',')
 
-    cases = {c['case']:c for c in json.loads((ROOT/CASES).read_text())['results']}
+    cases = {c['case']:c for c in json.loads((ROOT/CASES).read_text(encoding='utf-8'))['results']}
     runs = []
     for key in ('R01','R06','R06-expired','R08','R11','R13','R14','R18'):
         c = cases[key]
@@ -93,14 +94,16 @@ def chapters(ru):
                      str(c['reconcile_probes']), '`'+c['terminal']+'`',str(c['knowledge_count'])])
     cases_table = block(
         heading('What the tool did and what the caller knows','Что сделал инструмент и что об этом знает агент'),
+        t('The R01–R18 figures below are selected cases from the **frozen historical acceptance baseline (31/31)**. It is not a test result for v2. The current isolated simulator preserves the scenario and adds explicit receipt-binding regressions.',
+          'R01–R18 ниже — выбранные сценарии из **зафиксированной исторической приёмки (31/31)**. Это не результат испытаний v2. В действующем локальном симуляторе сохранён сценарий и добавлены регрессионные проверки привязки подтверждения.'),
         t('Read **R11** across the row. A simulated change happened once. The caller stopped before checking the receipt, so it has no basis for recording success. **R13** has the same number of effects. One lookup recovers the receipt and changes what the caller knows.',
           'Прочитайте строку **R11** слева направо. Инструмент один раз изменил условный заказ. Агент остановился до проверки подтверждения, поэтому у него нет оснований записать успех. В **R13** количество изменений такое же. Одна проверка статуса возвращает подтверждение, и агент узнаёт результат.'),
         table(t(['Case','Calls','Effects','Lookups','Final state','Memory entries'],
                 ['Сценарий','Вызовы','Изменения','Сверки','Итог','Записи в памяти']),runs),
         t('**R08** sends the same request twice. The local ledger recognizes its key and payload, so there is one effect. **R18** loses access after a receipt arrives. A matching simulated receipt alone cannot authorize a new memory entry. All counters refer to one isolated run.',
           '**R08** дважды отправляет одинаковый запрос. Локальный журнал узнаёт ключ и содержимое команды, поэтому изменение одно. В **R18** после получения подтверждения доступ отозван. Само подтверждение не даёт права сохранить вывод. Все счётчики относятся к одному изолированному запуску.'),
-        t(f'[Inspect all {len(cases)} recorded cases]({CASES}) · [Read the local ledger]({SIM})',
-          f'[Сценарии и результаты ({len(cases)})]({CASES}) · [Посмотреть код журнала]({SIM})'))
+        t(f'[Inspect all {len(cases)} historical cases]({CASES}) · [Frozen simulator]({HISTORICAL_SIM}) · [Active v2 simulator]({SIM})',
+          f'[Исторические сценарии ({len(cases)})]({CASES}) · [Зафиксированный симулятор]({HISTORICAL_SIM}) · [Действующий симулятор v2]({SIM})'))
     lab = block(
         '### '+t('Try changing the first delivery date','Что изменит один час задержки?'),
         t('The warehouse can cover **720 ÷ 10 = 72 hours**. Over 96 hours the workshop needs 960 sheets. A first batch of at least 240 sheets by hour 72 covers the gap under constant demand. The proposed batch of 480 leaves a margin of 240. The simulator compares two fixed plans. It does not optimize batch size.',
@@ -113,7 +116,7 @@ def chapters(ru):
         t('The one-hour slip from 72 to 73 costs ten sheets of unserved demand. Looking only at the final stock hides the interruption. This experiment calls the inventory calculator directly. It never dispatches a change.',
           'Опоздание с 72-го на 73-й час оставляет без покрытия десять листов спроса. Если смотреть только на конечный запас, простой легко пропустить. Здесь вызывается только функция расчёта остатков. Команда на изменение заказа не отправляется.'))
 
-    anchors = {s[:3]:slug(s) for s in re.findall(r'^## (V\d\d .+)$',(ROOT/CAT).read_text(),re.M)}
+    anchors = {s[:3]:slug(s) for s in re.findall(r'^## (V\d\d .+)$',(ROOT/CAT).read_text(encoding='utf-8'),re.M)}
     if set(anchors)!=set(labels):
         raise ValueError('component headings changed')
     groups = []
@@ -124,11 +127,11 @@ def chapters(ru):
         '### '+t('28 capabilities in six groups','28 функций в шести группах'),
         t('Start with a question. Each link opens a component card with inputs, outputs, a possible failure and evidence that could change the interpretation. A card names a logical capability. Several may share an implementation.',
           'Выберите вопрос. Каждая ссылка ведёт к карточке с входными данными, результатом, возможным сбоем и условиями пересмотра вывода. Карточка обозначает логическую функцию. Несколько функций могут иметь общую реализацию.'),
-        table(t(['Group','Question','Open a component card'],['Группа','Вопрос','Открыть карточку функции']),groups))
+        '\n\n'.join(f'**{name}** — {question}\n\n{refs}' for name,question,refs in groups))
     related = block(
         heading('How eight related projects approach the problem','Как устроены восемь смежных проектов'),
-        t('Suppose the delivery date changes. Different projects help with different parts of that decision. The first link in each row opens the project’s own README. The last opens the corresponding question in PALPATINE. These are architectural comparisons drawn from documentation. We did not benchmark the products or connect them to the simulator.',
-          'Представьте, что срок поставки изменился. Разным частям этой задачи соответствуют разные проекты. Слева — README каждого проекта, справа — конкретный вопрос в PALPATINE. Сравнение основано на документации. Мы не измеряли производительность продуктов и не подключали их к симулятору.'),
+        t('Suppose the delivery date changes. Different projects help with different parts of that decision. The first link in each row opens the project’s current GitHub homepage. The last opens the corresponding question in PALPATINE. [Pinned README snapshots from the 31 December 2026 reread](docs/editorial/repository_comparison.md) provide the comparison record. These are architectural comparisons drawn from documentation. We did not benchmark the products or connect them to the simulator.',
+          'Представьте, что срок поставки изменился. Разным частям этой задачи соответствуют разные проекты. Слева — текущая главная страница проекта на GitHub, справа — конкретный вопрос в PALPATINE. [Зафиксированные версии README при повторной сверке 31 декабря 2026 года](docs/editorial/repository_comparison.md) сохраняют основания сравнения. Сравнение основано на документации. Мы не измеряли производительность продуктов и не подключали их к симулятору.'),
         table(t(['Repository','Relevant mechanism','Question in PALPATINE'],['Репозиторий','Какой механизм разбираем','Вопрос в PALPATINE']),
               [[f'[{name}](https://github.com/{repo})', t(en,rus),f'[{t(q,r)}]({path})'] for name,repo,en,rus,q,r,path in PROJECTS]),
         t('**A checkpoint and a receipt answer different questions.** A workflow may resume at the correct step while an external effect is still unknown. The next check is whether the original operation has a matching receipt. The local example lets you inspect both sides of that boundary.',

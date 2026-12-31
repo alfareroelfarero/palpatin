@@ -6,6 +6,8 @@
 
 The section identifies the kind of relationship. The last two columns track review of individual observations. A reviewed document may only supply background, even for the unknown I22. Click an observation for its scope and source. Arrows denote logical direction. A01–A04 are illustrative participants.
 
+**Peering scope (I24–I26):** I24 is mapped source data V20 → A04 in one direction, under support conditions. I25 is configured outgoing action-data synchronization V20 → A04; I26 is incoming action data A04 → V20 only where bidirectional action peering is configured. Eventual consistency and acknowledgment retries apply to the described action-data contract; neither establishes global transaction semantics or a private conflict-resolution algorithm. See [O-005](../EVIDENCE_MAP.md#o-005).
+
 | Classification | Total | At least one reviewed | All pending |
 |---|---:|---:|---:|
 | [Description](#description) | 18 | 6 | 12 |

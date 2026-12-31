@@ -2,9 +2,9 @@
 
 ## Reporting / Как сообщить о проблеме
 
-For exposed private data or a flaw in a repository tool, contact the owner privately through a verified channel. An official private reporting address has not been designated. If no private channel is available, request a contact without including sensitive details. Never paste credentials, personal data or exploit details into a public issue.
+For suspected sensitive-data exposure or a defect in these research tools, use an existing, verified private channel to the repository owner. No official private-reporting address is designated in this edition, and private vulnerability reporting on GitHub has not been verified. If you have no verified private route, request one from the owner **without describing the issue**. Do not include issue details, credentials, personal data or exploit material in public discussion.
 
-Если обнаружены персональные данные или ошибка в утилите, свяжитесь с владельцем по проверенному личному каналу. Специальный адрес для таких сообщений пока не указан. Если личной связи нет, запросите способ связи без раскрытия подробностей. Не публикуйте ключи, персональные данные или детали эксплуатации.
+Если обнаружена возможная утечка чувствительных данных или ошибка исследовательской утилиты, воспользуйтесь существующим проверенным личным каналом связи с владельцем. В этой редакции специальный адрес не назначен, а возможность приватного сообщения об уязвимости на GitHub не подтверждена. Если проверенного личного канала нет, запросите его у владельца **без описания проблемы**. Не публикуйте детали проблемы, ключи, персональные данные или материалы, позволяющие эксплуатацию.
 
 For an ordinary research correction, see [Contributing](CONTRIBUTING.md). This repository contains research files and local simulations. Do not probe third-party systems.
 
@@ -25,7 +25,7 @@ PALPATINE находится на стадии **implementation-ready architectu
 
 ## Сообщение об уязвимости
 
-Не публикуйте эксплуатационные детали, credentials или чувствительные данные в публичном issue. До появления формального private reporting channel сообщите владельцу репозитория через приватный канал GitHub и укажите затронутый contract/component, attack preconditions, impact, воспроизводимость и безопасный минимальный artifact. Отсутствие подтверждённого private channel является release blocker для любого deployable artifact.
+Не публикуйте эксплуатационные детали, credentials или чувствительные данные в публичном issue. Следуйте порядку [выше](#reporting--как-сообщить-о-проблеме): только в существующем проверенном личном канале опишите затронутый contract/component, предпосылки, последствия, воспроизводимость и безопасный минимальный артефакт. Наличие приватного канала GitHub не предполагается. Отсутствие подтверждённого private channel является release blocker для любого deployable artifact.
 
 ## Обязательные security properties
 

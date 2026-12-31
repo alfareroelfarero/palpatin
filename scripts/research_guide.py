@@ -33,7 +33,7 @@ def checked(row):
 
 
 def audit():
-    records = json.loads((ROOT/'evidence/observations.json').read_text())['observations']
+    records = json.loads((ROOT/'evidence/observations.json').read_text(encoding='utf-8'))['observations']
     obs = {o['id']: o for o in records}
     if set(actors) != set(EXTERNAL) or set(edges) != {f'I{i:02}' for i in range(1,37)}:
         raise ValueError('Review actor names and coverage')
@@ -102,6 +102,8 @@ def guide(ru):
           '**Может ли ассистент вызвать инструмент?** В O-003 упомянуты настроенные инструменты. Это основание для описания I10. Каким путём результат запроса к объектам попадает в контекст ассистента (I08), остаётся гипотезой. У обеих строк одни и те же ссылки.'), '',
         t('The section identifies the kind of relationship. The last two columns track review of individual observations. A reviewed document may only supply background, even for the unknown I22. Click an observation for its scope and source. Arrows denote logical direction. A01–A04 are illustrative participants.',
           'Заголовок раздела указывает статус связи. Два последних столбца показывают, какие наблюдения сверили с документами. Даже для неизвестной связи I22 есть проверенный контекст. Это ещё не подтверждает саму связь. Откройте номер наблюдения, чтобы увидеть источник и ограничения. Направление связи логическое. A01–A04 — условные участники.'), '',
+        t('**Peering scope (I24–I26):** I24 is mapped source data V20 → A04 in one direction, under support conditions. I25 is configured outgoing action-data synchronization V20 → A04; I26 is incoming action data A04 → V20 only where bidirectional action peering is configured. Eventual consistency and acknowledgment retries apply to the described action-data contract; neither establishes global transaction semantics or a private conflict-resolution algorithm. See [O-005](../EVIDENCE_MAP.md#o-005).',
+          '**Область обмена (I24–I26):** I24 — отображённые исходные данные V20 → A04 в одном направлении при соблюдении условий поддержки. I25 — исходящая настроенная синхронизация данных действий V20 → A04; I26 — входящие данные действий A04 → V20 только при настроенном двунаправленном обмене данными действий. Итоговая согласованность и повторы до подтверждения относятся к описанному контракту данных действий; они не устанавливают общие транзакционные гарантии или закрытый алгоритм разрешения конфликтов. См. [O-005](../EVIDENCE_MAP.md#o-005).'), '',
         t('| Classification | Total | At least one reviewed | All pending |','| Статус связи | Всего | Сверено хотя бы одно наблюдение | Все ожидают проверки |'),
         '|---|---:|---:|---:|']
     groups = []
@@ -129,7 +131,7 @@ def main():
     files = {}
     for ru in (False,True):
         language = '.ru' if ru else ''
-        page = (ROOT/('README'+language+'.md')).read_text()
+        page = (ROOT/('README'+language+'.md')).read_text(encoding='utf-8')
         projection = guide(ru)
         for line in projection.decode().splitlines():
             if line.startswith('| ['):

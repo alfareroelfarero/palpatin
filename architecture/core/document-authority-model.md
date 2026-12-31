@@ -6,7 +6,7 @@
 | Поле | Нормативное значение |
 |---|---|
 | Роль | `N1` |
-| Статус | ARCHITECTURE IMPLEMENTATION-READY — implementation not yet complete |
+| Статус | SPECIFICATION BASELINE — V0 proposed, review required; runtime not implemented |
 | Что | Определяет scope, границы ответственности и обязательные semantics темы «Модель нормативной силы документов PALPATINE» в пределах реестра semantic owners. |
 | Semantic authority | этот документ в scope, зарегистрированном Document Authority Model. |
 | Canonical state | Документ не является state store; точный owner, write API, transaction boundary и event указаны в `architecture/core/canonical-state-ownership.md`. |
@@ -195,7 +195,7 @@ Domain Observation создаётся Observation Ledger через extraction/p
 2. **Как:** contracts, APIs/events, state/failure semantics, security/recovery mechanism и verification.
 3. **Зачем:** failure class или ambiguity, которую документ устраняет, и residual risk, который остаётся implementation evidence.
 
-ADR удовлетворяет этому правилу через Context/Decision/Consequences; NAV-файл — через назначение индекса, descriptions и authority links; E1/H1 — через baseline/method/findings/status. Документ без одного из трёх ответов считается `PARTIAL_DOCUMENT` и не может поддерживать статус IMPLEMENTATION-READY.
+ADR удовлетворяет этому правилу через Context/Decision/Consequences; NAV-файл — через назначение индекса, descriptions и authority links; E1/H1 — через baseline/method/findings/status. Документ без одного из трёх ответов считается `PARTIAL_DOCUMENT` и не может подтверждать полноту спецификации; реализация и V0 admission проверяются отдельно.
 
 Файл не становится semantic owner по близости к коду, длине или дате. Полный перечень документов поддерживается навигационными индексами [architecture](../README.md) и [specs](../../specs/README.md), а не статическим count-based реестром.
 

@@ -14,7 +14,7 @@ A planner proposes an action. A separate check authorizes a particular request. 
 | Поле | Нормативное значение |
 |---|---|
 | Роль | `N0` |
-| Статус | ARCHITECTURE IMPLEMENTATION-READY — implementation not yet complete |
+| Статус | SPECIFICATION BASELINE — V0 proposed, review required; runtime not implemented |
 | Что | Определяет scope, границы ответственности и обязательные semantics темы «Архитектура PALPATINE» в пределах реестра semantic owners. |
 | Semantic authority | этот документ в scope, зарегистрированном Document Authority Model. |
 | Canonical state | Документ не является state store; точный owner, write API, transaction boundary и event указаны в `architecture/core/canonical-state-ownership.md`. |
@@ -25,7 +25,7 @@ A planner proposes an action. A separate check authorizes a particular request. 
 | Зачем | Предотвращает неоднозначность ownership, state, contracts, transitions и failure behavior при реализации. |
 | Остаточный риск | Выбор технологии, корректность кода, performance, security qualification, benchmarks и production evidence остаются PENDING. |
 
-Базовая ревизия архитектуры: 2026-08-26. Снимок Palpatine: 2026-12-15. Статус: **architecture preview / experimental V0 proposed; runtime not implemented**. Исторический design baseline и исследовательские предложения не являются независимой сертификацией.
+Базовая ревизия архитектуры: 2026-08-26. Снимок Palpatine: 2026-12-15. Статус: **specification baseline / experimental V0 proposed, review required; runtime not implemented**. Исторический паспорт называл полноту проектных документов IMPLEMENTATION-READY, но это не было допуском к реализации. Исторический design baseline и исследовательские предложения не являются независимой сертификацией.
 
 Реализация, воспроизводимые benchmark results, коммерческий продукт и production validation отсутствуют и не заявляются. Этот документ определяет обязательную логическую архитектуру; выбор конкретных языков, баз данных, очередей, облаков и моделей является решением реализации при сохранении контрактов.
 
