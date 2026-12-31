@@ -15,26 +15,41 @@
 
 **PALPATINE** studies documented public capabilities of Palantir Foundry, AIP and Apollo. It separates evidence, an independent reference design, and local executable models.
 
-**[Run the example](#b19) · [Public evidence](#chapter-01) · [Русский](README.ru.md)**
+**[Run the example](#b19) · [Explore 8 sections](#repository-navigation) · [Русский](README.ru.md)**
 
-[Choose your reader path (seven routes)](docs/READING_GUIDE.md) · [Offline interactive exhibition](docs/exhibition/README.md)
+[Public evidence](#chapter-01) · [Reader guide (7 routes)](docs/READING_GUIDE.md) · [Offline exhibition](docs/exhibition/README.md)
 
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/results-map-compact-dark.svg">
   <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/en/results-map-compact.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/results-map-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/en/results-map.svg">
-  <img src="docs/editorial/guide/en/results-map.svg" width="100%" alt="Three separate results: 28 public capabilities and 36 logical relationships; 67 proposed contracts; 17 finite models and a new local simulator. No dependency or deployment arrows.">
+  <img src="docs/editorial/guide/en/results-map.svg" width="100%" alt="Three separate results: 28 public capabilities and 36 logical relationships; 67 proposed contracts; 17 finite models and a new local simulator. Editorial composition; not a dependency or deployment diagram.">
 </picture>
 
 SVG: [light](docs/editorial/guide/en/results-map.svg) · [dark](docs/editorial/guide/en/results-map-dark.svg).
 
-**[Public map and catalogue](#b03) · [67 proposed logical contracts](specs/README.md) · [17 finite experiments](#b18)**
+[Public map](#b03) · [Proposed contracts](specs/README.md) · [Finite experiments](#b18)
 
-![Edition 2.8; Python 3.12.16; Node.js 24.24.0](docs/editorial/guide/atlas-badges.svg) · [![Main branch CI](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml) · Public main status; not a candidate test.
+![Edition 2.9; Python 3.12.16; Node.js 24.24.0](docs/editorial/guide/atlas-badges.svg) · [![Main branch CI](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml) · Public main status; not a candidate test.
 
 > [!IMPORTANT]
 > This is a public-document investigation and an independent civilian design with executable finite models. It is not Palantir's source code, a deployed platform or proof of its closed architecture. No open-source license is assigned. [Rights and provenance](docs/repo-engineering/release_checklist.md#rights-and-provenance-boundary--права-на-материалы).
+
+<a id="repository-navigation"></a>
+
+**Repository navigation · 8 sections**
+
+- **Find your way through the atlas** — [00 · `docs/`](docs/README.md)  
+  Reader routes, figures and the complete documentation hub.
+- **Study the public evidence** — [01 · `evidence/`](evidence/README.md) · [02 · `reconstruction/`](reconstruction/README.md) · [03 · `methodology/`](methodology/README.md)  
+  Source records, bounded public map, evidence rules.
+- **Inspect the proposed design** — [04 · `architecture/`](architecture/README.md) · [05 · `specs/`](specs/README.md)  
+  Architecture and its normative contracts.
+- **Run and verify** — [06 · `research/`](research/README.md) · [07 · `scripts/`](scripts/README.md)  
+  Finite models, simulator and checks.
+
+[Complete file map](docs/REPOSITORY_MAP.md) · [Choose a reader path](docs/READING_GUIDE.md)
 
 **Reading order**
 

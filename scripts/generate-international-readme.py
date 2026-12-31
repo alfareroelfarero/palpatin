@@ -166,19 +166,19 @@ def render(root,c):
   need(len(first)==6,'opening structure changed')
   add(first[0]+'\n<a id="'+anchor(blocks[0][heading])+'"></a>\n\n# '+tr('PALPATINE — Architecture Atlas','PALPATINE — архитектурный атлас'))
   add(first[2])
-  add(tr('**[Run the example](#b19) · [Public evidence](#chapter-01) · [Русский](README.ru.md)**',
-         '**[Запустить пример](#b19) · [Публичные свидетельства](#chapter-01) · [English](README.md)**'))
-  add(tr('[Choose your reader path (seven routes)](docs/READING_GUIDE.md) · [Offline interactive exhibition](docs/exhibition/README.md)',
-         '[Выбрать маршрут читателя (семь вариантов)](docs/READING_GUIDE.md) · [Интерактивная офлайн-экспозиция](docs/exhibition/README.md)'))
-  add(show('results-map','Three separate results: 28 public capabilities and 36 logical relationships; 67 proposed contracts; 17 finite models and a new local simulator. No dependency or deployment arrows.',
-          'Три отдельных результата: 28 публичных возможностей и 36 логических связей; 67 проектных контрактов; 17 конечных моделей и новый локальный симулятор. Не схема зависимостей или развёртывания.'))
+  add(tr('**[Run the example](#b19) · [Explore 8 sections](#repository-navigation) · [Русский](README.ru.md)**',
+         '**[Запустить пример](#b19) · [Все 8 разделов](#repository-navigation) · [English](README.md)**'))
+  add(tr('[Public evidence](#chapter-01) · [Reader guide (7 routes)](docs/READING_GUIDE.md) · [Offline exhibition](docs/exhibition/README.md)',
+         '[Публичные свидетельства](#chapter-01) · [Путеводитель (7 маршрутов)](docs/READING_GUIDE.md) · [Офлайн-экспозиция](docs/exhibition/README.md)'))
+  add(show('results-map','Three separate results: 28 public capabilities and 36 logical relationships; 67 proposed contracts; 17 finite models and a new local simulator. Editorial composition; not a dependency or deployment diagram.',
+          'Три отдельных результата: 28 публичных возможностей и 36 логических связей; 67 проектных контрактов; 17 конечных моделей и новый локальный симулятор. Редакционная композиция; не схема зависимостей или развёртывания.'))
   example=first[3]
   localized=tr('', '.ru')
   walk=f'docs/atlas-v2/walk{localized}.md'
   gallery=f'docs/atlas-v2/gallery{localized}.md'
   guide=f'docs/atlas-v2/relations{localized}.md'
-  add(tr('**[Public map and catalogue](#b03) · [67 proposed logical contracts](specs/README.md) · [17 finite experiments](#b18)**',
-         '**[Публичная карта и каталог](#b03) · [67 проектных контрактов](specs/README.md) · [17 конечных экспериментов](#b18)**'))
+  add(tr('[Public map](#b03) · [Proposed contracts](specs/README.md) · [Finite experiments](#b18)',
+         '[Публичная карта](#b03) · [Проектные контракты](specs/README.md) · [Конечные эксперименты](#b18)'))
   edition_match=re.search(r'^# .*?Edition (\d+\.\d+(?:\.\d+)?)\b',(root/'RELEASE.md').read_text(encoding='utf-8'),re.M)
   need(edition_match,'release edition missing')
   edition=edition_match.group(1)
@@ -193,6 +193,22 @@ def render(root,c):
 
   add(tr("> [!IMPORTANT]\n> This is a public-document investigation and an independent civilian design with executable finite models. It is not Palantir's source code, a deployed platform or proof of its closed architecture. No open-source license is assigned. [Rights and provenance](docs/repo-engineering/release_checklist.md#rights-and-provenance-boundary--права-на-материалы).",
          "> [!IMPORTANT]\n> Это исследование публичных документов, собственный гражданский проект и исполняемые конечные модели. Это не исходный код Palantir, не развёрнутая платформа и не доказательство её закрытого устройства. Открытая лицензия не назначена. [Права на материалы](docs/repo-engineering/release_checklist.md#rights-and-provenance-boundary--права-на-материалы)."))
+  # The eight actual root directories, grouped by the reader's purpose.
+  # These are directory landing pages, not services or execution dependencies.
+  repo_groups=(
+    (tr('Find your way through the atlas','Найти материалы атласа'),tr('Reader routes, figures and the complete documentation hub.','Маршруты читателя, схемы и полный навигатор документации.'),('docs',)),
+    (tr('Study the public evidence','Изучить публичные свидетельства'),tr('Source records, bounded public map, evidence rules.','Источники, ограниченная публичная карта и правила работы со свидетельствами.'),('evidence','reconstruction','methodology')),
+    (tr('Inspect the proposed design','Разобрать авторский проект'),tr('Architecture and its normative contracts.','Архитектура и её проектные контракты.'),('architecture','specs')),
+    (tr('Run and verify','Запустить и проверить'),tr('Finite models, simulator and checks.','Конечные модели, симулятор и проверки.'),('research','scripts')),
+  )
+  dirs=[d for _,_,group in repo_groups for d in group]
+  labels={d:f'{i:02}' for i,d in enumerate(('docs','evidence','reconstruction','methodology','architecture','specs','research','scripts'))}
+  need(dirs==list(labels) and all((root/d/'README.md').is_file() for d in dirs),'eight ordered directory landing pages')
+  add('<a id="repository-navigation"></a>\n\n'+tr('**Repository navigation · 8 sections**','**Навигатор репозитория · 8 разделов**'))
+  add('\n'.join(f'- **{title}** — '+ ' · '.join(f'[{labels[d]} · `{d}/`]({d}/README.md)' for d in group)+'  \n  '+desc
+                for title,desc,group in repo_groups))
+  add(tr('[Complete file map](docs/REPOSITORY_MAP.md) · [Choose a reader path](docs/READING_GUIDE.md)',
+         '[Полная карта файлов](docs/REPOSITORY_MAP.md) · [Выбрать маршрут читателя](docs/READING_GUIDE.md)'))
   add(tr('**Reading order**','**Порядок чтения**')+'\n\n'+'\n'.join(
     f'{i}. [{name}](#chapter-{i:02d}) — {lead}' for i,(name,lead) in enumerate(chapter_titles,1)))
 
@@ -345,6 +361,11 @@ def render(root,c):
   need(len(re.findall(r'^# ',out,re.M))==1,'one document title')
   need(re.findall(r'^## (\d\d) / ',out,re.M)==[f'{i:02}' for i in range(1,7)],'six ordered chapter headings')
   need(re.findall(r'<a id="chapter-(\d\d)"></a>',out)==[f'{i:02}' for i in range(1,7)],'six stable chapter IDs')
+  start=out.index('<a id="repository-navigation"></a>')
+  end=out.index('<a id="chapter-01"></a>')
+  nav=out[start:end]
+  need(out.count('<a id="repository-navigation"></a>')==1 and all(nav.count(f']({d}/README.md)')==1 for d in dirs),'one direct route per directory')
+
   need(re.findall(r'<a id="b(\d\d)"></a>',out)==[f'{i:02}' for i in (1,2,15,16,17,3,14,5,8,9,13,10,11,7,12,19,4,6,18,20)],'ordered editorial blocks')
 
 

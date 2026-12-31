@@ -1,30 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="242" viewBox="0 0 880 242" role="img" aria-labelledby="title desc"><title id="title">Three separate research results</title><desc id="desc">Publicly documented capabilities and logical relations, independent proposed contracts, and executable finite models with active local simulator. No deployment or proof arrows.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="242" viewBox="0 0 880 242" role="img" aria-labelledby="title desc"><title id="title">A research elevation · three separate outputs</title><desc id="desc">One publication contains three distinct outputs: documented public capabilities and logical relations, independent proposed contracts, and executable finite models with a local simulator. The framing is editorial, not a dependency, proof or deployment diagram.</desc>
 <rect x="0.5" y="0.5" width="879" height="241" rx="12" fill="#0D1117" stroke="#38424F"/>
 <text x="34" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#B1BAC4" font-weight="700" text-anchor="start">PALPATINE / ATLAS</text>
-<text x="846" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#76B9FF" font-weight="700" text-anchor="end">THREE RESULTS</text>
-<path d="M34 40 L846 40" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="34" y="51" width="262" height="174" rx="8" fill="#151B23"/>
-<path d="M46 63 L284 63" stroke="#76B9FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="47" y="85" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#76B9FF" font-weight="700" text-anchor="start">01 / PUBLIC STUDY</text>
-<text x="47" y="130" font-family="Arial, Liberation Sans, sans-serif" font-size="40" fill="#F0F6FC" font-weight="700" text-anchor="start">28</text>
-<text x="47" y="153" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">capabilities</text>
-<path d="M47 165 L283 165" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="47" y="190" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="start">6 groups · 36 logical links</text>
-<text x="47" y="212" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#B1BAC4" font-weight="400" text-anchor="start">Published descriptions</text>
-<rect x="308" y="51" width="262" height="174" rx="8" fill="#151B23"/>
-<path d="M320 63 L558 63" stroke="#FFBB67" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="321" y="85" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#FFBB67" font-weight="700" text-anchor="start">02 / OWN DESIGN</text>
-<text x="321" y="130" font-family="Arial, Liberation Sans, sans-serif" font-size="40" fill="#F0F6FC" font-weight="700" text-anchor="start">67</text>
-<text x="321" y="153" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">proposed contracts</text>
-<path d="M321 165 L557 165" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="321" y="190" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="start">Normative, not deployed</text>
-<text x="321" y="212" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#B1BAC4" font-weight="400" text-anchor="start">Reference specification</text>
-<rect x="582" y="51" width="262" height="174" rx="8" fill="#151B23"/>
-<path d="M594 63 L832 63" stroke="#5BE0B2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="595" y="85" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#5BE0B2" font-weight="700" text-anchor="start">03 / EXECUTABLE</text>
-<text x="595" y="130" font-family="Arial, Liberation Sans, sans-serif" font-size="40" fill="#F0F6FC" font-weight="700" text-anchor="start">17</text>
-<text x="595" y="153" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">finite models</text>
-<path d="M595 165 L831 165" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="595" y="190" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="start">Local simulator v2</text>
-<text x="595" y="212" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#B1BAC4" font-weight="400" text-anchor="start">Synthetic experiments</text>
+<text x="846" y="28" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#76B9FF" font-weight="700" text-anchor="end">THREE OUTPUTS</text>
+<path d="M34 41 L846 41" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 67L50 51H296V209L280 225H34Z" fill="#151B23" stroke="#38424F" stroke-width="1"/>
+<path d="M37 69L52 54H106" stroke="#76B9FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 222h7l13 -13v-12" stroke="#76B9FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="84" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#76B9FF" font-weight="700" text-anchor="start">A / PUBLIC STUDY</text>
+<text x="48" y="130" font-family="Arial, Liberation Sans, sans-serif" font-size="40" fill="#F0F6FC" font-weight="700" text-anchor="start">28</text>
+<text x="48" y="153" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">capabilities</text>
+<path d="M48 165 L282 165" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="189" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="start">6 groups · 36 logical links</text>
+<text x="48" y="210" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#B1BAC4" font-weight="400" text-anchor="start">Published descriptions</text>
+<path d="M308 67L324 51H570V209L554 225H308Z" fill="#151B23" stroke="#38424F" stroke-width="1"/>
+<path d="M311 69L326 54H380" stroke="#FFBB67" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M544 222h7l13 -13v-12" stroke="#FFBB67" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="322" y="84" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#FFBB67" font-weight="700" text-anchor="start">B / OWN DESIGN</text>
+<text x="322" y="130" font-family="Arial, Liberation Sans, sans-serif" font-size="40" fill="#F0F6FC" font-weight="700" text-anchor="start">67</text>
+<text x="322" y="153" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">proposed contracts</text>
+<path d="M322 165 L556 165" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="322" y="189" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="start">Normative, not deployed</text>
+<text x="322" y="210" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#B1BAC4" font-weight="400" text-anchor="start">Reference specification</text>
+<path d="M582 67L598 51H844V209L828 225H582Z" fill="#151B23" stroke="#38424F" stroke-width="1"/>
+<path d="M585 69L600 54H654" stroke="#5BE0B2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M818 222h7l13 -13v-12" stroke="#5BE0B2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596" y="84" font-family="Arial, Liberation Sans, sans-serif" font-size="14" fill="#5BE0B2" font-weight="700" text-anchor="start">C / EXECUTABLE</text>
+<text x="596" y="130" font-family="Arial, Liberation Sans, sans-serif" font-size="40" fill="#F0F6FC" font-weight="700" text-anchor="start">17</text>
+<text x="596" y="153" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#F0F6FC" font-weight="700" text-anchor="start">finite models</text>
+<path d="M596 165 L830 165" stroke="#38424F" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596" y="189" font-family="Arial, Liberation Sans, sans-serif" font-size="16" fill="#F0F6FC" font-weight="400" text-anchor="start">Local simulator v2</text>
+<text x="596" y="210" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#B1BAC4" font-weight="400" text-anchor="start">Synthetic experiments</text>
 </svg>

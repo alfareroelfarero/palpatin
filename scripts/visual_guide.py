@@ -352,27 +352,34 @@ def atlas_overview(s):
                        if path.name not in {'README.md','contract-standard.md'})
     if contract_count!=67:
         raise ValueError(f'Update proposed contract count: {contract_count}')
-    s.title=t('Three separate research results','Три отдельных результата')
-    s.desc=t('Publicly documented capabilities and logical relations, independent proposed contracts, and executable finite models with active local simulator. No deployment or proof arrows.',
-             'Документированные публичные возможности и логические связи, независимые проектные контракты и исполняемые конечные модели с локальным симулятором. Не схема развёртывания или доказательств.')
+    s.title=t('A research elevation · three separate outputs','Архитектурный разрез исследования · три результата')
+    s.desc=t('One publication contains three distinct outputs: documented public capabilities and logical relations, independent proposed contracts, and executable finite models with a local simulator. The framing is editorial, not a dependency, proof or deployment diagram.',
+             'В одном исследовательском атласе три отдельных результата: документированные публичные функции и логические связи, независимые проектные контракты и исполняемые конечные модели с локальным симулятором. Композиция редакционная, а не схема зависимостей, доказательств или развёртывания.')
     s.text(s.m,28,t('PALPATINE / ATLAS','PALPATINE / АТЛАС'),17 if s.small else 15,s.muted,True,'start',True)
-    s.text(s.r,28,t('THREE RESULTS','ТРИ РЕЗУЛЬТАТА'),17 if s.small else 15,s.blue,True,'end',True)
-    s.line(s.m,40,s.r,40)
+    s.text(s.r,28,t('THREE OUTPUTS','ТРИ РЕЗУЛЬТАТА'),17 if s.small else 15,s.blue,True,'end',True)
+    s.line(s.m,41,s.r,41)
     data=[
-        ('01',t('PUBLIC STUDY','ОТКРЫТЫЕ ДАННЫЕ'),str(public['components']),t('capabilities','возможностей'),
+        ('A',t('PUBLIC STUDY','ПУБЛИЧНЫЙ ОБЗОР'),str(public['components']),t('capabilities','возможностей'),
          t(f"{public['groups']} groups · {public['interfaces']} logical links",f"{public['groups']} групп · {public['interfaces']} логических связей"),
          t('Published descriptions','Публичные описания'),s.blue),
-        ('02',t('OWN DESIGN','СВОЯ АРХИТЕКТУРА'),str(contract_count),t('proposed contracts','проектных контрактов'),
+        ('B',t('OWN DESIGN','СВОЯ АРХИТЕКТУРА'),str(contract_count),t('proposed contracts','проектных контрактов'),
          t('Normative, not deployed','Не развёрнута'),t('Reference specification','Спецификация'),s.amber),
-        ('03',t('EXECUTABLE','ИСПОЛНЯЕМЫЙ КОД'),str(model_count),t('finite models','конечных моделей'),
+        ('C',t('EXECUTABLE','ИСПОЛНЯЕМЫЙ КОД'),str(model_count),t('finite models','конечных моделей'),
          t('Local simulator v2','Локальный симулятор v2'),t('Synthetic experiments','Конечные эксперименты'),s.green),
     ]
+    # A single architectural plate, not three unrelated UI cards. The chamfered
+    # chambers echo the approved radial-gallery cover. Colored inlays identify
+    # editorial outputs, with explicit text; no arrow is a claim of dependency.
+    def chamber(x,y,w,h,c,cut=12):
+        d=f'M{x} {y+cut}L{x+cut} {y}H{x+w}V{y+h-cut}L{x+w-cut} {y+h}H{x}Z'
+        s.items.append(f'<path d="{d}" fill="{s.panel}" stroke="{s.rule}" stroke-width="1"/>')
+        s.path(f'M{x+3} {y+cut+2}L{x+cut+2} {y+3}H{x+72}',c,3)
+        s.path(f'M{x+w-26} {y+h-3}h{26-cut-3}l{cut-3} {-cut+3}v-12',c,2)
     if s.small:
         for i,(ident,kind,n,unit,detail,scope,c) in enumerate(data):
             y=52+i*105
-            s.box(s.m,y,s.r-s.m,96)
-            s.path(f'M{s.m+1} {y+9}v78',c,3)
-            x=s.m+13
+            chamber(s.m,y,s.r-s.m,96,c)
+            x=s.m+15
             s.text(x,y+24,f'{ident} / {kind}',17,c,True)
             s.text(x,y+61,n,30,s.fg,True)
             s.text(x+65,y+57,unit,19,s.fg,True)
@@ -382,14 +389,14 @@ def atlas_overview(s):
     w=(s.w-2*s.m-24)//3
     for i,(ident,kind,n,unit,detail,scope,c) in enumerate(data):
         X=x+i*(w+12)
-        s.box(X,51,w,174)
-        s.line(X+12,63,X+w-12,63,c,3)
-        s.text(X+13,85,f'{ident} / {kind}',14,c,True)
-        s.text(X+13,130,n,40,s.fg,True)
-        s.text(X+13,153,unit,20,s.fg,True)
-        s.line(X+13,165,X+w-13,165)
-        s.text(X+13,190,detail,16,s.fg,False)
-        s.text(X+13,212,scope,15,s.muted)
+        chamber(X,51,w,174,c,16)
+        # Repeated datum line coordinates create a single coherent elevation.
+        s.text(X+14,84,f'{ident} / {kind}',14,c,True)
+        s.text(X+14,130,n,40,s.fg,True)
+        s.text(X+14,153,unit,20,s.fg,True)
+        s.line(X+14,165,X+w-14,165)
+        s.text(X+14,189,detail,16,s.fg,False)
+        s.text(X+14,210,scope,15,s.muted)
     return s.finish(242)
 
 

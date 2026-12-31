@@ -14,26 +14,41 @@
 
 **PALPATINE** — исследование документированных публичных возможностей Palantir Foundry, AIP и Apollo. Свидетельства, авторская архитектура и локальные исполняемые модели разделены.
 
-**[Запустить пример](#b19) · [Публичные свидетельства](#chapter-01) · [English](README.md)**
+**[Запустить пример](#b19) · [Все 8 разделов](#repository-navigation) · [English](README.md)**
 
-[Выбрать маршрут читателя (семь вариантов)](docs/READING_GUIDE.md) · [Интерактивная офлайн-экспозиция](docs/exhibition/README.md)
+[Публичные свидетельства](#chapter-01) · [Путеводитель (7 маршрутов)](docs/READING_GUIDE.md) · [Офлайн-экспозиция](docs/exhibition/README.md)
 
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/results-map-compact-dark.svg">
   <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/results-map-compact.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/ru/results-map-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/ru/results-map.svg">
-  <img src="docs/editorial/guide/ru/results-map.svg" width="100%" alt="Три отдельных результата: 28 публичных возможностей и 36 логических связей; 67 проектных контрактов; 17 конечных моделей и новый локальный симулятор. Не схема зависимостей или развёртывания.">
+  <img src="docs/editorial/guide/ru/results-map.svg" width="100%" alt="Три отдельных результата: 28 публичных возможностей и 36 логических связей; 67 проектных контрактов; 17 конечных моделей и новый локальный симулятор. Редакционная композиция; не схема зависимостей или развёртывания.">
 </picture>
 
 SVG: [светлая](docs/editorial/guide/ru/results-map.svg) · [тёмная](docs/editorial/guide/ru/results-map-dark.svg).
 
-**[Публичная карта и каталог](#b03) · [67 проектных контрактов](specs/README.md) · [17 конечных экспериментов](#b18)**
+[Публичная карта](#b03) · [Проектные контракты](specs/README.md) · [Конечные эксперименты](#b18)
 
-![Редакция 2.8; Python 3.12.16; Node.js 24.24.0](docs/editorial/guide/atlas-badges.svg) · [![CI ветки main](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml) · Статус опубликованной main, не черновика.
+![Редакция 2.9; Python 3.12.16; Node.js 24.24.0](docs/editorial/guide/atlas-badges.svg) · [![CI ветки main](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml) · Статус опубликованной main, не черновика.
 
 > [!IMPORTANT]
 > Это исследование публичных документов, собственный гражданский проект и исполняемые конечные модели. Это не исходный код Palantir, не развёрнутая платформа и не доказательство её закрытого устройства. Открытая лицензия не назначена. [Права на материалы](docs/repo-engineering/release_checklist.md#rights-and-provenance-boundary--права-на-материалы).
+
+<a id="repository-navigation"></a>
+
+**Навигатор репозитория · 8 разделов**
+
+- **Найти материалы атласа** — [00 · `docs/`](docs/README.md)  
+  Маршруты читателя, схемы и полный навигатор документации.
+- **Изучить публичные свидетельства** — [01 · `evidence/`](evidence/README.md) · [02 · `reconstruction/`](reconstruction/README.md) · [03 · `methodology/`](methodology/README.md)  
+  Источники, ограниченная публичная карта и правила работы со свидетельствами.
+- **Разобрать авторский проект** — [04 · `architecture/`](architecture/README.md) · [05 · `specs/`](specs/README.md)  
+  Архитектура и её проектные контракты.
+- **Запустить и проверить** — [06 · `research/`](research/README.md) · [07 · `scripts/`](scripts/README.md)  
+  Конечные модели, симулятор и проверки.
+
+[Полная карта файлов](docs/REPOSITORY_MAP.md) · [Выбрать маршрут читателя](docs/READING_GUIDE.md)
 
 **Порядок чтения**
 

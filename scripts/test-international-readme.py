@@ -29,6 +29,17 @@ def check_walkthrough():
   assert len(re.findall(r'^# ',page,re.M))==1
   assert all(page[:chapters[0]].count(f'](#chapter-{n:02d})')>=1 for n in range(1,7))
   assert '](#b19)' in page[:chapters[0]]
+  assert page[:chapters[0]].count('](#repository-navigation)')==1
+  start=page.index('<a id="repository-navigation"></a>')
+  assert start<chapters[0]
+  nav=page[start:chapters[0]]
+  folders=re.findall(r'\[(\d\d) · `([a-z]+)/`\]\(([a-z]+)/README\.md\)',nav)
+  assert len(folders)==len(set(folders))==8
+  assert all(label==target for _,label,target in folders)
+  assert [(n,d) for n,d,_ in folders]==[(f'{i:02}',d) for i,d in enumerate(('docs','evidence','reconstruction','methodology','architecture','specs','research','scripts'))]
+  assert '](docs/REPOSITORY_MAP.md)' in nav and '](docs/READING_GUIDE.md)' in nav
+  assert ('[Русский](README.ru.md)' if lang=='en' else '[English](README.md)') in page[:page.index(prefix+'results-map')]
+
   assert chapters[0]<page.index(prefix+'public-flow')<page.index(prefix+'interfaces')<chapters[1]
   assert chapters[1]<page.index('methodology/ewtar2/demo_packet.json')<chapters[2]
   assert chapters[2]<page.index(prefix+'decision-map')<page.index(prefix+'reference-design')<chapters[3]

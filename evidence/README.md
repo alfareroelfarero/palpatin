@@ -1,17 +1,54 @@
+[PALPATINE](../README.md) · [Русский](../README.ru.md) · [Repository map / Карта репозитория](../docs/REPOSITORY_MAP.md)
+
 # Public evidence
 
-[Browse observations, linked hypotheses and source URLs](../docs/EVIDENCE_MAP.md) · [Source-audit record](AUDIT-2026-12-27.md)
+**01 / Sources and observations · Источники и наблюдения**
 
-> **Traceability:** [visual atlas](../docs/ATLAS.md) uses O identifiers only for observed public documentation and preserves C/U statuses. Figures are not additional primary evidence.
+A research claim should be traceable to a public document, a precisely scoped observation and an explicit limit. This section lets you follow that path without treating a citation as proof of a private architecture.
 
-This release intentionally excludes private conversations, archive texts, images and private document identifiers. No claim has been promoted solely because it appeared in an unpublished report.
+**[Browse observed documents →](../docs/EVIDENCE_MAP.md#public-observations)** · [Follow the evidence graph](../reconstruction/provenance/README.md) · [Read the scoped reconstruction](../reconstruction/README.md)
 
-- [Source index](source-index.json): 129 public pointers, with 126 original pointers classified by access depth and three new primary-source records.
-- [Observed published contracts](observations.json): five narrowly scoped descriptions independently rechecked on 2026-12-27, plus 107 proposed source observations for subsequent review.
-- [Manifest](manifest.json): public release scope and SHA-256 fingerprints of the model files and replay.
-- [Local bounded-model replay](model-replay-local.json): mathematical model output, not external architecture evidence.
+> **По-русски:** Здесь можно узнать, что написано в публичных материалах, какие утверждения проверены и какие вопросы остаются открытыми. Ссылки не равны независимым подтверждениям, а дата прочтения не доказывает дату внедрения.
 
-The original investigation's historical cutoff was 2026-08-23. New public documentation observations are dated separately; they do not prove historical availability. The source register preserves original discovery status and independently records the new access status, retrieval depth, scope and limitations. A proposed source observation records published content, not a confirmed hypothesis.
+## Read the numbers correctly / Что означают числа
+
+| Register | Count | What the count means |
+|---|---:|---|
+| [Public source pointers](source-index.json) | **129** | S-identifiers for artifacts and leads, not 129 verified mechanisms. |
+| [Reviewed observations](../docs/EVIDENCE_MAP.md#public-observations) | **5** | Narrow statements of published contracts rechecked on 27 December 2026. |
+| [Proposed observations](../docs/EVIDENCE_MAP.md#proposed-source-observations) | **107** | Pending document observations; not additional independently confirmed claims. |
+| [Registered historical claims](../reconstruction/CLAIMS.json) | **24** | 22 hypotheses and two entries marked UNKNOWN; no promotion. |
+| [Open architecture questions](../reconstruction/UNKNOWNS.md) | **12** | Separately tracked unresolved boundaries. |
+
+**120 of the 129 pointers share the conservative Palantir publisher root.** All five reviewed observations come from that root. The remaining pointer roots include provisional or unresolved attribution; they do not represent nine guaranteed independent confirmations. The 112 observations are not 112 independent deployment measurements.
+
+## Follow one observation / Проследить один вывод
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../docs/atlas/11-worked-hypothesis-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../docs/atlas/11-worked-hypothesis.svg">
+  <img src="../docs/atlas/11-worked-hypothesis.svg" width="100%" alt="One worked hypothesis: the public indexing description does not establish exact replacement or recovery behavior. C-009 remains a hypothesis and U-02 remains unknown.">
+</picture>
+
+| Step | Exact record and boundary |
+|---|---|
+| 1 · Source | [S-103: public indexing overview](https://www.palantir.com/docs/foundry/object-indexing/overview). |
+| 2 · Observation | [O-002](../docs/EVIDENCE_MAP.md#o-002) describes indexing coordination; its scope is the published documentation. |
+| 3 · Hypothesis | [C-009](../docs/EVIDENCE_MAP.md#c-009) concerns replacement representations; O-002 is linked as CONTEXT_ONLY, not proof. |
+| 4 · Open boundary | [U-02](../reconstruction/UNKNOWNS.md#u-02--funnel-crash-consistency) remains UNKNOWN. The same source is a public research pointer, not evidence of recovery semantics. |
+
+This is a reading route, not a chain of logical entailment. The later [P2-O09 current-document recheck](../reconstruction/ewtar2-application/README.md#new-current-document-overlay) supplies a narrow document-level observation about live and replacement preparation. It changes neither the historical C-009 status nor U-02. The [falsification card](../reconstruction/falsification/hypothesis_cards/C-009.md) records remaining alternatives and the evidence required to distinguish them.
+
+## Choose a deeper reading route
+
+| I want to… | Go here |
+|---|---|
+| Inspect every pointer, access status and reviewed or proposed observation | [Source index](source-index.json) · [Observation register](observations.json) · [Audit record](AUDIT-2026-12-27.md) |
+| Trace source dependence, dates and explicit gaps | [Provenance graph: 519 nodes / 526 relations](../reconstruction/provenance/README.md) · [Chronology](../reconstruction/provenance/timeline.md) |
+| See how EWTAR handles a fresh document without backdating it | [13 current-document statements from 12 public pages](../reconstruction/ewtar2-application/README.md) · [Versioned lineage receipt](../reconstruction/ewtar2-application/provenance_receipt_v1.json) |
+| Check the research package's recorded integrity | [Evidence manifest](manifest.json) · [Local bounded-model replay](model-replay-local.json) · [Reproduction guide](../research/REPRODUCTION.md) |
+
+The historical research cutoff is **23 August 2026**. The baseline document review took place on **27 December 2026**, and the later EWTAR application has its own **31 December 2026** date. These are separate layers. A source access status, an observation review status, a claim's epistemic kind and the scope of its applicability are not interchangeable. No private conversations, raw archive or private document identifiers have been released.
 
 ## Audit coverage
 

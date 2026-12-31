@@ -1,10 +1,52 @@
 # Канонические контракты PALPATINE
 
-[Design](../ARCHITECTURE.md) · [Walkthrough](../docs/atlas-v2/walk.md) · [Executable subset](../docs/agent-lifecycle/executable_subset.json)
+[PALPATINE · EN](../README.md) · [PALPATINE · RU](../README.ru.md) · [Repository map / Карта репозитория](../docs/REPOSITORY_MAP.md) · [Architecture / Архитектура](../architecture/README.md)
 
-These contracts define the proposed PALPATINE system. To see which rules the simulator actually runs, compare [tool contracts](../docs/agent-lifecycle/tool_contracts.json) with [recorded cases](../docs/agent-lifecycle/scenario_tests/acceptance_result.json).
+**05 / Specifications · Контракты**
 
-Контракты описывают авторскую модель PALPATINE. Чтобы понять, какие правила выполняются в симуляторе, сопоставьте [путь решения](../docs/atlas-v2/walk.ru.md) с [результатами прогонов](../docs/agent-lifecycle/scenario_tests/acceptance_result.json). Сведения о публичных интерфейсах Palantir собраны [отдельно](../docs/atlas-v2/relations.ru.md).
+**67 subject contracts describe the boundaries of the independent PALPATINE design.** A contract defines an object's meaning, owner, identity, version, authority, permitted transitions, failures and verification obligations. These are technology-neutral logical specifications, not deployed endpoints or database tables.
+
+**67 предметных контрактов описывают авторскую систему PALPATINE.** Контракт устанавливает смысл объекта, владельца состояния, версию, полномочия, разрешённые переходы, ошибки и способ проверки. Это логические спецификации, не работающие API или таблицы базы данных.
+
+> **Status / Статус:** specification baseline, independent design. Experimental V0 requires review; the full contracts are not implemented. / Авторская спецификация; V0 требует review. Полная контрактная реализация отсутствует.
+
+**[Contract Standard / Общий стандарт](contract-standard.md)** · **[Owner matrix / Владельцы](../architecture/core/canonical-state-ownership.md)** · **[Verification / Проверки](../architecture/assurance/verification-matrix.md)**
+
+[Design overview](../ARCHITECTURE.md) · [Walkthrough EN](../docs/atlas-v2/walk.md) · [Путь решения](../docs/atlas-v2/walk.ru.md) · [Public reconstruction / Публичное исследование](../reconstruction/README.md) · [Evidence scope / Границы реконструкции](../docs/atlas-v2/relations.ru.md)
+
+**Evidence → Context → Proposal → Authority → Execution → Memory → Review**  
+**Свидетельство → Контекст → Предложение → Полномочие → Исполнение → Память → Проверка**
+
+[Decision map / Карта архитектуры](../architecture/README.md)
+
+## Read one decision / Проследить одно решение
+
+Choose the object for each question. The links are proposals for the design, not assertions about a proprietary system. / Сопоставьте вопрос с объектом контракта: это проектные сущности, не утверждение о внутреннем устройстве закрытой платформы.
+
+| Stage / Этап | Question / Вопрос | Start with / Начните с |
+|---|---|---|
+| 01 · Evidence / Свидетельство | What was actually observed? / Что наблюдали? | [Evidence](domain/evidence.md) · [Observation](domain/observation.md) · [Provenance](domain/provenance.md) |
+| 02 · Context / Контекст | Which version and scope may be read? / Какая версия и область доступны? | [Query](execution/query.md) · [ContextSnapshot](execution/context-snapshot.md) |
+| 03 · Proposal / Предложение | What is proposed, and what remains uncertain? / Каково предложение и что неизвестно? | [DecisionRecord](execution/decision-record.md) · [RobustDecisionRecord](execution/robust-decision-record.md) |
+| 04 · Authority / Полномочие | Who may approve this exact change? / Кто вправе согласовать изменение? | [PolicyDecision](control/policy-decision.md) · [DelegationDecision](execution/delegation-decision.md) |
+| 05 · Execution and receipt / Действие и результат | What was dispatched? What outcome is known? / Что отправлено и какой исход подтверждён? | [Action](execution/action.md) · [ToolCall](execution/tool-call.md) · [Outcome](domain/outcome.md) |
+| 06 · Memory / Память | What may be retained or reused? / Что допустимо сохранить или переиспользовать? | [ExecutionMemory](execution/execution-memory.md) · [Procedure](execution/procedure.md) · [Memory and learning](assurance/memory-learning.md) |
+| 07 · Review / Проверка | What is independently verified? / Что проверено независимо? | [Trace](execution/trace.md) · [SafetyCase](assurance/safety-case.md) · [Verification Matrix](../architecture/assurance/verification-matrix.md) |
+
+## What actually runs / Что реально исполняется
+
+| Artifact / Артефакт | Boundary / Граница |
+|---|---|
+| [Seven proposed demo tool contracts](../docs/agent-lifecycle/tool_contracts.json) | Proposed schemas only / Проектные схемы |
+| [Historical executable subset](../docs/agent-lifecycle/executable_subset.json) · [31 recorded cases](../docs/agent-lifecycle/scenario_tests/acceptance_result.json) | Frozen local baseline, not an implementation of all seven tools / Исторический локальный baseline |
+| [Active simulator v2](../docs/agent-lifecycle/scenario_simulator/simulate_v2.py) · [Guard overlay](../docs/agent-lifecycle/scenario_simulator/v2_guards.json) · [Regression tests](../docs/agent-lifecycle/scenario_tests/test_simulator_v2.py) | Local synthetic workflow and outcome/memory guards, no production effect / Учебный сценарий, без производственных действий |
+
+From the repository root / Из корня репозитория:
+
+```sh
+python3 scripts/quickstart.py --lang en
+python3 -B docs/agent-lifecycle/scenario_tests/test_simulator_v2.py
+```
 
 <!-- PALPATINE-DIRECT-PASSPORT -->
 ## Паспорт каталога
@@ -32,6 +74,8 @@ These contracts define the proposed PALPATINE system. To see which rules the sim
 
 ## Domain и epistemic
 
+Knowledge and modeled-world objects, distinct from observations, decisions and derived summaries. / Предметные объекты, знания, время, связь и неопределённость.
+
 - [TemporalVersion](domain/temporal-version.md)
 - [Source](domain/source.md)
 - [DataClassification](domain/data-classification.md)
@@ -53,10 +97,14 @@ These contracts define the proposed PALPATINE system. To see which rules the sim
 
 ## Data и semantic
 
+Data assets and ontology interfaces. / Активы данных и онтология.
+
 - [Data assets, datasets and bindings](data/data-assets.md)
 - [Ontology Engine contracts](semantic/ontology-engine.md)
 
 ## Query, runtime и execution
+
+The boundaries for reads, sessions, decisions, proposed effects and local execution state. / Запросы, сессии, решения, выполнение и состояние.
 
 - [Query and WorldReadFence](execution/query.md)
 - [ProjectionState](execution/projection-state.md)
@@ -85,6 +133,8 @@ These contracts define the proposed PALPATINE system. To see which rules the sim
 
 ## Control, security и deployment
 
+Permission, scope, governance, resource and deployment contracts. / Полномочия, области доступа, ресурсы и размещение.
+
 - [PolicyDecision](control/policy-decision.md)
 - [IAM and security contracts](control/iam-security.md)
 - [Data-use, export and deletion](control/data-use.md)
@@ -99,6 +149,8 @@ These contracts define the proposed PALPATINE system. To see which rules the sim
 
 ## Assurance
 
+Admissible evaluation, recovery, risk and memory-related obligations. / Оценка, риск, восстановление и допуск памяти.
+
 - [Statistical semantics](assurance/statistical-semantics.md)
 - [RiskGuarantee](assurance/risk-guarantee.md)
 - [PolicyEvaluationRecord](assurance/policy-evaluation-record.md)
@@ -111,6 +163,8 @@ These contracts define the proposed PALPATINE system. To see which rules the sim
 - [Audit, recovery and incident](assurance/audit-recovery-incident.md)
 
 ## Platform и commercial
+
+Proposed product and application surfaces. / Проектные платформенные и прикладные интерфейсы.
 
 - [Developer, application and package contracts](platform/developer-application-package.md)
 - [Commercial contracts](platform/commercial-contracts.md)

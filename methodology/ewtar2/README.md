@@ -1,6 +1,14 @@
 # EWTAR 2.0 — experimental executable research method
 
+[Overview / EN](../../README.md) · [Обзор / RU](../../README.ru.md) · [Repository map / Карта](../../docs/REPOSITORY_MAP.md) · [Methodology / Методология](../README.md) · [Русский](#зачем-это-нужно)
+
 **Scope:** generic civilian software reconstruction from lawfully available evidence and finite synthetic tests, not a reconstruction oracle, a live vendor probe, or a production service. Existing EWTAR specification and [Marquez control](../benchmark-control/benchmark_report.md) remain unchanged. No source or claim is promoted by this module.
+
+**From a question to a conditional result.** A reviewer supplies a declared finite set of alternatives, admits scoped observations and declares a budget. Separate local algorithms compute which alternatives remain, which roots support signed conclusions, and what check can best reduce the remaining ambiguity under that budget.
+
+**Example:** the [synthetic two-world packet](demo_packet.json) asks whether a toy document contains a statement. Its admitted positive observation resolves the property only within the declared catalogue; an unavailable read would not eliminate alternatives. The method is deliberately conditional, not a test of the vendor.
+
+[Run the example](#26-input-and-compute-guards) · [Mathematics](#mathematical-specification) · [Exact planner contract](#28-exact-policy-contract-continuation-versus-replanning) · [Reproduce](#reproduce) · [Results and limits](#results-and-limitations-of-the-first-pilot)
 
 ## Зачем это нужно
 

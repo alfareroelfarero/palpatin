@@ -63,3 +63,11 @@ The current bilingual projections distinguish three research outputs at entry: p
 The full logical graph remains available, with additional smaller capability-group diagrams, direct readable tables, full-size vector links, and clearer narrow-screen labels. The approved light/dark throne remains unchanged. The EWTAR equations use portable notation, and the separate pinned [presentation validator](../../scripts/presentation-qa/validate.mjs) checks native diagram syntax and mathematical expression conversion. This checks local rendering, not GitHub's exact host renderer or a human accessibility study. The [research provenance supplement](../../reconstruction/ewtar2-application/README.md) provides additional local record integrity, not new source truth or a reviewer attestation.
 
 The historical 2.7 snapshot is [retained at its exact commit](https://github.com/alfareroelfarero/palpatin/tree/75d4b4ae0b9a67fea6c4791dccd77b5a8a412f69). Remaining external scientific review, independent real-source corroboration, material-rights verification and actual hosted CI/rendering for the candidate are separate from local acceptance.
+
+## 2.9 · Research library
+
+The existing six-chapter root narrative and seven reader routes are retained. The root README links directly to the numbered library entries: 00 documentation, 01 evidence, 02 reconstruction, 03 methodology, 04 architecture, 05 specifications, 06 research and 07 scripts. Each entry explains its authority, scope, current reading or executable paths, and its relationship to the other entries in bilingual navigation. The repository map is the canonical navigation guide, not a new scientific data model.
+
+The approved throne artwork is retained. The three-output overview uses a chamfered composition with A/B/C labels distinct from the folder numbers and chapter numbers. Existing theme-aware scientific plates appear where they clarify a particular section; no duplicate image files or duplicate documentation trees are added. Current local implementation, proposed contracts, historical experiments and public-document observations remain separate.
+
+These editorial changes do not modify scientific source registers or executable research mechanisms, establish external peer review, or validate any private implementation.

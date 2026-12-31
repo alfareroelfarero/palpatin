@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.9 — 2026-12-31 — Research library edition
+
+- Unify presentation and navigation across the bilingual README and eight repository sections; distinguish documented public evidence, independent reference specifications and executable experiments, with direct paths to primary records and running examples.
+- Preserve the approved throne, mathematical models, source registers, historical results, active simulator and all scientific conclusions. Editorial revision only; no new external validation, license or production implementation.
+
 ## 2.8 — 2026-12-31 — Integrity and readability
 
 - Address the 2.7 multidisciplinary audit: verify synthetic receipt contents before admission, bind duplicate handling to exact scope, separate EWTAR policy execution from replanning, strengthen replay packet binding, and retain the frozen experiments.

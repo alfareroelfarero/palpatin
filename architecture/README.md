@@ -1,10 +1,53 @@
 # Индекс архитектуры PALPATINE
 
-[Design overview](../ARCHITECTURE.md) · [Ten stages](../docs/atlas-v2/walk.md) · [Public reconstruction](../reconstruction/README.md)
+[PALPATINE · EN](../README.md) · [PALPATINE · RU](../README.ru.md) · [Repository map / Карта репозитория](../docs/REPOSITORY_MAP.md)
 
-Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries](core/trust-boundaries.md) and [memory](data/execution-procedural-memory.md). These specifications describe PALPATINE’s proposed architecture.
+**04 / Architecture · Архитектура**
 
-Для первого знакомства проследите [десять этапов решения](../docs/atlas-v2/walk.ru.md). Чтобы отделить проектные решения от сведений о Palantir, откройте [карту источников](../docs/atlas-v2/relations.ru.md).
+**From observation to a verified decision.** This is an independent, technology-neutral architecture specification: how a system could select permitted information, compare alternatives, authorize an exact action, establish its outcome and admit knowledge.
+
+**От наблюдения к проверенному решению.** Авторская проектная модель объясняет, откуда берутся данные, кто владеет состоянием, как формируется решение, кто разрешает действие и что после проверки результата может остаться в памяти.
+
+> **Status / Статус:** independent specification baseline. The experimental V0 profile is proposed and requires review. No deployed runtime or verified proprietary Palantir implementation. / Авторская спецификация; V0 предложен, нужен review. Рабочая платформа и закрытая архитектура Palantir не подтверждены.
+
+**[Design overview / Общая архитектура](../ARCHITECTURE.md)** · **[Walk through a decision / Путь решения](../docs/atlas-v2/walk.ru.md)** · **[67 logical contracts / 67 контрактов](../specs/README.md)**
+
+[Walkthrough EN](../docs/atlas-v2/walk.md) · [Public evidence / Публичное исследование](../reconstruction/README.md) · [Evidence scope / Границы реконструкции](../docs/atlas-v2/relations.ru.md)
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="../docs/editorial/guide/en/decision-map-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="../docs/editorial/guide/en/decision-map-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="../docs/editorial/guide/en/decision-map-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../docs/editorial/guide/en/decision-map.svg">
+  <img src="../docs/editorial/guide/en/decision-map.svg" width="680" alt="Independent design: ten steps from intent to memory. If the receipt is missing, the normal path stops at step eight.">
+</picture>
+
+*From intent to memory / От намерения к памяти.* An independent architecture map, not a deployed system. [Русская схема](../docs/editorial/guide/ru/decision-map.svg) · [Тёмная версия](../docs/editorial/guide/ru/decision-map-dark.svg) · [Text route / Текстовый маршрут](../docs/atlas-v2/walk.ru.md)
+
+## Start here / С чего начать
+
+| Question / Вопрос | Design entry / Проектный документ | Contract example / Пример контракта |
+|---|---|---|
+| 01 · Identity and ownership / Кто владеет состоянием? | [State ownership](core/canonical-state-ownership.md) · [Component catalog](core/component-catalog.md) | [Resource](../specs/control/resource.md) |
+| 02 · Evidence and time / Что было известно в момент решения? | [Temporal-Epistemic Kernel](core/temporal-epistemic-kernel.md) · [Temporal consistency](data/temporal-consistency.md) | [Observation](../specs/domain/observation.md) · [TemporalVersion](../specs/domain/temporal-version.md) |
+| 03 · Context / Что видит агент и почему? | [Context retrieval](intelligence/context-retrieval.md) · [Trust boundaries](core/trust-boundaries.md) | [ContextSnapshot](../specs/execution/context-snapshot.md) |
+| 04 · Planning / Какие варианты допустимы? | [Agent runtime](intelligence/agent-runtime.md) · [Active Intelligence Planner](intelligence/active-intelligence-planner.md) | [DecisionRecord](../specs/execution/decision-record.md) |
+| 05 · Execution / Кто разрешает действие, как проверить исход? | [Functions and Actions](execution/functions-actions.md) · [State machines](execution/state-machines.md) | [ToolCall](../specs/execution/tool-call.md) · [Action](../specs/execution/action.md) |
+| 06 · Memory / Что можно сохранить и использовать снова? | [Execution and procedural memory](data/execution-procedural-memory.md) · [Memory and learning security](assurance/memory-learning-security.md) | [ExecutionMemory](../specs/execution/execution-memory.md) · [Memory contracts](../specs/assurance/memory-learning.md) |
+| 07 · Verification / Что необходимо доказать до реализации? | [Verification Matrix](assurance/verification-matrix.md) · [Experimental V0](implementation/v0-profile.md) | [Contract Standard](../specs/contract-standard.md) |
+
+## Run the demonstrator / Запустить демонстратор
+
+The local CARTON-DEMO simulator v2 runs one synthetic inventory scenario without real external actions or a persistent production memory. It illustrates the decision/receipt boundary, not the full architecture. / Локальный учебный сценарий иллюстрирует проверку результата; он не является реализацией всей архитектуры.
+
+From the repository root / Из корня репозитория:
+
+```sh
+python3 scripts/quickstart.py --lang ru
+python3 -B docs/agent-lifecycle/scenario_tests/test_simulator_v2.py
+```
+
+[Active lifecycle / Действующий сценарий](../docs/agent-lifecycle/agent_lifecycle.md) · [V2 guards / Ограничения](../docs/agent-lifecycle/scenario_simulator/v2_guards.json) · [Finite experiments / Конечные эксперименты](../docs/RESEARCH_RESULTS.md)
 
 <!-- PALPATINE-DIRECT-PASSPORT -->
 ## Паспорт документа
@@ -37,6 +80,8 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 
 ## Core
 
+The invariant and ownership layer: what the design means, who may change it and where its trust boundary lies. / Инварианты, владельцы и границы доверия.
+
 - [Document Authority Model](core/document-authority-model.md) — один semantic owner на material concept.
 - [Academic Foundations](core/academic-foundations.md) — admissibility и evidence classes технических claims.
 - [Formal System Model](core/formal-system-model.md) — общая transition/authority/action/workflow/recovery математика.
@@ -48,6 +93,8 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 - [Trust boundaries](core/trust-boundaries.md) — зоны и переходы доверия.
 
 ## ADR
+
+Decision records: why particular boundaries and the compact runtime profile were selected. / Причины принятых архитектурных решений.
 
 - [0001 Core invariants](adr/0001-core-invariants.md)
 - [0002 External LLM only](adr/0002-external-llm-only.md)
@@ -61,6 +108,8 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 - [0010 Selective foresight](adr/0010-selective-foresight.md)
 
 ## Data и semantic state
+
+Evidence enters the system, is versioned and interpreted without confusing derived views with authoritative state. / Данные, свидетельства, версии, онтология и память.
 
 - [Multimodal Data Plane](data/multimodal-data-plane.md)
 - [World data sources](data/world-data-sources.md)
@@ -79,6 +128,8 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 
 ## Intelligence
 
+A reasoning loop built around permitted context, alternative plans and replaceable model providers. / Контекст, планирование, модели и инструменты.
+
 - [Agent Runtime](intelligence/agent-runtime.md)
 - [Context retrieval and compilation](intelligence/context-retrieval.md)
 - [Context decision fidelity](intelligence/context-decision-fidelity.md)
@@ -93,6 +144,8 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 
 ## Execution и альтернативное состояние
 
+The line between a proposal, a committed intention, a verified outcome and a hypothetical branch. / Переходы, намерения, события и альтернативные состояния.
+
 - [Functions and Actions](execution/functions-actions.md)
 - [Canonical state machines](execution/state-machines.md)
 - [Event catalog](execution/event-catalog.md)
@@ -102,6 +155,8 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 - [World branches and scenarios](execution/world-branching-scenarios.md)
 
 ## Control и deployment
+
+Resource governance and authorization, plus the proposed placement of modules. / Управление ресурсами, полномочиями и размещением.
 
 - [IAM and zero trust](control/iam-zero-trust.md)
 - [Security policy](control/security-policy.md)
@@ -122,6 +177,8 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 
 ## Interface, platform и commercial
 
+Proposed contracts for applications, operators and products. / Интерфейсы, операторские приложения и платформенные требования.
+
 - [API contracts](interface/api-contracts.md)
 - [Human operational applications](interface/human-operational-apps.md)
 - [Operator safety](interface/operator-safety.md)
@@ -131,6 +188,8 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 - [Commercial readiness](platform/commercial-readiness.md)
 
 ## Assurance
+
+What each claim requires before it can be accepted: independent checks, uncertainty, lineage and recovery. / Верификация, оценка и восстановление.
 
 - [Academic Justification Matrix](assurance/academic-justification-matrix.md)
 - [Threat model](assurance/threat-model.md)
@@ -155,6 +214,8 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 
 ## High-assurance overlay
 
+Additional proposed constraints for higher assurance; no certified deployment is implied. / Дополнительные проектные ограничения, не сертификат.
+
 - [Profile index](high-assurance/README.md)
 - [Deployment zones](high-assurance/deployment-zones.md)
 - [Authority federation](high-assurance/authority-federation.md)
@@ -165,6 +226,8 @@ Start with the [agent runtime](intelligence/agent-runtime.md), [trust boundaries
 - [Architecture readiness](assurance/architecture-readiness.md)
 
 ## Передача в реализацию
+
+The planned path toward V0, not evidence that V0 has passed its gates. / План реализации, а не результат её приёмки.
 
 - [Build Order](implementation/build-order.md)
 - [Experimental V0 profile](implementation/v0-profile.md)

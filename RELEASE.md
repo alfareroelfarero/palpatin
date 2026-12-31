@@ -1,4 +1,16 @@
-# PALPATINE — Public Research Edition 2.8 / Integrity and readability
+# PALPATINE — Public Research Edition 2.9 / Research library
+
+**31 December 2026** · [English](README.md) · [Русский](README.ru.md) · [Change history](CHANGELOG.md) · [Previous published edition 2.8](https://github.com/alfareroelfarero/palpatin/blob/91553df80b3ffb154a50942ce064b4984303af7f/RELEASE.md)
+
+## 2.9 — Research library / Исследовательская библиотека
+
+This editorial edition brings the root README and eight top-level sections into one navigational system. It preserves the boundaries among documented public capabilities, the proposed independent reference design, and bounded local executable experiments. It does not change scientific data, scope or implementation maturity.
+
+Редакция объединяет корневые README и восемь разделов репозитория общей навигацией, не смешивая публичные свидетельства, собственную проектную архитектуру и исполняемые конечные модели. Научные данные, выводы и границы не меняются.
+
+The published 2.8 commit passed [GitHub Actions](https://github.com/alfareroelfarero/palpatin/actions/runs/52931920339), including the exact worktree and native diagram/math validation. This is separate from the new local candidate and does not establish external scientific superiority or deployment qualification.
+
+## 2.8 previous edition / Предыдущая редакция 2.8
 
 **31 December 2026** · [English](README.md) · [Русский](README.ru.md) · [Change history](CHANGELOG.md) · [Previous published edition 2.7](https://github.com/alfareroelfarero/palpatin/blob/75d4b4ae0b9a67fea6c4791dccd77b5a8a412f69/RELEASE.md)
 
