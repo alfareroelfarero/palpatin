@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.5 — 2026-12-31 — EWTAR 2.0 applied public study
+
+- Add a separate current-document overlay covering 12 official public pages, 13 bounded statements, 37 historical case replays, and a 36-interface inventory. Preserve canonical claims and registry; no private architecture confirmation. Add deterministic replay and bilingual entry links.
+
+## 2.4 — 2026-12-31 — EWTAR 2.0 experimental kernel
+
+- Add a separate, executable finite-model methodology for alternative hypotheses, exact scope, bitemporal admission, rooted signed inference and retraction, bounded minimax evidence acquisition, and reproducible controls. Preserve the prior register, source evidence, old Marquez result and 17 models. No real-world superiority claim.
+
 ## 2.3 — 2026-12-30 — Visual research guide
 
 - Add eight bilingual diagrams with light and dark variants for narrow and wide screens. Open with two recorded outcomes and route readers to the matching experiment. Retain the original technical illustrations and source data.

@@ -1,0 +1,1150 @@
+{
+  "acquisition_replay": {
+    "budget": 3,
+    "conditional_readable": {
+      "actual_read_labels_path": [
+        {
+          "decoded_axes": [
+            "P2-O01",
+            "P2-O02"
+          ],
+          "source": "P2-S01"
+        },
+        {
+          "decoded_axes": [
+            "P2-O03"
+          ],
+          "source": "P2-S02"
+        },
+        {
+          "decoded_axes": [
+            "P2-O04"
+          ],
+          "source": "P2-S03"
+        }
+      ],
+      "actual_survivors": 4,
+      "first": "P2-S01",
+      "optimal": true,
+      "worst_cost": 3,
+      "worst_residual": 4
+    },
+    "label": "retrospective modeled document search, not measured source search efficiency",
+    "pages": {
+      "P2-S01": [
+        "P2-O01",
+        "P2-O02"
+      ],
+      "P2-S02": [
+        "P2-O03"
+      ],
+      "P2-S03": [
+        "P2-O04"
+      ],
+      "P2-S04": [
+        "P2-O05"
+      ],
+      "P2-S05": [
+        "P2-O06"
+      ]
+    },
+    "questions": [
+      "P2-O01",
+      "P2-O02",
+      "P2-O03",
+      "P2-O04",
+      "P2-O05",
+      "P2-O06"
+    ],
+    "unavailable_possible": {
+      "first": null,
+      "optimal": true,
+      "worst_cost": 0,
+      "worst_residual": 64
+    },
+    "worlds": 64
+  },
+  "baseline_input_sha256": {
+    "evidence/observations.json": "51e5c6fedb2f4c13a16b4a5438ccc7e2e4a41ddbf42dde663366221e5cc423d2",
+    "evidence/source-index.json": "5fa672018d074c7a5cb9cea343a2c0117a9e86654f3d29d40a4739c9cc0327f6",
+    "reconstruction/CLAIMS.json": "927ae19026f0aba5475b17e679b741b8c30b6410321311e08ed7c4cb97427d69",
+    "reconstruction/falsification/unknowns_workbook.json": "1beca625fdff261a46a713d6a41d61b89ebfd0e6890262c87d786cadeb4fcfdc",
+    "reconstruction/system/interface_matrix.json": "457ed325efcb7f65f942354d27a56e1b597d2bd2c46dba27a0d71000f78d3e6b"
+  },
+  "case_replay": [
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-001",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Scoped workflow evidence or example that requires or cannot express the handoff",
+      "registered_alternatives": [
+        "C-001-A",
+        "C-001-B"
+      ],
+      "statement": "A governed operational cycle is a parsimonious representation of the platform."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-002",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Represent a documented relation with both views; counterexample to required relation coverage, not store count",
+      "registered_alternatives": [
+        "C-002-A",
+        "C-002-B"
+      ],
+      "statement": "Four coupled graphs are a conceptual decomposition, not four physical stores."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-003",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Scoped observation of loop inputs and outcomes; no physical coordinator implied",
+      "registered_alternatives": [
+        "C-003-A",
+        "C-003-B"
+      ],
+      "statement": "Five coupled control loops explain the reported system behavior."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-004",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Version-specific schema/serving lifecycle guarantee",
+      "registered_alternatives": [
+        "C-004-A",
+        "C-004-B"
+      ],
+      "statement": "Logical semantics and physical object representations should be modeled separately."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-005",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Distinguish key mapping from real-world resolution and specify matched scope",
+      "registered_alternatives": [
+        "C-005-A",
+        "C-005-B"
+      ],
+      "statement": "Semantic mapping and identity resolution are reported parts of onboarding operational entities."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-006",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Scope-specific documented responsibility, not hidden orchestration code",
+      "registered_alternatives": [
+        "C-006-A",
+        "C-006-B"
+      ],
+      "statement": "Funnel is hypothesized as a semantic-to-physical materialization coordinator."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-007",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Scoped backend/interface contract, no physical topology inference from naming",
+      "registered_alternatives": [
+        "C-007-A",
+        "C-007-B"
+      ],
+      "statement": "OSv2 is described as an object-backend generation with separate indexing/query concerns."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-008",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Version-specific identity and format tied to named resource; label alone insufficient",
+      "registered_alternatives": [
+        "C-008-A",
+        "C-008-B"
+      ],
+      "statement": "Highbury is reported as a physical backend identity; its storage engine is unknown."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-009",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Public reader-version and failure guarantees; coexistence alone does not distinguish; axes not exclusive",
+      "registered_alternatives": [
+        "C-009-A",
+        "C-009-B"
+      ],
+      "statement": "Index replacement can use independently versioned active/replacement representations."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-010",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Specified workload and queue/plan decision contract, not number of processes",
+      "registered_alternatives": [
+        "C-010-A",
+        "C-010-B"
+      ],
+      "statement": "Capability routing and resource scheduling are distinct analytical responsibilities."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-011",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Sample-based costing remains candidate; scoped public plan or diagnostic contract distinguishing these",
+      "registered_alternatives": [
+        "C-011-A",
+        "C-011-B"
+      ],
+      "statement": "A sample-based cost model is a candidate optimizer mechanism, not demonstrated production behavior."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-012",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Direct public topology/contract witness; different ordering alone does not establish physical independence",
+      "registered_alternatives": [
+        "C-012-A",
+        "C-012-B"
+      ],
+      "statement": "Specialized transports with distinct consistency domains are a plausible reconstruction."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-013",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Versioned ordering, checkpoint and replay scope; mixed mechanisms possible",
+      "registered_alternatives": [
+        "C-013-A",
+        "C-013-B"
+      ],
+      "statement": "Partitioned streams and checkpointed processing are reported as observable mechanisms."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-014",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Exact version and boundary; library identity alone not runtime deployment",
+      "registered_alternatives": [
+        "C-014-A",
+        "C-014-B"
+      ],
+      "statement": "Conjure/Dialogue are reported as typed RPC mechanisms."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-015",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Versioned session and tool configuration contract; not generic agent internals",
+      "registered_alternatives": [
+        "C-015-A",
+        "C-015-B"
+      ],
+      "statement": "An agent can be represented as versioned permissioned actor using operational tools."
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-016",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Explicit generic cross-session write/read/deletion semantics; absence of evidence does not establish absence",
+      "registered_alternatives": [
+        "C-016-A",
+        "C-016-B"
+      ],
+      "statement": "No single generic long-term agent memory mechanism is established."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-017",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Direct applicable boundary; roles and policies alone do not identify enforcement topology",
+      "registered_alternatives": [
+        "C-017-A",
+        "C-017-B"
+      ],
+      "statement": "Identity and authorization enter query and allowed-action semantics."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-018",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Scope-matched version compatibility guarantee, not a physical clock",
+      "registered_alternatives": [
+        "C-018-A",
+        "C-018-B"
+      ],
+      "statement": "A version lattice is an abstraction for independently advancing resources."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-019",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Versioned plan/constraint and reporting contract; target uniqueness is an independent axis",
+      "registered_alternatives": [
+        "C-019-A",
+        "C-019-B"
+      ],
+      "statement": "Desired/reported deployment state is a candidate model for release control."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-020",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Public mode-specific merge/outcome contract; peering is not offline app behavior",
+      "registered_alternatives": [
+        "C-020-A",
+        "C-020-B"
+      ],
+      "statement": "Local state plus deltas and reconciliation are a working model for offline behavior."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-021",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Scoped deletion/acknowledgement and retention guarantee, distinguish backup/restore",
+      "registered_alternatives": [
+        "C-021-A",
+        "C-021-B"
+      ],
+      "statement": "Distributed retention/deletion acknowledgement is a candidate lifecycle abstraction."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-022",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Evidence of temporal order plus explicit causal provenance; mere product existence not causal",
+      "registered_alternatives": [
+        "C-022-A",
+        "C-022-B"
+      ],
+      "statement": "Deployment friction may feed reusable primitives and coordinated releases."
+    },
+    {
+      "canonical_status": "HYPOTHESIS",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-023",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Actual scoped guarantee, not general absence of sync; universal ACID distinct stronger proposition",
+      "registered_alternatives": [
+        "C-023-A",
+        "C-023-B"
+      ],
+      "statement": "The architecture may have multiple distinct consistency domains rather than a global ACID boundary."
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "C-024",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Distinguish product default, available SDK capability and enabled deployment",
+      "registered_alternatives": [
+        "C-024-A",
+        "C-024-B"
+      ],
+      "statement": "Dynamic model routing/fallback is unproven in the generic production path."
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "U-01",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Name alone insufficient; exact versioned engine identity",
+      "registered_alternatives": [
+        "U-01-A",
+        "U-01-B"
+      ],
+      "statement": "Highbury physical engine"
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "U-02",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Published crash, retry and version-witness guarantees; no live failure probing",
+      "registered_alternatives": [
+        "U-02-A",
+        "U-02-B"
+      ],
+      "statement": "Funnel crash consistency"
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "U-03",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Versioned plan diagnostics or contract; patent not deployment",
+      "registered_alternatives": [
+        "U-03-A",
+        "U-03-B"
+      ],
+      "statement": "Optimizer statistics and caches"
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "U-04",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Scope-specific transaction/failure contract; no universal guarantee from one case",
+      "registered_alternatives": [
+        "U-04-A",
+        "U-04-B"
+      ],
+      "statement": "Cross-store atomicity"
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "U-05",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Scope-specific context selection/limits, not hidden compiler",
+      "registered_alternatives": [
+        "U-05-A",
+        "U-05-B"
+      ],
+      "statement": "Agent context compiler"
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "U-06",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Version-specific selection contract or bounded traces; availability not default runtime",
+      "registered_alternatives": [
+        "U-06-A",
+        "U-06-B"
+      ],
+      "statement": "Model router"
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "U-07",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Generic memory mechanism requires explicit scoped lifecycle",
+      "registered_alternatives": [
+        "U-07-A",
+        "U-07-B"
+      ],
+      "statement": "Generic agent memory"
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "U-08",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Public topology witness; different delivery semantics not sufficient",
+      "registered_alternatives": [
+        "U-08-A",
+        "U-08-B"
+      ],
+      "statement": "Internal event topology"
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "U-09",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Versioned disconnected-edit semantics; peering distinct",
+      "registered_alternatives": [
+        "U-09-A",
+        "U-09-B"
+      ],
+      "statement": "Edge/local merge"
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "U-10",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Public scoped artifact/rollback identity, no inference from chart versions",
+      "registered_alternatives": [
+        "U-10-A",
+        "U-10-B"
+      ],
+      "statement": "Artifact store and rollback"
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "U-11",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "Scope-specific matching configuration/evaluation, not key translation",
+      "registered_alternatives": [
+        "U-11-A",
+        "U-11-B"
+      ],
+      "statement": "Entity resolution ensemble"
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "U-12",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "No active search for private organizational map or audit completeness; out of scope",
+      "registered_alternatives": [
+        "U-12-A",
+        "U-12-B"
+      ],
+      "statement": "Private organization/deployment map"
+    },
+    {
+      "canonical_status": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "eligible_historical_mechanism_events": 0,
+      "historical_scope_unique_model": "UNKNOWN",
+      "id": "X13",
+      "live_alternative_classes": [
+        "A",
+        "A-and-B-or-different-profiles",
+        "B",
+        "__other__"
+      ],
+      "next_public_discriminator": "No active search for private organizational map or audit completeness; out of scope",
+      "registered_alternatives": [
+        "X13-A",
+        "X13-B"
+      ],
+      "statement": "Security audit completeness"
+    }
+  ],
+  "interface_inventory": {
+    "canonical_status_changes": 0,
+    "documented_mixed_evidence": 5,
+    "documented_only_proposed_evidence": 12,
+    "documented_only_reviewed_evidence": 1,
+    "kinds": {
+      "BOUNDED_RECONSTRUCTION": 12,
+      "DOCUMENTED_CONTRACT": 18,
+      "ILLUSTRATIVE": 5,
+      "UNKNOWN": 1
+    },
+    "total": 36
+  },
+  "public_document_replay": [
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "FALSE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O01",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S01"
+    },
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "FALSE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O02",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S01"
+    },
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "FALSE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O03",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S02"
+    },
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "FALSE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O04",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S03"
+    },
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "FALSE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O05",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S04"
+    },
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "TRUE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O06",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S05"
+    },
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "TRUE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O07",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S06"
+    },
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "TRUE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O08",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S07"
+    },
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "TRUE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O09",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S08"
+    },
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "FALSE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O10",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S09"
+    },
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "FALSE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O11",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S10"
+    },
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "FALSE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O12",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S11"
+    },
+    {
+      "actual_mechanism": "UNKNOWN",
+      "canonical_status_effect": "NONE_AUTOMATIC",
+      "doc_statement": "TRUE",
+      "historical_deployment": "UNKNOWN",
+      "id": "P2-O13",
+      "root_clone_invariant": true,
+      "root_cut": 1,
+      "root_revocation_restores_unknown": true,
+      "source": "P2-S12"
+    }
+  ],
+  "scope": "PUBLIC_DOCUMENTS_EXPLORATORY_NOT_BLIND; no vendor runtime or hidden topology",
+  "source_inventory": {
+    "access_depth": {
+      "INDEXED_EXCERPT": 11,
+      "PUBLIC_CONNECTOR": 19,
+      "RESTRICTED": 4,
+      "SOURCE_READ": 94,
+      "SOURCE_READ_RENDERED": 1
+    },
+    "date_publication_present": 16,
+    "historical_admission": [
+      {
+        "eligible": false,
+        "id": "S-012",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-013",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-014",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-015",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-016",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-017",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-018",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-019",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-020",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-021",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-022",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-023",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-024",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-025",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-026",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-027",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-028",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-035",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-036",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-037",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-038",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-039",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-040",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-041",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-042",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-043",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-044",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-045",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-046",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-047",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-048",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-049",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-050",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-127",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      },
+      {
+        "eligible": false,
+        "id": "S-128",
+        "reason": "IMMUTABLE_REVISION_UNVERIFIED"
+      }
+    ],
+    "historical_pins": 35,
+    "observation_review_counts": {
+      "PROPOSED_SOURCE_OBSERVATION": 107,
+      "PUBLISHED_CONTRACT_OBSERVED": 5
+    },
+    "observation_root_counts": {
+      "ROOT-COMMUNITY-AUTHOR-UNRESOLVED": 1,
+      "ROOT-PALANTIR": 111
+    },
+    "observations_total": 112,
+    "roots": {
+      "ROOT-COMMUNITY-AUTHOR-UNRESOLVED": 4,
+      "ROOT-CVE-AUTHOR-UNRESOLVED": 2,
+      "ROOT-NHS-PROVENANCE-PROVISIONAL": 2,
+      "ROOT-PALANTIR": 120,
+      "ROOT-PROVENANCE-UNRESOLVED-PROCUREMENT": 1
+    },
+    "source_status": {
+      "ACCESS_RESTRICTED": 4,
+      "READ_NOT_RELEVANT": 4,
+      "READ_RELEVANT": 121
+    },
+    "total": 129,
+    "unpinned": 94,
+    "valid_bounds_both": 0
+  }
+}

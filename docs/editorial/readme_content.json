@@ -400,8 +400,8 @@
       "id": "B14",
       "heading_en": "How EWTAR evaluates evidence",
       "heading_ru": "Как EWTAR оценивает свидетельства",
-      "en": "**Evidence-Weighted Temporal Architectural Reconstruction** records who described a capability, when it applied, which competing explanations remain possible and what evidence would distinguish them. Weights express qualitative judgments.\n\nIn the exploratory Marquez control, ordinary reading and EWTAR gave identical answers. Each got {{benchmark_correct}} of {{benchmark_known}} known items right, abstained on {{benchmark_abstained}} and made no errors. The remaining item had no resolved answer. The comparison used a fixed document set and was unblinded. It establishes neither an advantage nor statistical equivalence.",
-      "ru": "**Evidence-Weighted Temporal Architectural Reconstruction** фиксирует источник описания, период его применимости, возможные объяснения и наблюдения, которые позволят их различить. Вес свидетельства задаётся качественно.\n\nВ пробном сравнении на материалах Marquez обычное чтение и EWTAR дали одинаковые ответы. Оба подхода верно ответили на {{benchmark_correct}} из {{benchmark_known}} вопросов с известным ответом, в {{benchmark_abstained}} случаях воздержались и нигде не ошиблись. Ещё для одного вопроса ответ установить не удалось. Сравнение проводили открыто на фиксированном наборе документов. Данных недостаточно для вывода о превосходстве или статистической эквивалентности.",
+      "en": "**Evidence-Weighted Temporal Architectural Reconstruction** records who described a capability, when it applied, which competing explanations remain possible and what evidence would distinguish them. Weights express qualitative judgments.\n\nIn the exploratory Marquez control, ordinary reading and EWTAR gave identical answers. Each got {{benchmark_correct}} of {{benchmark_known}} known items right, abstained on {{benchmark_abstained}} and made no errors. The remaining item had no resolved answer. The comparison used a fixed document set and was unblinded. It establishes neither an advantage nor statistical equivalence.\n\n**EWTAR 2.0 experimental kernel:** executable admissible-world filtering, grounded inference, source-root withdrawal sensitivity and budgeted minimax acquisition. Synthetic controls show a trade-off: fewer worst-case surviving alternatives need not imply more resolved answers. This is a finite-model pilot, not evidence of superior real-world reconstruction. In a separate exact-version open-source observable-contract pilot, the cautious baseline and manually encoded grounded solver each produced 9 correct answers out of 12, three abstentions and zero wrong. Shared author, not blind; no measured gain. Applied to the existing public research, a separate current-document overlay rechecks 12 primary pages, records 13 narrow document statements and preserves all historical claim statuses. The application distinguishes decision records, state history, metrics, previews, compensation and visibility time. It does not identify private implementation.",
+      "ru": "**Evidence-Weighted Temporal Architectural Reconstruction** фиксирует источник описания, период его применимости, возможные объяснения и наблюдения, которые позволят их различить. Вес свидетельства задаётся качественно.\n\nВ пробном сравнении на материалах Marquez обычное чтение и EWTAR дали одинаковые ответы. Оба подхода верно ответили на {{benchmark_correct}} из {{benchmark_known}} вопросов с известным ответом, в {{benchmark_abstained}} случаях воздержались и нигде не ошиблись. Ещё для одного вопроса ответ установить не удалось. Сравнение проводили открыто на фиксированном наборе документов. Данных недостаточно для вывода о превосходстве или статистической эквивалентности.\n\n**Экспериментальное ядро EWTAR 2.0:** исполняемая фильтрация допустимых миров, обоснованный логический вывод, чувствительность к отзыву корней свидетельств и минимаксный выбор проверок при ограниченном бюджете. Синтетические проверки показывают компромисс: уменьшение худшего числа альтернатив не обязательно увеличивает число однозначных ответов. Это испытание конечных моделей, а не доказательство превосходства в реальных исследованиях. В отдельном опыте на наблюдаемых контрактах открытых систем точных версий осторожный базовый метод и вручную закодированный логический вывод дали по 9 правильных ответов из 12, три отказа и ноль ошибок. Общий автор, без ослепления; измеримого выигрыша нет. В применении к публичному исследованию отдельно проверены 12 первичных страниц и зафиксированы 13 узких документальных наблюдений. Исторические статусы сохранены. Выявлены различия между записью решения, историей состояния, метриками, предварительной проверкой, компенсацией и временем видимости. Закрытая реализация не установлена.",
       "links": [
         {
           "path": "methodology/EWTAR_SPEC.md",
@@ -412,6 +412,16 @@
           "path": "methodology/benchmark-control/benchmark_report.md",
           "en": "Marquez control",
           "ru": "Сравнение на Marquez"
+        },
+        {
+          "path": "methodology/ewtar2/README.md",
+          "en": "EWTAR 2.0 kernel and experiments",
+          "ru": "Ядро и эксперименты EWTAR 2.0"
+        },
+        {
+          "path": "reconstruction/ewtar2-application/README.md",
+          "en": "Applied EWTAR 2.0 public-document study",
+          "ru": "Применение EWTAR 2.0 к публичному исследованию"
         }
       ],
       "fact_ids": [

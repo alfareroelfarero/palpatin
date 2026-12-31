@@ -44,3 +44,7 @@
 
 
 [Stage 08 exploratory external control](benchmark-control/README.md): packet-constrained, NOT_BLIND; no measured superiority in the chosen pilot.
+
+## EWTAR 2.0 — executable research candidate
+
+[Finite executable kernel, hypothesis register, reproducible experiments](ewtar2/README.md). This extension does not alter the original evidence register, previous control, or claim statuses. / [Исполняемое ядро и эксперименты](ewtar2/README.md). Исходные свидетельства и прежние результаты сохранены.

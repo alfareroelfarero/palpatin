@@ -461,7 +461,9 @@ The 24 registered claims comprise 22 hypotheses and 2 entries marked UNKNOWN. A 
 
 In the exploratory Marquez control, ordinary reading and EWTAR gave identical answers. Each got 14 of 20 known items right, abstained on 6 and made no errors. The remaining item had no resolved answer. The comparison used a fixed document set and was unblinded. It establishes neither an advantage nor statistical equivalence.
 
-[Method](methodology/EWTAR_SPEC.md) · [Marquez control](methodology/benchmark-control/benchmark_report.md)
+**EWTAR 2.0 experimental kernel:** executable admissible-world filtering, grounded inference, source-root withdrawal sensitivity and budgeted minimax acquisition. Synthetic controls show a trade-off: fewer worst-case surviving alternatives need not imply more resolved answers. This is a finite-model pilot, not evidence of superior real-world reconstruction. In a separate exact-version open-source observable-contract pilot, the cautious baseline and manually encoded grounded solver each produced 9 correct answers out of 12, three abstentions and zero wrong. Shared author, not blind; no measured gain. Applied to the existing public research, a separate current-document overlay rechecks 12 primary pages, records 13 narrow document statements and preserves all historical claim statuses. The application distinguishes decision records, state history, metrics, previews, compensation and visibility time. It does not identify private implementation.
+
+[Method](methodology/EWTAR_SPEC.md) · [Marquez control](methodology/benchmark-control/benchmark_report.md) · [EWTAR 2.0 kernel and experiments](methodology/ewtar2/README.md) · [Applied EWTAR 2.0 public-document study](reconstruction/ewtar2-application/README.md)
 
 ## How to review the study
 

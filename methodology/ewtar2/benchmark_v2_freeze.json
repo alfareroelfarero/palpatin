@@ -1,0 +1,32 @@
+{
+  "manifest": {
+    "fixture_schema": 2,
+    "original_freeze_sha256": "1ab2b76784cb2094dc1002a4cdedb5ffc92b8b6fce262a153da73a08877c6afe",
+    "post_pilot_case": {
+      "id": "scoped-unavailability",
+      "objective": "target_pairs",
+      "budget": 1,
+      "targets": {
+        "durable": "1",
+        "volatile": "0"
+      },
+      "queries": {
+        "discriminator": {
+          "cost": 1,
+          "supports": {
+            "durable": [
+              "yes",
+              "unavailable"
+            ],
+            "volatile": [
+              "no",
+              "unavailable"
+            ]
+          }
+        }
+      }
+    },
+    "revision_protocol_sha256": "334b77d4f4ed98afa106174114135929450cec0ff0348c15125c2a1a24e78297"
+  },
+  "sha256": "00a5e15730964dcf8ec6c85fdef938dceef84818e669f36e004758dd2a34d6a1"
+}

@@ -591,7 +591,9 @@
       "evidence_and_trace_id_occurrences": {},
       "shared_link_targets": [
         "methodology/EWTAR_SPEC.md",
-        "methodology/benchmark-control/benchmark_report.md"
+        "methodology/benchmark-control/benchmark_report.md",
+        "methodology/ewtar2/README.md",
+        "reconstruction/ewtar2-application/README.md"
       ],
       "scientific_fact_ids": [
         "F13-03",

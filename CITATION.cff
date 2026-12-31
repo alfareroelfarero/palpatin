@@ -3,8 +3,8 @@ message: "Please include the exact commit and the identifier of the relation, ob
 title: "PALPATINE — Independent architecture research on Palantir Foundry, AIP and Apollo"
 authors:
   - name: "alfareroelfarero"
-version: "2.3"
-date-released: "2026-12-30"
+version: "2.5"
+date-released: "2026-12-31"
 repository-code: "https://github.com/alfareroelfarero/palpatin"
 keywords:
   - architecture

@@ -1,0 +1,4210 @@
+{
+  "scope": "FINITE_SYNTHETIC_ENUMERATION_NOT_BLIND_OSS",
+  "benchmark_revision": 2,
+  "freeze_sha256": "1ab2b76784cb2094dc1002a4cdedb5ffc92b8b6fce262a153da73a08877c6afe",
+  "revision_freeze_sha256": "00a5e15730964dcf8ec6c85fdef938dceef84818e669f36e004758dd2a34d6a1",
+  "planner_execution": "EXECUTED_FULL_POLICY",
+  "cases": [
+    {
+      "id": "catalogue-eight",
+      "budget": 20,
+      "objective": "worlds",
+      "stratum": "ORIGINAL_FROZEN_PILOT",
+      "policies": {
+        "fixed_order": {
+          "summary": {
+            "leaves": 8,
+            "truth_worlds": 8,
+            "issued": 2,
+            "warranted": 2,
+            "wrong": 0,
+            "correct": 2,
+            "coverage_branch_enumeration": 0.25,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 2,
+            "world_level_guaranteed_issue_rate": 0.25,
+            "worst_wrong_worlds": 0,
+            "max_cost": 18,
+            "max_surviving_worlds": 3,
+            "max_ambiguity": 2,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "1",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "A",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "1"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 18,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "2",
+              "truth_target": "2",
+              "observations": [
+                [
+                  "A",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3",
+                "5"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "3",
+              "truth_target": "3",
+              "observations": [
+                [
+                  "A",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3",
+                "5"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "4",
+              "truth_target": "4",
+              "observations": [
+                [
+                  "A",
+                  "no"
+                ],
+                [
+                  "C",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "4"
+              ],
+              "issued": "4",
+              "warranted": true,
+              "correct": true,
+              "cost": 18,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "5",
+              "truth_target": "5",
+              "observations": [
+                [
+                  "A",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3",
+                "5"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "6",
+              "truth_target": "6",
+              "observations": [
+                [
+                  "A",
+                  "no"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "6",
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "7",
+              "truth_target": "7",
+              "observations": [
+                [
+                  "A",
+                  "no"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "6",
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "8",
+              "truth_target": "8",
+              "observations": [
+                [
+                  "A",
+                  "no"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "6",
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "greedy_one_step": {
+          "summary": {
+            "leaves": 8,
+            "truth_worlds": 8,
+            "issued": 2,
+            "warranted": 2,
+            "wrong": 0,
+            "correct": 2,
+            "coverage_branch_enumeration": 0.25,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 2,
+            "world_level_guaranteed_issue_rate": 0.25,
+            "worst_wrong_worlds": 0,
+            "max_cost": 18,
+            "max_surviving_worlds": 3,
+            "max_ambiguity": 2,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "1",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "A",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "1"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 18,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "2",
+              "truth_target": "2",
+              "observations": [
+                [
+                  "A",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3",
+                "5"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "3",
+              "truth_target": "3",
+              "observations": [
+                [
+                  "A",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3",
+                "5"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "4",
+              "truth_target": "4",
+              "observations": [
+                [
+                  "A",
+                  "no"
+                ],
+                [
+                  "C",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "4"
+              ],
+              "issued": "4",
+              "warranted": true,
+              "correct": true,
+              "cost": 18,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "5",
+              "truth_target": "5",
+              "observations": [
+                [
+                  "A",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3",
+                "5"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "6",
+              "truth_target": "6",
+              "observations": [
+                [
+                  "A",
+                  "no"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "6",
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "7",
+              "truth_target": "7",
+              "observations": [
+                [
+                  "A",
+                  "no"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "6",
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "8",
+              "truth_target": "8",
+              "observations": [
+                [
+                  "A",
+                  "no"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "6",
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "static_exact_intersection": {
+          "summary": {
+            "leaves": 8,
+            "truth_worlds": 8,
+            "issued": 2,
+            "warranted": 2,
+            "wrong": 0,
+            "correct": 2,
+            "coverage_branch_enumeration": 0.25,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 2,
+            "world_level_guaranteed_issue_rate": 0.25,
+            "worst_wrong_worlds": 0,
+            "max_cost": 18,
+            "max_surviving_worlds": 3,
+            "max_ambiguity": 2,
+            "static_subset": [
+              "A",
+              "C"
+            ],
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "1",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "A",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "1"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 18,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "2",
+              "truth_target": "2",
+              "observations": [
+                [
+                  "A",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3",
+                "5"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "3",
+              "truth_target": "3",
+              "observations": [
+                [
+                  "A",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3",
+                "5"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "4",
+              "truth_target": "4",
+              "observations": [
+                [
+                  "A",
+                  "no"
+                ],
+                [
+                  "C",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "4"
+              ],
+              "issued": "4",
+              "warranted": true,
+              "correct": true,
+              "cost": 18,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "5",
+              "truth_target": "5",
+              "observations": [
+                [
+                  "A",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3",
+                "5"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "6",
+              "truth_target": "6",
+              "observations": [
+                [
+                  "A",
+                  "no"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "6",
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "7",
+              "truth_target": "7",
+              "observations": [
+                [
+                  "A",
+                  "no"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "6",
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            },
+            {
+              "truth_world": "8",
+              "truth_target": "8",
+              "observations": [
+                [
+                  "A",
+                  "no"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "6",
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 18,
+              "ambiguity": 2
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "exact_adaptive_minimax": {
+          "summary": {
+            "leaves": 8,
+            "truth_worlds": 8,
+            "issued": 0,
+            "warranted": 0,
+            "wrong": 0,
+            "correct": 0,
+            "coverage_branch_enumeration": 0.0,
+            "conditional_wrong_rate": null,
+            "guaranteed_issue_worlds": 0,
+            "world_level_guaranteed_issue_rate": 0.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 20,
+            "max_surviving_worlds": 2,
+            "max_ambiguity": 1,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "1",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "B",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "1",
+                "4"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "2",
+              "truth_target": "2",
+              "observations": [
+                [
+                  "B",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "3",
+              "truth_target": "3",
+              "observations": [
+                [
+                  "B",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "4",
+              "truth_target": "4",
+              "observations": [
+                [
+                  "B",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "1",
+                "4"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "5",
+              "truth_target": "5",
+              "observations": [
+                [
+                  "B",
+                  "no"
+                ],
+                [
+                  "D",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "5",
+                "6"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "6",
+              "truth_target": "6",
+              "observations": [
+                [
+                  "B",
+                  "no"
+                ],
+                [
+                  "D",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "5",
+                "6"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "7",
+              "truth_target": "7",
+              "observations": [
+                [
+                  "B",
+                  "no"
+                ],
+                [
+                  "D",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "8",
+              "truth_target": "8",
+              "observations": [
+                [
+                  "B",
+                  "no"
+                ],
+                [
+                  "D",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "release_planner": {
+          "summary": {
+            "leaves": 8,
+            "truth_worlds": 8,
+            "issued": 0,
+            "warranted": 0,
+            "wrong": 0,
+            "correct": 0,
+            "coverage_branch_enumeration": 0.0,
+            "conditional_wrong_rate": null,
+            "guaranteed_issue_worlds": 0,
+            "world_level_guaranteed_issue_rate": 0.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 20,
+            "max_surviving_worlds": 2,
+            "max_ambiguity": 1,
+            "static_subset": null,
+            "planner_comparison_states": 24,
+            "planner_unique_comparison_states": 7,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "1",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "B",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "1",
+                "4"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "2",
+              "truth_target": "2",
+              "observations": [
+                [
+                  "B",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "3",
+              "truth_target": "3",
+              "observations": [
+                [
+                  "B",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "2",
+                "3"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "4",
+              "truth_target": "4",
+              "observations": [
+                [
+                  "B",
+                  "yes"
+                ],
+                [
+                  "C",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "1",
+                "4"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "5",
+              "truth_target": "5",
+              "observations": [
+                [
+                  "B",
+                  "no"
+                ],
+                [
+                  "D",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "5",
+                "6"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "6",
+              "truth_target": "6",
+              "observations": [
+                [
+                  "B",
+                  "no"
+                ],
+                [
+                  "D",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "5",
+                "6"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "7",
+              "truth_target": "7",
+              "observations": [
+                [
+                  "B",
+                  "no"
+                ],
+                [
+                  "D",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "8",
+              "truth_target": "8",
+              "observations": [
+                [
+                  "B",
+                  "no"
+                ],
+                [
+                  "D",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "7",
+                "8"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 20,
+              "ambiguity": 1
+            }
+          ],
+          "planner_comparisons": [
+            {
+              "worlds": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "budget": 20,
+              "global_residual_bound": 1,
+              "oracle_action": "B",
+              "release_action": "B",
+              "oracle_minimum_cost": 20,
+              "release_cost": 20,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "remaining_queries": [
+                "A",
+                "C",
+                "D"
+              ],
+              "budget": 8,
+              "global_residual_bound": 1,
+              "oracle_action": "C",
+              "release_action": "C",
+              "oracle_minimum_cost": 8,
+              "release_cost": 8,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "4"
+              ],
+              "remaining_queries": [
+                "A",
+                "D"
+              ],
+              "budget": 0,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "budget": 20,
+              "global_residual_bound": 1,
+              "oracle_action": "B",
+              "release_action": "B",
+              "oracle_minimum_cost": 20,
+              "release_cost": 20,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "remaining_queries": [
+                "A",
+                "C",
+                "D"
+              ],
+              "budget": 8,
+              "global_residual_bound": 1,
+              "oracle_action": "C",
+              "release_action": "C",
+              "oracle_minimum_cost": 8,
+              "release_cost": 8,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "2",
+                "3"
+              ],
+              "remaining_queries": [
+                "A",
+                "D"
+              ],
+              "budget": 0,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "budget": 20,
+              "global_residual_bound": 1,
+              "oracle_action": "B",
+              "release_action": "B",
+              "oracle_minimum_cost": 20,
+              "release_cost": 20,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "remaining_queries": [
+                "A",
+                "C",
+                "D"
+              ],
+              "budget": 8,
+              "global_residual_bound": 1,
+              "oracle_action": "C",
+              "release_action": "C",
+              "oracle_minimum_cost": 8,
+              "release_cost": 8,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "2",
+                "3"
+              ],
+              "remaining_queries": [
+                "A",
+                "D"
+              ],
+              "budget": 0,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "budget": 20,
+              "global_residual_bound": 1,
+              "oracle_action": "B",
+              "release_action": "B",
+              "oracle_minimum_cost": 20,
+              "release_cost": 20,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "remaining_queries": [
+                "A",
+                "C",
+                "D"
+              ],
+              "budget": 8,
+              "global_residual_bound": 1,
+              "oracle_action": "C",
+              "release_action": "C",
+              "oracle_minimum_cost": 8,
+              "release_cost": 8,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "4"
+              ],
+              "remaining_queries": [
+                "A",
+                "D"
+              ],
+              "budget": 0,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "budget": 20,
+              "global_residual_bound": 1,
+              "oracle_action": "B",
+              "release_action": "B",
+              "oracle_minimum_cost": 20,
+              "release_cost": 20,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "C",
+                "D"
+              ],
+              "budget": 8,
+              "global_residual_bound": 1,
+              "oracle_action": "D",
+              "release_action": "D",
+              "oracle_minimum_cost": 8,
+              "release_cost": 8,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "5",
+                "6"
+              ],
+              "remaining_queries": [
+                "A",
+                "C"
+              ],
+              "budget": 0,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "budget": 20,
+              "global_residual_bound": 1,
+              "oracle_action": "B",
+              "release_action": "B",
+              "oracle_minimum_cost": 20,
+              "release_cost": 20,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "C",
+                "D"
+              ],
+              "budget": 8,
+              "global_residual_bound": 1,
+              "oracle_action": "D",
+              "release_action": "D",
+              "oracle_minimum_cost": 8,
+              "release_cost": 8,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "5",
+                "6"
+              ],
+              "remaining_queries": [
+                "A",
+                "C"
+              ],
+              "budget": 0,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "budget": 20,
+              "global_residual_bound": 1,
+              "oracle_action": "B",
+              "release_action": "B",
+              "oracle_minimum_cost": 20,
+              "release_cost": 20,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "C",
+                "D"
+              ],
+              "budget": 8,
+              "global_residual_bound": 1,
+              "oracle_action": "D",
+              "release_action": "D",
+              "oracle_minimum_cost": 8,
+              "release_cost": 8,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "C"
+              ],
+              "budget": 0,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "budget": 20,
+              "global_residual_bound": 1,
+              "oracle_action": "B",
+              "release_action": "B",
+              "oracle_minimum_cost": 20,
+              "release_cost": 20,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "C",
+                "D"
+              ],
+              "budget": 8,
+              "global_residual_bound": 1,
+              "oracle_action": "D",
+              "release_action": "D",
+              "oracle_minimum_cost": 8,
+              "release_cost": 8,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "7",
+                "8"
+              ],
+              "remaining_queries": [
+                "A",
+                "C"
+              ],
+              "budget": 0,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "document-history-xor",
+      "budget": 2,
+      "objective": "target_pairs",
+      "stratum": "ORIGINAL_FROZEN_PILOT",
+      "policies": {
+        "fixed_order": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 4,
+            "warranted": 4,
+            "wrong": 0,
+            "correct": 4,
+            "coverage_branch_enumeration": 1.0,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 4,
+            "world_level_guaranteed_issue_rate": 1.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 2,
+            "max_surviving_worlds": 1,
+            "max_ambiguity": 0,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "retention",
+                  "no"
+                ],
+                [
+                  "version",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "retention",
+                  "no"
+                ],
+                [
+                  "version",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "retention",
+                  "yes"
+                ],
+                [
+                  "version",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "10"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "retention",
+                  "yes"
+                ],
+                [
+                  "version",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "11"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "greedy_one_step": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 4,
+            "warranted": 4,
+            "wrong": 0,
+            "correct": 4,
+            "coverage_branch_enumeration": 1.0,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 4,
+            "world_level_guaranteed_issue_rate": 1.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 2,
+            "max_surviving_worlds": 1,
+            "max_ambiguity": 0,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "retention",
+                  "no"
+                ],
+                [
+                  "version",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "retention",
+                  "no"
+                ],
+                [
+                  "version",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "retention",
+                  "yes"
+                ],
+                [
+                  "version",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "10"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "retention",
+                  "yes"
+                ],
+                [
+                  "version",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "11"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "static_exact_intersection": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 4,
+            "warranted": 4,
+            "wrong": 0,
+            "correct": 4,
+            "coverage_branch_enumeration": 1.0,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 4,
+            "world_level_guaranteed_issue_rate": 1.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 2,
+            "max_surviving_worlds": 1,
+            "max_ambiguity": 0,
+            "static_subset": [
+              "retention",
+              "version"
+            ],
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "retention",
+                  "no"
+                ],
+                [
+                  "version",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "retention",
+                  "no"
+                ],
+                [
+                  "version",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "retention",
+                  "yes"
+                ],
+                [
+                  "version",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "10"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "retention",
+                  "yes"
+                ],
+                [
+                  "version",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "11"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "exact_adaptive_minimax": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 4,
+            "warranted": 4,
+            "wrong": 0,
+            "correct": 4,
+            "coverage_branch_enumeration": 1.0,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 4,
+            "world_level_guaranteed_issue_rate": 1.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 2,
+            "max_surviving_worlds": 1,
+            "max_ambiguity": 0,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "retention",
+                  "no"
+                ],
+                [
+                  "version",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "retention",
+                  "no"
+                ],
+                [
+                  "version",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "retention",
+                  "yes"
+                ],
+                [
+                  "version",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "10"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "retention",
+                  "yes"
+                ],
+                [
+                  "version",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "11"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "release_planner": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 4,
+            "warranted": 4,
+            "wrong": 0,
+            "correct": 4,
+            "coverage_branch_enumeration": 1.0,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 4,
+            "world_level_guaranteed_issue_rate": 1.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 2,
+            "max_surviving_worlds": 1,
+            "max_ambiguity": 0,
+            "static_subset": null,
+            "planner_comparison_states": 12,
+            "planner_unique_comparison_states": 7,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "retention",
+                  "no"
+                ],
+                [
+                  "version",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "retention",
+                  "no"
+                ],
+                [
+                  "version",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "retention",
+                  "yes"
+                ],
+                [
+                  "version",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "10"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "retention",
+                  "yes"
+                ],
+                [
+                  "version",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "11"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            }
+          ],
+          "planner_comparisons": [
+            {
+              "worlds": [
+                "00",
+                "01",
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "retention",
+                "version"
+              ],
+              "budget": 2,
+              "global_residual_bound": 0,
+              "oracle_action": "retention",
+              "release_action": "retention",
+              "oracle_minimum_cost": 2,
+              "release_cost": 2,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "01"
+              ],
+              "remaining_queries": [
+                "version"
+              ],
+              "budget": 1,
+              "global_residual_bound": 0,
+              "oracle_action": "version",
+              "release_action": "version",
+              "oracle_minimum_cost": 1,
+              "release_cost": 1,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00"
+              ],
+              "remaining_queries": [],
+              "budget": 0,
+              "global_residual_bound": 0,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "01",
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "retention",
+                "version"
+              ],
+              "budget": 2,
+              "global_residual_bound": 0,
+              "oracle_action": "retention",
+              "release_action": "retention",
+              "oracle_minimum_cost": 2,
+              "release_cost": 2,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "01"
+              ],
+              "remaining_queries": [
+                "version"
+              ],
+              "budget": 1,
+              "global_residual_bound": 0,
+              "oracle_action": "version",
+              "release_action": "version",
+              "oracle_minimum_cost": 1,
+              "release_cost": 1,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "01"
+              ],
+              "remaining_queries": [],
+              "budget": 0,
+              "global_residual_bound": 0,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "01",
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "retention",
+                "version"
+              ],
+              "budget": 2,
+              "global_residual_bound": 0,
+              "oracle_action": "retention",
+              "release_action": "retention",
+              "oracle_minimum_cost": 2,
+              "release_cost": 2,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "version"
+              ],
+              "budget": 1,
+              "global_residual_bound": 0,
+              "oracle_action": "version",
+              "release_action": "version",
+              "oracle_minimum_cost": 1,
+              "release_cost": 1,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "10"
+              ],
+              "remaining_queries": [],
+              "budget": 0,
+              "global_residual_bound": 0,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "01",
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "retention",
+                "version"
+              ],
+              "budget": 2,
+              "global_residual_bound": 0,
+              "oracle_action": "retention",
+              "release_action": "retention",
+              "oracle_minimum_cost": 2,
+              "release_cost": 2,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "version"
+              ],
+              "budget": 1,
+              "global_residual_bound": 0,
+              "oracle_action": "version",
+              "release_action": "version",
+              "oracle_minimum_cost": 1,
+              "release_cost": 1,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "11"
+              ],
+              "remaining_queries": [],
+              "budget": 0,
+              "global_residual_bound": 0,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 0,
+              "matches": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "queue-with-incomplete-result",
+      "budget": 2,
+      "objective": "target_pairs",
+      "stratum": "ORIGINAL_FROZEN_PILOT",
+      "policies": {
+        "fixed_order": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 4,
+            "warranted": 4,
+            "wrong": 0,
+            "correct": 4,
+            "coverage_branch_enumeration": 1.0,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 4,
+            "world_level_guaranteed_issue_rate": 1.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 2,
+            "max_surviving_worlds": 1,
+            "max_ambiguity": 0,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "format",
+                  "no"
+                ],
+                [
+                  "receipt",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "format",
+                  "yes"
+                ],
+                [
+                  "receipt",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "format",
+                  "no"
+                ],
+                [
+                  "receipt",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "10"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "format",
+                  "yes"
+                ],
+                [
+                  "receipt",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "11"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "greedy_one_step": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 4,
+            "warranted": 4,
+            "wrong": 0,
+            "correct": 4,
+            "coverage_branch_enumeration": 1.0,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 4,
+            "world_level_guaranteed_issue_rate": 1.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 2,
+            "max_surviving_worlds": 1,
+            "max_ambiguity": 0,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "format",
+                  "no"
+                ],
+                [
+                  "receipt",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "format",
+                  "yes"
+                ],
+                [
+                  "receipt",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "format",
+                  "no"
+                ],
+                [
+                  "receipt",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "10"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "format",
+                  "yes"
+                ],
+                [
+                  "receipt",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "11"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "static_exact_intersection": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 4,
+            "warranted": 4,
+            "wrong": 0,
+            "correct": 4,
+            "coverage_branch_enumeration": 1.0,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 4,
+            "world_level_guaranteed_issue_rate": 1.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 2,
+            "max_surviving_worlds": 1,
+            "max_ambiguity": 0,
+            "static_subset": [
+              "format",
+              "receipt"
+            ],
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "format",
+                  "no"
+                ],
+                [
+                  "receipt",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "format",
+                  "yes"
+                ],
+                [
+                  "receipt",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "format",
+                  "no"
+                ],
+                [
+                  "receipt",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "10"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "format",
+                  "yes"
+                ],
+                [
+                  "receipt",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "11"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "exact_adaptive_minimax": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 4,
+            "warranted": 4,
+            "wrong": 0,
+            "correct": 4,
+            "coverage_branch_enumeration": 1.0,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 4,
+            "world_level_guaranteed_issue_rate": 1.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 2,
+            "max_surviving_worlds": 1,
+            "max_ambiguity": 0,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "format",
+                  "no"
+                ],
+                [
+                  "receipt",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "format",
+                  "yes"
+                ],
+                [
+                  "receipt",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "format",
+                  "no"
+                ],
+                [
+                  "receipt",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "10"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "format",
+                  "yes"
+                ],
+                [
+                  "receipt",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "11"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "release_planner": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 4,
+            "warranted": 4,
+            "wrong": 0,
+            "correct": 4,
+            "coverage_branch_enumeration": 1.0,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 4,
+            "world_level_guaranteed_issue_rate": 1.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 2,
+            "max_surviving_worlds": 1,
+            "max_ambiguity": 0,
+            "static_subset": null,
+            "planner_comparison_states": 12,
+            "planner_unique_comparison_states": 7,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "format",
+                  "no"
+                ],
+                [
+                  "receipt",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "format",
+                  "yes"
+                ],
+                [
+                  "receipt",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "format",
+                  "no"
+                ],
+                [
+                  "receipt",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "10"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "format",
+                  "yes"
+                ],
+                [
+                  "receipt",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "11"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 2,
+              "ambiguity": 0
+            }
+          ],
+          "planner_comparisons": [
+            {
+              "worlds": [
+                "00",
+                "01",
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "format",
+                "receipt",
+                "restore"
+              ],
+              "budget": 2,
+              "global_residual_bound": 0,
+              "oracle_action": "format",
+              "release_action": "format",
+              "oracle_minimum_cost": 2,
+              "release_cost": 2,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "10"
+              ],
+              "remaining_queries": [
+                "receipt",
+                "restore"
+              ],
+              "budget": 1,
+              "global_residual_bound": 0,
+              "oracle_action": "receipt",
+              "release_action": "receipt",
+              "oracle_minimum_cost": 1,
+              "release_cost": 1,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00"
+              ],
+              "remaining_queries": [
+                "restore"
+              ],
+              "budget": 0,
+              "global_residual_bound": 0,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "01",
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "format",
+                "receipt",
+                "restore"
+              ],
+              "budget": 2,
+              "global_residual_bound": 0,
+              "oracle_action": "format",
+              "release_action": "format",
+              "oracle_minimum_cost": 2,
+              "release_cost": 2,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "01",
+                "11"
+              ],
+              "remaining_queries": [
+                "receipt",
+                "restore"
+              ],
+              "budget": 1,
+              "global_residual_bound": 0,
+              "oracle_action": "receipt",
+              "release_action": "receipt",
+              "oracle_minimum_cost": 1,
+              "release_cost": 1,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "01"
+              ],
+              "remaining_queries": [
+                "restore"
+              ],
+              "budget": 0,
+              "global_residual_bound": 0,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "01",
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "format",
+                "receipt",
+                "restore"
+              ],
+              "budget": 2,
+              "global_residual_bound": 0,
+              "oracle_action": "format",
+              "release_action": "format",
+              "oracle_minimum_cost": 2,
+              "release_cost": 2,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "10"
+              ],
+              "remaining_queries": [
+                "receipt",
+                "restore"
+              ],
+              "budget": 1,
+              "global_residual_bound": 0,
+              "oracle_action": "receipt",
+              "release_action": "receipt",
+              "oracle_minimum_cost": 1,
+              "release_cost": 1,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "10"
+              ],
+              "remaining_queries": [
+                "restore"
+              ],
+              "budget": 0,
+              "global_residual_bound": 0,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "01",
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "format",
+                "receipt",
+                "restore"
+              ],
+              "budget": 2,
+              "global_residual_bound": 0,
+              "oracle_action": "format",
+              "release_action": "format",
+              "oracle_minimum_cost": 2,
+              "release_cost": 2,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "01",
+                "11"
+              ],
+              "remaining_queries": [
+                "receipt",
+                "restore"
+              ],
+              "budget": 1,
+              "global_residual_bound": 0,
+              "oracle_action": "receipt",
+              "release_action": "receipt",
+              "oracle_minimum_cost": 1,
+              "release_cost": 1,
+              "release_residual": 0,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "11"
+              ],
+              "remaining_queries": [
+                "restore"
+              ],
+              "budget": 0,
+              "global_residual_bound": 0,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 0,
+              "matches": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "workflow-observational-equivalence",
+      "budget": 2,
+      "objective": "target_pairs",
+      "stratum": "ORIGINAL_FROZEN_PILOT",
+      "policies": {
+        "fixed_order": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 0,
+            "warranted": 0,
+            "wrong": 0,
+            "correct": 0,
+            "coverage_branch_enumeration": 0.0,
+            "conditional_wrong_rate": null,
+            "guaranteed_issue_worlds": 0,
+            "world_level_guaranteed_issue_rate": 0.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 2,
+            "max_surviving_worlds": 2,
+            "max_ambiguity": 1,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "unavailable",
+                  "unavailable"
+                ],
+                [
+                  "visible",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00",
+                "10"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 2,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "unavailable",
+                  "unavailable"
+                ],
+                [
+                  "visible",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01",
+                "11"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 2,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "unavailable",
+                  "unavailable"
+                ],
+                [
+                  "visible",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00",
+                "10"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 2,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "unavailable",
+                  "unavailable"
+                ],
+                [
+                  "visible",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01",
+                "11"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 2,
+              "ambiguity": 1
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "greedy_one_step": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 0,
+            "warranted": 0,
+            "wrong": 0,
+            "correct": 0,
+            "coverage_branch_enumeration": 0.0,
+            "conditional_wrong_rate": null,
+            "guaranteed_issue_worlds": 0,
+            "world_level_guaranteed_issue_rate": 0.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 1,
+            "max_surviving_worlds": 2,
+            "max_ambiguity": 1,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "visible",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00",
+                "10"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "visible",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01",
+                "11"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "visible",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00",
+                "10"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "visible",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01",
+                "11"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "static_exact_intersection": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 0,
+            "warranted": 0,
+            "wrong": 0,
+            "correct": 0,
+            "coverage_branch_enumeration": 0.0,
+            "conditional_wrong_rate": null,
+            "guaranteed_issue_worlds": 0,
+            "world_level_guaranteed_issue_rate": 0.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 1,
+            "max_surviving_worlds": 2,
+            "max_ambiguity": 1,
+            "static_subset": [
+              "visible"
+            ],
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "visible",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00",
+                "10"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "visible",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01",
+                "11"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "visible",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00",
+                "10"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "visible",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01",
+                "11"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "exact_adaptive_minimax": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 0,
+            "warranted": 0,
+            "wrong": 0,
+            "correct": 0,
+            "coverage_branch_enumeration": 0.0,
+            "conditional_wrong_rate": null,
+            "guaranteed_issue_worlds": 0,
+            "world_level_guaranteed_issue_rate": 0.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 1,
+            "max_surviving_worlds": 2,
+            "max_ambiguity": 1,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "visible",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00",
+                "10"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "visible",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01",
+                "11"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "visible",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00",
+                "10"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "visible",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01",
+                "11"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "release_planner": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 4,
+            "issued": 0,
+            "warranted": 0,
+            "wrong": 0,
+            "correct": 0,
+            "coverage_branch_enumeration": 0.0,
+            "conditional_wrong_rate": null,
+            "guaranteed_issue_worlds": 0,
+            "world_level_guaranteed_issue_rate": 0.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 1,
+            "max_surviving_worlds": 2,
+            "max_ambiguity": 1,
+            "static_subset": null,
+            "planner_comparison_states": 8,
+            "planner_unique_comparison_states": 3,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "00",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "visible",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00",
+                "10"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "01",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "visible",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01",
+                "11"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "10",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "visible",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "00",
+                "10"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "11",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "visible",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "01",
+                "11"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            }
+          ],
+          "planner_comparisons": [
+            {
+              "worlds": [
+                "00",
+                "01",
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "unavailable",
+                "visible"
+              ],
+              "budget": 2,
+              "global_residual_bound": 1,
+              "oracle_action": "visible",
+              "release_action": "visible",
+              "oracle_minimum_cost": 1,
+              "release_cost": 1,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "10"
+              ],
+              "remaining_queries": [
+                "unavailable"
+              ],
+              "budget": 1,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "01",
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "unavailable",
+                "visible"
+              ],
+              "budget": 2,
+              "global_residual_bound": 1,
+              "oracle_action": "visible",
+              "release_action": "visible",
+              "oracle_minimum_cost": 1,
+              "release_cost": 1,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "01",
+                "11"
+              ],
+              "remaining_queries": [
+                "unavailable"
+              ],
+              "budget": 1,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "01",
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "unavailable",
+                "visible"
+              ],
+              "budget": 2,
+              "global_residual_bound": 1,
+              "oracle_action": "visible",
+              "release_action": "visible",
+              "oracle_minimum_cost": 1,
+              "release_cost": 1,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "10"
+              ],
+              "remaining_queries": [
+                "unavailable"
+              ],
+              "budget": 1,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "00",
+                "01",
+                "10",
+                "11"
+              ],
+              "remaining_queries": [
+                "unavailable",
+                "visible"
+              ],
+              "budget": 2,
+              "global_residual_bound": 1,
+              "oracle_action": "visible",
+              "release_action": "visible",
+              "oracle_minimum_cost": 1,
+              "release_cost": 1,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "01",
+                "11"
+              ],
+              "remaining_queries": [
+                "unavailable"
+              ],
+              "budget": 1,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scoped-unavailability",
+      "budget": 1,
+      "objective": "target_pairs",
+      "stratum": "POST_PILOT_TARGETED_STRESS",
+      "policies": {
+        "fixed_order": {
+          "summary": {
+            "leaves": 4,
+            "truth_worlds": 2,
+            "issued": 2,
+            "warranted": 2,
+            "wrong": 0,
+            "correct": 2,
+            "coverage_branch_enumeration": 0.5,
+            "conditional_wrong_rate": 0.0,
+            "guaranteed_issue_worlds": 0,
+            "world_level_guaranteed_issue_rate": 0.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 1,
+            "max_surviving_worlds": 2,
+            "max_ambiguity": 1,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "durable",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "discriminator",
+                  "unavailable"
+                ]
+              ],
+              "survivors": [
+                "durable",
+                "volatile"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "durable",
+              "truth_target": "1",
+              "observations": [
+                [
+                  "discriminator",
+                  "yes"
+                ]
+              ],
+              "survivors": [
+                "durable"
+              ],
+              "issued": "1",
+              "warranted": true,
+              "correct": true,
+              "cost": 1,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "volatile",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "discriminator",
+                  "no"
+                ]
+              ],
+              "survivors": [
+                "volatile"
+              ],
+              "issued": "0",
+              "warranted": true,
+              "correct": true,
+              "cost": 1,
+              "ambiguity": 0
+            },
+            {
+              "truth_world": "volatile",
+              "truth_target": "0",
+              "observations": [
+                [
+                  "discriminator",
+                  "unavailable"
+                ]
+              ],
+              "survivors": [
+                "durable",
+                "volatile"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 1,
+              "ambiguity": 1
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "greedy_one_step": {
+          "summary": {
+            "leaves": 2,
+            "truth_worlds": 2,
+            "issued": 0,
+            "warranted": 0,
+            "wrong": 0,
+            "correct": 0,
+            "coverage_branch_enumeration": 0.0,
+            "conditional_wrong_rate": null,
+            "guaranteed_issue_worlds": 0,
+            "world_level_guaranteed_issue_rate": 0.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 0,
+            "max_surviving_worlds": 2,
+            "max_ambiguity": 1,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "durable",
+              "truth_target": "1",
+              "observations": [],
+              "survivors": [
+                "durable",
+                "volatile"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 0,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "volatile",
+              "truth_target": "0",
+              "observations": [],
+              "survivors": [
+                "durable",
+                "volatile"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 0,
+              "ambiguity": 1
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "static_exact_intersection": {
+          "summary": {
+            "leaves": 2,
+            "truth_worlds": 2,
+            "issued": 0,
+            "warranted": 0,
+            "wrong": 0,
+            "correct": 0,
+            "coverage_branch_enumeration": 0.0,
+            "conditional_wrong_rate": null,
+            "guaranteed_issue_worlds": 0,
+            "world_level_guaranteed_issue_rate": 0.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 0,
+            "max_surviving_worlds": 2,
+            "max_ambiguity": 1,
+            "static_subset": [],
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "durable",
+              "truth_target": "1",
+              "observations": [],
+              "survivors": [
+                "durable",
+                "volatile"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 0,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "volatile",
+              "truth_target": "0",
+              "observations": [],
+              "survivors": [
+                "durable",
+                "volatile"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 0,
+              "ambiguity": 1
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "exact_adaptive_minimax": {
+          "summary": {
+            "leaves": 2,
+            "truth_worlds": 2,
+            "issued": 0,
+            "warranted": 0,
+            "wrong": 0,
+            "correct": 0,
+            "coverage_branch_enumeration": 0.0,
+            "conditional_wrong_rate": null,
+            "guaranteed_issue_worlds": 0,
+            "world_level_guaranteed_issue_rate": 0.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 0,
+            "max_surviving_worlds": 2,
+            "max_ambiguity": 1,
+            "static_subset": null,
+            "planner_comparison_states": 0,
+            "planner_unique_comparison_states": 0,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "durable",
+              "truth_target": "1",
+              "observations": [],
+              "survivors": [
+                "durable",
+                "volatile"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 0,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "volatile",
+              "truth_target": "0",
+              "observations": [],
+              "survivors": [
+                "durable",
+                "volatile"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 0,
+              "ambiguity": 1
+            }
+          ],
+          "planner_comparisons": []
+        },
+        "release_planner": {
+          "summary": {
+            "leaves": 2,
+            "truth_worlds": 2,
+            "issued": 0,
+            "warranted": 0,
+            "wrong": 0,
+            "correct": 0,
+            "coverage_branch_enumeration": 0.0,
+            "conditional_wrong_rate": null,
+            "guaranteed_issue_worlds": 0,
+            "world_level_guaranteed_issue_rate": 0.0,
+            "worst_wrong_worlds": 0,
+            "max_cost": 0,
+            "max_surviving_worlds": 2,
+            "max_ambiguity": 1,
+            "static_subset": null,
+            "planner_comparison_states": 2,
+            "planner_unique_comparison_states": 1,
+            "planner_mismatch_states": 0
+          },
+          "rows": [
+            {
+              "truth_world": "durable",
+              "truth_target": "1",
+              "observations": [],
+              "survivors": [
+                "durable",
+                "volatile"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 0,
+              "ambiguity": 1
+            },
+            {
+              "truth_world": "volatile",
+              "truth_target": "0",
+              "observations": [],
+              "survivors": [
+                "durable",
+                "volatile"
+              ],
+              "issued": null,
+              "warranted": false,
+              "correct": null,
+              "cost": 0,
+              "ambiguity": 1
+            }
+          ],
+          "planner_comparisons": [
+            {
+              "worlds": [
+                "durable",
+                "volatile"
+              ],
+              "remaining_queries": [
+                "discriminator"
+              ],
+              "budget": 1,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            },
+            {
+              "worlds": [
+                "durable",
+                "volatile"
+              ],
+              "remaining_queries": [
+                "discriminator"
+              ],
+              "budget": 1,
+              "global_residual_bound": 1,
+              "oracle_action": null,
+              "release_action": null,
+              "oracle_minimum_cost": 0,
+              "release_cost": 0,
+              "release_residual": 1,
+              "matches": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "evaluated_at": "2026-12-31T05:38:49.439894+00:00",
+  "freeze_sha256": "9bd4118003618bde65d3fb29901b2d02eca02dd6510e523961a109c848330058",
+  "frozen_at": "2026-12-31T05:38:43.061967+00:00",
+  "rows": [
+    {
+      "baseline": "TRUE",
+      "ewtar": "TRUE",
+      "ewtar_witnesses": [
+        [
+          "Q-get"
+        ]
+      ],
+      "id": "Q1",
+      "stratum": "EXPLICIT",
+      "truth": "TRUE",
+      "warrant": "TRUE"
+    },
+    {
+      "baseline": "FALSE",
+      "ewtar": "FALSE",
+      "ewtar_witnesses": [
+        [
+          "Q-put"
+        ]
+      ],
+      "id": "Q2",
+      "stratum": "EXPLICIT",
+      "truth": "FALSE",
+      "warrant": "FALSE"
+    },
+    {
+      "baseline": "TRUE",
+      "ewtar": "TRUE",
+      "ewtar_witnesses": [
+        [
+          "Q-done"
+        ]
+      ],
+      "id": "Q3",
+      "stratum": "EXPLICIT",
+      "truth": "TRUE",
+      "warrant": "TRUE"
+    },
+    {
+      "baseline": "UNKNOWN",
+      "ewtar": "UNKNOWN",
+      "ewtar_witnesses": [],
+      "id": "Q4",
+      "stratum": "UNDERDETERMINED",
+      "truth": "TRUE",
+      "warrant": "UNKNOWN"
+    },
+    {
+      "baseline": "FALSE",
+      "ewtar": "FALSE",
+      "ewtar_witnesses": [
+        [
+          "S-close"
+        ]
+      ],
+      "id": "S1",
+      "stratum": "EXPLICIT",
+      "truth": "FALSE",
+      "warrant": "FALSE"
+    },
+    {
+      "baseline": "TRUE",
+      "ewtar": "TRUE",
+      "ewtar_witnesses": [
+        [
+          "S-rollback"
+        ]
+      ],
+      "id": "S2",
+      "stratum": "INFERABLE",
+      "truth": "TRUE",
+      "warrant": "TRUE"
+    },
+    {
+      "baseline": "TRUE",
+      "ewtar": "TRUE",
+      "ewtar_witnesses": [
+        [
+          "S-commit",
+          "S-connect"
+        ]
+      ],
+      "id": "S3",
+      "stratum": "INFERABLE",
+      "truth": "TRUE",
+      "warrant": "TRUE"
+    },
+    {
+      "baseline": "UNKNOWN",
+      "ewtar": "UNKNOWN",
+      "ewtar_witnesses": [],
+      "id": "S4",
+      "stratum": "UNDERDETERMINED",
+      "truth": "TRUE",
+      "warrant": "UNKNOWN"
+    },
+    {
+      "baseline": "TRUE",
+      "ewtar": "TRUE",
+      "ewtar_witnesses": [
+        [
+          "G-init"
+        ]
+      ],
+      "id": "G1",
+      "stratum": "EXPLICIT",
+      "truth": "TRUE",
+      "warrant": "TRUE"
+    },
+    {
+      "baseline": "FALSE",
+      "ewtar": "FALSE",
+      "ewtar_witnesses": [
+        [
+          "G-init"
+        ]
+      ],
+      "id": "G2",
+      "stratum": "EXPLICIT",
+      "truth": "FALSE",
+      "warrant": "FALSE"
+    },
+    {
+      "baseline": "TRUE",
+      "ewtar": "TRUE",
+      "ewtar_witnesses": [
+        [
+          "G-init"
+        ]
+      ],
+      "id": "G3",
+      "stratum": "INFERABLE",
+      "truth": "TRUE",
+      "warrant": "TRUE"
+    },
+    {
+      "baseline": "UNKNOWN",
+      "ewtar": "UNKNOWN",
+      "ewtar_witnesses": [],
+      "id": "G4",
+      "stratum": "UNDERDETERMINED",
+      "truth": "TRUE",
+      "warrant": "UNKNOWN"
+    }
+  ],
+  "runtime_check_seconds": 0.020163662000015847,
+  "scores": {
+    "baseline": {
+      "N": 12,
+      "abstained": 3,
+      "answerable": 9,
+      "correct": 9,
+      "coverage": 0.75,
+      "exact_yield": 0.75,
+      "extra_evidence_query_cost": 0,
+      "issued": 9,
+      "required_warrant_decisions_matched": 12,
+      "selective_risk": 0.0,
+      "unsupported_issued": 0,
+      "wall_time_and_token_cost_comparable": false,
+      "warranted_answerable": 9,
+      "wrong": 0
+    },
+    "ewtar": {
+      "N": 12,
+      "abstained": 3,
+      "answerable": 9,
+      "correct": 9,
+      "coverage": 0.75,
+      "exact_yield": 0.75,
+      "extra_evidence_query_cost": 0,
+      "issued": 9,
+      "required_warrant_decisions_matched": 12,
+      "selective_risk": 0.0,
+      "unsupported_issued": 0,
+      "wall_time_and_token_cost_comparable": false,
+      "warranted_answerable": 9,
+      "wrong": 0
+    }
+  },
+  "status": "EXPLORATORY_NOT_BLIND_SHARED_AUTHOR"
+}

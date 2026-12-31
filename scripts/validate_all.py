@@ -186,6 +186,8 @@ def specs(extra: list[str], baseline_only: bool=False, release_content_digest=No
         Check("original-17-model-byte-replay",("$NODE","research/unified-core-run-suite.mjs"),("node",),(),"suite_bytes",900),
         p("benchmark-frozen-recount",f"{b}/validate_benchmark.py",result="passed_phrase"),
         p("benchmark-guards-12",f"{b}/test_benchmark_guards.py",result="guards_phrase"),
+        p("ewtar2-finite-replay","methodology/ewtar2/validate.py",result="json_pass",timeout=300),
+        p("ewtar2-public-study-replay","reconstruction/ewtar2-application/replay.py","--check",result="json_pass"),
         p("reader-map",f"{r}/validate_readers.py",result="json_pass"),
         p("reader-guards",f"{r}/test_reader_guards.py",result="json_pass"),
         p("agent-lifecycle",f"{a}/validate_lifecycle.py",result="json_pass"),

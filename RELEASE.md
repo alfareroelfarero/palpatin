@@ -1,31 +1,18 @@
-# PALPATINE — Public Research Edition 2.3 / Visual research guide
+# PALPATINE — Public Research Edition 2.5 / EWTAR 2.0 public study
 
-**30 December 2026** · [English](README.md) · [Русский](README.ru.md) · [Change history](CHANGELOG.md) · [Previous edition](https://github.com/alfareroelfarero/palpatin/blob/379bc43fafd91144718dafa6a500ed0a101b0d15/RELEASE.md)
+**31 December 2026** · [English](README.md) · [Русский](README.ru.md) · [Change history](CHANGELOG.md) · [Previous edition](https://github.com/alfareroelfarero/palpatin/blob/adebec7c63bfd51c347bfd4748a8ffc32c691fcf/RELEASE.md)
 
-## What changed
+## What changed / Что изменилось
 
-Eight data-linked figures support compact and wide screens, light and dark palettes, English and Russian. The [detailed diagrams](docs/editorial/guide/README.md) remain available for closer study.
+The [applied public-document study](reconstruction/ewtar2-application/README.md) re-reads 12 official public pages and records 13 scoped current documentary observations, runs the temporal and uncertainty guards against the prior registry and preserves all canonical statuses. It identifies design distinctions between decision logging, process history, actual outcomes, previews, compensation and read visibility. / Отдельное [применение EWTAR 2.0](reconstruction/ewtar2-application/README.md) фиксирует 13 документальных наблюдений из 12 публичных страниц. Исторические утверждения, собственная архитектура и подлинность закрытой реализации не переоцениваются автоматически.
 
-Run a delivery experiment and compare the effect of a command with the receipt visible to its caller. Both READMEs now include all 17 model results, eight architectural comparisons and links to all 28 component cards. Figures have explicit light and dark variants.
 
-The [relationship guide](docs/atlas-v2/relations.md) separates the status of each of 36 logical connections from the review of the observations behind it. Of the 18 descriptions, 12 cite only observations awaiting review. A new consistency check compares the guide with the [matrix](reconstruction/system/interface_matrix.json) and [register](evidence/observations.json).
+The [EWTAR 2.0 experimental module](methodology/ewtar2/README.md) turns a qualitative research protocol into finite executable mechanisms: alternative worlds, strict scope, explicit evidence admission, pessimistic information acquisition, grounded signed inference, explicit withdrawal, and bounded root sensitivity. The new comparison is against fixed, greedy and exact policies under matched synthetic acquisition budgets. A separate [local OSS contract pilot](methodology/ewtar2/oss_pilot.md) ties the cautious baseline at 9/12 correct, 3 abstentions, 0 wrong (not blind).
 
-The [decision walkthrough](docs/atlas-v2/walk.md) and [17 finite experiments](docs/atlas-v2/gallery.md) describe PALPATINE’s own work. This edition changes presentation and verification. The model code, simulator, observation register and claim statuses are unchanged.
+The earlier [Marquez control](methodology/benchmark-control/benchmark_report.md), source registry, evidence classifications, 17 finite models, and visualization are retained. The candidate does not qualify a production platform or establish actual closed-system architecture, empirical superiority, independence of sources, external peer review or a new license.
 
-## Что изменилось
+[Новый модуль EWTAR 2.0](methodology/ewtar2/README.md) переводит исследовательские правила в исполняемый конечный алгоритм: альтернативные миры, строгий контекст, допуск свидетельств, обоснованный логический вывод, отзыв корней и выбор следующих проверок с ограниченным бюджетом. Сравнение на синтетических моделях учитывает стоимость, неопределённость и отказы от ответа.
 
-Восемь схем получили отдельные версии для узкого и широкого экрана, двух языков и двух тем. [Подробные иллюстрации](docs/editorial/guide/README.md) сохранены.
-
-Обе версии README начинаются с воспроизводимого примера. На главной странице можно проследить все 18 переходов, сравнить восемь смежных проектов, открыть 28 карточек функций и проверить результаты всех 17 моделей. Схемы адаптированы для светлой и тёмной темы.
-
-В [карте связей](docs/atlas-v2/relations.ru.md) можно открыть каждое наблюдение и проверить, что именно оно объясняет. Например, I08 и I10 опираются на одну пару записей. Из них следует возможность настроить инструмент, а путь данных до ассистента остаётся гипотезой.
-
-[Путь решения](docs/atlas-v2/walk.ru.md) и [17 экспериментов](docs/atlas-v2/gallery.ru.md) относятся к авторской архитектуре. Эта редакция обновляет представление результатов и их проверку. Код моделей, симулятор и исходные статусы сохранены.
-
-## Scope / Границы
-
-The publication covers public interfaces, a proposed design and local simulations. It establishes neither private vendor behavior nor production readiness. External peer review and a DOI remain unconfirmed. No open-source license has been assigned.
-
-Это исследование публичных интерфейсов, проект архитектуры и локальные симуляции. Закрытая реализация и готовность к эксплуатации не проверялись. Независимая рецензия и DOI не подтверждены. Открытая лицензия не назначена.
+Прежний контроль Marquez, научные данные, исходные статусы, 17 моделей и визуальный атлас сохранены. Новой публикации научной статьи, эмпирического превосходства и независимой внешней рецензии эта редакция не устанавливает.
 
 [Reproduce / Повторить](docs/repo-engineering/README.md) · [Cite / Цитировать](CITATION.cff) · [Inventory / Состав](repo_manifest.json)

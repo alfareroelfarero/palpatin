@@ -1,0 +1,304 @@
+{
+  "manifest": {
+    "fixture_schema": 1,
+    "cases": [
+      {
+        "id": "catalogue-eight",
+        "objective": "worlds",
+        "budget": 20,
+        "targets": {
+          "1": "1",
+          "2": "2",
+          "3": "3",
+          "4": "4",
+          "5": "5",
+          "6": "6",
+          "7": "7",
+          "8": "8"
+        },
+        "queries": {
+          "A": {
+            "cost": 10,
+            "supports": {
+              "1": [
+                "yes"
+              ],
+              "2": [
+                "yes"
+              ],
+              "3": [
+                "yes"
+              ],
+              "4": [
+                "no"
+              ],
+              "5": [
+                "yes"
+              ],
+              "6": [
+                "no"
+              ],
+              "7": [
+                "no"
+              ],
+              "8": [
+                "no"
+              ]
+            }
+          },
+          "B": {
+            "cost": 12,
+            "supports": {
+              "1": [
+                "yes"
+              ],
+              "2": [
+                "yes"
+              ],
+              "3": [
+                "yes"
+              ],
+              "4": [
+                "yes"
+              ],
+              "5": [
+                "no"
+              ],
+              "6": [
+                "no"
+              ],
+              "7": [
+                "no"
+              ],
+              "8": [
+                "no"
+              ]
+            }
+          },
+          "C": {
+            "cost": 8,
+            "supports": {
+              "1": [
+                "yes"
+              ],
+              "2": [
+                "no"
+              ],
+              "3": [
+                "no"
+              ],
+              "4": [
+                "yes"
+              ],
+              "5": [
+                "no"
+              ],
+              "6": [
+                "no"
+              ],
+              "7": [
+                "no"
+              ],
+              "8": [
+                "no"
+              ]
+            }
+          },
+          "D": {
+            "cost": 8,
+            "supports": {
+              "1": [
+                "no"
+              ],
+              "2": [
+                "no"
+              ],
+              "3": [
+                "no"
+              ],
+              "4": [
+                "no"
+              ],
+              "5": [
+                "yes"
+              ],
+              "6": [
+                "yes"
+              ],
+              "7": [
+                "no"
+              ],
+              "8": [
+                "no"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "document-history-xor",
+        "objective": "target_pairs",
+        "budget": 2,
+        "targets": {
+          "00": "0",
+          "01": "1",
+          "10": "1",
+          "11": "0"
+        },
+        "queries": {
+          "retention": {
+            "cost": 1,
+            "supports": {
+              "00": [
+                "no"
+              ],
+              "01": [
+                "no"
+              ],
+              "10": [
+                "yes"
+              ],
+              "11": [
+                "yes"
+              ]
+            }
+          },
+          "version": {
+            "cost": 1,
+            "supports": {
+              "00": [
+                "no"
+              ],
+              "01": [
+                "yes"
+              ],
+              "10": [
+                "no"
+              ],
+              "11": [
+                "yes"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "queue-with-incomplete-result",
+        "objective": "target_pairs",
+        "budget": 2,
+        "targets": {
+          "00": "0",
+          "01": "0",
+          "10": "1",
+          "11": "1"
+        },
+        "queries": {
+          "receipt": {
+            "cost": 1,
+            "supports": {
+              "00": [
+                "no"
+              ],
+              "01": [
+                "yes"
+              ],
+              "10": [
+                "yes"
+              ],
+              "11": [
+                "no"
+              ]
+            }
+          },
+          "restore": {
+            "cost": 1,
+            "supports": {
+              "00": [
+                "unavailable",
+                "no"
+              ],
+              "01": [
+                "unavailable",
+                "no"
+              ],
+              "10": [
+                "unavailable",
+                "yes"
+              ],
+              "11": [
+                "unavailable",
+                "yes"
+              ]
+            }
+          },
+          "format": {
+            "cost": 1,
+            "supports": {
+              "00": [
+                "no"
+              ],
+              "01": [
+                "yes"
+              ],
+              "10": [
+                "no"
+              ],
+              "11": [
+                "yes"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "workflow-observational-equivalence",
+        "objective": "target_pairs",
+        "budget": 2,
+        "targets": {
+          "00": "0",
+          "01": "0",
+          "10": "1",
+          "11": "1"
+        },
+        "queries": {
+          "visible": {
+            "cost": 1,
+            "supports": {
+              "00": [
+                "no"
+              ],
+              "01": [
+                "yes"
+              ],
+              "10": [
+                "no"
+              ],
+              "11": [
+                "yes"
+              ]
+            }
+          },
+          "unavailable": {
+            "cost": 1,
+            "supports": {
+              "00": [
+                "unavailable"
+              ],
+              "01": [
+                "unavailable"
+              ],
+              "10": [
+                "unavailable"
+              ],
+              "11": [
+                "unavailable"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "protocol_sha256": "7d6eba1a458730e5b702b038ab3d9d9b88471dc64b746b42abf15a6a1f599d15"
+  },
+  "sha256": "1ab2b76784cb2094dc1002a4cdedb5ffc92b8b6fce262a153da73a08877c6afe"
+}
