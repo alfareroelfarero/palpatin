@@ -86,6 +86,8 @@ def check_workflow_static():
     assert 'scripts/validate_all.py --log "$RUNNER_TEMP/palpatine-check.json"' in raw
     assert "python-version: '3.12.16'" in raw
     assert "--require-hashes --only-binary=:all: -r scripts/validator-requirements.lock.txt" in raw
+    # YAML plain scalars cannot contain colon followed by space; keep the exact command quoted.
+    assert 'run: "python -m pip install --require-hashes --only-binary=:all: -r scripts/validator-requirements.lock.txt"' in raw
     assert 'cd "$RUNNER_TEMP/palpatine-presentation"\n          npm ci --ignore-scripts --no-audit --no-fund' in raw
     assert 'node "$RUNNER_TEMP/palpatine-presentation/validate.mjs" "$GITHUB_WORKSPACE"' in raw
     assert raw.count("npm ci")==1

@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: '24.24.0'
       - name: Install complete hashed validator wheel lock
-        run: python -m pip install --require-hashes --only-binary=:all: -r scripts/validator-requirements.lock.txt
+        run: "python -m pip install --require-hashes --only-binary=:all: -r scripts/validator-requirements.lock.txt"
       - name: Verify the exact worktree using local tests
         env:
           PYTHONDONTWRITEBYTECODE: '1'
