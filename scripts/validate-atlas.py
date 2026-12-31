@@ -20,8 +20,10 @@ def check(condition, message):
 
 @lru_cache(None)
 def anchors(p):
-    titles=re.findall(r"^#{1,6}\s+(.+)$",p.read_text(encoding="utf-8"),re.M)
-    return {re.sub(r"[^\w -]","",t.lower()).replace(" ","-") for t in titles}
+    content=p.read_text(encoding="utf-8")
+    titles=re.findall(r"^#{1,6}\s+(.+)$",content,re.M)
+    explicit=set(re.findall(r'^<a id="([^"<>]+)"></a>\s*$',content,re.M))
+    return {re.sub(r"[^\w -]","",t.lower()).replace(" ","-") for t in titles}|explicit
 
 def main():
     records=read("docs/atlas/index.json")["figures"]

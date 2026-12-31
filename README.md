@@ -4,19 +4,39 @@
   <img src="docs/plates/palpatine-banner-light.webp" width="100%" alt="PALPATINE. A sculptural throne in a radial gallery.">
 </picture>
 
-**[Русский](README.ru.md)** · [Run](#reproduce) · [Palantir map](#how-foundry-aip-and-apollo-fit-together) · [Design](#architecture) · [Related projects](#how-eight-related-projects-approach-the-problem) · [17 models](#all-17-experiments-with-code-and-outputs) · [Evidence](#research-scope) · [EWTAR 2.0](#how-ewtar-evaluates-evidence)
-
-**Research edition 2.6 · [Executable EWTAR 2.0](methodology/ewtar2/README.md) · [Applied study](reconstruction/ewtar2-application/README.md)** — 13 scoped documentary observations from 12 public pages, finite tests and explicit uncertainty. No hidden deployment is established.
-
 <a id="b01"></a>
 <a id="palpatine--architecture-research"></a>
 <a id="how-does-an-ai-agent-know-what-actually-happened"></a>
 <a id="palpatine"></a>
 <a id="inside-palantirs-public-architecture"></a>
+<a id="how-does-an-agent-verify-an-outcome"></a>
 
-# How does an agent verify an outcome?
+# PALPATINE — Architecture Atlas
 
 **PALPATINE** studies the public architecture of Palantir Foundry, AIP and Apollo. Its independent simulator lets you see what an agent can know about an action.
+
+**[Русский](README.ru.md)** · [Run](#reproduce) · [Palantir map](#how-foundry-aip-and-apollo-fit-together) · [Design](#architecture) · [Related projects](#how-eight-related-projects-approach-the-problem) · [17 models](#all-17-experiments-with-code-and-outputs) · [Evidence](#research-scope) · [EWTAR 2.0](#how-ewtar-evaluates-evidence) · [Technology](#technology-map)
+
+<img src="docs/editorial/guide/atlas-badges.svg" width="356" alt="Edition 2.7; Python 3.12; Node.js 24.24.0">
+
+[![Main branch CI](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml) · Public main status; not a candidate test.
+
+**[Executable EWTAR 2.0](methodology/ewtar2/README.md) · [Applied study](reconstruction/ewtar2-application/README.md) · [Edition 2.7](RELEASE.md)**
+
+**Research atlas · three different layers of evidence**
+
+| Research layer | Inspect the result |
+| --- | --- |
+| **Public reconstruction** | [28 capabilities / 6 groups](#b03) · [36 logical relationships](docs/atlas-v2/relations.md) |
+| **Own reference design** | [67 proposed logical contracts](specs/README.md) · [Ownership and memory](#b05) |
+| **Executable research** | [17 finite models](#b18) · [31/31 local mock cases](docs/agent-lifecycle/scenario_tests/acceptance_result.json) |
+
+**Evidence ledger:** [129 source pointers](evidence/source-index.json) · [112 observations](evidence/observations.json) (5 reviewed, 107 proposed) · [519 records / 526 relations](reconstruction/provenance/evidence_graph.json). 13 later documentary observations from 12 public pages are a separate overlay.
+
+> [!IMPORTANT]
+> This is a public-document investigation and an independent civilian design with executable finite models. It is not Palantir's source code, a deployed platform or proof of its closed architecture.
+
+**[Explore the offline exhibition](docs/exhibition/README.md)**: download the HTML and open it locally to inspect an interactive evidence graph and decision walkthrough. Or try the runnable example below.
 
 A workshop is running out of cardboard. The dispatcher approves a split delivery. The tool changes the order, but its reply never arrives. **Should the agent send the command again?**
 
@@ -49,7 +69,7 @@ git rev-parse HEAD
 python3 scripts/quickstart.py
 ```
 
-For a citation or exact replay, retain the printed commit SHA; if replaying a different pinned result, check out its exact commit first. The historical 2.5 edition is `f147d7421bcd44b12bcc3f2adcc93f7cb219f843`.
+For a citation or exact replay, retain the printed commit SHA; if replaying a different pinned result, check out its exact commit first. Previous editions: [2.6](https://github.com/alfareroelfarero/palpatin/tree/f2eb68423c1f3d011ef97d454293342fa2a839e2) and historically frozen [2.5](https://github.com/alfareroelfarero/palpatin/tree/f147d7421bcd44b12bcc3f2adcc93f7cb219f843).
 
 ```text
 WAIT  | h72:   0 | h96: 960 | unmet: 240
@@ -163,6 +183,95 @@ Read **R11** across the row. A simulated change happened once. The caller stoppe
 
 [Simulator](docs/agent-lifecycle/scenario_simulator/simulate.py) · [Implemented limits](docs/agent-lifecycle/executable_subset.json) · [All transitions](docs/agent-lifecycle/agent_lifecycle.md) · [Recorded cases](docs/agent-lifecycle/scenario_tests/acceptance_result.json)
 
+<details>
+<summary>Explore the native sequence and state machine (Mermaid)</summary>
+
+### Native sequence: one fictional delivery decision
+
+This is a compact projection of the 18 labelled transitions, not a log of Palantir runtime calls. T06–T09 are explanatory stages: no actual ontology engine, LLM or supplier. The normal visible-receipt path has T16; the recovery path instead records RECONCILE_CONFIRMED. All reviews, data, requests and receipts are local synthetic artifacts.
+
+```mermaid
+sequenceDiagram
+    participant R as Reader
+    participant A as Demo
+    participant V as Review
+    participant M as Mock log
+    R->>A: T01 stock risk?
+    A->>A: T02–T05 scope, read, versions, validate
+    alt Read forbidden or invalid inputs
+        A-->>R: Stop before any mock effect
+    else Valid scoped fixture
+        A->>A: T06–T09 link, view, query, context
+        A->>A: T10–T13 compare plans
+        A->>V: Exact proposal and snapshot
+        alt Denied or stale review
+            V-->>A: Stop
+            A-->>R: No dispatch
+        else T14 approval and current guards
+            V-->>A: Allow scoped proposal
+            A->>M: T15 record scoped intent
+            M->>M: Apply mock effect at most once per matching key in this run
+            alt Reply missing
+                M-->>A: Receipt not visible
+                loop At most 2 permitted status probes
+                    A->>M: Lookup only, no reapply
+                    M-->>A: Receipt or unknown
+                end
+            else Visible reply
+                M-->>A: Mock receipt
+            end
+            alt Visible T16 or reconciled receipt
+                A->>A: T17 compare result
+                alt Current access permits local knowledge
+                    A-->>R: T18 retain local conclusion only
+                else Access revoked or inadmissible label
+                    A-->>R: No knowledge append
+                end
+            else Receipt unresolved
+                A-->>R: UNKNOWN_RECEIPT
+            end
+        end
+    end
+```
+
+### State graph: authorization and uncertain receipt
+
+Selected transitions from the local state table. They show why a missing response must not be interpreted as a failed operation. A status lookup is not another execution. A post-commit interruption may stop immediately without any probe; denied or exhausted lookup leaves UNKNOWN_RECEIPT. The full 30-state specification contains other branches excluded here for legibility.
+
+```mermaid
+stateDiagram-v2
+    state "Proposal" as PROPOSAL_READY
+    state "Approved" as APPROVED
+    state "STALE DATA" as STALE_DATA
+    state "Mock intent" as MOCK_INTENT_COMMITTED
+    state "Mock receipt" as MOCK_RECEIPT_CONFIRMED
+    state "Receipt missing" as RECEIPT_UNKNOWN
+    state "Status lookup" as RECONCILING
+    state "Evaluated" as EVALUATED
+    state "DENIED" as DENIED
+    state "UNKNOWN RECEIPT" as UNKNOWN_RECEIPT
+    state "COMPLETED" as COMPLETED
+    PROPOSAL_READY --> APPROVED: T14 · Approved
+    PROPOSAL_READY --> DENIED: Review denied
+    APPROVED --> STALE_DATA: Stale approval
+    APPROVED --> MOCK_INTENT_COMMITTED: T15 · Record intent
+    MOCK_INTENT_COMMITTED --> MOCK_RECEIPT_CONFIRMED: T16 · Visible receipt
+    MOCK_INTENT_COMMITTED --> RECEIPT_UNKNOWN: Reply missing
+    RECEIPT_UNKNOWN --> UNKNOWN_RECEIPT: Interrupted
+    RECEIPT_UNKNOWN --> RECONCILING: Lookup only
+    RECONCILING --> RECONCILING: Bounded probe
+    RECONCILING --> MOCK_RECEIPT_CONFIRMED: Matching receipt
+    RECONCILING --> UNKNOWN_RECEIPT: Lookup denied
+    RECONCILING --> UNKNOWN_RECEIPT: Probe limit reached
+    MOCK_RECEIPT_CONFIRMED --> EVALUATED: T17 · Compare prediction
+    EVALUATED --> DENIED: Access revoked
+    EVALUATED --> COMPLETED: T18 · Local conclusion
+```
+
+Source: [Full 18-step trace](docs/reader-paths/scenario_trace.json) · [State table and exact guards](docs/agent-lifecycle/agent_states.json) · [Executable subset and limitations](docs/agent-lifecycle/executable_subset.json) · [Local mock acceptance cases](docs/agent-lifecycle/scenario_tests/acceptance_result.json). No external exactly-once or durability guarantee.
+
+</details>
+
 <a id="b03"></a>
 <a id="what-system-are-we-studying"></a>
 <a id="what-the-palantir-documentation-establishes"></a>
@@ -222,6 +331,180 @@ Start with a question. Each link opens a component card with inputs, outputs, a 
 | Software delivery | How does a new software version reach an environment? | [Release workflow](reconstruction/system/component_catalog.md#v18--resource-release-workflow) · [Apollo Hub–Spoke](reconstruction/system/component_catalog.md#v19--apollo-hub-and-spoke-contracts) · [Developer tooling](reconstruction/system/component_catalog.md#v27--developer-and-product-tooling) |
 | Sharing & offline | What crosses environment boundaries? | [Ontology peering](reconstruction/system/component_catalog.md#v20--ontology-peering) · [Embedded/offline](reconstruction/system/component_catalog.md#v21--embeddedoffline-interaction) |
 
+### An inventory, not a deployment diagram
+
+The arrows below mean **belongs to the catalogue**, not a service call or dependency. The six groups are research classifications of public capabilities. The four illustrative participants in the relation register (A01–A04) are not additional product capabilities.
+
+```mermaid
+flowchart LR
+    Atlas["28 capabilities"]
+    Atlas --> G01["G01 · 6<br/>Data and compute"]
+    Atlas --> G02["G02 · 6<br/>Ontology and objects"]
+    Atlas --> G03["G03 · 6<br/>AI and workflows"]
+    Atlas --> G04["G04 · 5<br/>Identity and governance"]
+    Atlas --> G05["G05 · 3<br/>Software delivery"]
+    Atlas --> G06["G06 · 2<br/>Sharing and offline"]
+```
+
+| Group | Product scope | Catalogue IDs |
+| --- | --- | --- |
+| G01 · Data & compute | Foundry | V01, V02, V03, V08, V09, V24 |
+| G02 · Ontology & objects | Foundry | V04, V05, V06, V07, V22, V25 |
+| G03 · AI & workflows | AIP/Foundry | V10, V11, V12, V13, V23, V26 |
+| G04 · Identity & governance | Cross-cutting | V14, V15, V16, V17, V28 |
+| G05 · Software delivery | Foundry/Apollo | V18, V19, V27 |
+| G06 · Sharing & offline | Foundry | V20, V21 |
+
+The relation type describes its scope and evidentiary kind, not a scalar confidence rating, independently of whether documents were reviewed. In particular, even a reviewed contextual observation cannot establish an unknown bridge or hidden mechanism.
+
+| Type | Total | With a reviewed observation | All pending |
+| --- | ---: | ---: | ---: |
+| **D** · Description | 18 | 6 | 12 |
+| **H** · Hypothesis | 12 | 7 | 5 |
+| **I** · Illustration | 5 | 2 | 3 |
+| **U** · Unknown | 1 | 1 | 0 |
+
+<details>
+<summary>Full native map · 28 capabilities, 4 actors, 36 relations</summary>
+
+Node abbreviations resolve against the [component catalogue](reconstruction/system/component_catalog.md); A01–A04 are illustrative endpoints outside the six product-capability groups. Solid arrows denote D; dotted arrows carry H, I or U labels, as on the register below. Direction is logical, not an observed physical call. I24/I25 are separate scoped relations. For the dense graph on narrow screens use the exact-text register below.
+
+```mermaid
+flowchart TB
+    subgraph G01["G01 · Data and compute"]
+        V01["V01<br/>Connectors"]
+        V02["V02<br/>Datasets"]
+        V03["V03<br/>Pipelines"]
+        V08["V08<br/>Streams"]
+        V09["V09<br/>Compute"]
+        V24["V24<br/>Transport APIs"]
+    end
+    subgraph G02["G02 · Ontology and objects"]
+        V04["V04<br/>Metadata"]
+        V05["V05<br/>Indexing"]
+        V06["V06<br/>Object queries"]
+        V07["V07<br/>Object actions"]
+        V22["V22<br/>Backend generation"]
+        V25["V25<br/>Object identity"]
+    end
+    subgraph G03["G03 · AI and workflows"]
+        V10["V10<br/>Assistant"]
+        V11["V11<br/>Context"]
+        V12["V12<br/>Tools"]
+        V13["V13<br/>Automation"]
+        V23["V23<br/>Evaluation"]
+        V26["V26<br/>Model assets"]
+    end
+    subgraph G04["G04 · Identity and governance"]
+        V14["V14<br/>Federated identity"]
+        V15["V15<br/>Authorization"]
+        V16["V16<br/>Lineage"]
+        V17["V17<br/>Retention"]
+        V28["V28<br/>Resource catalogue"]
+    end
+    subgraph G05["G05 · Software delivery"]
+        V18["V18<br/>Release"]
+        V19["V19<br/>Apollo"]
+        V27["V27<br/>Dev tooling"]
+    end
+    subgraph G06["G06 · Sharing and offline"]
+        V20["V20<br/>Peering"]
+        V21["V21<br/>Offline"]
+    end
+    A01(["A01<br/>Inventory reader"])
+    A02(["A02<br/>Maintainer"])
+    A03(["A03<br/>Environment"])
+    A04(["A04<br/>Peer"])
+    A01 -.->|I01 I| V01
+    V01 -.->|I02 H| V02
+    V02 -->|I03 D| V03
+    V03 -.->|I04 H| V05
+    V04 -.->|I05 H| V05
+    V05 -->|I06 D| V22
+    V22 -->|I07 D| V06
+    V06 -.->|I08 H| V10
+    V10 -.->|I09 H| V11
+    V10 -->|I10 D| V12
+    V12 -->|I11 D| V07
+    V07 -->|I12 D| V05
+    V08 -->|I13 D| V05
+    V09 -->|I14 D| V03
+    V14 -->|I15 D| V15
+    V15 -.->|I16 H| V06
+    V15 -.->|I17 H| V07
+    V13 -->|I18 D| V07
+    V03 -->|I19 D| V16
+    V02 -->|I20 D| V17
+    A02 -.->|I21 I| V18
+    V18 -.->|I22 U| V19
+    V19 -.->|I23 I| A03
+    V20 -->|I24 D| A04
+    V20 -->|I25 D| A04
+    A04 -->|I26 D| V20
+    V21 -.->|I27 H| V04
+    V24 -->|I28 D| V06
+    V23 -.->|I29 H| V10
+    V06 -.->|I30 I| A01
+    A01 -.->|I31 I| V07
+    V20 -.->|I32 H| V13
+    V25 -.->|I33 H| V04
+    V26 -.->|I34 H| V10
+    V27 -->|I35 D| V18
+    V28 -->|I36 D| V15
+```
+
+</details>
+
+<details>
+<summary>All 36 logical relations: endpoints and evidence status</summary>
+
+D/H/I/U match the classification above. Review counts refer only to the observations referenced by each relation (reviewed/total), not independent sources or implementation guarantees. A01–A04 are fictional or illustrative external participants; I24 and I25 intentionally share endpoints but describe different scopes.
+
+| ID | Logical direction | Type | Reviewed/total |
+| --- | --- | --- | ---: |
+| I01 | A01 → V01 | I | 0/1 |
+| I02 | V01 → V02 | H | 0/2 |
+| I03 | V02 → V03 | D | 0/2 |
+| I04 | V03 → V05 | H | 1/2 |
+| I05 | V04 → V05 | H | 1/3 |
+| I06 | V05 → V22 | D | 1/3 |
+| I07 | V22 → V06 | D | 0/2 |
+| I08 | V06 → V10 | H | 1/2 |
+| I09 | V10 → V11 | H | 0/2 |
+| I10 | V10 → V12 | D | 1/2 |
+| I11 | V12 → V07 | D | 0/2 |
+| I12 | V07 → V05 | D | 0/2 |
+| I13 | V08 → V05 | D | 1/2 |
+| I14 | V09 → V03 | D | 0/2 |
+| I15 | V14 → V15 | D | 0/3 |
+| I16 | V15 → V06 | H | 1/2 |
+| I17 | V15 → V07 | H | 1/2 |
+| I18 | V13 → V07 | D | 0/3 |
+| I19 | V03 → V16 | D | 0/3 |
+| I20 | V02 → V17 | D | 0/2 |
+| I21 | A02 → V18 | I | 0/1 |
+| I22 | V18 → V19 | U | 1/2 |
+| I23 | V19 → A03 | I | 1/1 |
+| I24 | V20 → A04 | D | 1/2 |
+| I25 | V20 → A04 | D | 1/2 |
+| I26 | A04 → V20 | D | 1/1 |
+| I27 | V21 → V04 | H | 0/1 |
+| I28 | V24 → V06 | D | 0/1 |
+| I29 | V23 → V10 | H | 0/2 |
+| I30 | V06 → A01 | I | 0/1 |
+| I31 | A01 → V07 | I | 1/2 |
+| I32 | V20 → V13 | H | 1/2 |
+| I33 | V25 → V04 | H | 1/2 |
+| I34 | V26 → V10 | H | 0/2 |
+| I35 | V27 → V18 | D | 0/2 |
+| I36 | V28 → V15 | D | 0/2 |
+
+See the full [relation atlas](docs/atlas-v2/relations.md) for scope, observations and source links.
+
+</details>
+
+Source: [28-capability registry](reconstruction/system/system_map.json) · [Component catalogue](reconstruction/system/component_catalog.md) · [Interface data](reconstruction/system/interface_matrix.json) · [Reconstruction boundary](reconstruction/system/reference_design_boundary.md).
+
 <a id="b05"></a>
 
 ## Architecture
@@ -249,6 +532,47 @@ The ten stages explain the design. The 18 transitions above are the simulator’
   <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/en/reference-design.svg">
   <img src="docs/editorial/guide/en/reference-design.svg" width="100%" alt="Five responsibilities, shared controls and feedback after verification.">
 </picture>
+
+<details>
+<summary>Explore the proposed decision loop (Mermaid)</summary>
+
+### Proposed PALPATINE decision and evidence loop
+
+**OWN_DESIGN — normative proposal, not a production runtime.** The functional blocks are responsibilities, not processes or physical services. Dashed edges here are optional reasoning, reconciliation or future read paths; they never grant authority. The model proposes, but only the designated owner can commit a consequential change. A verified outcome still needs policy-bound admission before reuse.
+
+```mermaid
+flowchart TB
+    O["Observe · evidence and versions"]
+    C["Scoped context snapshot"]
+    L["External model · reasoning only"]
+    P["Propose · candidate options"]
+    G{"Authority and resource gates"}
+    S["Stop or clarify"]
+    I["Owner commits intent"]
+    X["Authorized dispatch"]
+    V{"Outcome established?"}
+    U["Reconcile or preserve unknown"]
+    E["Independent evaluation"]
+    A["Scoped admissible knowledge"]
+    O --> C
+    C --> P
+    C -.-> L
+    L -.-> P
+    P --> G
+    G -->|Denied| S
+    G -->|Allowed| I
+    I --> X
+    X --> V
+    V -->|Unknown| U
+    U -.->|Matching observation| V
+    V -->|Established| E
+    E -->|Policy admits| A
+    A -.->|Future scoped read| C
+```
+
+Design basis: [Architecture](ARCHITECTURE.md) · [Canonical ownership](architecture/core/canonical-state-ownership.md) · [Trust boundaries](architecture/core/trust-boundaries.md) · [Resource budget ledger](architecture/control/resource-budget-ledger.md) · [Functions and Actions](architecture/execution/functions-actions.md) · [Evaluation and feedback](architecture/assurance/feedback-loops.md). See the [normative separation](reconstruction/system/reference_design_boundary.md) and [local executable boundary](docs/agent-lifecycle/executable_subset.json).
+
+</details>
 
 <a id="b08"></a>
 <a id="ontology-giving-data-meaning"></a>
@@ -327,6 +651,40 @@ A successful application deployment can establish which software version is avai
 
 [Software delivery versus business action](docs/visual-atlas/infrastructure.md#i01) · [Reviewed Apollo observation](docs/EVIDENCE_MAP.md#o-004)
 
+<a id="technology-map"></a>
+
+## Technology and implementation map
+
+| Technology | Status and purpose | Entry point |
+| --- | --- | --- |
+| Python 3.12 | Executed: finite logic, planning, synthetic simulator and verification | [EWTAR](methodology/ewtar2/core.py) · [Simulator](docs/agent-lifecycle/scenario_simulator/simulate.py) |
+| Node.js 24.24.0 / JavaScript | Executed: finite formal model replay; browser-local exhibition | [Model suite](research/unified-core-run-suite.mjs) · [Exhibition](docs/exhibition/README.md) |
+| JSON / JSON Schema / jsonschema | Executed: input contracts, structured evidence, validation | [Schema tests](methodology/validator_tests/README.md) · [Source index](evidence/source-index.json) |
+| SHA-256 / deterministic serialization | Executed: integrity lock and reproducible projection; not cryptographic source authentication | [Release lock](repo_manifest.json) · [Verifier](scripts/release_manifest.py) |
+| SVG / WebP, Markdown, Mermaid and LaTeX | Documentation, diagrams and mathematical notation | [Atlas](docs/visual-atlas/README.md) · [Reader guide](docs/READING_GUIDE.md) |
+| GitHub Actions | Public main branch automated validation | [Workflow](.github/workflows/validate.yml) |
+
+**Proposed, not deployed:** a single-node-first modular monolith, a transactional PostgreSQL-class store (engine/version undecided), durable queue and isolated parser. No production database, LLM, microservices, vector cluster, vendor deployment or real external action is running in this repository. [V0 profile](architecture/implementation/v0-profile.md).
+
+<details>
+<summary>Inspect the actual synthetic tool boundary (JSON)</summary>
+
+These fields are present in the local receipt subset. Complete contract, input identity, hash semantics and limits are in the linked file.
+
+```json
+{
+  "scope": "ILLUSTRATIVE_SYNTHETIC_ONLY",
+  "production_write": false,
+  "canonical_observation": false,
+  "registry_admission": false,
+  "external_effect_status": "NOT_APPLICABLE"
+}
+```
+
+[Executable subset](docs/agent-lifecycle/executable_subset.json) · [Spec catalog](specs/README.md)
+
+</details>
+
 ## How eight related projects approach the problem
 
 Suppose the delivery date changes. Different projects help with different parts of that decision. The first link in each row opens the project’s own README. The last opens the corresponding question in PALPATINE. These are architectural comparisons drawn from documentation. We did not benchmark the products or connect them to the simulator.
@@ -381,6 +739,16 @@ python3 scripts/recount_atlas.py
 [Model source](research/unified-core-epistemic-model.mjs) · [Independent recount](research/formal-audit/README.md) · [All model results](docs/RESEARCH_RESULTS.md) · [Replication protocol](docs/atlas-v2/review.md)
 
 ## All 17 experiments, with code and outputs
+
+The plates show all seventeen recorded counts with their individual denominators. They visualize separate finite spaces, not a shared benchmark or vendor failure rate.
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/atlas-results-compact-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="docs/editorial/guide/en/atlas-results-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/atlas-results-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/editorial/guide/en/atlas-results.svg">
+  <img src="docs/editorial/guide/en/atlas-results.svg" width="100%" alt="Seventeen bounded-model counts, each with a separate denominator; exact results follow in tables.">
+</picture>
 
 The left link opens the executable model. The number opens its recorded JSON output. Read the middle column before interpreting a fraction. Depending on the row, it counts schedules, weakened rules, pairs or transitions. There is no shared denominator.
 
@@ -470,6 +838,139 @@ In the exploratory Marquez control, ordinary reading and EWTAR gave identical an
 
 [Method](methodology/EWTAR_SPEC.md) · [Marquez control](methodology/benchmark-control/benchmark_report.md) · [EWTAR 2.0 kernel and experiments](methodology/ewtar2/README.md) · [Applied EWTAR 2.0 public-document study](reconstruction/ewtar2-application/README.md)
 
+### The five epistemic levels
+
+Levels identify **the kind of knowledge**, not points on a confidence scale. Evidence access, review status, scope and origin are separate; an observation about a document is not a fact about deployed code.
+
+| Kind | What it establishes |
+|---|---|
+| `FACT` · fact | The exact bounded statement directly established by an admitted primary artifact. |
+| `INDIRECT_TRACE` · indirect evidence | An observed trace whose connection to a mechanism remains uncertain. |
+| `RECONSTRUCTION` · logical reconstruction | One explanation consistent with the evidence under explicit assumptions. |
+| `HYPOTHESIS` · hypothesis | A testable candidate, not itself evidence. |
+| `UNKNOWN` · unknown | A missing discriminator; not evidence of absence. |
+
+Own design (`OWN_DESIGN`) and finite model results (`MODEL_RESULT`) have separate origins. [Full epistemic specification](methodology/EWTAR_SPEC.md).
+
+### EWTAR 2.0 · mathematical kernel
+
+**1. Admit only relevant evidence.** The temporal guard requires exact scope, an independently witnessed immutable revision, publication and public availability by the cutoff, review within the selected horizon, and applicability covering the queried point or interval. Withdrawal takes effect at its recorded time. The guard verifies record compatibility—not genuine source truth. [Bitemporal guard](methodology/ewtar2/temporal.py).
+
+**2. Filter candidate worlds.** Let $W$ be a declared finite catalogue, $q$ a check, $P(q,w)$ the allowed outcomes for world $w$, and $E$ the active admitted nonconflicting observations in the exact context. Then
+
+```math
+W(E)=\{w\in W:\;\forall(q,y)\in E,\ y\in P(q,w)\}.
+```
+
+An unconstrained OTHER world is retained by default. Missing predictions permit all declared outcomes; denied or unavailable reads supply no negative fact. Contradictory reports quarantine the query; the overall assessment is UNKNOWN.
+
+For a requested Boolean property $f$, the kernel admits a determinate conditional answer only on a consistent, nonempty closed catalogue of survivors with unanimous explicit values:
+
+```math
+A_f(E)=\begin{cases}
+v,&W(E)\ne\varnothing,\;\forall w\in W(E):f(w)=v,\\
+\mathrm{UNKNOWN},&\text{otherwise.}
+\end{cases}
+```
+
+Here the first branch additionally requires no conflict and no surviving OTHER; even unanimity does not prove that the declared catalogue describes reality. [Finite kernel](methodology/ewtar2/core.py).
+
+**3. Recompute grounded signed logic.** Let $G$ be admitted active signed grounds, $R$ be conjunctive Horn rules, and $X$ a set of signed literals. The separate solver computes the least closure:
+
+```math
+\begin{aligned}
+F(X)&=G\cup X\cup\{h:\ (B\to h)\in R,\ B\subseteq X\},\\
+X^*&=\operatorname{lfp}_{\varnothing}F.
+\end{aligned}
+```
+
+For a literal, retain only subset-minimal sets of declared supporting roots. Independent evidence is not inferred from different labels. Positive and negative derivability are separate: BOTH means conflicting grounds; it does not license arbitrary inference. Cycles without active grounds derive nothing. Removing a ground triggers cold recomputation, not recycling old conclusions. The 2.6 guards return no partial closure when limits are exceeded. [Signed Horn solver](methodology/ewtar2/grounded.py).
+
+**4. Measure sensitivity to withdrawal.** For an initially determinate answer $a=A_f(E)$ and active root labels $L$, revoke all ledger observations from a chosen subset of roots and reassess:
+
+```math
+k=\min_{U\subseteq L}\{|U|:\ A_f(E\setminus U)\ne a\}.
+```
+
+$E\setminus U$ denotes root revocation, not subtraction of individual observation IDs. UNKNOWN counts as change; no finite cut is reported when none exists, the initial answer is indeterminate, or bounds prevent evaluation. $k$ is a perturbation metric, not a probability. [Root sensitivity](methodology/ewtar2/root_sensitivity.py).
+
+**5. Choose the next check with a finite budget.** For survivors $S$, unused queries $Q$, budget $b$, cost $c_q$, and residual $D(S)$ (world count, or differing-label pairs in the standalone planner), define $S_{q,y}=\{w\in S:y\in P(q,w)\}$. The first optimization pass is
+
+```math
+\begin{aligned}
+Q_b &= \{q\in Q:\ c_q\le b\},\\
+M_q &= \max_{y:S_{q,y}\ne\varnothing}V(S_{q,y},Q\setminus\{q\},b-c_q),\\
+V(S,Q,b)&=\min\bigl(D(S),\min_{q\in Q_b} M_q\bigr).
+\end{aligned}
+```
+
+STOP leaves $D(S)$ (if no query is affordable, only STOP is available); each chosen query is consumed once. The second pass minimizes worst total cost under the **same global optimal residual bound** at every branch. A capped search returns an explicitly nonoptimal fallback. The kernel's exact adapter uses world count. [Planner](methodology/ewtar2/planner.py) · [Frozen matrices and results](methodology/ewtar2/benchmark_results.json).
+
+```mermaid
+flowchart TD
+    A["Scoped question and alternatives"] --> B["Manual public-source review"]
+    B --> C{"Scope and time eligible?"}
+    C -->|No| U["UNKNOWN or new review"]
+    C -->|Yes| D["Active scoped ledger"]
+    D --> E["World filter / signed closure"]
+    E --> F{"Target determinate?"}
+    F -->|Yes| G["Conditional conclusion"]
+    F -->|No| H["Choose next check or stop"]
+    H -->|Within budget| B
+    H -->|Stop| U
+    D -->|Withdrawal| E
+```
+
+This is an explanatory composite of separate modules and a human review step, not an automatically connected runtime or source crawler.
+
+### Evidence in action · one reviewable chain
+
+The 31 December 2026 overlay inspected **12 public pages / 13 document statements** (5 yes, 8 no). One example traces a narrow negative document answer without turning it into a negative assertion about a deployed system:
+
+| Step | Evidence / result |
+|---|---|
+| Source | P2-S03 · [Action reverts, Caveats](https://www.palantir.com/docs/foundry/action-types/action-reverts), retrieved HTTP 200 on the review date; publisher root ROOT-PALANTIR. |
+| Question | P2-O04 · Does the described revert automatically undo external consequences? |
+| Document-level result | `FALSE` within `CURRENT_PUBLIC_DOCUMENT_STATEMENT_ONLY`: object-edit reversal does not itself compensate earlier external effects. |
+| Sensitivity | Root cut = 1; duplicate same-root records do not change the answer; revocation reopens UNKNOWN. |
+| Hidden mechanism / historical deployment | Both UNKNOWN, with no automatic canonical promotion. A separate compensating workflow may exist. |
+| Design consequence | Proposed independent design: maintain separate external-effect and compensation records. Not a tested vendor mechanism. |
+
+The manual observations share one publisher root. In the baseline, 120/129 source pointers share that root; the overlay does not independently confirm the historical cut-off of 23 August 2026. All 37 illustrative historical case replays abstain on a unique mechanism with no admitted historical discriminators. [Versioned packet](reconstruction/ewtar2-application/packet.json) · [Stored results](reconstruction/ewtar2-application/results.json) · [Baseline and limitations](reconstruction/ewtar2-application/README.md).
+
+### How much better is the method?
+
+| Control | Result | Boundary |
+|---|---|---|
+| Synthetic 8-world identity, budget 20 | Worst residual 3 → 2; exact identities 2/8 → 0/8; worst cost 18 → 20 | Fixed/greedy/static vs exact robust policy: smaller worst residual need not mean more answers. |
+| Separate Boolean target in same fixture | Correctly resolved 8/8 exact-policy branches under declared readable outcomes | Not identification of hidden architecture. |
+| Marquez documented/code control | Both 14/20 correct, 6 abstentions, 0 wrong | Exploratory, fixed packet, not blind. |
+| CPython Queue / SQLite / Git exact-version contract pilot | Both 9/12 correct, 3 abstentions, 0 wrong | Shared author, manual encoding, not blind; no measured gain. |
+
+The controls have different meanings and denominators; there is no aggregate accuracy. [Finite comparison](methodology/ewtar2/benchmark_results.json) · [CLI integration control](methodology/ewtar2/integration_check.py) · [Marquez](methodology/benchmark-control/benchmark_report.md) · [Exact-version OSS pilot](methodology/ewtar2/oss_pilot.md). Independent blind calibration and superiority have not been established.
+
+### Run the method on a toy packet
+
+The closed two-world example encodes one synthetic reviewed positive statement. It makes no claim about Palantir. Run from the repository root:
+
+```sh
+python3 -B methodology/ewtar2/core.py methodology/ewtar2/demo_packet.json
+python3 -B methodology/ewtar2/validate.py
+python3 -B reconstruction/ewtar2-application/replay.py --check
+```
+
+The first command returns the following projection of its actual JSON assessment:
+
+```json
+{
+  "answer": "TRUE",
+  "conditional": true,
+  "reason": "UNANIMOUS_CLOSED_MODEL"
+}
+```
+
+[Minimal input packet](methodology/ewtar2/demo_packet.json) · [Method and guard details](methodology/ewtar2/README.md). The last command checks the stored document overlay offline, not live sources.
+
 ## How to review the study
 
 1. **Check a claim.** Open [C-009](reconstruction/falsification/hypothesis_cards/C-009.md), read [O-002](docs/EVIDENCE_MAP.md#o-002) and look for a guarantee about what a reader sees during a failure.
@@ -516,4 +1017,4 @@ PALPATINE is independent of Palantir Technologies. To cite this work, use **alfa
 
 [Citation metadata](CITATION.cff) · [Edition](RELEASE.md) · [Reading guide](docs/READING_GUIDE.md) · [Glossary](docs/GLOSSARY.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
-**[Back to the opening question](#how-does-an-agent-verify-an-outcome)**
+**[Back to the top](#how-does-an-agent-verify-an-outcome)**

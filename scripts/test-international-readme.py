@@ -24,12 +24,25 @@ def check_walkthrough():
   assert '\n'.join(lines[2:4]) in page
   prefix=f'docs/editorial/guide/{lang}/'
   assert page.index(prefix+'outcome') < page.index("python3 scripts/quickstart.py") < page.index(prefix+'public-flow') < page.index(prefix+'interfaces') < page.index(prefix+'decision-map')
-  visible=page.split('<details>')[0]
+  visible=re.sub(r'<details(?:\s[^>]*)?>.*?</details>', '', page, flags=re.S)
   assert len(re.findall(r'component_catalog\.md#v\d\d--',visible))==28
   assert len(set(re.findall(r'runs/([a-z]+)\.stdout\.json',visible)))==17
-  assert len(set(re.findall(r'\(https://github.com/([^/)]+/[^)]+)\)',visible)))==8
+  from readme_chapters import PROJECTS
+  assert all(f'(https://github.com/{project[1]})' in visible for project in PROJECTS)
+  assert len(PROJECTS)==8
   assert all(f'T{i:02}' in visible for i in range(1,19))
-  assert len(re.findall(r'<picture>',page))==9
+  assert len(re.findall(r'<picture>',page))==10
+  assert len(re.findall(r'^```mermaid$',page,re.M))>=5
+  assert len(re.findall(r'^```math$',page,re.M))==5
+  assert page.count('> [!IMPORTANT]')==1
+  assert ('# PALPATINE — Architecture Atlas' if lang=='en' else '# PALPATINE — архитектурный атлас') in page
+  assert 'id="'+r.anchor(c["blocks"][0]["heading_"+lang])+'"' in page
+  assert 'id="technology-map"' in page
+  assert 'docs/editorial/guide/atlas-badges.svg' in page
+  assert 'actions/workflows/validate.yml/badge.svg?branch=main' in page
+  assert 'methodology/ewtar2/demo_packet.json' in page
+  assert 'UNANIMOUS_CLOSED_MODEL' in page
+  assert 'docs/exhibition/README.md' in page
   for i,pic in enumerate(re.findall(r'<picture>(.*?)</picture>',page,re.S)):
    if i:
     small=re.findall(r'<source media="\(max-width: 640px\) and \(prefers-color-scheme: (?:dark|light)\)" srcset="([^"]+)">',pic)

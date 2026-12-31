@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.7 — 2026-12-31 — Architecture Atlas
+
+- Present the public research, independent proposed design, and bounded executable artifacts separately; add native Mermaid flow and lifecycle diagrams, a seventeen-result visualization, EWTAR mathematical notation and evidence tracing, technology/implementation status, CI badge and bilingual navigation.
+- Preserve prior research registries, executable models, simulated scenarios, public banner and historical results. Documentation-only; no new empirical superiority claim, deployed architecture, or license.
+
 ## 2.6 — 2026-12-31 — Reproducibility and usability
 
 - Fix quickstart UTF-8 portability; unify EWTAR scope keys, reject unknown packet fields, add bounded signed closure and a public synthetic CLI example. Preserve historical model bytes, frozen results and prior claim statuses.

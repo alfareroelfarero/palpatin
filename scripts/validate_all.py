@@ -219,6 +219,8 @@ def specs(extra: list[str], baseline_only: bool=False, release_content_digest=No
         p("atlas-v2-projection","scripts/build_architecture_atlas.py",result="json_pass"),
         p("international-readme-projection","scripts/generate-international-readme.py",result="json_pass"),
         p("international-readme-guards","scripts/test-international-readme.py",result="json_pass"),
+        p("atlas-native-diagram-source-guards","scripts/readme_atlas_diagrams.py",result="json_pass"),
+        p("atlas-seventeen-result-plates","scripts/readme_atlas_results.py","--check",result="json_pass"),
         p("readme-explainer-figures","scripts/generate_readme_explainer.py",result="json_pass"),
         p("readme-architecture-plates","scripts/generate_readme_architecture.py",result="json_pass"),
         p("readme-quickstart","scripts/quickstart.py"),

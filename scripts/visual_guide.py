@@ -349,8 +349,14 @@ def main():
             path.write_bytes(data)
         if path.read_bytes()!=data:
             raise ValueError('Diagram drift '+str(path))
-    if set(OUT.rglob('*.svg'))!=expected:
-        raise ValueError('Unexpected guide file')
+    # The 2.7 atlas introduces an exact, separately verified graphic set.
+    # No other unexpected SVGs are admitted; see readme_atlas_results.py and
+    # generate-international-readme.py for byte-for-byte regeneration checks.
+    supplemental={OUT/'atlas-badges.svg'} | {
+        OUT/lang/('atlas-results'+('-compact' if compact else '')+('-dark' if dark else '')+'.svg')
+        for lang in ('en','ru') for compact in (False,True) for dark in (False,True)}
+    if set(OUT.rglob('*.svg')) != expected|supplemental:
+        raise ValueError('Unexpected or missing guide file')
     print(json.dumps({'status':'PASS','diagrams':len(FIGURES),'variants':len(expected)}))
 
 

@@ -5,6 +5,8 @@ from pathlib import Path
 import argparse,collections,html,json,re,hashlib,sys
 sys.dont_write_bytecode=True
 from readme_chapters import chapters
+from readme_atlas_diagrams import diagram_sections
+from readme_atlas_ewtar import ewtar_sections
 ROOT=Path(__file__).resolve().parents[1]
 def load(root,p):return json.loads((root/p).read_text(encoding='utf-8'))
 def need(x,msg):
@@ -52,6 +54,20 @@ def subst(text,m):
   k=ma[1];need(k in m,'unknown metric '+k);return str(m[k]['value'])
  out=PAT.sub(f,text);need('{{' not in out and '}}' not in out,'unresolved metric');return out
 def anchor(title):return re.sub(r'[^\w -]','',title.lower()).replace(' ','-')
+def release_badges(version, root):
+ # Derive the runtime labels from the checked-in workflow; no static success claim.
+ ci=(root/'.github/workflows/validate.yml').read_text(encoding='utf-8')
+ python=re.search(r"python-version: '([^']+)'",ci).group(1)
+ node=re.search(r"node-version: '([^']+)'",ci).group(1)
+ labels=[('EDITION',version,102),('PYTHON',python,108),('NODE.JS',node,134)]
+ x=0; parts=['<svg xmlns="http://www.w3.org/2000/svg" width="356" height="28" viewBox="0 0 356 28" role="img" aria-labelledby="title desc"><title id="title">PALPATINE '+html.escape(version)+'; Python '+html.escape(python)+'; Node.js '+html.escape(node)+'</title><desc id="desc">Edition and configured reproducibility runtimes; not a CI result.</desc>']
+ for label,value,w in labels:
+  parts.append(f'<rect x="{x}" y="1" width="{w}" height="26" rx="4" fill="#242A31" stroke="#64717E"/><rect x="{x+1}" y="2" width="4" height="24" rx="2" fill="#74A8E8"/>')
+  parts.append(f'<text x="{x+11}" y="17.5" font-family="Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#D6DEE5">{label}</text><text x="{x+w-8}" y="18" text-anchor="end" font-family="monospace" font-size="12" font-weight="700" fill="#FFFFFF">{html.escape(value)}</text>')
+  x+=w+6
+ parts.append('</svg>')
+ return ('\n'.join(parts)+'\n').encode('utf-8')
+
 def render(root,c):
  m=metrics(root); blocks=c['blocks'];need([x['id'] for x in blocks]==[f'B{i:02d}' for i in range(1,21)],'20 stable blocks')
  results={};parity=[]
@@ -102,7 +118,7 @@ def render(root,c):
    return section(i,level)+'\n\n'+links(i)
 
   book=chapters(ru)
-  def plate(src,alt,dark=None,compact=False):
+  def plate(src,alt,dark=None,compact=False,width='100%'):
    dark=dark or src.replace('.svg','-dark.svg')
    lines=['<picture>']
    for small in ([True,False] if compact else [False]):
@@ -112,13 +128,18 @@ def render(root,c):
       media='(max-width: 640px) and '+media
       path=path.replace('-dark.svg','-compact-dark.svg') if theme=='dark' else path.replace('.svg','-compact.svg')
      lines.append(f'  <source media="{media}" srcset="{path}">')
-   lines.extend([f'  <img src="{src}" width="100%" alt="{html.escape(alt,quote=True)}">','</picture>'])
+   lines.extend([f'  <img src="{src}" width="{width}" alt="{html.escape(alt,quote=True)}">','</picture>'])
    return '\n'.join(lines)
   def show(key,en,rus):
    return plate(f'docs/editorial/guide/{lang}/{key}.svg',tr(en,rus),compact=True)
   add(plate('docs/plates/palpatine-banner-light.webp',
             tr('PALPATINE. A sculptural throne in a radial gallery.','PALPATINE. Скульптурный трон в окружении радиальных галерей.'),
             'docs/plates/palpatine-banner-dark.webp'))
+  first=section(1,1).split('\n\n')
+  need(len(first)==6,'opening structure changed')
+  add(first[0]+'\n<a id="'+anchor(blocks[0][heading])+'"></a>\n\n# '+tr('PALPATINE — Architecture Atlas','PALPATINE — архитектурный атлас'))
+  add(first[2])
+  example=first[3]
   localized=tr('', '.ru')
   walk=f'docs/atlas-v2/walk{localized}.md'
   gallery=f'docs/atlas-v2/gallery{localized}.md'
@@ -133,14 +154,30 @@ def render(root,c):
     (blocks[1][heading],tr('Evidence','Источники')),
     (blocks[13][heading],tr('EWTAR 2.0','EWTAR 2.0'))]:
    nav.append(f'[{label}](#{anchor(target)})')
+  nav.append(tr('[Technology](#technology-map)','[Технологии](#technology-map)'))
   add(' · '.join(nav))
   edition_match=re.search(r'^# .*?Edition (\d+\.\d+(?:\.\d+)?)\b',(root/'RELEASE.md').read_text(encoding='utf-8'),re.M)
   need(edition_match,'release edition missing')
   edition=edition_match.group(1)
-  add(tr(f'**Research edition {edition} · [Executable EWTAR 2.0](methodology/ewtar2/README.md) · [Applied study](reconstruction/ewtar2-application/README.md)** — 13 scoped documentary observations from 12 public pages, finite tests and explicit uncertainty. No hidden deployment is established.',
-         f'**Исследовательская редакция {edition} · [Исполняемый EWTAR 2.0](methodology/ewtar2/README.md) · [Применение метода](reconstruction/ewtar2-application/README.md)** — 13 узких документальных наблюдений из 12 публичных страниц, конечные проверки и явная неопределённость. Закрытое устройство не установлено.'))
-  first=section(1,1).split('\n\n')
-  add('\n\n'.join(first[:-2]))
+  results['docs/editorial/guide/atlas-badges.svg']=release_badges(edition,root)
+  add('<img src="docs/editorial/guide/atlas-badges.svg" width="356" alt="'+tr('Edition '+edition+'; Python 3.12; Node.js 24.24.0','Редакция '+edition+'; Python 3.12; Node.js 24.24.0')+'">')
+  add(tr('[![Main branch CI](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml) · Public main status; not a candidate test.',
+         '[![CI ветки main](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/alfareroelfarero/palpatin/actions/workflows/validate.yml) · Статус опубликованной main, не черновика.'))
+  atlas=diagram_sections(ru,root)
+
+  add(tr(f'**[Executable EWTAR 2.0](methodology/ewtar2/README.md) · [Applied study](reconstruction/ewtar2-application/README.md) · [Edition {edition}](RELEASE.md)**',
+         f'**[Исполняемый EWTAR 2.0](methodology/ewtar2/README.md) · [Применение метода](reconstruction/ewtar2-application/README.md) · [Редакция {edition}](RELEASE.md)**'))
+  add(tr('**Research atlas · three different layers of evidence**','**Исследовательский атлас · три разных уровня результата**'))
+  add(tr(
+    f"| Research layer | Inspect the result |\n| --- | --- |\n| **Public reconstruction** | [{val('components')} capabilities / {val('groups')} groups](#b03) · [{val('interfaces')} logical relationships](docs/atlas-v2/relations.md) |\n| **Own reference design** | [67 proposed logical contracts](specs/README.md) · [Ownership and memory](#b05) |\n| **Executable research** | [{val('models')} finite models](#b18) · [{val('mock_passed')}/{val('mock_cases')} local mock cases](docs/agent-lifecycle/scenario_tests/acceptance_result.json) |",
+    f"| Уровень | Посмотреть результат |\n| --- | --- |\n| **Реконструкция** | [{val('components')} функций / {val('groups')} групп](#b03) · [{val('interfaces')} логических связей](docs/atlas-v2/relations.ru.md) |\n| **Авторский проект** | [67 проектных контрактов](specs/README.md) · [Владение и память](#b05) |\n| **Исполняемые модели** | [{val('models')} конечных моделей](#b18) · [{val('mock_passed')}/{val('mock_cases')} локальных сценариев](docs/agent-lifecycle/scenario_tests/acceptance_result.json) |"))
+  add(tr(f"**Evidence ledger:** [{val('sources')} source pointers](evidence/source-index.json) · [{val('observations')} observations](evidence/observations.json) ({val('reviewed')} reviewed, {val('proposed')} proposed) · [{val('graph_nodes')} records / {val('graph_edges')} relations](reconstruction/provenance/evidence_graph.json). 13 later documentary observations from 12 public pages are a separate overlay.",
+         f"**Реестр свидетельств:** [{val('sources')} ссылок](evidence/source-index.json) · [{val('observations')} наблюдений](evidence/observations.json) ({val('reviewed')} сверены, {val('proposed')} предложены) · [{val('graph_nodes')} записей / {val('graph_edges')} связей](reconstruction/provenance/evidence_graph.json). 13 наблюдений из 12 позднее прочитанных публичных страниц составляют отдельный слой."))
+  add(tr("> [!IMPORTANT]\n> This is a public-document investigation and an independent civilian design with executable finite models. It is not Palantir's source code, a deployed platform or proof of its closed architecture.",
+         "> [!IMPORTANT]\n> Это исследование публичных документов, собственный гражданский проект и исполняемые конечные модели. Это не исходный код Palantir, не развёрнутая платформа и не доказательство её закрытого устройства."))
+  add(tr('**[Explore the offline exhibition](docs/exhibition/README.md)**: download the HTML and open it locally to inspect an interactive evidence graph and decision walkthrough. Or try the runnable example below.',
+         '**[Изучить офлайн-экспозицию](docs/exhibition/README.md)**: скачайте HTML и откройте локально интерактивный граф свидетельств и ход решения. Или продолжите знакомство на примере ниже.'))
+  add(example)
   add(show('outcome','One change. R13 recovers a receipt, R11 stops with the result unknown.',
            'Заказ изменён один раз. В R13 подтверждение найдено, в R11 результат неизвестен.'))
   add('\n\n'.join(first[-2:]))
@@ -152,8 +189,8 @@ def render(root,c):
 - **[Убрать единственный источник](#эксперимент)** — смогут ли два утверждения поддерживать друг друга?"""))
   add(section(19))
   add(code('git clone https://github.com/alfareroelfarero/palpatin.git\ncd palpatin\ngit rev-parse HEAD\npython3 scripts/quickstart.py'+tr('',' --lang ru')))
-  add(tr('For a citation or exact replay, retain the printed commit SHA; if replaying a different pinned result, check out its exact commit first. The historical 2.5 edition is `f147d7421bcd44b12bcc3f2adcc93f7cb219f843`.',
-         'Для цитирования и точного повторения сохраните напечатанный SHA. Если воспроизводите другую зафиксированную редакцию, сначала переключитесь локально на её точный коммит. Историческая редакция 2.5 — `f147d7421bcd44b12bcc3f2adcc93f7cb219f843`.'))
+  add(tr('For a citation or exact replay, retain the printed commit SHA; if replaying a different pinned result, check out its exact commit first. Previous editions: [2.6](https://github.com/alfareroelfarero/palpatin/tree/f2eb68423c1f3d011ef97d454293342fa2a839e2) and historically frozen [2.5](https://github.com/alfareroelfarero/palpatin/tree/f147d7421bcd44b12bcc3f2adcc93f7cb219f843).',
+         'Для цитирования и точного повторения сохраните напечатанный SHA. Если воспроизводите другую зафиксированную редакцию, сначала переключитесь локально на её точный коммит. Предыдущие редакции: [2.6](https://github.com/alfareroelfarero/palpatin/tree/f2eb68423c1f3d011ef97d454293342fa2a839e2) и историческая зафиксированная [2.5](https://github.com/alfareroelfarero/palpatin/tree/f147d7421bcd44b12bcc3f2adcc93f7cb219f843).'))
   label=tr('unmet','дефицит')
   rows=[f"{name.upper():5} | h72: {val('stock_'+name+'_h72'):>3} | h96: {val('stock_'+name+'_h96'):>3} | {label}: {val('unmet_'+name)}" for name in ('wait','split')]
   add(code('\n'.join(rows),'text'))
@@ -175,6 +212,7 @@ def render(root,c):
   add('### '+tr('The 18 transitions in a normal run','18 переходов штатного сценария'))
   add('|'+steps)
   add(links(6))
+  add(fold(tr('Explore the native sequence and state machine (Mermaid)','Раскрыть последовательность и автомат состояний (Mermaid)'),atlas['lifecycle']))
   before,after=section(3).split('\n\n### ',1)
   add(before)
   add(tr('Follow the numbered connections from the connector to the action. A dashed line marks a hypothesis. Use the connection number to find the corresponding row in the interface matrix.',
@@ -189,6 +227,7 @@ def render(root,c):
   add(rest)
   add('**['+tr('Trace all 36 relationships to sources','Проследить все 36 связей до источников')+']('+guide+')** · [O-003](docs/EVIDENCE_MAP.md#o-003) · [O-063](docs/EVIDENCE_MAP.md#o-063) · [Apollo](docs/EVIDENCE_MAP.md#o-004)')
   add(book['catalog'])
+  add(atlas['overview'])
   add(section(5))
   add(show('decision-map','Ten stages from intent to memory, including a stop when a receipt is missing.',
            'Десять этапов от вопроса до памяти. Без подтверждения процесс останавливается.'))
@@ -197,8 +236,17 @@ def render(root,c):
          'Десять этапов объясняют устройство системы. Восемнадцать переходов выше показывают журнал симулятора. Например, за согласованием и исполнением стоят проверка предложения, запись намерения и вызов условного инструмента.'))
   add(show('reference-design','Five responsibilities, shared controls and feedback after verification.',
            'Пять блоков, общие проверки и обратная связь после сверки результата.'))
+  add(fold(tr('Explore the proposed decision loop (Mermaid)','Раскрыть проектный контур решения (Mermaid)'),atlas['design']))
   for i in (8,9,13,10,11,7,12):
    add(linked(i,3))
+  add('<a id="technology-map"></a>\n\n## '+tr('Technology and implementation map','Карта технологий и реализации'))
+  add(tr(
+      "| Technology | Status and purpose | Entry point |\n| --- | --- | --- |\n| Python 3.12 | Executed: finite logic, planning, synthetic simulator and verification | [EWTAR](methodology/ewtar2/core.py) · [Simulator](docs/agent-lifecycle/scenario_simulator/simulate.py) |\n| Node.js 24.24.0 / JavaScript | Executed: finite formal model replay; browser-local exhibition | [Model suite](research/unified-core-run-suite.mjs) · [Exhibition](docs/exhibition/README.md) |\n| JSON / JSON Schema / jsonschema | Executed: input contracts, structured evidence, validation | [Schema tests](methodology/validator_tests/README.md) · [Source index](evidence/source-index.json) |\n| SHA-256 / deterministic serialization | Executed: integrity lock and reproducible projection; not cryptographic source authentication | [Release lock](repo_manifest.json) · [Verifier](scripts/release_manifest.py) |\n| SVG / WebP, Markdown, Mermaid and LaTeX | Documentation, diagrams and mathematical notation | [Atlas](docs/visual-atlas/README.md) · [Reader guide](docs/READING_GUIDE.md) |\n| GitHub Actions | Public main branch automated validation | [Workflow](.github/workflows/validate.yml) |",
+      "| Технология | Статус и назначение | Вход в код |\n| --- | --- | --- |\n| Python 3.12 | Реализовано: конечная логика, планирование, симулятор и проверки | [EWTAR](methodology/ewtar2/core.py) · [Симулятор](docs/agent-lifecycle/scenario_simulator/simulate.py) |\n| Node.js 24.24.0 / JavaScript | Реализовано: повтор конечных моделей, локальная браузерная экспозиция | [Запуск моделей](research/unified-core-run-suite.mjs) · [Экспозиция](docs/exhibition/README.md) |\n| JSON / JSON Schema / jsonschema | Реализовано: форматы входа, реестр данных и проверка схем | [Тесты схем](methodology/validator_tests/README.md) · [Источники](evidence/source-index.json) |\n| SHA-256 / детерминированная сериализация | Реализовано: контроль целостности и воспроизводимые проекции, не подлинность источника | [Реестр файлов](repo_manifest.json) · [Проверка](scripts/release_manifest.py) |\n| SVG / WebP, Markdown, Mermaid и LaTeX | Документация, схемы и математическая нотация | [Атлас](docs/visual-atlas/README.md) · [Путеводитель](docs/READING_GUIDE.md) |\n| GitHub Actions | Автоматическая проверка опубликованной main | [Workflow](.github/workflows/validate.yml) |"))
+  add(tr('**Proposed, not deployed:** a single-node-first modular monolith, a transactional PostgreSQL-class store (engine/version undecided), durable queue and isolated parser. No production database, LLM, microservices, vector cluster, vendor deployment or real external action is running in this repository. [V0 profile](architecture/implementation/v0-profile.md).',
+         '**Запроектировано, но не развёрнуто:** модульный монолит с одним основным узлом, транзакционное хранилище класса PostgreSQL (конкретная СУБД и версия не выбраны), очередь и изолированный парсер. В репозитории не запущены промышленная БД, LLM, микросервисы, векторный кластер, система Palantir или реальное внешнее действие. [Профиль V0](architecture/implementation/v0-profile.md).'))
+  add(fold(tr('Inspect the actual synthetic tool boundary (JSON)','Посмотреть реальную границу условного инструмента (JSON)'),
+     tr('These fields are present in the local receipt subset. Complete contract, input identity, hash semantics and limits are in the linked file.', 'Эти поля входят в локальную модель подтверждения. Полный контракт, идентификация входа, правила хеширования и ограничения — в указанном файле.')+'\n\n'+code(json.dumps(load(root,'docs/agent-lifecycle/executable_subset.json')['actual_receipt']['constant_values'],ensure_ascii=False,indent=2),'json')+'\n\n[Executable subset](docs/agent-lifecycle/executable_subset.json) · [Spec catalog](specs/README.md)'))
   add(book['related'])
   parts=section(18).split('\n\n',3)
   add('\n\n'.join(parts[:3]))
@@ -209,11 +257,17 @@ def render(root,c):
          'Представьте, что поставщика считают надёжным, потому что в плане стоит доставка вовремя. Но срок в план внесли именно из-за отметки о надёжности. У двух записей нет независимого основания. Эксперимент с четырьмя вершинами позволяет разобрать такую зависимость.'))
   add(code('node research/unified-core-epistemic-model.mjs\npython3 scripts/recount_atlas.py'))
   add(links(18))
-  add(book['models'])
+  model_title,model_body=book['models'].split('\n\n',1)
+  add(model_title)
+  add(tr('The plates show all seventeen recorded counts with their individual denominators. They visualize separate finite spaces, not a shared benchmark or vendor failure rate.',
+         'Атлас показывает все семнадцать результатов с индивидуальными знаменателями. Это разные конечные пространства, а не общий бенчмарк и не частота отказов Palantir.'))
+  add(plate(f'docs/editorial/guide/{lang}/atlas-results.svg',tr('Seventeen bounded-model counts, each with a separate denominator; exact results follow in tables.','Семнадцать результатов конечных моделей с отдельными знаменателями; точные значения в таблицах ниже.'),compact=True))
+  add(model_body)
   add('**['+tr('Open the assumptions and interpretation for each experiment','Открыть условия и разбор каждого эксперимента')+']('+gallery+')**')
   add(linked(2))
   for i in (15,16,17,14):
    add(linked(i,3))
+  add(ewtar_sections(ru))
   add('## '+tr('How to review the study','Как перепроверить исследование'))
   add(tr("""1. **Check a claim.** Open [C-009](reconstruction/falsification/hypothesis_cards/C-009.md), read [O-002](docs/EVIDENCE_MAP.md#o-002) and look for a guarantee about what a reader sees during a failure.
 2. **Check a result.** Compare the [graph model](research/unified-core-epistemic-model.mjs) with the [separate Python calculation](scripts/recount_atlas.py). Check the denominator as well as the count.
@@ -239,7 +293,7 @@ def render(root,c):
                  ('figures','architecture','Simulation trace','Шаги симуляции'),
                  ('figures','evidence','Evidence and experiments','Источники и эксперименты')]])))
   add(linked(20))
-  add('**['+tr('Back to the opening question','Вернуться к началу')+'](#'+anchor(blocks[0][heading])+')**')
+  add('**['+tr('Back to the top','Вернуться к началу')+'](#'+anchor(blocks[0][heading])+')**')
   out='\n\n'.join(sections)+'\n'
   need(all(out.count(f'id="b{i:02}"')==1 for i in range(1,21)),'missing or repeated block')
 

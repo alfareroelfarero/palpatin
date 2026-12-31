@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="1219" viewBox="0 0 1040 1219" role="img" aria-labelledby="atlas-title atlas-desc">
+<title id="atlas-title">17 конечных экспериментов</title>
+<desc id="atlas-desc">Каждая полоса — счётчик внутри своей конечной выборки. Знаменатели и условия различаются; это не рейтинг систем и не частота реальных сбоев.</desc>
+<rect x="0.5" y="0.5" width="1039" height="1218" rx="12" fill="#FFFFFF" stroke="#CFD7E1"/>
+<text x="24" y="34" font-family="Consolas, Liberation Mono, monospace" font-size="19" fill="#085FCC" font-weight="700" text-anchor="start">P / 09</text>
+<text x="1016" y="34" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#52606E" font-weight="700" text-anchor="end">РЕЕСТР МОДЕЛЕЙ</text>
+<path d="M24 49L1016 49" stroke="#CFD7E1" fill="none"/>
+<text x="24" y="89" font-family="Arial, Liberation Sans, sans-serif" font-size="30" fill="#1F2328" font-weight="700" text-anchor="start">17 конечных экспериментов</text>
+<text x="24" y="122" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#52606E" font-weight="400" text-anchor="start">Счётчик / собственный знаменатель</text>
+<text x="24" y="151" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#52606E" font-weight="400" text-anchor="start">Не рейтинг и не частота реальных сбоев.</text>
+<rect x="16" y="172" width="488" height="43" rx="7" fill="#F6F8FA"/>
+<text x="30" y="200" font-family="Consolas, Liberation Mono, monospace" font-size="21" fill="#085FCC" font-weight="700" text-anchor="start">01</text>
+<text x="70" y="200" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#1F2328" font-weight="700" text-anchor="start">Основания и время</text>
+<g id="model-epistemic">
+<title>Может ли вывод пережить свой единственный источник? — Необоснованные выводы после отзыва: 17 668 / 131 072</title>
+<text x="24" y="248" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Память</text>
+<text x="496" y="248" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">17 668 / 131 072</text>
+<text x="24" y="276" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Необоснованные выводы после отзыва</text>
+<rect x="24" y="289" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="289" width="63.623779" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 307L496 307" stroke="#CFD7E1" fill="none"/>
+<g id="model-normalization">
+<title>Когда запись можно использовать? — Преждевременное включение по времени получения: 10 / 40</title>
+<text x="24" y="339" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Время</text>
+<text x="496" y="339" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">10 / 40</text>
+<text x="24" y="367" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Преждевременное включение по времени</text>
+<text x="24" y="392" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">получения</text>
+<rect x="24" y="405" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="405" width="118.000000" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 423L496 423" stroke="#CFD7E1" fill="none"/>
+<g id="model-geometry">
+<title>Всегда ли доступные данные согласованы? — Несогласованные наивные срезы: 516 / 1 024</title>
+<text x="24" y="455" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Зависимости</text>
+<text x="496" y="455" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">516 / 1 024</text>
+<text x="24" y="483" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Несогласованные наивные срезы</text>
+<rect x="24" y="496" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="496" width="237.843750" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 514L496 514" stroke="#CFD7E1" fill="none"/>
+<g id="model-composition">
+<title>Может ли сценарий попасть в историю как факт? — Ослабленные системы с контрпримером: 3 / 3</title>
+<text x="24" y="546" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">История</text>
+<text x="496" y="546" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">3 / 3</text>
+<text x="24" y="574" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Ослабленные системы с контрпримером</text>
+<rect x="24" y="587" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="587" width="472.000000" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 605L496 605" stroke="#CFD7E1" fill="none"/>
+<g id="model-evolution">
+<title>Могут ли разные примеры иметь один источник? — Разбиения с общими источниками: 386 / 602</title>
+<text x="24" y="637" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Оценка</text>
+<text x="496" y="637" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">386 / 602</text>
+<text x="24" y="665" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Разбиения с общими источниками</text>
+<rect x="24" y="678" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="678" width="302.644518" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 696L496 696" stroke="#CFD7E1" fill="none"/>
+<rect x="16" y="704" width="488" height="43" rx="7" fill="#F6F8FA"/>
+<text x="30" y="732" font-family="Consolas, Liberation Mono, monospace" font-size="21" fill="#085FCC" font-weight="700" text-anchor="start">02</text>
+<text x="70" y="732" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#1F2328" font-weight="700" text-anchor="start">Планирование и ограничения</text>
+<g id="model-intelligence">
+<title>Может ли второй вопрос сделать первый полезным? — Случаи проигрыша жадной стратегии: 432 / 32 928</title>
+<text x="24" y="780" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Планирование</text>
+<text x="496" y="780" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#085FCC" font-weight="700" text-anchor="end">432 / 32 928</text>
+<text x="24" y="808" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Случаи проигрыша жадной стратегии</text>
+<rect x="24" y="821" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="821" width="6.192420" height="7" rx="3" fill="#085FCC"/>
+</g>
+<path d="M24 839L496 839" stroke="#CFD7E1" fill="none"/>
+<g id="model-optimization">
+<title>Как общие данные влияют на выбор задач? — Победы совместного выбора: 38 961 / 296 352</title>
+<text x="24" y="871" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Распределение</text>
+<text x="496" y="871" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#085FCC" font-weight="700" text-anchor="end">38 961 / 296 352</text>
+<text x="24" y="899" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Победы совместного выбора</text>
+<rect x="24" y="912" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="912" width="62.053207" height="7" rx="3" fill="#085FCC"/>
+</g>
+<path d="M24 930L496 930" stroke="#CFD7E1" fill="none"/>
+<g id="model-resource">
+<title>Освобождает ли тайм-аут резерв? — Ошибочные переходы при раннем снятии резерва: 200 / 332</title>
+<text x="24" y="962" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Бюджет</text>
+<text x="496" y="962" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">200 / 332</text>
+<text x="24" y="990" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Ошибочные переходы при раннем снятии</text>
+<text x="24" y="1015" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">резерва</text>
+<rect x="24" y="1028" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1028" width="284.337349" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 1046L496 1046" stroke="#CFD7E1" fill="none"/>
+<g transform="translate(520 0)">
+<rect x="16" y="172" width="488" height="43" rx="7" fill="#F6F8FA"/>
+<text x="30" y="200" font-family="Consolas, Liberation Mono, monospace" font-size="21" fill="#085FCC" font-weight="700" text-anchor="start">03</text>
+<text x="70" y="200" font-family="Arial, Liberation Sans, sans-serif" font-size="25" fill="#1F2328" font-weight="700" text-anchor="start">Исполнение и восстановление</text>
+<g id="model-readset">
+<title>Могут ли два верных решения оставить смену пустой? — Нарушения при локальной проверке: 2 / 6</title>
+<text x="24" y="248" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Конкуренция изменений</text>
+<text x="496" y="248" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">2 / 6</text>
+<text x="24" y="276" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Нарушения при локальной проверке</text>
+<rect x="24" y="289" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="289" width="157.333333" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 307L496 307" stroke="#CFD7E1" fill="none"/>
+<g id="model-bounded">
+<title>Может ли повтор удвоить действие? — Ослабленные варианты с контрпримером: 3 / 3</title>
+<text x="24" y="339" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Отправка</text>
+<text x="496" y="339" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">3 / 3</text>
+<text x="24" y="367" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Ослабленные варианты с контрпримером</text>
+<rect x="24" y="380" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="380" width="472.000000" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 398L496 398" stroke="#CFD7E1" fill="none"/>
+<g id="model-contract">
+<title>Означает ли один ключ один и тот же запрос? — Расхождения без учёта области действия: 672 / 4 096</title>
+<text x="24" y="430" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Повторы</text>
+<text x="496" y="430" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">672 / 4 096</text>
+<text x="24" y="458" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Расхождения без учёта области действия</text>
+<rect x="24" y="471" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="471" width="77.437500" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 489L496 489" stroke="#CFD7E1" fill="none"/>
+<g id="model-liveness">
+<title>Когда нужно сообщить о неопределённости? — Нарушения без срока ответа: 1 600 / 3 125</title>
+<text x="24" y="521" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Сроки</text>
+<text x="496" y="521" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">1 600 / 3 125</text>
+<text x="24" y="549" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Нарушения без срока ответа</text>
+<rect x="24" y="562" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="562" width="241.664000" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 580L496 580" stroke="#CFD7E1" fill="none"/>
+<g id="model-physical">
+<title>Может ли запись остаться без события? — Разрывы при раздельной записи: 67 / 275</title>
+<text x="24" y="612" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Хранение</text>
+<text x="496" y="612" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">67 / 275</text>
+<text x="24" y="640" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Разрывы при раздельной записи</text>
+<rect x="24" y="653" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="653" width="114.996364" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 671L496 671" stroke="#CFD7E1" fill="none"/>
+<rect x="16" y="679" width="488" height="43" rx="7" fill="#F6F8FA"/>
+<text x="30" y="707" font-family="Consolas, Liberation Mono, monospace" font-size="21" fill="#085FCC" font-weight="700" text-anchor="start">04</text>
+<text x="70" y="707" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Доступ и совместная работа правил</text>
+<g id="model-authority">
+<title>Что произойдёт после отзыва родительского права? — Нарушения при проверке только дочернего права: 154 / 32 768</title>
+<text x="24" y="755" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Делегирование</text>
+<text x="496" y="755" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">154 / 32 768</text>
+<text x="24" y="783" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Нарушения при проверке только</text>
+<text x="24" y="808" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">дочернего права</text>
+<rect x="24" y="821" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="821" width="2.218262" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 839L496 839" stroke="#CFD7E1" fill="none"/>
+<g id="model-privacy">
+<title>Позволяют ли метаданные различить скрытые состояния? — Различимые пары при раскрытии метаданных: 3 706 / 14 043</title>
+<text x="24" y="871" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Видимость</text>
+<text x="496" y="871" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">3 706 / 14 043</text>
+<text x="24" y="899" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Различимые пары при раскрытии</text>
+<text x="24" y="924" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">метаданных</text>
+<rect x="24" y="937" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="937" width="124.562558" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 955L496 955" stroke="#CFD7E1" fill="none"/>
+<g id="model-independence">
+<title>Может ли одна проверка заменить другую? — Группы с изолированным нарушением: 7 / 7</title>
+<text x="24" y="987" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Инварианты</text>
+<text x="496" y="987" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">7 / 7</text>
+<text x="24" y="1015" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Группы с изолированным нарушением</text>
+<rect x="24" y="1028" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1028" width="472.000000" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 1046L496 1046" stroke="#CFD7E1" fill="none"/>
+<g id="model-joint">
+<title>Как связаны проверки при исполнении? — Варианты с нарушением: 10 / 10</title>
+<text x="24" y="1078" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#1F2328" font-weight="700" text-anchor="start">Согласованность</text>
+<text x="496" y="1078" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#8B4F00" font-weight="700" text-anchor="end">10 / 10</text>
+<text x="24" y="1106" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#52606E" font-weight="400" text-anchor="start">Варианты с нарушением</text>
+<rect x="24" y="1119" width="472" height="7" rx="3" fill="#E7EBF0"/>
+<rect x="24" y="1119" width="472.000000" height="7" rx="3" fill="#8B4F00"/>
+</g>
+<path d="M24 1137L496 1137" stroke="#CFD7E1" fill="none"/>
+</g>
+<path d="M520 172L520 1137" stroke="#CFD7E1" fill="none"/>
+<text x="24" y="1172" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#52606E" font-weight="400" text-anchor="start">У каждой полосы собственная выборка.</text>
+<text x="24" y="1199" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#52606E" font-weight="400" text-anchor="start">Условия, код и результаты — в таблицах.</text>
+</svg>

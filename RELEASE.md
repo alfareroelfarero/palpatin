@@ -1,8 +1,16 @@
-# PALPATINE — Public Research Edition 2.6 / Reproducibility and usability
+# PALPATINE — Public Research Edition 2.7 / Architecture Atlas
 
-**31 December 2026** · [English](README.md) · [Русский](README.ru.md) · [Change history](CHANGELOG.md) · [Previous edition](https://github.com/alfareroelfarero/palpatin/blob/f147d7421bcd44b12bcc3f2adcc93f7cb219f843/RELEASE.md)
+**31 December 2026** · [English](README.md) · [Русский](README.ru.md) · [Change history](CHANGELOG.md) · [Previous published edition 2.6](https://github.com/alfareroelfarero/palpatin/blob/f2eb68423c1f3d011ef97d454293342fa2a839e2/RELEASE.md)
 
-## What changed / Что изменилось
+## Architecture Atlas / Атлас архитектуры
+
+The edition separates public research, proposed independent architecture, and actually executable artifacts at the point of entry. New native GitHub Mermaid diagrams, bounded-model plots, mathematics, evidence grades and a technology inventory expose the underlying architecture and research without suggesting a private implementation. Both README languages retain previous anchors, source citations, all 17 finite experiment results and the approved throne image. The visible GitHub Actions badge tracks published main; it cannot certify an unpublished candidate. The earlier 2.6 [hosted workflow run](https://github.com/alfareroelfarero/palpatin/actions/runs/52919069762) succeeded.
+
+Новая редакция разделяет публичное исследование, авторский проект и исполняемые артефакты уже при входе. Нативные диаграммы GitHub, результаты всех 17 конечных моделей, математическая нотация, границы достоверности и карта технологий раскрывают исследование без утверждений о закрытой реализации. Сохранены обе языковые версии, якоря, ссылки, трон и исторические научные данные. Бейдж GitHub Actions относится к опубликованной main, а не к неопубликованной редакции. [Облачная проверка 2.6](https://github.com/alfareroelfarero/palpatin/actions/runs/52919069762) прошла успешно.
+
+No new scientific data, production implementation, external peer review or license is assigned. Prior EWTAR kernel, source registers, simulator, historical frozen experiments and all proposed domain contracts are unchanged. / Научные данные, исполняемое ядро и проектные контракты не менялись. Новая лицензия, научное рецензирование и промышленная реализация не установлены.
+
+## Inherited 2.6 scope / Сохранённая редакция 2.6
 
 The audited 2.5 edition receives explicit UTF-8 quickstart behavior without changing the historical simulator bytes, unified scope keys, a strict versioned EWTAR packet interface, deterministic closure work/support limits and an executable [minimal example](methodology/ewtar2/demo_packet.json). A bounded exception returns no partial closure. Old frozen experiment inputs and outputs remain historical records. The preceding [2.5 frozen pilot](methodology/ewtar2/oss_pilot.md) requires its original exact checkout.
 

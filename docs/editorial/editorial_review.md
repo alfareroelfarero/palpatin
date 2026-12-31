@@ -48,3 +48,10 @@ The bilingual entry now leads with a runnable decision and uses I08 and I10 to e
 ## 2.0 architecture atlas
 
 The public map and the independent design precede the simulator. The bilingual [gallery](../atlas-v2/gallery.md) uses curated text and denominators in [models.tsv](../atlas-v2/models.tsv), with numerators extracted from the recorded replay. The [walkthrough](../atlas-v2/walk.md) links design steps to the illustrative trace. Use `python3 scripts/build_architecture_atlas.py --write` from the root to refresh the artwork, walkthroughs, galleries and site data. Run the same command without the flag to verify them. Open [the interactive view](../atlas-v2/index.html) from a checkout in a browser. The GitHub file viewer displays HTML as source.
+
+
+## 2.7 · Architecture Atlas
+
+The same paired 20-block baseline now has a research-first header and source-anchored native GitHub Mermaid, math, result plates, evidence grades, and a technology/implementation map. New diagrams are supplementary projections from the canonical frozen data; the model count and all original results are retained. The complete logical map uses V01–V28, A01–A04 and I01–I36 with typed relations, not physical network topology. Dense sequence, state, design and full-map diagrams can be expanded inside the README; compact original SVGs and nearby native tables remain available for small screens. Light/dark banner art is unchanged.
+
+Run `python3 -B scripts/readme_atlas_diagrams.py`, `python3 -B scripts/readme_atlas_results.py --check` and the existing paired README projection/guard tests. For exact validation use the versioned release lock and unified suite. Actual hosted GitHub rendering/CI for an unpublished candidate cannot be established; the badge follows public main. No new historical conclusions, independent peer review, or deployment claims follow from the visual presentation.
