@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.6 — 2026-12-31 — Reproducibility and usability
+
+- Fix quickstart UTF-8 portability; unify EWTAR scope keys, reject unknown packet fields, add bounded signed closure and a public synthetic CLI example. Preserve historical model bytes, frozen results and prior claim statuses.
+- Improve README navigation and reading guides. Add an exact-allowlisted read-only CI workflow; local validation does not establish hosted CI execution.
+
 ## 2.5 — 2026-12-31 — EWTAR 2.0 applied public study
 
 - Add a separate current-document overlay covering 12 official public pages, 13 bounded statements, 37 historical case replays, and a 36-interface inventory. Preserve canonical claims and registry; no private architecture confirmation. Add deterministic replay and bilingual entry links.

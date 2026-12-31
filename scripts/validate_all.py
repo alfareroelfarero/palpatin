@@ -222,6 +222,7 @@ def specs(extra: list[str], baseline_only: bool=False, release_content_digest=No
         p("readme-explainer-figures","scripts/generate_readme_explainer.py",result="json_pass"),
         p("readme-architecture-plates","scripts/generate_readme_architecture.py",result="json_pass"),
         p("readme-quickstart","scripts/quickstart.py"),
+        p("quickstart-portability","scripts/test_quickstart_portability.py",result="json_pass"),
         p("monograph-source-citation-lock","scripts/validate-monograph.py",result="json_pass"),
         p("monograph-negative-guards","scripts/validate-monograph.py","--self-test",result="json_pass"),
         p("monograph-independent-numerical-recount","docs/monograph/validate_recount.py",result="json_pass"),

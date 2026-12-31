@@ -1,8 +1,14 @@
-# PALPATINE — Public Research Edition 2.5 / EWTAR 2.0 public study
+# PALPATINE — Public Research Edition 2.6 / Reproducibility and usability
 
-**31 December 2026** · [English](README.md) · [Русский](README.ru.md) · [Change history](CHANGELOG.md) · [Previous edition](https://github.com/alfareroelfarero/palpatin/blob/adebec7c63bfd51c347bfd4748a8ffc32c691fcf/RELEASE.md)
+**31 December 2026** · [English](README.md) · [Русский](README.ru.md) · [Change history](CHANGELOG.md) · [Previous edition](https://github.com/alfareroelfarero/palpatin/blob/f147d7421bcd44b12bcc3f2adcc93f7cb219f843/RELEASE.md)
 
 ## What changed / Что изменилось
+
+The audited 2.5 edition receives explicit UTF-8 quickstart behavior without changing the historical simulator bytes, unified scope keys, a strict versioned EWTAR packet interface, deterministic closure work/support limits and an executable [minimal example](methodology/ewtar2/demo_packet.json). A bounded exception returns no partial closure. Old frozen experiment inputs and outputs remain historical records. The preceding [2.5 frozen pilot](methodology/ewtar2/oss_pilot.md) requires its original exact checkout.
+
+The README exposes the applied study before detailed reading and the guides link directly to the executable method. A minimal read-only GitHub Actions workflow is configured with pinned dependencies; its hosted run must be observed separately. No open-source license is assigned by this edition.
+
+Исправлены запуск демо под ограниченной локалью, общая проверка конкретных ключей, строгая схема JSON и вычислительный лимит логического вывода. Добавлен минимальный запускаемый пример; при исчерпании бюджета нет частично подтверждённого результата. Исторический симулятор, исходные данные и прежние результаты сохранены. Навигация ведёт к экспериментальному ядру и опубликованному исследованию. CI подготовлен, облачное исполнение не подтверждено локальной проверкой.
 
 The [applied public-document study](reconstruction/ewtar2-application/README.md) re-reads 12 official public pages and records 13 scoped current documentary observations, runs the temporal and uncertainty guards against the prior registry and preserves all canonical statuses. It identifies design distinctions between decision logging, process history, actual outcomes, previews, compensation and read visibility. / Отдельное [применение EWTAR 2.0](reconstruction/ewtar2-application/README.md) фиксирует 13 документальных наблюдений из 12 публичных страниц. Исторические утверждения, собственная архитектура и подлинность закрытой реализации не переоцениваются автоматически.
 

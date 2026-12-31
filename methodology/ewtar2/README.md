@@ -54,6 +54,18 @@ First minimize worst residual V, then minimize worst total acquisition cost subj
 
 For a determinate conditional target result a, define the minimum declared-root cut as the smallest subset R of active root labels for which reassessment with explicit root revocation returns a different answer (including UNKNOWN). This is a finite perturbation measure, not a posterior probability, independence test or truth certificate.
 
+## 2.6 input and compute guards
+
+The kernel, signed rules and temporal admission share the same exact-key validator. Floating labels such as CURRENT, LATEST, UNKNOWN and wildcard are rejected; named illustrative keys still require caller scope witnesses. The CLI rejects unknown packet properties; for new packets declare schema_version EWTAR-PACKET/1 (legacy packets without that key remain accepted). Grounded derivation has a default abstract work cap of 10,000,000 and antichain-size cap of 16,384 across all literals; `ClosureLimitExceeded.status == "NOT_EVALUATED_CAP"` means no complete closure returned. Never use partial evidence as a negative or verified fact. Bounds count operation units, not measured wall time or memory.
+
+Minimal demonstration of the JSON entry point, explicitly synthetic and closed:
+
+```sh
+python3 -B methodology/ewtar2/core.py methodology/ewtar2/demo_packet.json
+```
+
+The example shows one reviewed positive document statement in a declared two-world toy model; output is conditional, not a claim about a hidden system. It also demonstrates explicit admission and the packet schema version.
+
 ## Reproduce
 
 From repository root, no network or new packages are needed for finite controls:
@@ -70,7 +82,7 @@ The complete new policy replay evaluates 5 finite cases (4 initial families and 
 
 The actual CLI integration enumerates 24 branch runs/72 intermediate packet assessments plus six safeguards. An independently specified Boolean target in the same eight-world fixture is resolved correctly in all 8 exact-policy branches under declared readable outcomes, while identity remains ambiguous. The 75 unit tests include 5,832 finite planner/oracle comparisons and 648 world-filter/oracle comparisons; the additional alternative generator checks 48 truth/prefix combinations. These counts have different denominators and are not additive accuracy figures.
 
-**Separate real open-source pilot.** [Exact installed contracts](oss_pilot.md) were frozen before runtime tests across CPython queue, SQLite and Git. Both the shared-author cautious baseline and the actual manually encoded grounded solver issued 9/12 correct responses, three justified abstentions and zero wrong (75% exact yield). Both used the same fixed instrument packet. This is observable-contract conformance, not hidden architecture recovery. No gain, no independent blindness, no equal metered authoring budget. The immutable input and original results are retained; replay requires exact installed versions.
+**Separate real open-source pilot.** [Exact installed contracts](oss_pilot.md) were frozen before runtime tests across CPython queue, SQLite and Git. Both the shared-author cautious baseline and the actual manually encoded grounded solver issued 9/12 correct responses, three justified abstentions and zero wrong (75% exact yield). Both used the same fixed instrument packet. This is observable-contract conformance, not hidden architecture recovery. No gain, no independent blindness, no equal metered authoring budget. The immutable input and original results are retained; original replay requires the exact 2.5 checkout and installed versions. See the [pilot notes](oss_pilot.md); the 2.6 guarded solver is a new revision.
 
 ## Epistemic status and next research
 

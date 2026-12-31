@@ -1,0 +1,16 @@
+{
+  "schema_version": "EWTAR-PACKET/1",
+  "context": {"scope": "civilian toy document", "time": "demo-revision-1"},
+  "closed_set": true,
+  "worlds": [
+    {"name": "document-contains-statement", "outcomes": {"read": ["yes"]}, "properties": {"statement_present": true}},
+    {"name": "document-does-not-contain-statement", "outcomes": {"read": ["no"]}, "properties": {"statement_present": false}}
+  ],
+  "queries": [{"name": "read", "outcomes": ["yes", "no", "unavailable"], "cost": 1, "unavailable_outcomes": ["unavailable"]}],
+  "events": [
+    {"event_id": "read-1", "observation_id": "document-observation-1", "root": "declared-example-root", "query": "read", "outcome": "yes", "context": {"scope": "civilian toy document", "time": "demo-revision-1"}, "admitted": true}
+  ],
+  "target": "statement_present",
+  "strategy": "exact",
+  "budget": 1
+}

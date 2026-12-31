@@ -20,6 +20,13 @@ By hour 96 the WAIT schedule has 240 sheets of unmet demand. SPLIT has zero. See
 
 ## Full audit / Полная проверка
 
+For exact reproduction, record `git rev-parse HEAD` and use the exact cited commit. Version 2.5 is [f147d742](https://github.com/alfareroelfarero/palpatin/tree/f147d7421bcd44b12bcc3f2adcc93f7cb219f843); a moving main is not a version pin. The 2.6 quickstart launches its unchanged historical simulator explicitly in UTF-8 mode and the locale regression suite checks that path. On a restrictive terminal use UTF-8 output; direct historical simulator commands use `python3 -X utf8`.
+
+Для точного повторения сохраните `git rev-parse HEAD` и используйте коммит, указанный в цитате. Новая проверка учитывает ограничения локали, не меняя зафиксированный исторический симулятор.
+
+The [read-only workflow](../../.github/workflows/validate.yml) is configured for main pushes and manual dispatch, contents-read permission, pinned action commits and no persisted checkout credentials. Its local policy and test command are checked; a successful hosted Actions run is not asserted before observing one. Dependencies are installed before offline testing. / Настроен read-only CI; статус облачного запуска проверяется отдельно.
+
+
 Use a clean checkout. Put dependencies and logs outside the repository because the manifest checks every file. The install step needs access to the pinned package or a local cache. The checks run offline.
 
 Используйте чистую копию. Окружение и журнал должны находиться за её пределами. Установка требует доступа к пакету или его локальному кешу. Сама проверка работает без сети.

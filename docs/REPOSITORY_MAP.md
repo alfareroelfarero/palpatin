@@ -6,8 +6,8 @@
 |---|---|---|
 | [docs](README.md) | Research narrative / Обзор исследования | [Atlas / Атлас](atlas-v2/README.md) · [Figures / Схемы](visual-atlas/README.md) |
 | [evidence](../evidence/README.md) | Source records / Исходные записи | [Observations / Наблюдения](EVIDENCE_MAP.md) · [Sources / Источники](../evidence/source-index.json) |
-| [reconstruction](../reconstruction/README.md) | Logical map / Логическая карта | [Interfaces / Интерфейсы](../reconstruction/system/interface_matrix.md) · [Alternatives / Альтернативы](../reconstruction/falsification/README.md) |
-| [methodology](../methodology/README.md) | Evidence rules / Методика | [Protocol / Протокол](../methodology/PROTOCOL.md) · [EWTAR](../methodology/EWTAR_SPEC.md) |
+| [reconstruction](../reconstruction/README.md) | Logical map / Логическая карта | [Interfaces / Интерфейсы](../reconstruction/system/interface_matrix.md) · [Alternatives / Альтернативы](../reconstruction/falsification/README.md) · [Applied EWTAR / Применение](../reconstruction/ewtar2-application/README.md) |
+| [methodology](../methodology/README.md) | Evidence rules / Методика | [Protocol / Протокол](../methodology/PROTOCOL.md) · [Original EWTAR specification](../methodology/EWTAR_SPEC.md) · [EWTAR 2.0 kernel / Ядро](../methodology/ewtar2/README.md) |
 | [architecture](../architecture/README.md) | Proposed design / Проект архитектуры | [Overview / Обзор](../ARCHITECTURE.md) · [V0](../architecture/implementation/v0-profile.md) |
 | [specs](../specs/README.md) | Design contracts / Контракты проекта | [Domain / Предметная область](../specs/README.md#domain-и-epistemic) |
 | [research](../research/README.md) | Finite models / Конечные модели | [Foundations / Основания](../research/FOUNDATIONS.md) · [Reproduction / Воспроизведение](../research/REPRODUCTION.md) |

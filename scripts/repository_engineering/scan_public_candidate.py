@@ -15,6 +15,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
+CI_WORKFLOW = '.github/workflows/validate.yml'
 TEXT_EXT = {'.md', '.json', '.mjs', '.py', '.svg', '.txt', '.csv', '.tsv', '.mmd', '.bib'}
 EXHIBIT_TEXT = {'docs/atlas-v2/index.html','docs/atlas-v2/atlas.js','docs/atlas-v2/explore.js','docs/atlas-v2/atlas.css','docs/exhibition/index.html','docs/exhibition/src/index.template.html','docs/exhibition/src/simulator.js','docs/exhibition/src/graph.js','docs/exhibition/src/app.js','docs/exhibition/src/exhibit.css','docs/exhibition/src/graph.css','docs/exhibition/src/test_simulator.js','docs/exhibition/src/test_graph.js','docs/exhibition/src/test_frontend_state.js','docs/exhibition/src/test_projected.js'}
 # Two explicitly reviewed, metadata-free lossless visual assets only. Do not
@@ -80,7 +81,7 @@ def scan(root: Path):
         rel=p.relative_to(root).as_posix()
         if p.is_symlink():
             issue(rel,'symlink');continue
-        if blocked(p):issue(rel,'blocked-path');continue
+        if blocked(p) or (rel.startswith('.github/') and rel != CI_WORKFLOW):issue(rel,'blocked-path');continue
         if p.is_dir(): continue
         if not p.is_file(): issue(rel,'special-file');continue
         counts['files']+=1
@@ -89,7 +90,7 @@ def scan(root: Path):
             raw=p.read_bytes();counts['bytes']+=len(raw);counts['editorial_image_files']+=1
             if not approved_banner(raw):issue(rel,'unapproved-banner-structure')
             continue
-        if suffix in BLOCKED_SUFFIXES or (suffix not in TEXT_EXT and rel not in EXHIBIT_TEXT and not (p.parent==root and p.name in ROOT_TEXT_NAMES)):
+        if suffix in BLOCKED_SUFFIXES or (suffix not in TEXT_EXT and rel != CI_WORKFLOW and rel not in EXHIBIT_TEXT and not (p.parent==root and p.name in ROOT_TEXT_NAMES)):
             issue(rel,'unexpected-file-type');continue
         raw=p.read_bytes();counts['bytes']+=len(raw)
         try: text=raw.decode('utf-8');counts['utf8_files']+=1

@@ -4,7 +4,7 @@ from __future__ import annotations
 import itertools
 import unittest
 
-from grounded import Closure, Ground, Literal, Rule, Scope, Withdrawal, derive
+from grounded import ClosureLimitExceeded, Closure, Ground, Literal, Rule, Scope, Withdrawal, derive
 
 
 C = Scope("civilian-example/declared-contract/v1", "2026-01-01")
@@ -136,6 +136,35 @@ class TestGrounded(unittest.TestCase):
                         self.assertEqual(witnessed, literal in facts)
                         checked += 1
         self.assertEqual(checked, 256)
+
+    def test_scope_guard_shared_with_temporal(self):
+        for v in ("UNKNOWN", "UNSPECIFIED", "?", "CURRENT", "LATEST", "*", " current "):
+            with self.subTest(v=v):
+                with self.assertRaises(ValueError):
+                    Scope("civilian", v)
+                with self.assertRaises(ValueError):
+                    Scope(v, "2026-01-01")
+
+    def test_grounded_budget_nonresult(self):
+        premises = tuple(Literal(f"x{i}") for i in range(6))
+        events = [ground(2*i+j+1, atom) for i, atom in enumerate(premises) for j in range(2)]
+        rules = [rule(1, premises, D)]
+        full = derive(C, events, rules)
+        self.assertEqual(len(full.provenance(D)), 64)
+        with self.assertRaises(ClosureLimitExceeded) as cm:
+            derive(C, events, rules, max_supports=25)
+        self.assertEqual(cm.exception.status, "NOT_EVALUATED_CAP")
+        self.assertEqual(cm.exception.limit, "max_supports")
+        self.assertLessEqual(cm.exception.supports, 25)
+        with self.assertRaises(ClosureLimitExceeded) as cm:
+            derive(C, events, rules, max_work=10)
+        self.assertEqual(cm.exception.limit, "max_work")
+        self.assertLessEqual(cm.exception.work, 10)
+        with self.assertRaises(ValueError):
+            derive(C, events, rules, max_work=0)
+        # no partial closure returned and replay with a sufficient budget still exact
+        self.assertEqual(derive(C, events, rules, max_work=100_000, max_supports=100).provenance(D),
+                         full.provenance(D))
 
 
 if __name__ == "__main__":

@@ -52,6 +52,16 @@ with tempfile.TemporaryDirectory(prefix='palpatine-release-guards-') as td:
     bad=copy.deepcopy(m);bad['delta']['changed'][0]['old_sha256']='0'*64;lock.write_text(json.dumps(bad));reject('falsified_old_hash_against_prior',lambda:rm.verify(root,prior_path=flat));lock.write_bytes(raw)
     lock.write_bytes(raw[:-2]+b',"state":"LOCAL_CANDIDATE_NOT_PUBLICATION_PROOF"}\n');reject('duplicate_json_key',lambda:rm.verify(root));lock.write_bytes(raw)
     reject('wrong_baseline_digest',lambda:rm.build(root,'1.13','2026-12-29','417b90586fbae7a7ae41c461e974e2668f7adbdf','1.12',flat,'0'*64,True))
+    # New explicit CI path only; legacy lock cannot silently allow it.
+    ci=root/rm.CI_WORKFLOW;ci.parent.mkdir(parents=True);ci.write_text("name: synthetic workflow")
+    check('explicit_ci_workflow_admitted',lambda: (rm.CI_WORKFLOW in rm.scan(root) or (_ for _ in ()).throw(AssertionError())))
+    other=ci.with_name("unexpected.yml");other.write_text("synthetic")
+    reject('other_workflow_rejected',lambda: rm.scan(root));other.unlink()
+    bad=copy.deepcopy(m);bad['policy']=rm.LEGACY_POLICY;bad['files'][rm.CI_WORKFLOW]={'sha256':rm.sha_bytes(ci.read_bytes()),'size_bytes':len(ci.read_bytes())}
+    reject('legacy_policy_cannot_admit_ci',lambda:rm.validate_manifest(bad))
+    ci.unlink();ci.parent.rmdir();ci.parent.parent.rmdir()
+    legacy=copy.deepcopy(m);legacy['policy']=rm.LEGACY_POLICY
+    check('legacy_policy_without_workflow_valid',lambda:rm.validate_manifest(legacy))
     # Future transparent regeneration: prior lock retained outside new candidate.
     prior_lock=area/'prior-lock.json';prior_lock.write_bytes(raw)
     (root/'docs'/'z.md').write_text('authorized next')
@@ -62,5 +72,19 @@ with tempfile.TemporaryDirectory(prefix='palpatine-release-guards-') as td:
     future_flat=area/'future-flat.json';full={p:r['sha256'] for p,r in next_lock['files'].items()};full[rm.MANIFEST]=rm.sha_bytes(next_raw);future_flat.write_text(json.dumps(full))
     future,d_raw=rm.build(root,'1.15','2026-12-29','417b90586fbae7a7ae41c461e974e2668f7adbdf','1.14',future_flat,rm.content_digest(full),True)
     check('flat_inventory_includes_previous_manifest_no_fake_deletion',lambda:rm.verify(root,future['content']['sha256'],rm.sha_bytes(d_raw),future_flat))
+
+def check_workflow_static():
+    # Static policy check, not execution of a hosted workflow or general YAML validation.
+    raw=(Path(__file__).resolve().parents[1]/rm.CI_WORKFLOW).read_text(encoding="utf-8")
+    assert "permissions:\n  contents: read" in raw
+    assert "branches: [main]" in raw and "workflow_dispatch:" in raw
+    assert "persist-credentials: false" in raw
+    import re
+    uses=re.findall(r"^\s*uses:\s*([^\s#]+)",raw,re.M)
+    assert len(uses)==3 and all(re.fullmatch(r"actions/(checkout|setup-python|setup-node)@[0-9a-f]{40}",v) for v in uses)
+    assert not any(term in raw for term in ("pull_request_target:", "secrets.", "write-all", "contents: write"))
+    assert 'scripts/validate_all.py --log "$RUNNER_TEMP/palpatine-check.json"' in raw
+
+check("actual_workflow_static_read_only_policy",check_workflow_static)
 
 print(json.dumps({'status':'PASS','cases':len(results),'accepted':sum(r['expected']=='accept' for r in results),'rejected':sum(r['expected']=='reject' for r in results),'results':results,'scope':'synthetic temp-only, no Git/network/publication'},indent=2))

@@ -42,6 +42,13 @@ POLICY = {
 }
 
 
+# Narrow explicit exception for this reviewed, read-only validation workflow.
+# Legacy locks retain their exact prior policy for historical verification.
+LEGACY_POLICY = dict(POLICY)
+CI_WORKFLOW = ".github/workflows/validate.yml"
+POLICY = {**POLICY, "explicit_workflow_paths": [CI_WORKFLOW],
+          "forbidden_policy": POLICY["forbidden_policy"] + " Only the exact named CI workflow and its parent directories are additionally admitted."}
+
 # Reviewed 1.16.1 archival migration; not a general deletion permission.
 ARCHIVE_PARENT = '17b2b22f21099f2b7150dbc08284edc71f0a4942'
 ARCHIVE_BASELINE_CONTENT = '6c0b27b0085a982be3508d679bb45f6ebf6cb9a2c83344c89188b81566d67bff'
@@ -99,6 +106,10 @@ def check_component(name: str, root_level: bool) -> None:
 
 def check_path(path: str, is_file=True) -> None:
     require(isinstance(path, str) and path and PurePosixPath(path).as_posix() == path and not PurePosixPath(path).is_absolute(), f'unsafe relative path: {path!r}')
+    if is_file and path == CI_WORKFLOW:
+        return
+    if not is_file and path in (".github", ".github/workflows"):
+        return
     parts = PurePosixPath(path).parts
     for i, part in enumerate(parts):
         check_component(part, i == 0)
@@ -197,7 +208,10 @@ def validate_manifest(m):
     require(isinstance(m['as_of_date'], str), 'bad date')
     require(dt.date.fromisoformat(m['as_of_date']).isoformat() == m['as_of_date'], 'bad date')
     require(isinstance(m['public_main_at_stage_start'], str) and HEX40.fullmatch(m['public_main_at_stage_start']), 'bad SHA-1 public ref')
-    require(m['policy'] == POLICY, 'policy drift')
+    require(m['policy'] in (POLICY, LEGACY_POLICY), 'policy drift')
+    require(isinstance(m['files'], dict), 'files must be an object')
+    if m['policy'] == LEGACY_POLICY:
+        require(CI_WORKFLOW not in m['files'], 'legacy policy cannot admit workflow')
     prev = m['baseline']
     require(isinstance(prev, dict) and set(prev) == {'version', 'input_format', 'inventory_sha256', 'input_file_sha256', 'content_paths_count'}, 'bad baseline record')
     require(isinstance(prev['version'], str) and VERSION.fullmatch(prev['version']), 'bad baseline version')

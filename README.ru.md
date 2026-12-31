@@ -4,7 +4,9 @@
   <img src="docs/plates/palpatine-banner-light.webp" width="100%" alt="PALPATINE. Скульптурный трон в окружении радиальных галерей.">
 </picture>
 
-**[English](README.md)** · [Запуск](#воспроизведение) · [Карта Palantir](#как-связаны-foundry-aip-и-apollo) · [Архитектура](#архитектура) · [Аналоги](#как-устроены-восемь-смежных-проектов) · [17 моделей](#все-17-экспериментов-с-кодом-и-результатами) · [Источники](#границы-исследования)
+**[English](README.md)** · [Запуск](#воспроизведение) · [Карта Palantir](#как-связаны-foundry-aip-и-apollo) · [Архитектура](#архитектура) · [Аналоги](#как-устроены-восемь-смежных-проектов) · [17 моделей](#все-17-экспериментов-с-кодом-и-результатами) · [Источники](#границы-исследования) · [EWTAR 2.0](#как-ewtar-оценивает-свидетельства)
+
+**Исследовательская редакция 2.6 · [Исполняемый EWTAR 2.0](methodology/ewtar2/README.md) · [Применение метода](reconstruction/ewtar2-application/README.md)** — 13 узких документальных наблюдений из 12 публичных страниц, конечные проверки и явная неопределённость. Закрытое устройство не установлено.
 
 <a id="b01"></a>
 <a id="palpatine--исследование-архитектуры"></a>
@@ -42,8 +44,11 @@
 ```sh
 git clone https://github.com/alfareroelfarero/palpatin.git
 cd palpatin
+git rev-parse HEAD
 python3 scripts/quickstart.py --lang ru
 ```
+
+Для цитирования и точного повторения сохраните напечатанный SHA. Если воспроизводите другую зафиксированную редакцию, сначала переключитесь локально на её точный коммит. Историческая редакция 2.5 — `f147d7421bcd44b12bcc3f2adcc93f7cb219f843`.
 
 ```text
 WAIT  | h72:   0 | h96: 960 | дефицит: 240
@@ -119,9 +124,9 @@ for hour in (48, 72, 73, 84):
 
 ```sh
 python3 scripts/quickstart.py --json
-python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault deny_review
-python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault lost_receipt
-python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_commit
+python3 -X utf8 docs/agent-lifecycle/scenario_simulator/simulate.py --fault deny_review
+python3 -X utf8 docs/agent-lifecycle/scenario_simulator/simulate.py --fault lost_receipt
+python3 -X utf8 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_commit
 ```
 
 Сопоставьте в JSON число вызовов, изменений, сверок и записей в памяти. Симулятор считает изменения даже тогда, когда агент не видит подтверждения.

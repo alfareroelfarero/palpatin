@@ -67,6 +67,8 @@ All three underdetermined units were TRUE in the concrete runtime fixture, but n
 
 ## Reproduction and immutable records
 
+**Historical replay only:** the original solver hash is frozen to PALPATINE 2.5. The 2.6 resource cap changes solver bytes. Check out the exact [2.5 commit](https://github.com/alfareroelfarero/palpatin/tree/f147d7421bcd44b12bcc3f2adcc93f7cb219f843) in a separate local copy before repeating these commands. Do not edit the freeze to accept a different solver.
+
 Create a fresh freeze file using the exact installed versions and script, then evaluate the frozen packet:
 
 ```sh
@@ -86,3 +88,11 @@ This optional replay requires the exact installed versions and unchanged solver/
 
 - Original freeze SHA-256: `9bd4118003618bde65d3fb29901b2d02eca02dd6510e523961a109c848330058`.
 - Original runtime result SHA-256: `3ef35a86ad7caf46913065643415265a9249c0a4ccb6abd198e74b21c7df93fc`.
+
+The 2.6 revision can separately recompute the 12 frozen packet forecasts with the new guarded solver without pretending that the solver hash is unchanged:
+
+```sh
+python -B -c "import sys,json; sys.path.insert(0,'methodology/ewtar2'); import oss_pilot; f=json.load(open('methodology/ewtar2/oss_pilot_freeze.json',encoding='utf-8')); assert oss_pilot.forecasts(f['packet'])==f['forecasts']; print('12 matching forecasts') " 
+```
+
+This compares the manual symbolic encoding only, not a fresh blind study or the historical hash-locked runtime replay.

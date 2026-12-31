@@ -61,7 +61,7 @@ def _instant(value: datetime | None, name: str, *, optional: bool = True) -> Non
         raise ValueError(f"{name} must be an exact UTC datetime")
 
 
-def _concrete(value: str, name: str) -> None:
+def validate_concrete_key(value: str, name: str) -> None:
     if (not isinstance(value, str) or not value.strip()
             or value.strip().upper() in {"UNKNOWN", "UNSPECIFIED", "?", "LATEST", "CURRENT", "*"}):
         raise ValueError(f"{name} requires a concrete identifier")
@@ -82,7 +82,7 @@ class Scope:
 
     def __post_init__(self) -> None:
         for name in ("product", "version", "profile", "target", "modality"):
-            _concrete(getattr(self, name), name)
+            validate_concrete_key(getattr(self, name), name)
 
 
 @dataclass(frozen=True)
@@ -105,7 +105,7 @@ class Evidence:
 
     def __post_init__(self) -> None:
         for name in ("artifact", "revision", "locator"):
-            _concrete(getattr(self, name), name)
+            validate_concrete_key(getattr(self, name), name)
         if not isinstance(self.scope, Scope):
             raise ValueError("scope must be Scope")
         for name in ("publication_at", "publicly_available_at", "acquired_at",

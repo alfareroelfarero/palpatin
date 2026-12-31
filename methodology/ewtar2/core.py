@@ -63,6 +63,11 @@ import sys
 from types import MappingProxyType
 from typing import Iterable, Mapping, Sequence
 
+if __package__:
+    from .temporal import validate_concrete_key
+else:
+    from temporal import validate_concrete_key
+
 
 UNKNOWN = "UNKNOWN"
 TRUE = "TRUE"
@@ -94,12 +99,8 @@ class Context:
     time: str
 
     def __post_init__(self):
-        _id(self.scope, "scope")
-        _id(self.time, "time")
-        if self.scope.strip().upper() in {"UNKNOWN", "UNSPECIFIED", "?"}:
-            raise ValueError("use a concrete scope key")
-        if self.time.strip().upper() in {"UNKNOWN", "UNSPECIFIED", "?"}:
-            raise ValueError("use a concrete time key")
+        validate_concrete_key(self.scope, "scope")
+        validate_concrete_key(self.time, "time")
 
 
 @dataclass(frozen=True)
@@ -563,6 +564,16 @@ def evaluate_packet(packet: Mapping) -> dict:
     The external packet must explicitly declare admitted (boolean) on each
     event or root withdrawal; no unreviewed admission by omitted default.
     """
+    if not isinstance(packet, Mapping):
+        raise ValueError("packet must be an object")
+    allowed = {"schema_version", "context", "worlds", "queries", "target",
+               "closed_set", "events", "budget", "strategy", "attempted",
+               "state_cap", "depth_cap"}
+    unexpected = set(packet) - allowed
+    if unexpected:
+        raise ValueError("unknown packet fields: " + ", ".join(sorted(unexpected)))
+    if "schema_version" in packet and packet["schema_version"] != "EWTAR-PACKET/1":
+        raise ValueError("unsupported schema_version")
     ctx = Context(**packet["context"])
     kernel = Kernel(
         [World(**w) for w in packet["worlds"]],

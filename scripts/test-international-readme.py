@@ -42,7 +42,7 @@ def check_walkthrough():
   lab,=re.findall(r'```python\n(.*?)\n```',page,re.S)
   assert run('-B','-c',lab).splitlines()==['48 0','72 0','73 10','84 120']
  for fault in ('deny_review','lost_receipt','abort_after_commit'):
-  assert all(f'python3 {simulator} --fault {fault}' in page for page in published)
+  assert all(f'python3 -X utf8 {simulator} --fault {fault}' in page for page in published)
   case=next(x for x in cases if x['fault']=={fault:True})
   result=json.loads(run(simulator,'--fault',fault))
   assert result['state']==case['terminal']

@@ -130,9 +130,15 @@ def render(root,c):
     (blocks[4][heading],tr('Design','Архитектура')),
     (book['related'].splitlines()[0][3:],tr('Related projects','Аналоги')),
     (book['models'].splitlines()[0][3:],tr('17 models','17 моделей')),
-    (blocks[1][heading],tr('Evidence','Источники'))]:
+    (blocks[1][heading],tr('Evidence','Источники')),
+    (blocks[13][heading],tr('EWTAR 2.0','EWTAR 2.0'))]:
    nav.append(f'[{label}](#{anchor(target)})')
   add(' · '.join(nav))
+  edition_match=re.search(r'^# .*?Edition (\d+\.\d+(?:\.\d+)?)\b',(root/'RELEASE.md').read_text(encoding='utf-8'),re.M)
+  need(edition_match,'release edition missing')
+  edition=edition_match.group(1)
+  add(tr(f'**Research edition {edition} · [Executable EWTAR 2.0](methodology/ewtar2/README.md) · [Applied study](reconstruction/ewtar2-application/README.md)** — 13 scoped documentary observations from 12 public pages, finite tests and explicit uncertainty. No hidden deployment is established.',
+         f'**Исследовательская редакция {edition} · [Исполняемый EWTAR 2.0](methodology/ewtar2/README.md) · [Применение метода](reconstruction/ewtar2-application/README.md)** — 13 узких документальных наблюдений из 12 публичных страниц, конечные проверки и явная неопределённость. Закрытое устройство не установлено.'))
   first=section(1,1).split('\n\n')
   add('\n\n'.join(first[:-2]))
   add(show('outcome','One change. R13 recovers a receipt, R11 stops with the result unknown.',
@@ -145,7 +151,9 @@ def render(root,c):
 - **[Проследить потерю ответа](#что-сделал-инструмент-и-что-об-этом-знает-агент)** — когда агент смог восстановить подтверждение?
 - **[Убрать единственный источник](#эксперимент)** — смогут ли два утверждения поддерживать друг друга?"""))
   add(section(19))
-  add(code('git clone https://github.com/alfareroelfarero/palpatin.git\ncd palpatin\npython3 scripts/quickstart.py'+tr('',' --lang ru')))
+  add(code('git clone https://github.com/alfareroelfarero/palpatin.git\ncd palpatin\ngit rev-parse HEAD\npython3 scripts/quickstart.py'+tr('',' --lang ru')))
+  add(tr('For a citation or exact replay, retain the printed commit SHA; if replaying a different pinned result, check out its exact commit first. The historical 2.5 edition is `f147d7421bcd44b12bcc3f2adcc93f7cb219f843`.',
+         'Для цитирования и точного повторения сохраните напечатанный SHA. Если воспроизводите другую зафиксированную редакцию, сначала переключитесь локально на её точный коммит. Историческая редакция 2.5 — `f147d7421bcd44b12bcc3f2adcc93f7cb219f843`.'))
   label=tr('unmet','дефицит')
   rows=[f"{name.upper():5} | h72: {val('stock_'+name+'_h72'):>3} | h96: {val('stock_'+name+'_h96'):>3} | {label}: {val('unmet_'+name)}" for name in ('wait','split')]
   add(code('\n'.join(rows),'text'))
@@ -160,7 +168,7 @@ def render(root,c):
   add(lead)
   add(show('receipts','Denial stops dispatch. A lost reply prompts a lookup. An interruption can leave the outcome unknown.',
            'Отказ блокирует отправку. При потере ответа агент сверяет статус. При остановке результат может остаться неизвестным.'))
-  add(code('python3 scripts/quickstart.py --json\n'+'\n'.join('python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault '+f for f in ('deny_review','lost_receipt','abort_after_commit'))))
+  add(code('python3 scripts/quickstart.py --json\n'+'\n'.join('python3 -X utf8 docs/agent-lifecycle/scenario_simulator/simulate.py --fault '+f for f in ('deny_review','lost_receipt','abort_after_commit'))))
   add(tr('Compare the JSON fields for tool calls, effects, status checks and memory. The simulator can count effects even when the caller cannot see the receipt.',
          'Сопоставьте в JSON число вызовов, изменений, сверок и записей в памяти. Симулятор считает изменения даже тогда, когда агент не видит подтверждения.'))
   add(book['cases'])
@@ -169,7 +177,7 @@ def render(root,c):
   add(links(6))
   before,after=section(3).split('\n\n### ',1)
   add(before)
-  add(tr('Follow the numbered connections from the connector to the action. A dashed line marks a hypothesis. Each label links the step to a row in the interface matrix.',
+  add(tr('Follow the numbered connections from the connector to the action. A dashed line marks a hypothesis. Use the connection number to find the corresponding row in the interface matrix.',
          'Проследите путь от подключения данных до действия. Пунктир обозначает гипотезу. По номеру связи можно найти соответствующую запись в матрице интерфейсов.'))
   add(show('public-flow','One possible path from records through queries to actions. Software delivery is separate.',
            'Возможный путь от записей через запросы к объектам до действий. Поставка ПО показана отдельно.'))

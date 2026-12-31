@@ -4,7 +4,9 @@
   <img src="docs/plates/palpatine-banner-light.webp" width="100%" alt="PALPATINE. A sculptural throne in a radial gallery.">
 </picture>
 
-**[Русский](README.ru.md)** · [Run](#reproduce) · [Palantir map](#how-foundry-aip-and-apollo-fit-together) · [Design](#architecture) · [Related projects](#how-eight-related-projects-approach-the-problem) · [17 models](#all-17-experiments-with-code-and-outputs) · [Evidence](#research-scope)
+**[Русский](README.ru.md)** · [Run](#reproduce) · [Palantir map](#how-foundry-aip-and-apollo-fit-together) · [Design](#architecture) · [Related projects](#how-eight-related-projects-approach-the-problem) · [17 models](#all-17-experiments-with-code-and-outputs) · [Evidence](#research-scope) · [EWTAR 2.0](#how-ewtar-evaluates-evidence)
+
+**Research edition 2.6 · [Executable EWTAR 2.0](methodology/ewtar2/README.md) · [Applied study](reconstruction/ewtar2-application/README.md)** — 13 scoped documentary observations from 12 public pages, finite tests and explicit uncertainty. No hidden deployment is established.
 
 <a id="b01"></a>
 <a id="palpatine--architecture-research"></a>
@@ -43,8 +45,11 @@ Clone the repository and run the workshop example with Python 3.12. The demo nee
 ```sh
 git clone https://github.com/alfareroelfarero/palpatin.git
 cd palpatin
+git rev-parse HEAD
 python3 scripts/quickstart.py
 ```
+
+For a citation or exact replay, retain the printed commit SHA; if replaying a different pinned result, check out its exact commit first. The historical 2.5 edition is `f147d7421bcd44b12bcc3f2adcc93f7cb219f843`.
 
 ```text
 WAIT  | h72:   0 | h96: 960 | unmet: 240
@@ -120,9 +125,9 @@ The simulator proposes SPLIT. The tool updates only an in-memory simulation. A f
 
 ```sh
 python3 scripts/quickstart.py --json
-python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault deny_review
-python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault lost_receipt
-python3 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_commit
+python3 -X utf8 docs/agent-lifecycle/scenario_simulator/simulate.py --fault deny_review
+python3 -X utf8 docs/agent-lifecycle/scenario_simulator/simulate.py --fault lost_receipt
+python3 -X utf8 docs/agent-lifecycle/scenario_simulator/simulate.py --fault abort_after_commit
 ```
 
 Compare the JSON fields for tool calls, effects, status checks and memory. The simulator can count effects even when the caller cannot see the receipt.
@@ -169,7 +174,7 @@ Read **R11** across the row. A simulated change happened once. The caller stoppe
 
 Think about two different changes. Moving a delivery from hour 48 to hour 96 changes the business plan. Deploying a new version of the scheduling application changes the software. Each has a different owner, approval and outcome.
 
-Follow the numbered connections from the connector to the action. A dashed line marks a hypothesis. Each label links the step to a row in the interface matrix.
+Follow the numbered connections from the connector to the action. A dashed line marks a hypothesis. Use the connection number to find the corresponding row in the interface matrix.
 
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/editorial/guide/en/public-flow-compact-dark.svg">

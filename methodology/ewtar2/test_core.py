@@ -400,6 +400,31 @@ class CoreTests(unittest.TestCase):
                              input=json.dumps(packet), capture_output=True, text=True, check=True)
         self.assertEqual(json.loads(run.stdout)["assessment"]["answer"], TRUE)
 
+    def test_exact_key_rejects_all_unresolved_aliases(self):
+        for v in ("UNKNOWN", "UNSPECIFIED", "?", "CURRENT", "LATEST", "*", " current "):
+            with self.subTest(v=v):
+                with self.assertRaises(ValueError):
+                    Context("civilian", v)
+                with self.assertRaises(ValueError):
+                    Context(v, "2026-01-01")
+
+    def test_external_schema_rejects_typo_and_future_version(self):
+        from core import evaluate_packet
+        p = {"schema_version": "EWTAR-PACKET/1", "context": {"scope": "civilian", "time": "demo-1"},
+             "closed_set": True, "worlds": [{"name": "a", "outcomes": {}, "properties": {"p": True}}],
+             "queries": [], "target": "p"}
+        self.assertEqual(evaluate_packet(p)["assessment"]["answer"], TRUE)
+        for extra in ({"admisson_required": True}, {"state_limit": 4}, {"schema_version": "EWTAR-PACKET/2"}):
+            with self.subTest(extra=extra), self.assertRaises(ValueError):
+                evaluate_packet({**p, **extra})
+
+    def test_public_demo_packet(self):
+        from core import evaluate_packet, load_packet
+        p = load_packet(Path(__file__).with_name("demo_packet.json").read_text(encoding="utf-8"))
+        out = evaluate_packet(p)
+        self.assertEqual(out["assessment"]["answer"], TRUE)
+        self.assertTrue(out["assessment"]["conditional"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
